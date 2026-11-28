@@ -1,20 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Macara vs Liga Dep Universitaria Quito" tvg-logo="https://media2.16m50.tv/media/club/974.webp" group-title="truct-tiep live",LIVE Macara vs Liga Dep Universitaria Quito [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14462517_6fd676c61c3b8cd843d76813fbdaa256_autoChange.m3u8?auth_key=1795912184-0-0-9a45504c5d731d1e82e875b16f88a7fd
-#EXTINF:-1 tvg-id="" tvg-name="LIVE AS FAR Rabat vs Durban City FC" tvg-logo="https://media2.16m50.tv/media/club/547.webp" group-title="truct-tiep live",LIVE AS FAR Rabat vs Durban City FC [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14630832_b38e2cd89567c577d3476511b3c9426e_autoChange.m3u8?auth_key=1795912185-0-0-ba3e0ab02f353a29dedf28b435c1f01f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Raja Club Athletic vs ASKO Kara" tvg-logo="https://media2.16m50.tv/media/club/5208.webp" group-title="truct-tiep live",LIVE Raja Club Athletic vs ASKO Kara [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14630834_1ecb67bc368dadb248861e2929fcc8e2_autoChange.m3u8?auth_key=1795912185-0-0-89047821f6680e745734a3177202cb98
-#EXTINF:-1 tvg-id="" tvg-name="LIVE KSC Lokeren vs Beerschot Wilrijk" tvg-logo="https://media2.16m50.tv/media/club/6033.webp" group-title="truct-tiep live",LIVE KSC Lokeren vs Beerschot Wilrijk [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14041453_d2dd02354df9dc84852f2115444c2923_autoChange.m3u8?auth_key=1795912185-0-0-4181497a6137ee24d89df576b4efd298
 #EXTINF:-1 tvg-id="" tvg-name="LIVE VfL Osnabrück vs Hannover 96" tvg-logo="https://media2.16m50.tv/media/club/4391.webp" group-title="truct-tiep live",LIVE VfL Osnabrück vs Hannover 96 [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -27,7 +11,7 @@ https://live2.hztx2020.com/live/14025641_1e10e14a5692b5779e528bb57a0b7509_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14666902_24c59b94cdcd31c73c700145735ed598_autoChange.m3u8?auth_key=1795912184-0-0-06582a82beed4dcd0febd7d3683a04f8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Havre Athletic Club vs RC Strasbourg Alsace" tvg-logo="https://media2.16m50.tv/media/club/6993.webp" group-title="truct-tiep live",LIVE Havre Athletic Club vs RC Strasbourg Alsace [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Havre Athletic Club vs RC Strasbourg Alsace" tvg-logo="https://media2.16m50.tv/media/club/6993.webp" group-title="truct-tiep live",LIVE Havre Athletic Club vs RC Strasbourg Alsace [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13998872_ea0b04e6db3556ac8c6d740ae9307c77_autoChange.m3u8?auth_key=1795912184-0-0-459fb16046afae691abe6653ed8c99c4
@@ -75,7 +59,3 @@ https://live1.hztx2020.com/live/13952000_04b577ea08766d801e5cd9e3c3270ca6_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14102825_5cb4d402ca95586e0ba3f5eb617b2781_autoChange.m3u8?auth_key=1795912185-0-0-b876b874d3e556e68dcfe295be1f86c5
-#EXTINF:-1 tvg-id="" tvg-name="CD Magallanes vs San Marcos de Arica" tvg-logo="https://media2.16m50.tv/media/club/7696.webp" group-title="truct-tiep live",CD Magallanes vs San Marcos de Arica [04:00 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14708052_27f19993d9b0c89c24cb6b37191512fd_autoChange.m3u8?auth_key=1795913762-0-0-7148bc6f131bd0612706aa5aa222984b
