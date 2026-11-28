@@ -1,24 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Barcelona SC(ECU) vs Sociedad Deportiva Aucas" tvg-logo="https://media2.16m50.tv/media/club/5173.webp" group-title="truct-tiep live",LIVE Barcelona SC(ECU) vs Sociedad Deportiva Aucas [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14462514_b132b579a75c4957ddae4a0693886f9a_autoChange.m3u8?auth_key=1795919374-0-0-d8ad7826bec70005dc050643a059c331
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Mexico Women vs Haiti Women" tvg-logo="https://media2.16m50.tv/media/club/5242.webp" group-title="truct-tiep live",LIVE Mexico Women vs Haiti Women [74']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14551457_fcac4e63e730ba465b0daa397c12930a_autoChange.m3u8?auth_key=1795919374-0-0-2588a187444606782d102a7e2b7a5d63
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Deportes Quindio vs Boca Juniors De Cali" tvg-logo="https://media2.16m50.tv/media/club/918.webp" group-title="truct-tiep live",LIVE Deportes Quindio vs Boca Juniors De Cali [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14720018_1a47974b3bd7864a283e7df84cf158e9_autoChange.m3u8?auth_key=1795919374-0-0-65f3e4e1b78cb41945f2469ec344d92f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Philadelphia Union vs New England Revolution" tvg-logo="https://media2.16m50.tv/media/club/5283.webp" group-title="truct-tiep live",LIVE Philadelphia Union vs New England Revolution [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14666904_165dce62f9707372492d186ee9cdda0b_autoChange.m3u8?auth_key=1795919391-0-0-2bb251722a4e14a4e321cbb142264c0d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cibao FC vs Atletico Vega Real" tvg-logo="https://media2.16m50.tv/media/club/7245.webp" group-title="truct-tiep live",LIVE Cibao FC vs Atletico Vega Real [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoChange.m3u8?auth_key=1795919391-0-0-7ff861fcc9909cd16d0570fc885a3262
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Club Sportivo Trinidense vs Deportivo Recoleta" tvg-logo="https://media2.16m50.tv/media/club/645.webp" group-title="truct-tiep live",LIVE Club Sportivo Trinidense vs Deportivo Recoleta [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -55,3 +35,11 @@ https://live5.hztx2020.com/live/14710625_f1b112529fb7032169f6dbb4c0bbf86e_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795922497-0-0-50d029542192e8c1acb0a4ae803acfa7
+#EXTINF:-1 tvg-id="" tvg-name="FC Cincinnati vs Nashville SC" tvg-logo="https://media2.16m50.tv/media/club/7362.webp" group-title="truct-tiep live",FC Cincinnati vs Nashville SC [06:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14718513_cd61f9ed030652a7019f0233f4a09c2a_autoChange.m3u8?auth_key=1795922498-0-0-9085a91979f5a8559e31141ed7761468
+#EXTINF:-1 tvg-id="" tvg-name="Colo Colo vs Deportes La Serena" tvg-logo="https://media2.16m50.tv/media/club/5158.webp" group-title="truct-tiep live",Colo Colo vs Deportes La Serena [06:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/13457925_541a1b7219ced10b9089ee04e321ac50_autoChange.m3u8?auth_key=1795922498-0-0-aad78317787e41a03f94f9ff1053ee20
