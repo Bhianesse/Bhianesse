@@ -51,7 +51,7 @@ https://live.hztx2020.com/live/14090799_da0ad9240f110032b95c7bd1afb28cdd_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14091321_fd7745d107c736fd915dcc9ad80477ac_autoChange.m3u8?auth_key=1795912185-0-0-a0b759635e396e5fb913e768ba33e063
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Palmeiras - SP vs Estudiantes La Plata" tvg-logo="https://media2.16m50.tv/media/club/14373.webp" group-title="truct-tiep live",LIVE Palmeiras - SP vs Estudiantes La Plata [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Palmeiras - SP vs Estudiantes La Plata" tvg-logo="https://media2.16m50.tv/media/club/14373.webp" group-title="truct-tiep live",LIVE Palmeiras - SP vs Estudiantes La Plata [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13952000_04b577ea08766d801e5cd9e3c3270ca6_autoChange.m3u8?auth_key=1795912185-0-0-43e963f21a8b96c33bdc5520eaa9624f
