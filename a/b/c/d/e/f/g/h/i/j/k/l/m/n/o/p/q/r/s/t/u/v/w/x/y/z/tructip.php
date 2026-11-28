@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Macara vs Liga Dep Universitaria Quito" tvg-logo="https://media2.16m50.tv/media/club/974.webp" group-title="truct-tiep live",LIVE Macara vs Liga Dep Universitaria Quito [45']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14462517_6fd676c61c3b8cd843d76813fbdaa256_autoChange.m3u8?auth_key=1795912184-0-0-9a45504c5d731d1e82e875b16f88a7fd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE AS FAR Rabat vs Durban City FC" tvg-logo="https://media2.16m50.tv/media/club/547.webp" group-title="truct-tiep live",LIVE AS FAR Rabat vs Durban City FC [45']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -63,10 +59,6 @@ https://live2.hztx2020.com/live/13995672_73e4b7db2df0f2aafc2d238e04a5bda9_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14090799_da0ad9240f110032b95c7bd1afb28cdd_autoChange.m3u8?auth_key=1795912185-0-0-cfc30a0950597a1fc86e8599130dfaa6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Real Valladolid CF vs Real Sociedad B" tvg-logo="https://media2.16m50.tv/media/club/5103.webp" group-title="truct-tiep live",LIVE Real Valladolid CF vs Real Sociedad B [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14091321_fd7745d107c736fd915dcc9ad80477ac_autoChange.m3u8?auth_key=1795912185-0-0-a0b759635e396e5fb913e768ba33e063
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Palmeiras - SP vs Estudiantes La Plata" tvg-logo="https://media2.16m50.tv/media/club/14373.webp" group-title="truct-tiep live",LIVE Palmeiras - SP vs Estudiantes La Plata [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
