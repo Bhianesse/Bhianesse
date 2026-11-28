@@ -62,8 +62,20 @@ https://live.hztx2020.com/live/14102825_5cb4d402ca95586e0ba3f5eb617b2781_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Aguila vs Inter F.A" tvg-logo="https://media2.16m50.tv/media/club/5302.webp" group-title="truct-tiep live",LIVE Aguila vs Inter F.A [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/m2q15i82ondae76_9519a9ed9390ce42a015a7faf7f435db_autoChange.m3u8?auth_key=1795915419-0-0-d7e7782124eae9ed80a7a7943c3fe920
+https://live5.hztx2020.com/live/m2q15i82ondae76_9519a9ed9390ce42a015a7faf7f435db_autoChange.m3u8?auth_key=1795915473-0-0-20a0366de02b77975ef7bac6d33717e4
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Antigua GFC vs Deportivo Mixco" tvg-logo="https://media2.16m50.tv/media/club/671.webp" group-title="truct-tiep live",LIVE Antigua GFC vs Deportivo Mixco [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14403063_fb9c8c8956f4e3af966b6cea84b6c067_autoChange.m3u8?auth_key=1795915476-0-0-be3c688b0435c39ce5f299655a205aae
 #EXTINF:-1 tvg-id="" tvg-name="LIVE CD Magallanes vs San Marcos de Arica" tvg-logo="https://media2.16m50.tv/media/club/7696.webp" group-title="truct-tiep live",LIVE CD Magallanes vs San Marcos de Arica [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14708052_27f19993d9b0c89c24cb6b37191512fd_autoChange.m3u8?auth_key=1795915419-0-0-9ed1aa3d20d751ee365d1bd6653eeb9c
+https://live1.hztx2020.com/live/14708052_27f19993d9b0c89c24cb6b37191512fd_autoChange.m3u8?auth_key=1795915476-0-0-b96b1a53fa5d24e1ac91f86652222e5e
+#EXTINF:-1 tvg-id="" tvg-name="Philadelphia Union vs New England Revolution" tvg-logo="https://media2.16m50.tv/media/club/5283.webp" group-title="truct-tiep live",Philadelphia Union vs New England Revolution [04:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14666904_165dce62f9707372492d186ee9cdda0b_autoChange.m3u8?auth_key=1795915473-0-0-117729c83d4eef7ea527fef2839bc4ec
+#EXTINF:-1 tvg-id="" tvg-name="Deportes Quindio vs Boca Juniors De Cali" tvg-logo="https://media2.16m50.tv/media/club/918.webp" group-title="truct-tiep live",Deportes Quindio vs Boca Juniors De Cali [04:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14720018_1a47974b3bd7864a283e7df84cf158e9_autoChange.m3u8?auth_key=1795915473-0-0-e65ad1d6b8691655aa587a7fe5047756
