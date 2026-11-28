@@ -18,7 +18,7 @@ https://live.hztx2020.com/live/14403063_fb9c8c8956f4e3af966b6cea84b6c067_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE C.S.D. Comunicaciones vs Xelaju MC" tvg-logo="https://media2.16m50.tv/media/club/7398.webp" group-title="truct-tiep live",LIVE C.S.D. Comunicaciones vs Xelaju MC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14403061_a1533725530475e9b0bae20b2cce0b56_autoChange.m3u8?auth_key=1795917820-0-0-bf7143e071679af2c4f9f2c1996aa7c5
+https://live4.hztx2020.com/live/14403061_a1533725530475e9b0bae20b2cce0b56_autoChange.m3u8?auth_key=1795917852-0-0-3cac97b45cbd1a3e21e8491df73a748b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE CD Magallanes vs San Marcos de Arica" tvg-logo="https://media2.16m50.tv/media/club/7696.webp" group-title="truct-tiep live",LIVE CD Magallanes vs San Marcos de Arica [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,11 +30,11 @@ https://live.hztx2020.com/live/14666904_165dce62f9707372492d186ee9cdda0b_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Barcelona SC(ECU) vs Sociedad Deportiva Aucas" tvg-logo="https://media2.16m50.tv/media/club/5173.webp" group-title="truct-tiep live",LIVE Barcelona SC(ECU) vs Sociedad Deportiva Aucas [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14462514_b132b579a75c4957ddae4a0693886f9a_autoChange.m3u8?auth_key=1795917820-0-0-9a7a1d39ae95004c9ab9134c1a40165d
+https://live1.hztx2020.com/live/14462514_b132b579a75c4957ddae4a0693886f9a_autoChange.m3u8?auth_key=1795917849-0-0-891d30fc3f74a252e5e18cd71b869752
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mexico Women vs Haiti Women" tvg-logo="https://media2.16m50.tv/media/club/5242.webp" group-title="truct-tiep live",LIVE Mexico Women vs Haiti Women [7']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14551457_fcac4e63e730ba465b0daa397c12930a_autoChange.m3u8?auth_key=1795917820-0-0-98a45fbef53bd0c413ad049e49ce6e7e
+https://live1.hztx2020.com/live/14551457_fcac4e63e730ba465b0daa397c12930a_autoChange.m3u8?auth_key=1795917849-0-0-665eddccc382f527ab2163f88322d319
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Deportes Quindio vs Boca Juniors De Cali" tvg-logo="https://media2.16m50.tv/media/club/918.webp" group-title="truct-tiep live",LIVE Deportes Quindio vs Boca Juniors De Cali [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
