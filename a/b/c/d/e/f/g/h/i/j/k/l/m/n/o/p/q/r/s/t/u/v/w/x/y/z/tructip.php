@@ -11,10 +11,6 @@ https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14342720_79aa0c35a23a3aa65a08b9c0bf5513c7_autoChange.m3u8?auth_key=1795922987-0-0-be4aea502927713d3e3150e9e96e14f4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Charlotte Hornets vs Brooklyn Nets" tvg-logo="https://media2.16m50.tv/media/club/11750.webp" group-title="truct-tiep live",LIVE Charlotte Hornets vs Brooklyn Nets [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14330316_bf19c36e73af77063bd7f7172bb96ea9_autoChange.m3u8?auth_key=1795923199-0-0-52c41decb321059d17b9b064ee66b483
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",LIVE Velez Sarsfield vs CA Independiente [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -54,4 +50,4 @@ https://live2.hztx2020.com/live/13457925_541a1b7219ced10b9089ee04e321ac50_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nacional Potosi vs Oriente Petrolero" tvg-logo="https://media2.16m50.tv/media/club/620.webp" group-title="truct-tiep live",LIVE Nacional Potosi vs Oriente Petrolero [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14559559_21fcf9a962544061205d991e345131cd_autoChange.m3u8?auth_key=1795923195-0-0-5ba17254365f2755f09919c7be7596c3
+https://live.hztx2020.com/live/14559559_21fcf9a962544061205d991e345131cd_autoChange.m3u8?auth_key=1795923589-0-0-a040a623a47aad1998b9b4aad21adeb9
