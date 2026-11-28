@@ -1,8 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD" tvg-logo="https://media2.16m50.tv/media/club/7275.webp" group-title="truct-tiep live",LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD [72']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14102825_5cb4d402ca95586e0ba3f5eb617b2781_autoChange.m3u8?auth_key=1795915476-0-0-8d7d1a7925b4d266fbbde753e8e6d402
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Aguila vs Inter F.A" tvg-logo="https://media2.16m50.tv/media/club/5302.webp" group-title="truct-tiep live",LIVE Aguila vs Inter F.A [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/m2q15i82ondae76_9519a9ed9390ce42a015a7faf7f435db_autoChange.m3u8?auth_key=1795915473-0-0-20a0366de02b77975ef7bac6d33717e4
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Antigua GFC vs Deportivo Mixco" tvg-logo="https://media2.16m50.tv/media/club/671.webp" group-title="truct-tiep live",LIVE Antigua GFC vs Deportivo Mixco [65']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14403063_fb9c8c8956f4e3af966b6cea84b6c067_autoChange.m3u8?auth_key=1795915476-0-0-be3c688b0435c39ce5f299655a205aae
 #EXTINF:-1 tvg-id="" tvg-name="LIVE C.S.D. Comunicaciones vs Xelaju MC" tvg-logo="https://media2.16m50.tv/media/club/7398.webp" group-title="truct-tiep live",LIVE C.S.D. Comunicaciones vs Xelaju MC [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,6 +27,10 @@ https://live.hztx2020.com/live/14666904_165dce62f9707372492d186ee9cdda0b_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14462514_b132b579a75c4957ddae4a0693886f9a_autoChange.m3u8?auth_key=1795918387-0-0-9ae3e544a4c613bc3e8cb76aa3d437a1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Mexico Women vs Haiti Women" tvg-logo="https://media2.16m50.tv/media/club/5242.webp" group-title="truct-tiep live",LIVE Mexico Women vs Haiti Women [7']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14551457_fcac4e63e730ba465b0daa397c12930a_autoChange.m3u8?auth_key=1795918387-0-0-20cb25eaaab8a79429dc7fdc76a19215
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Deportes Quindio vs Boca Juniors De Cali" tvg-logo="https://media2.16m50.tv/media/club/918.webp" group-title="truct-tiep live",LIVE Deportes Quindio vs Boca Juniors De Cali [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
