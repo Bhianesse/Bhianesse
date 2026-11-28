@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Aguila vs Inter F.A" tvg-logo="https://media2.16m50.tv/media/club/5302.webp" group-title="truct-tiep live",LIVE Aguila vs Inter F.A [78']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/m2q15i82ondae76_9519a9ed9390ce42a015a7faf7f435db_autoChange.m3u8?auth_key=1795919374-0-0-a354b803c457515e596cee69778ba508
 #EXTINF:-1 tvg-id="" tvg-name="LIVE CD Magallanes vs San Marcos de Arica" tvg-logo="https://media2.16m50.tv/media/club/7696.webp" group-title="truct-tiep live",LIVE CD Magallanes vs San Marcos de Arica [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -26,7 +30,11 @@ https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Club Sportivo Trinidense vs Deportivo Recoleta" tvg-logo="https://media2.16m50.tv/media/club/645.webp" group-title="truct-tiep live",Club Sportivo Trinidense vs Deportivo Recoleta [06:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14342720_79aa0c35a23a3aa65a08b9c0bf5513c7_autoChange.m3u8?auth_key=1795921310-0-0-67af770dd8c6fc72c7f94a35f5f2065d
+https://live3.hztx2020.com/live/14342720_79aa0c35a23a3aa65a08b9c0bf5513c7_autoChange.m3u8?auth_key=1795921422-0-0-7d615330c1cd747fb2cd1244caf5774f
+#EXTINF:-1 tvg-id="" tvg-name="Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",Velez Sarsfield vs CA Independiente [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoChange.m3u8?auth_key=1795921413-0-0-f4ae67099014c614de0ed7ad1989a86d
 #EXTINF:-1 tvg-id="" tvg-name="Tampa Bay Sun Women vs Sporting JAX Women" tvg-logo="https://media2.16m50.tv/media/club/8472.webp" group-title="truct-tiep live",Tampa Bay Sun Women vs Sporting JAX Women [06:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -42,7 +50,7 @@ https://live1.hztx2020.com/live/14042850_609d4363e76521f6e76dac6fcdf72472_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Fortaleza vs Criciuma" tvg-logo="https://media2.16m50.tv/media/club/7300.webp" group-title="truct-tiep live",Fortaleza vs Criciuma [06:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoChange.m3u8?auth_key=1795921310-0-0-5b260a004c11e5db1b1207e831f1a628
+https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoChange.m3u8?auth_key=1795921422-0-0-916707ca15b8df7e3297cc3d27b7eccd
 #EXTINF:-1 tvg-id="" tvg-name="Carolina Ascent Women vs Dallas Trinity Women" tvg-logo="https://media2.16m50.tv/media/club/8471.webp" group-title="truct-tiep live",Carolina Ascent Women vs Dallas Trinity Women [06:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -54,4 +62,4 @@ https://live5.hztx2020.com/live/14710625_f1b112529fb7032169f6dbb4c0bbf86e_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Auckland FC Reserves vs Auckland City" tvg-logo="https://media2.16m50.tv/media/club/8601.webp" group-title="truct-tiep live",Auckland FC Reserves vs Auckland City [06:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795921310-0-0-5d332c44e356b783a11aee58b73c88c4
+https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795921422-0-0-8a8c0c38f22533f78d776c1d4ac46bee
