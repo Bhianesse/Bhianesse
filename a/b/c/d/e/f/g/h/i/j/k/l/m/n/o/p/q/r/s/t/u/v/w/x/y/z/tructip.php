@@ -1,4 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Aguila vs Inter F.A" tvg-logo="https://media2.16m50.tv/media/club/5302.webp" group-title="truct-tiep live",LIVE Aguila vs Inter F.A [78']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/m2q15i82ondae76_9519a9ed9390ce42a015a7faf7f435db_autoChange.m3u8?auth_key=1795919374-0-0-a354b803c457515e596cee69778ba508
+#EXTINF:-1 tvg-id="" tvg-name="LIVE CD Magallanes vs San Marcos de Arica" tvg-logo="https://media2.16m50.tv/media/club/7696.webp" group-title="truct-tiep live",LIVE CD Magallanes vs San Marcos de Arica [69']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14708052_27f19993d9b0c89c24cb6b37191512fd_autoChange.m3u8?auth_key=1795919375-0-0-aa1916a759746702e40825a80e9f3c88
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Barcelona SC(ECU) vs Sociedad Deportiva Aucas" tvg-logo="https://media2.16m50.tv/media/club/5173.webp" group-title="truct-tiep live",LIVE Barcelona SC(ECU) vs Sociedad Deportiva Aucas [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14462514_b132b579a75c4957ddae4a0693886f9a_autoChange.m3u8?auth_key=1795919374-0-0-d8ad7826bec70005dc050643a059c331
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mexico Women vs Haiti Women" tvg-logo="https://media2.16m50.tv/media/club/5242.webp" group-title="truct-tiep live",LIVE Mexico Women vs Haiti Women [74']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -27,6 +39,10 @@ https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14042851_616050a072f76bc84268de5445d66df5_autoChange.m3u8?auth_key=1795921161-0-0-f59caae945797bb8a8fdf1f9aacd2301
+#EXTINF:-1 tvg-id="" tvg-name="Brooklyn City Women vs Lexington SC Women" tvg-logo="https://media2.16m50.tv/media/club/4936.webp" group-title="truct-tiep live",Brooklyn City Women vs Lexington SC Women [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14042848_dcd030a9db38fd7dc36a2790885987d8_autoChange.m3u8?auth_key=1795921161-0-0-1dc7ca9b763281aa3b68d59c831071fb
 #EXTINF:-1 tvg-id="" tvg-name="Fort Lauderdale Utd Women vs DC Power Women" tvg-logo="https://media2.16m50.tv/media/club/26834.webp" group-title="truct-tiep live",Fort Lauderdale Utd Women vs DC Power Women [06:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
