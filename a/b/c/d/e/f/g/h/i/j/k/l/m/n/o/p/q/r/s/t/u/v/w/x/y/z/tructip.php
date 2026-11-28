@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE VfL Osnabrück vs Hannover 96" tvg-logo="https://media2.16m50.tv/media/club/4391.webp" group-title="truct-tiep live",LIVE VfL Osnabrück vs Hannover 96 [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14099738_df8e80807eb9a07ba2802822a33aa79e_autoChange.m3u8?auth_key=1795912184-0-0-fa0297d8acc7ff894c9ce933c8b77e1b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Servette vs Lausanne Sports" tvg-logo="https://media2.16m50.tv/media/club/4664.webp" group-title="truct-tiep live",LIVE Servette vs Lausanne Sports [61']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14025641_1e10e14a5692b5779e528bb57a0b7509_autoChange.m3u8?auth_key=1795912184-0-0-50aef58226809beebf0de9c8fbeba551
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Houston Dynamo vs San Jose Earthquakes" tvg-logo="https://media2.16m50.tv/media/club/5026.webp" group-title="truct-tiep live",LIVE Houston Dynamo vs San Jose Earthquakes [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -55,7 +47,7 @@ https://live3.hztx2020.com/live/14091321_fd7745d107c736fd915dcc9ad80477ac_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13952000_04b577ea08766d801e5cd9e3c3270ca6_autoChange.m3u8?auth_key=1795912185-0-0-43e963f21a8b96c33bdc5520eaa9624f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD" tvg-logo="https://media2.16m50.tv/media/club/7275.webp" group-title="truct-tiep live",LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD [4']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD" tvg-logo="https://media2.16m50.tv/media/club/7275.webp" group-title="truct-tiep live",LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14102825_5cb4d402ca95586e0ba3f5eb617b2781_autoChange.m3u8?auth_key=1795912185-0-0-b876b874d3e556e68dcfe295be1f86c5
