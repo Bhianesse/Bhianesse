@@ -26,12 +26,12 @@ https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Club Sportivo Trinidense vs Deportivo Recoleta" tvg-logo="https://media2.16m50.tv/media/club/645.webp" group-title="truct-tiep live",LIVE Club Sportivo Trinidense vs Deportivo Recoleta [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14342720_79aa0c35a23a3aa65a08b9c0bf5513c7_autoChange.m3u8?auth_key=1795921665-0-0-c70c635a0a756c6b87be2ed2390716f3
+https://live3.hztx2020.com/live/14342720_79aa0c35a23a3aa65a08b9c0bf5513c7_autoChange.m3u8?auth_key=1795921773-0-0-db91ae6109ab0b532043c3fcb2baf64e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",LIVE Velez Sarsfield vs CA Independiente [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoChange.m3u8?auth_key=1795921553-0-0-3578de8ca33ddf05fa0e6109c7a625dd
+https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoChange.m3u8?auth_key=1795921773-0-0-b77aecd210b10c470f1d2e7e75d7a554
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fortaleza vs Criciuma" tvg-logo="https://media2.16m50.tv/media/club/7300.webp" group-title="truct-tiep live",LIVE Fortaleza vs Criciuma [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoChange.m3u8?auth_key=1795921665-0-0-9848391e09919c7c9c5b5224767785b1
+https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoChange.m3u8?auth_key=1795921796-0-0-739244cf420c005ed18bdbcdec223709
