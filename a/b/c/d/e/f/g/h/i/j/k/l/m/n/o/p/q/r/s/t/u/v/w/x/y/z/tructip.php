@@ -35,7 +35,39 @@ https://live.hztx2020.com/live/14666904_165dce62f9707372492d186ee9cdda0b_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoChange.m3u8?auth_key=1795919391-0-0-7ff861fcc9909cd16d0570fc885a3262
+#EXTINF:-1 tvg-id="" tvg-name="Club Sportivo Trinidense vs Deportivo Recoleta" tvg-logo="https://media2.16m50.tv/media/club/645.webp" group-title="truct-tiep live",Club Sportivo Trinidense vs Deportivo Recoleta [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14342720_79aa0c35a23a3aa65a08b9c0bf5513c7_autoChange.m3u8?auth_key=1795920948-0-0-2dcdabc1e34696395cbef1fda038418b
+#EXTINF:-1 tvg-id="" tvg-name="Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",Velez Sarsfield vs CA Independiente [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoChange.m3u8?auth_key=1795920948-0-0-023042e2b5966b69bf53bc9c2cc80fc7
+#EXTINF:-1 tvg-id="" tvg-name="Tampa Bay Sun Women vs Sporting JAX Women" tvg-logo="https://media2.16m50.tv/media/club/8472.webp" group-title="truct-tiep live",Tampa Bay Sun Women vs Sporting JAX Women [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14042851_616050a072f76bc84268de5445d66df5_autoChange.m3u8?auth_key=1795920948-0-0-9bcebdfaab7a86cdb06bdc3237ea24fb
+#EXTINF:-1 tvg-id="" tvg-name="Brooklyn City Women vs Lexington SC Women" tvg-logo="https://media2.16m50.tv/media/club/4936.webp" group-title="truct-tiep live",Brooklyn City Women vs Lexington SC Women [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14042848_dcd030a9db38fd7dc36a2790885987d8_autoChange.m3u8?auth_key=1795920948-0-0-5ecb457eb703e0598507ddbdf22de1ea
+#EXTINF:-1 tvg-id="" tvg-name="Fort Lauderdale Utd Women vs DC Power Women" tvg-logo="https://media2.16m50.tv/media/club/26834.webp" group-title="truct-tiep live",Fort Lauderdale Utd Women vs DC Power Women [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14042850_609d4363e76521f6e76dac6fcdf72472_autoChange.m3u8?auth_key=1795920948-0-0-f9a38f04073f93dac343867032cc1587
+#EXTINF:-1 tvg-id="" tvg-name="Fortaleza vs Criciuma" tvg-logo="https://media2.16m50.tv/media/club/7300.webp" group-title="truct-tiep live",Fortaleza vs Criciuma [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoChange.m3u8?auth_key=1795920948-0-0-7c3c13c5699292f3163d9f801b15d89c
+#EXTINF:-1 tvg-id="" tvg-name="Carolina Ascent Women vs Dallas Trinity Women" tvg-logo="https://media2.16m50.tv/media/club/8471.webp" group-title="truct-tiep live",Carolina Ascent Women vs Dallas Trinity Women [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14042849_37340c5fe99561270799590119a12c47_autoChange.m3u8?auth_key=1795920948-0-0-71a63721198a10e689e90f12d66ae8a1
+#EXTINF:-1 tvg-id="" tvg-name="Deportivo Madryn vs Gimnasia Jujuy" tvg-logo="https://media2.16m50.tv/media/club/7261.webp" group-title="truct-tiep live",Deportivo Madryn vs Gimnasia Jujuy [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/14710625_f1b112529fb7032169f6dbb4c0bbf86e_autoChange.m3u8?auth_key=1795920948-0-0-c2c0b550902b600f146f1e45b05f2930
 #EXTINF:-1 tvg-id="" tvg-name="Auckland FC Reserves vs Auckland City" tvg-logo="https://media2.16m50.tv/media/club/8601.webp" group-title="truct-tiep live",Auckland FC Reserves vs Auckland City [06:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795920821-0-0-e39e338d5504763652c8a01a2cf080be
+https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795920948-0-0-6d034045ddd864741ba1c4cf53aa46a4
