@@ -78,4 +78,4 @@ https://live.hztx2020.com/live/14102825_5cb4d402ca95586e0ba3f5eb617b2781_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="CD Magallanes vs San Marcos de Arica" tvg-logo="https://media2.16m50.tv/media/club/7696.webp" group-title="truct-tiep live",CD Magallanes vs San Marcos de Arica [04:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14708052_27f19993d9b0c89c24cb6b37191512fd_autoChange.m3u8?auth_key=1795913738-0-0-b5c42d1b9245e0d1ef8ac64ef1409dae
+https://live1.hztx2020.com/live/14708052_27f19993d9b0c89c24cb6b37191512fd_autoChange.m3u8?auth_key=1795913762-0-0-7148bc6f131bd0612706aa5aa222984b
