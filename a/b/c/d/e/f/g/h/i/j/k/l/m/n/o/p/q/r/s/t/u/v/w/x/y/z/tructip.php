@@ -23,10 +23,6 @@ https://live.hztx2020.com/live/14666904_165dce62f9707372492d186ee9cdda0b_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoChange.m3u8?auth_key=1795919391-0-0-7ff861fcc9909cd16d0570fc885a3262
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Charlotte Hornets vs Brooklyn Nets" tvg-logo="https://media2.16m50.tv/media/club/11750.webp" group-title="truct-tiep live",LIVE Charlotte Hornets vs Brooklyn Nets [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14330316_bf19c36e73af77063bd7f7172bb96ea9_autoChange.m3u8?auth_key=1795921818-0-0-79f21ddc3c09397d5f4e1a9c007453d8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Club Sportivo Trinidense vs Deportivo Recoleta" tvg-logo="https://media2.16m50.tv/media/club/645.webp" group-title="truct-tiep live",LIVE Club Sportivo Trinidense vs Deportivo Recoleta [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -46,11 +42,15 @@ https://live2.hztx2020.com/live/14042848_dcd030a9db38fd7dc36a2790885987d8_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fort Lauderdale Utd Women vs DC Power Women" tvg-logo="https://media2.16m50.tv/media/club/26834.webp" group-title="truct-tiep live",LIVE Fort Lauderdale Utd Women vs DC Power Women [7']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14042850_609d4363e76521f6e76dac6fcdf72472_autoChange.m3u8?auth_key=1795921818-0-0-64e8f65fb9b371dcc14375eecf12d26f
+https://live1.hztx2020.com/live/14042850_609d4363e76521f6e76dac6fcdf72472_autoChange.m3u8?auth_key=1795922149-0-0-6d98f0495c0b6dabaef2a5d9a4c7da56
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Fortaleza vs Criciuma" tvg-logo="https://media2.16m50.tv/media/club/7300.webp" group-title="truct-tiep live",LIVE Fortaleza vs Criciuma [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoChange.m3u8?auth_key=1795921818-0-0-c2f42da8a867c6a0dc846fd6c1ba3c7a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Carolina Ascent Women vs Dallas Trinity Women" tvg-logo="https://media2.16m50.tv/media/club/8471.webp" group-title="truct-tiep live",LIVE Carolina Ascent Women vs Dallas Trinity Women [7']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14042849_37340c5fe99561270799590119a12c47_autoChange.m3u8?auth_key=1795921818-0-0-8e3a2e4d22e9858478f7a87aa8fd9f5a
+https://live.hztx2020.com/live/14042849_37340c5fe99561270799590119a12c47_autoChange.m3u8?auth_key=1795922149-0-0-1bfad0bb272185914604456758c6599c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Deportivo Madryn vs Gimnasia Jujuy" tvg-logo="https://media2.16m50.tv/media/club/7261.webp" group-title="truct-tiep live",LIVE Deportivo Madryn vs Gimnasia Jujuy [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
