@@ -26,7 +26,7 @@ https://live.hztx2020.com/live/14666904_165dce62f9707372492d186ee9cdda0b_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Barcelona SC(ECU) vs Sociedad Deportiva Aucas" tvg-logo="https://media2.16m50.tv/media/club/5173.webp" group-title="truct-tiep live",LIVE Barcelona SC(ECU) vs Sociedad Deportiva Aucas [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14462514_b132b579a75c4957ddae4a0693886f9a_autoChange.m3u8?auth_key=1795917849-0-0-891d30fc3f74a252e5e18cd71b869752
+https://live1.hztx2020.com/live/14462514_b132b579a75c4957ddae4a0693886f9a_autoChange.m3u8?auth_key=1795918175-0-0-28dc0794619490daa60c8aa243d5b638
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mexico Women vs Haiti Women" tvg-logo="https://media2.16m50.tv/media/club/5242.webp" group-title="truct-tiep live",LIVE Mexico Women vs Haiti Women [7']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
