@@ -39,15 +39,15 @@ https://live.hztx2020.com/live/13980695_a4b24993d008b4386d2862da94d0a5d1_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/13998876_638ff050046052c89d324836bb258bc1_autoChange.m3u8?auth_key=1795912184-0-0-2b527dd322c2b72026b439dd5415323d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE SC Cambuur Leeuwarden vs Sparta Rotterdam" tvg-logo="https://media2.16m50.tv/media/club/6892.webp" group-title="truct-tiep live",LIVE SC Cambuur Leeuwarden vs Sparta Rotterdam [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE SC Cambuur Leeuwarden vs Sparta Rotterdam" tvg-logo="https://media2.16m50.tv/media/club/6892.webp" group-title="truct-tiep live",LIVE SC Cambuur Leeuwarden vs Sparta Rotterdam [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13995672_73e4b7db2df0f2aafc2d238e04a5bda9_autoChange.m3u8?auth_key=1795912185-0-0-af32e6af61d5348f42ba1ef70e83f2cc
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Real Madrid vs Deportivo Alavés" tvg-logo="https://media2.16m50.tv/media/club/1735.webp" group-title="truct-tiep live",LIVE Real Madrid vs Deportivo Alavés [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Real Madrid vs Deportivo Alavés" tvg-logo="https://media2.16m50.tv/media/club/1735.webp" group-title="truct-tiep live",LIVE Real Madrid vs Deportivo Alavés [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14090799_da0ad9240f110032b95c7bd1afb28cdd_autoChange.m3u8?auth_key=1795912185-0-0-cfc30a0950597a1fc86e8599130dfaa6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Real Valladolid CF vs Real Sociedad B" tvg-logo="https://media2.16m50.tv/media/club/5103.webp" group-title="truct-tiep live",LIVE Real Valladolid CF vs Real Sociedad B [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Real Valladolid CF vs Real Sociedad B" tvg-logo="https://media2.16m50.tv/media/club/5103.webp" group-title="truct-tiep live",LIVE Real Valladolid CF vs Real Sociedad B [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14091321_fd7745d107c736fd915dcc9ad80477ac_autoChange.m3u8?auth_key=1795912185-0-0-a0b759635e396e5fb913e768ba33e063
@@ -59,3 +59,11 @@ https://live1.hztx2020.com/live/13952000_04b577ea08766d801e5cd9e3c3270ca6_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14102825_5cb4d402ca95586e0ba3f5eb617b2781_autoChange.m3u8?auth_key=1795912185-0-0-b876b874d3e556e68dcfe295be1f86c5
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Aguila vs Inter F.A" tvg-logo="https://media2.16m50.tv/media/club/5302.webp" group-title="truct-tiep live",LIVE Aguila vs Inter F.A [4']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/m2q15i82ondae76_9519a9ed9390ce42a015a7faf7f435db_autoChange.m3u8?auth_key=1795914491-0-0-847cedec0a56e365e2cd7e751a81d6a1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE CD Magallanes vs San Marcos de Arica" tvg-logo="https://media2.16m50.tv/media/club/7696.webp" group-title="truct-tiep live",LIVE CD Magallanes vs San Marcos de Arica [2']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14708052_27f19993d9b0c89c24cb6b37191512fd_autoChange.m3u8?auth_key=1795914491-0-0-932af9a8bf49bd67285b460b4816d3bb
