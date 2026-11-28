@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Philadelphia Union vs New England Revolution" tvg-logo="https://media2.16m50.tv/media/club/5283.webp" group-title="truct-tiep live",LIVE Philadelphia Union vs New England Revolution [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14666904_165dce62f9707372492d186ee9cdda0b_autoChange.m3u8?auth_key=1795922988-0-0-dcbbabac101dba98355399aa3331242f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cibao FC vs Atletico Vega Real" tvg-logo="https://media2.16m50.tv/media/club/7245.webp" group-title="truct-tiep live",LIVE Cibao FC vs Atletico Vega Real [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -39,10 +35,14 @@ https://live.hztx2020.com/live/14042849_37340c5fe99561270799590119a12c47_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14710625_f1b112529fb7032169f6dbb4c0bbf86e_autoChange.m3u8?auth_key=1795922987-0-0-7078233826e55b9f23bb2dbd02f3e62e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Auckland FC Reserves vs Auckland City" tvg-logo="https://media2.16m50.tv/media/club/8601.webp" group-title="truct-tiep live",LIVE Auckland FC Reserves vs Auckland City [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Auckland FC Reserves vs Auckland City" tvg-logo="https://media2.16m50.tv/media/club/8601.webp" group-title="truct-tiep live",LIVE Auckland FC Reserves vs Auckland City [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795922987-0-0-4a642be5d9298995a86acd72f2179d38
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Cincinnati vs Nashville SC" tvg-logo="https://media2.16m50.tv/media/club/7362.webp" group-title="truct-tiep live",LIVE FC Cincinnati vs Nashville SC [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14718513_cd61f9ed030652a7019f0233f4a09c2a_autoChange.m3u8?auth_key=1795922988-0-0-3a97cd815f11150c3c8ee66d703a3ba1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Colo Colo vs Deportes La Serena" tvg-logo="https://media2.16m50.tv/media/club/5158.webp" group-title="truct-tiep live",LIVE Colo Colo vs Deportes La Serena [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
