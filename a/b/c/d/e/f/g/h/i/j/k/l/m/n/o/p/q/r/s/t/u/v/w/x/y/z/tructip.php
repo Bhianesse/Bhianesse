@@ -3,6 +3,10 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14666902_24c59b94cdcd31c73c700145735ed598_autoChange.m3u8?auth_key=1795915474-0-0-93592b3f78e3860e2ec811e7377b9285
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Havre Athletic Club vs RC Strasbourg Alsace" tvg-logo="https://media2.16m50.tv/media/club/6993.webp" group-title="truct-tiep live",LIVE Havre Athletic Club vs RC Strasbourg Alsace [72']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/13998872_ea0b04e6db3556ac8c6d740ae9307c77_autoChange.m3u8?auth_key=1795915475-0-0-4be16d29956279d3bb78411266842f45
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Le Mans vs LOSC Lille" tvg-logo="https://media2.16m50.tv/media/club/3349.webp" group-title="truct-tiep live",LIVE Le Mans vs LOSC Lille [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,6 +19,10 @@ https://live3.hztx2020.com/live/13998875_24976158b4e7dd29084a2675a5107c5d_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14039583_580dcbe8633c8b6abf94f86194fe2108_autoChange.m3u8?auth_key=1795915475-0-0-446a0192cf8b79752d68c8935e7ad5f8
+#EXTINF:-1 tvg-id="" tvg-name="LIVE KVSK Lommel vs Zulte-Waregem" tvg-logo="https://media2.16m50.tv/media/club/4981.webp" group-title="truct-tiep live",LIVE KVSK Lommel vs Zulte-Waregem [62']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14039585_f95f07774163cc27ebac6e99afcf9239_autoChange.m3u8?auth_key=1795915475-0-0-a9d9facc0b825e13ddfcb2a3b5330382
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Inter Milan vs Genoa" tvg-logo="https://media2.16m50.tv/media/club/7240.webp" group-title="truct-tiep live",LIVE Inter Milan vs Genoa [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,7 +43,7 @@ https://live.hztx2020.com/live/14090799_da0ad9240f110032b95c7bd1afb28cdd_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14091321_fd7745d107c736fd915dcc9ad80477ac_autoChange.m3u8?auth_key=1795915475-0-0-57d9874c774a6174c2f85335731b46c4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Palmeiras - SP vs Estudiantes La Plata" tvg-logo="https://media2.16m50.tv/media/club/14373.webp" group-title="truct-tiep live",LIVE Palmeiras - SP vs Estudiantes La Plata [72']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Palmeiras - SP vs Estudiantes La Plata" tvg-logo="https://media2.16m50.tv/media/club/14373.webp" group-title="truct-tiep live",LIVE Palmeiras - SP vs Estudiantes La Plata [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13952000_04b577ea08766d801e5cd9e3c3270ca6_autoChange.m3u8?auth_key=1795915475-0-0-1a22a9d9b934bfe1429857893cc8dda9
@@ -54,16 +62,16 @@ https://live.hztx2020.com/live/14403063_fb9c8c8956f4e3af966b6cea84b6c067_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE C.S.D. Comunicaciones vs Xelaju MC" tvg-logo="https://media2.16m50.tv/media/club/7398.webp" group-title="truct-tiep live",LIVE C.S.D. Comunicaciones vs Xelaju MC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14403061_a1533725530475e9b0bae20b2cce0b56_autoChange.m3u8?auth_key=1795916019-0-0-a0dc6c9cc61bd89dca74d6f38ca6f0c2
+https://live4.hztx2020.com/live/14403061_a1533725530475e9b0bae20b2cce0b56_autoChange.m3u8?auth_key=1795916147-0-0-38b4e6d5a8ec0a9e5b7e39f1ece2faeb
 #EXTINF:-1 tvg-id="" tvg-name="LIVE CD Magallanes vs San Marcos de Arica" tvg-logo="https://media2.16m50.tv/media/club/7696.webp" group-title="truct-tiep live",LIVE CD Magallanes vs San Marcos de Arica [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14708052_27f19993d9b0c89c24cb6b37191512fd_autoChange.m3u8?auth_key=1795915476-0-0-b96b1a53fa5d24e1ac91f86652222e5e
-#EXTINF:-1 tvg-id="" tvg-name="Barcelona SC(ECU) vs Sociedad Deportiva Aucas" tvg-logo="https://media2.16m50.tv/media/club/5173.webp" group-title="truct-tiep live",Barcelona SC(ECU) vs Sociedad Deportiva Aucas [04:30 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Barcelona SC(ECU) vs Sociedad Deportiva Aucas" tvg-logo="https://media2.16m50.tv/media/club/5173.webp" group-title="truct-tiep live",LIVE Barcelona SC(ECU) vs Sociedad Deportiva Aucas [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14462514_b132b579a75c4957ddae4a0693886f9a_autoChange.m3u8?auth_key=1795916021-0-0-03ca000e024d4e3aa8927f020756347b
-#EXTINF:-1 tvg-id="" tvg-name="Deportes Quindio vs Boca Juniors De Cali" tvg-logo="https://media2.16m50.tv/media/club/918.webp" group-title="truct-tiep live",Deportes Quindio vs Boca Juniors De Cali [04:30 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Deportes Quindio vs Boca Juniors De Cali" tvg-logo="https://media2.16m50.tv/media/club/918.webp" group-title="truct-tiep live",LIVE Deportes Quindio vs Boca Juniors De Cali [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14720018_1a47974b3bd7864a283e7df84cf158e9_autoChange.m3u8?auth_key=1795915473-0-0-e65ad1d6b8691655aa587a7fe5047756
