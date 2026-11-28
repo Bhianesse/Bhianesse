@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Palmeiras - SP vs Estudiantes La Plata" tvg-logo="https://media2.16m50.tv/media/club/14373.webp" group-title="truct-tiep live",LIVE Palmeiras - SP vs Estudiantes La Plata [71']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13952000_04b577ea08766d801e5cd9e3c3270ca6_autoChange.m3u8?auth_key=1795915475-0-0-1a22a9d9b934bfe1429857893cc8dda9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD" tvg-logo="https://media2.16m50.tv/media/club/7275.webp" group-title="truct-tiep live",LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -11,11 +7,11 @@ https://live.hztx2020.com/live/14102825_5cb4d402ca95586e0ba3f5eb617b2781_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/m2q15i82ondae76_9519a9ed9390ce42a015a7faf7f435db_autoChange.m3u8?auth_key=1795915473-0-0-20a0366de02b77975ef7bac6d33717e4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Antigua GFC vs Deportivo Mixco" tvg-logo="https://media2.16m50.tv/media/club/671.webp" group-title="truct-tiep live",LIVE Antigua GFC vs Deportivo Mixco [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Antigua GFC vs Deportivo Mixco" tvg-logo="https://media2.16m50.tv/media/club/671.webp" group-title="truct-tiep live",LIVE Antigua GFC vs Deportivo Mixco [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14403063_fb9c8c8956f4e3af966b6cea84b6c067_autoChange.m3u8?auth_key=1795915476-0-0-be3c688b0435c39ce5f299655a205aae
-#EXTINF:-1 tvg-id="" tvg-name="LIVE C.S.D. Comunicaciones vs Xelaju MC" tvg-logo="https://media2.16m50.tv/media/club/7398.webp" group-title="truct-tiep live",LIVE C.S.D. Comunicaciones vs Xelaju MC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE C.S.D. Comunicaciones vs Xelaju MC" tvg-logo="https://media2.16m50.tv/media/club/7398.webp" group-title="truct-tiep live",LIVE C.S.D. Comunicaciones vs Xelaju MC [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14403061_a1533725530475e9b0bae20b2cce0b56_autoChange.m3u8?auth_key=1795917852-0-0-3cac97b45cbd1a3e21e8491df73a748b
@@ -39,3 +35,7 @@ https://live1.hztx2020.com/live/14551457_fcac4e63e730ba465b0daa397c12930a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14720018_1a47974b3bd7864a283e7df84cf158e9_autoChange.m3u8?auth_key=1795915473-0-0-e65ad1d6b8691655aa587a7fe5047756
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cibao FC vs Atletico Vega Real" tvg-logo="https://media2.16m50.tv/media/club/7245.webp" group-title="truct-tiep live",LIVE Cibao FC vs Atletico Vega Real [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoChange.m3u8?auth_key=1795917850-0-0-5e4e5a965852870f4e688223f166944e
