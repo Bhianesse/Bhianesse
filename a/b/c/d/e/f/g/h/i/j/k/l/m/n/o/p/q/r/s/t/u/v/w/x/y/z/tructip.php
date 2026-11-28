@@ -35,3 +35,7 @@ https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoChange.m3u8?auth_key=1795921796-0-0-739244cf420c005ed18bdbcdec223709
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Auckland FC Reserves vs Auckland City" tvg-logo="https://media2.16m50.tv/media/club/8601.webp" group-title="truct-tiep live",LIVE Auckland FC Reserves vs Auckland City [-1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795921796-0-0-46ecf23a67883f711d0327960c10cece
