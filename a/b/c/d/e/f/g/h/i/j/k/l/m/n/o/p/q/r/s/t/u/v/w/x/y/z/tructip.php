@@ -11,10 +11,6 @@ https://live2.hztx2020.com/live/14025641_1e10e14a5692b5779e528bb57a0b7509_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14666902_24c59b94cdcd31c73c700145735ed598_autoChange.m3u8?auth_key=1795912184-0-0-06582a82beed4dcd0febd7d3683a04f8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Havre Athletic Club vs RC Strasbourg Alsace" tvg-logo="https://media2.16m50.tv/media/club/6993.webp" group-title="truct-tiep live",LIVE Havre Athletic Club vs RC Strasbourg Alsace [72']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13998872_ea0b04e6db3556ac8c6d740ae9307c77_autoChange.m3u8?auth_key=1795912184-0-0-459fb16046afae691abe6653ed8c99c4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Le Mans vs LOSC Lille" tvg-logo="https://media2.16m50.tv/media/club/3349.webp" group-title="truct-tiep live",LIVE Le Mans vs LOSC Lille [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -51,10 +47,6 @@ https://live.hztx2020.com/live/14090799_da0ad9240f110032b95c7bd1afb28cdd_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14091321_fd7745d107c736fd915dcc9ad80477ac_autoChange.m3u8?auth_key=1795912185-0-0-a0b759635e396e5fb913e768ba33e063
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Palmeiras - SP vs Estudiantes La Plata" tvg-logo="https://media2.16m50.tv/media/club/14373.webp" group-title="truct-tiep live",LIVE Palmeiras - SP vs Estudiantes La Plata [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13952000_04b577ea08766d801e5cd9e3c3270ca6_autoChange.m3u8?auth_key=1795912185-0-0-43e963f21a8b96c33bdc5520eaa9624f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD" tvg-logo="https://media2.16m50.tv/media/club/7275.webp" group-title="truct-tiep live",LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
