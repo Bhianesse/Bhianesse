@@ -14,7 +14,7 @@ https://live.hztx2020.com/live/14403063_fb9c8c8956f4e3af966b6cea84b6c067_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE C.S.D. Comunicaciones vs Xelaju MC" tvg-logo="https://media2.16m50.tv/media/club/7398.webp" group-title="truct-tiep live",LIVE C.S.D. Comunicaciones vs Xelaju MC [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14403061_a1533725530475e9b0bae20b2cce0b56_autoChange.m3u8?auth_key=1795917852-0-0-3cac97b45cbd1a3e21e8491df73a748b
+https://live4.hztx2020.com/live/14403061_a1533725530475e9b0bae20b2cce0b56_autoChange.m3u8?auth_key=1795918173-0-0-8d4585948ffcb63ab905746d401b31fe
 #EXTINF:-1 tvg-id="" tvg-name="LIVE CD Magallanes vs San Marcos de Arica" tvg-logo="https://media2.16m50.tv/media/club/7696.webp" group-title="truct-tiep live",LIVE CD Magallanes vs San Marcos de Arica [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,7 +30,7 @@ https://live1.hztx2020.com/live/14462514_b132b579a75c4957ddae4a0693886f9a_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mexico Women vs Haiti Women" tvg-logo="https://media2.16m50.tv/media/club/5242.webp" group-title="truct-tiep live",LIVE Mexico Women vs Haiti Women [7']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14551457_fcac4e63e730ba465b0daa397c12930a_autoChange.m3u8?auth_key=1795917849-0-0-665eddccc382f527ab2163f88322d319
+https://live1.hztx2020.com/live/14551457_fcac4e63e730ba465b0daa397c12930a_autoChange.m3u8?auth_key=1795918175-0-0-d0e4ec701b8195c8e5b8631e2040ee53
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Deportes Quindio vs Boca Juniors De Cali" tvg-logo="https://media2.16m50.tv/media/club/918.webp" group-title="truct-tiep live",LIVE Deportes Quindio vs Boca Juniors De Cali [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -38,4 +38,4 @@ https://live2.hztx2020.com/live/14720018_1a47974b3bd7864a283e7df84cf158e9_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cibao FC vs Atletico Vega Real" tvg-logo="https://media2.16m50.tv/media/club/7245.webp" group-title="truct-tiep live",LIVE Cibao FC vs Atletico Vega Real [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoChange.m3u8?auth_key=1795917850-0-0-5e4e5a965852870f4e688223f166944e
+https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoChange.m3u8?auth_key=1795918188-0-0-5a6ac0d0d6144415fdc6feb2fc75584c
