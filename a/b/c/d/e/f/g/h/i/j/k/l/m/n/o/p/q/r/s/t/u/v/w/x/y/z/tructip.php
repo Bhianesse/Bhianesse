@@ -23,14 +23,18 @@ https://live1.hztx2020.com/live/14099738_df8e80807eb9a07ba2802822a33aa79e_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14025641_1e10e14a5692b5779e528bb57a0b7509_autoChange.m3u8?auth_key=1795912184-0-0-50aef58226809beebf0de9c8fbeba551
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Houston Dynamo vs San Jose Earthquakes" tvg-logo="https://media2.16m50.tv/media/club/5026.webp" group-title="truct-tiep live",LIVE Houston Dynamo vs San Jose Earthquakes [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Houston Dynamo vs San Jose Earthquakes" tvg-logo="https://media2.16m50.tv/media/club/5026.webp" group-title="truct-tiep live",LIVE Houston Dynamo vs San Jose Earthquakes [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14666902_24c59b94cdcd31c73c700145735ed598_autoChange.m3u8?auth_key=1795912184-0-0-06582a82beed4dcd0febd7d3683a04f8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Havre Athletic Club vs RC Strasbourg Alsace" tvg-logo="https://media2.16m50.tv/media/club/6993.webp" group-title="truct-tiep live",LIVE Havre Athletic Club vs RC Strasbourg Alsace [4']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Havre Athletic Club vs RC Strasbourg Alsace" tvg-logo="https://media2.16m50.tv/media/club/6993.webp" group-title="truct-tiep live",LIVE Havre Athletic Club vs RC Strasbourg Alsace [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13998872_ea0b04e6db3556ac8c6d740ae9307c77_autoChange.m3u8?auth_key=1795912184-0-0-459fb16046afae691abe6653ed8c99c4
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Le Mans vs LOSC Lille" tvg-logo="https://media2.16m50.tv/media/club/3349.webp" group-title="truct-tiep live",LIVE Le Mans vs LOSC Lille [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/13998873_505ba0e34f1717ef5159dc3b8bb933c9_autoChange.m3u8?auth_key=1795912184-0-0-42d9ca2ff74289811ee46513f13cb0b1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE OGC Nice vs Troyes" tvg-logo="https://media2.16m50.tv/media/club/426.webp" group-title="truct-tiep live",LIVE OGC Nice vs Troyes [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
