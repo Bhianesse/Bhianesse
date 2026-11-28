@@ -31,14 +31,6 @@ https://live1.hztx2020.com/live/14551457_fcac4e63e730ba465b0daa397c12930a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14720018_1a47974b3bd7864a283e7df84cf158e9_autoChange.m3u8?auth_key=1795919374-0-0-65f3e4e1b78cb41945f2469ec344d92f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Philadelphia Union vs New England Revolution" tvg-logo="https://media2.16m50.tv/media/club/5283.webp" group-title="truct-tiep live",LIVE Philadelphia Union vs New England Revolution [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14666904_165dce62f9707372492d186ee9cdda0b_autoChange.m3u8?auth_key=1795919391-0-0-2bb251722a4e14a4e321cbb142264c0d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Washington Wizards vs Orlando Magic" tvg-logo="https://media2.16m50.tv/media/club/12398.webp" group-title="truct-tiep live",LIVE Washington Wizards vs Orlando Magic [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14330315_5c8283fb86e07ababb71cacff75ee1e2_autoChange.m3u8?auth_key=1795919497-0-0-9640f699b0549963bf5b77004340c5ad
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cibao FC vs Atletico Vega Real" tvg-logo="https://media2.16m50.tv/media/club/7245.webp" group-title="truct-tiep live",LIVE Cibao FC vs Atletico Vega Real [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
