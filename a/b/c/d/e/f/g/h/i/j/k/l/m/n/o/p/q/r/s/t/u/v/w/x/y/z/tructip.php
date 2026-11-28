@@ -35,6 +35,10 @@ https://live.hztx2020.com/live/14042849_37340c5fe99561270799590119a12c47_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14710625_f1b112529fb7032169f6dbb4c0bbf86e_autoChange.m3u8?auth_key=1795922987-0-0-7078233826e55b9f23bb2dbd02f3e62e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Auckland FC Reserves vs Auckland City" tvg-logo="https://media2.16m50.tv/media/club/8601.webp" group-title="truct-tiep live",LIVE Auckland FC Reserves vs Auckland City [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795922987-0-0-4a642be5d9298995a86acd72f2179d38
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Cincinnati vs Nashville SC" tvg-logo="https://media2.16m50.tv/media/club/7362.webp" group-title="truct-tiep live",LIVE FC Cincinnati vs Nashville SC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
