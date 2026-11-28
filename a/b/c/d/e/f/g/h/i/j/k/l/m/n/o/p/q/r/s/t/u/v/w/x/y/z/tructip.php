@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Havre Athletic Club vs RC Strasbourg Alsace" tvg-logo="https://media2.16m50.tv/media/club/6993.webp" group-title="truct-tiep live",LIVE Havre Athletic Club vs RC Strasbourg Alsace [72']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13998872_ea0b04e6db3556ac8c6d740ae9307c77_autoChange.m3u8?auth_key=1795915475-0-0-4be16d29956279d3bb78411266842f45
 #EXTINF:-1 tvg-id="" tvg-name="LIVE SC Cambuur Leeuwarden vs Sparta Rotterdam" tvg-logo="https://media2.16m50.tv/media/club/6892.webp" group-title="truct-tiep live",LIVE SC Cambuur Leeuwarden vs Sparta Rotterdam [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,7 +15,7 @@ https://live3.hztx2020.com/live/14091321_fd7745d107c736fd915dcc9ad80477ac_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13952000_04b577ea08766d801e5cd9e3c3270ca6_autoChange.m3u8?auth_key=1795915475-0-0-1a22a9d9b934bfe1429857893cc8dda9
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD" tvg-logo="https://media2.16m50.tv/media/club/7275.webp" group-title="truct-tiep live",LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD" tvg-logo="https://media2.16m50.tv/media/club/7275.webp" group-title="truct-tiep live",LIVE Vitoria Guimaraes vs CF Estrela Amadora SAD [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14102825_5cb4d402ca95586e0ba3f5eb617b2781_autoChange.m3u8?auth_key=1795915476-0-0-8d7d1a7925b4d266fbbde753e8e6d402
@@ -39,7 +35,7 @@ https://live4.hztx2020.com/live/14403061_a1533725530475e9b0bae20b2cce0b56_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14708052_27f19993d9b0c89c24cb6b37191512fd_autoChange.m3u8?auth_key=1795915476-0-0-b96b1a53fa5d24e1ac91f86652222e5e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Philadelphia Union vs New England Revolution" tvg-logo="https://media2.16m50.tv/media/club/5283.webp" group-title="truct-tiep live",LIVE Philadelphia Union vs New England Revolution [10']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Philadelphia Union vs New England Revolution" tvg-logo="https://media2.16m50.tv/media/club/5283.webp" group-title="truct-tiep live",LIVE Philadelphia Union vs New England Revolution [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14666904_165dce62f9707372492d186ee9cdda0b_autoChange.m3u8?auth_key=1795915473-0-0-117729c83d4eef7ea527fef2839bc4ec
