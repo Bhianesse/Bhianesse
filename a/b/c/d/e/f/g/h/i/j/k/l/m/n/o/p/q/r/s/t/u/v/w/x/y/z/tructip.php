@@ -59,3 +59,7 @@ https://live1.hztx2020.com/live/14718513_cd61f9ed030652a7019f0233f4a09c2a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13457925_541a1b7219ced10b9089ee04e321ac50_autoChange.m3u8?auth_key=1795922988-0-0-e05b3aa415dd8a7c9de51e79ddfc7524
+#EXTINF:-1 tvg-id="" tvg-name="Nacional Potosi vs Oriente Petrolero" tvg-logo="https://media2.16m50.tv/media/club/620.webp" group-title="truct-tiep live",Nacional Potosi vs Oriente Petrolero [06:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14559559_21fcf9a962544061205d991e345131cd_autoChange.m3u8?auth_key=1795923109-0-0-44314ae28f8d17fb627eb2381cbca8f3
