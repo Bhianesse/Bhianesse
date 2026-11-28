@@ -31,10 +31,6 @@ https://live.hztx2020.com/live/14666902_24c59b94cdcd31c73c700145735ed598_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13998872_ea0b04e6db3556ac8c6d740ae9307c77_autoChange.m3u8?auth_key=1795912184-0-0-459fb16046afae691abe6653ed8c99c4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Le Mans vs LOSC Lille" tvg-logo="https://media2.16m50.tv/media/club/3349.webp" group-title="truct-tiep live",LIVE Le Mans vs LOSC Lille [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13998873_505ba0e34f1717ef5159dc3b8bb933c9_autoChange.m3u8?auth_key=1795912184-0-0-42d9ca2ff74289811ee46513f13cb0b1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE OGC Nice vs Troyes" tvg-logo="https://media2.16m50.tv/media/club/426.webp" group-title="truct-tiep live",LIVE OGC Nice vs Troyes [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
