@@ -19,6 +19,10 @@ https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14042851_616050a072f76bc84268de5445d66df5_autoChange.m3u8?auth_key=1795922987-0-0-40b4284368967f933d51bc35ad2e5698
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Brooklyn City Women vs Lexington SC Women" tvg-logo="https://media2.16m50.tv/media/club/4936.webp" group-title="truct-tiep live",LIVE Brooklyn City Women vs Lexington SC Women [8']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14042848_dcd030a9db38fd7dc36a2790885987d8_autoChange.m3u8?auth_key=1795922987-0-0-931d0417df8b77f28e5fbb6a58212695
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fort Lauderdale Utd Women vs DC Power Women" tvg-logo="https://media2.16m50.tv/media/club/26834.webp" group-title="truct-tiep live",LIVE Fort Lauderdale Utd Women vs DC Power Women [7']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
