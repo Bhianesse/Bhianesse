@@ -1,8 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cibao FC vs Atletico Vega Real" tvg-logo="https://media2.16m50.tv/media/club/7245.webp" group-title="truct-tiep live",LIVE Cibao FC vs Atletico Vega Real [65']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cibao FC vs Atletico Vega Real" tvg-logo="https://media2.16m50.tv/media/club/7245.webp" group-title="truct-tiep live",LIVE Cibao FC vs Atletico Vega Real [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoChange.m3u8?auth_key=1795922988-0-0-045915040d9e14f0dba797defa532600
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Charlotte Hornets vs Brooklyn Nets" tvg-logo="https://media2.16m50.tv/media/club/11750.webp" group-title="truct-tiep live",LIVE Charlotte Hornets vs Brooklyn Nets [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330316_bf19c36e73af77063bd7f7172bb96ea9_autoChange.m3u8?auth_key=1795924014-0-0-9ad3c57777a9e5daf336be710051f689
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Club Sportivo Trinidense vs Deportivo Recoleta" tvg-logo="https://media2.16m50.tv/media/club/645.webp" group-title="truct-tiep live",LIVE Club Sportivo Trinidense vs Deportivo Recoleta [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,11 +19,11 @@ https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14042851_616050a072f76bc84268de5445d66df5_autoChange.m3u8?auth_key=1795922987-0-0-40b4284368967f933d51bc35ad2e5698
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Brooklyn City Women vs Lexington SC Women" tvg-logo="https://media2.16m50.tv/media/club/4936.webp" group-title="truct-tiep live",LIVE Brooklyn City Women vs Lexington SC Women [8']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Brooklyn City Women vs Lexington SC Women" tvg-logo="https://media2.16m50.tv/media/club/4936.webp" group-title="truct-tiep live",LIVE Brooklyn City Women vs Lexington SC Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14042848_dcd030a9db38fd7dc36a2790885987d8_autoChange.m3u8?auth_key=1795922987-0-0-931d0417df8b77f28e5fbb6a58212695
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Fort Lauderdale Utd Women vs DC Power Women" tvg-logo="https://media2.16m50.tv/media/club/26834.webp" group-title="truct-tiep live",LIVE Fort Lauderdale Utd Women vs DC Power Women [7']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Fort Lauderdale Utd Women vs DC Power Women" tvg-logo="https://media2.16m50.tv/media/club/26834.webp" group-title="truct-tiep live",LIVE Fort Lauderdale Utd Women vs DC Power Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14042850_609d4363e76521f6e76dac6fcdf72472_autoChange.m3u8?auth_key=1795922987-0-0-42f650419ac30074122dce03b4c84352
@@ -31,7 +35,7 @@ https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14042849_37340c5fe99561270799590119a12c47_autoChange.m3u8?auth_key=1795922987-0-0-d92a65236e01ba556053eec67331a6c6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Deportivo Madryn vs Gimnasia Jujuy" tvg-logo="https://media2.16m50.tv/media/club/7261.webp" group-title="truct-tiep live",LIVE Deportivo Madryn vs Gimnasia Jujuy [5']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Deportivo Madryn vs Gimnasia Jujuy" tvg-logo="https://media2.16m50.tv/media/club/7261.webp" group-title="truct-tiep live",LIVE Deportivo Madryn vs Gimnasia Jujuy [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14710625_f1b112529fb7032169f6dbb4c0bbf86e_autoChange.m3u8?auth_key=1795922987-0-0-7078233826e55b9f23bb2dbd02f3e62e
@@ -50,8 +54,8 @@ https://live2.hztx2020.com/live/13457925_541a1b7219ced10b9089ee04e321ac50_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nacional Potosi vs Oriente Petrolero" tvg-logo="https://media2.16m50.tv/media/club/620.webp" group-title="truct-tiep live",LIVE Nacional Potosi vs Oriente Petrolero [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14559559_21fcf9a962544061205d991e345131cd_autoChange.m3u8?auth_key=1795924011-0-0-c90f51a83c2a4608699f25f31434840f
+https://live.hztx2020.com/live/14559559_21fcf9a962544061205d991e345131cd_autoChange.m3u8?auth_key=1795924323-0-0-09203a00d73da28d0ef5c6ad5fa2d33b
 #EXTINF:-1 tvg-id="" tvg-name="Botafogo - RJ vs Bahia - BA" tvg-logo="https://media2.16m50.tv/media/club/14323.webp" group-title="truct-tiep live",Botafogo - RJ vs Bahia - BA [07:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795924011-0-0-15a711160f7df39908a0cdb1445b8537
+https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795924323-0-0-e8882d773f7c246a7bfd54c0c8126794
