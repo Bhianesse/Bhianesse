@@ -6,7 +6,7 @@ https://live1.hztx2020.com/live/o17pji465jmby7j_081db3f890e6819617da37e0b22ece29
 #EXTINF:-1 tvg-id="" tvg-name="LIVE South China AA vs Hoi King" tvg-logo="https://media2.16m50.tv/media/club/5446.webp" group-title="truct-tiep live",LIVE South China AA vs Hoi King [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14377950_b1eec784fbd8c31dd2dab025c867815a_autoChange.m3u8?auth_key=1795957667-0-0-f75348b34d02bd6578536f8728668e50
+https://live.hztx2020.com/live/14377950_b1eec784fbd8c31dd2dab025c867815a_autoChange.m3u8?auth_key=1795957788-0-0-8ed063f57deea7a74ec5b90494d7253c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Wenchang Team vs Qionghai Team" tvg-logo="https://media2.16m50.tv/media/club/26183.webp" group-title="truct-tiep live",LIVE Wenchang Team vs Qionghai Team [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,11 +30,11 @@ https://live.hztx2020.com/live/14716029_5797bf1e3570bfae4e580549c66af738_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hong Kong Football Club vs Hong Kong Rangers" tvg-logo="https://media2.16m50.tv/media/club/22876.webp" group-title="truct-tiep live",LIVE Hong Kong Football Club vs Hong Kong Rangers [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14243932_6009e6f48adc7898092881e518a017e0_autoChange.m3u8?auth_key=1795957666-0-0-36dfc2f6d576c1df82dc508d8f0cbf25
+https://live.hztx2020.com/live/14243932_6009e6f48adc7898092881e518a017e0_autoChange.m3u8?auth_key=1795957787-0-0-549254cf5d863c70b9547a60a1127156
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSIS Semarang vs PSGC Ciamis" tvg-logo="https://media2.16m50.tv/media/club/12304.webp" group-title="truct-tiep live",LIVE PSIS Semarang vs PSGC Ciamis [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14362681_81a0812d39e9d8943957dc91d8401d7c_autoChange.m3u8?auth_key=1795957666-0-0-e633439ddaa00236d1e21137f2c861ac
+https://live1.hztx2020.com/live/14362681_81a0812d39e9d8943957dc91d8401d7c_autoChange.m3u8?auth_key=1795957788-0-0-01b0dcaa48db45561412f94729e544f7
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Arema FC vs Persebaya Surabaya" tvg-logo="https://media2.16m50.tv/media/club/1235.webp" group-title="truct-tiep live",LIVE Arema FC vs Persebaya Surabaya [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -46,8 +46,8 @@ https://live1.hztx2020.com/live/14302262_55c2a73846a58cdacf3d8b8b54cf12a2_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Termez Surkhon vs Lokomotiv Tashkent" tvg-logo="https://media2.16m50.tv/media/club/787.webp" group-title="truct-tiep live",LIVE Termez Surkhon vs Lokomotiv Tashkent [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13534461_302ef82c80a139fb62614553d4b064de_autoChange.m3u8?auth_key=1795957667-0-0-54cbeb523758b37e355874dcefdbc9bb
+https://live1.hztx2020.com/live/13534461_302ef82c80a139fb62614553d4b064de_autoChange.m3u8?auth_key=1795957788-0-0-3e9f8119d59848529eb24f3c436e8867
 #EXTINF:-1 tvg-id="" tvg-name="LIVE ISPE FC vs Chinland FC" tvg-logo="https://media2.16m50.tv/media/club/7743.webp" group-title="truct-tiep live",LIVE ISPE FC vs Chinland FC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360624_a5eccbc90691df2247b28b2c9923434d_autoChange.m3u8?auth_key=1795957667-0-0-51aeb2cd5d5c81eba97dedce8e914c2c
+https://live.hztx2020.com/live/14360624_a5eccbc90691df2247b28b2c9923434d_autoChange.m3u8?auth_key=1795957788-0-0-6d9102773af86a9be371e3d7225a91cb
