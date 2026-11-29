@@ -7,10 +7,6 @@ https://live1.hztx2020.com/live/14062071_ad111c683e14f0b9e0d5954f131efe48_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/o17pji465jmby7j_081db3f890e6819617da37e0b22ece29_autoChange.m3u8?auth_key=1795955362-0-0-390ef00e8f52fa9e478c7b77d4f4e82c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE South China AA vs Hoi King" tvg-logo="https://media2.16m50.tv/media/club/5446.webp" group-title="truct-tiep live",LIVE South China AA vs Hoi King [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14377950_b1eec784fbd8c31dd2dab025c867815a_autoChange.m3u8?auth_key=1795957295-0-0-c9218a891cb29217b24dd56f5456ac53
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Wenchang Team vs Qionghai Team" tvg-logo="https://media2.16m50.tv/media/club/26183.webp" group-title="truct-tiep live",LIVE Wenchang Team vs Qionghai Team [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -34,11 +30,11 @@ https://live.hztx2020.com/live/14716029_5797bf1e3570bfae4e580549c66af738_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hong Kong Football Club vs Hong Kong Rangers" tvg-logo="https://media2.16m50.tv/media/club/22876.webp" group-title="truct-tiep live",LIVE Hong Kong Football Club vs Hong Kong Rangers [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14243932_6009e6f48adc7898092881e518a017e0_autoChange.m3u8?auth_key=1795957294-0-0-3dfe2dec0aa1be354375f348a038b616
+https://live.hztx2020.com/live/14243932_6009e6f48adc7898092881e518a017e0_autoChange.m3u8?auth_key=1795957431-0-0-4e48510c7cbc8fc1c88d95a6b390ac13
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSIS Semarang vs PSGC Ciamis" tvg-logo="https://media2.16m50.tv/media/club/12304.webp" group-title="truct-tiep live",LIVE PSIS Semarang vs PSGC Ciamis [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14362681_81a0812d39e9d8943957dc91d8401d7c_autoChange.m3u8?auth_key=1795957294-0-0-207a2021a831d9b988e4d2380302244a
+https://live1.hztx2020.com/live/14362681_81a0812d39e9d8943957dc91d8401d7c_autoChange.m3u8?auth_key=1795957432-0-0-9340a74d365732ec14575fab73604ebc
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Arema FC vs Persebaya Surabaya" tvg-logo="https://media2.16m50.tv/media/club/1235.webp" group-title="truct-tiep live",LIVE Arema FC vs Persebaya Surabaya [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -50,8 +46,8 @@ https://live1.hztx2020.com/live/14302262_55c2a73846a58cdacf3d8b8b54cf12a2_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Termez Surkhon vs Lokomotiv Tashkent" tvg-logo="https://media2.16m50.tv/media/club/787.webp" group-title="truct-tiep live",Termez Surkhon vs Lokomotiv Tashkent [16:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13534461_302ef82c80a139fb62614553d4b064de_autoChange.m3u8?auth_key=1795957295-0-0-7a71f82bfcd8087ac50ec7a2ba033591
+https://live1.hztx2020.com/live/13534461_302ef82c80a139fb62614553d4b064de_autoChange.m3u8?auth_key=1795957432-0-0-4b5aa551713b047ccff734cdcb45f2de
 #EXTINF:-1 tvg-id="" tvg-name="ISPE FC vs Chinland FC" tvg-logo="https://media2.16m50.tv/media/club/7743.webp" group-title="truct-tiep live",ISPE FC vs Chinland FC [16:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360624_a5eccbc90691df2247b28b2c9923434d_autoChange.m3u8?auth_key=1795957295-0-0-794da7bfca1c44bf6435acd635efc01f
+https://live.hztx2020.com/live/14360624_a5eccbc90691df2247b28b2c9923434d_autoChange.m3u8?auth_key=1795957432-0-0-d65e2ed87594e1fec39ddeb77cc0bb85
