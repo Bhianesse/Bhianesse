@@ -38,4 +38,4 @@ https://live1.hztx2020.com/live/13391567_e81779b7c3e7a6a706d318133b51ce59_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Municipal Grecia vs AD Sarchi" tvg-logo="https://media2.16m50.tv/media/club/20992.webp" group-title="truct-tiep live",LIVE Municipal Grecia vs AD Sarchi [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14708781_0d09c4ee6931bba9da8fae47a509e811_autoChange.m3u8?auth_key=1796004782-0-0-af5db4d0fa8035b1157d941441502a18
+https://live.hztx2020.com/live/14708781_0d09c4ee6931bba9da8fae47a509e811_autoChange.m3u8?auth_key=1796005402-0-0-25ab9e1c4482538140c1c02c43783e69
