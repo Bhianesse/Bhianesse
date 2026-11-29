@@ -63,6 +63,10 @@ https://live2.hztx2020.com/live/14241051_f94c5dddf02e8d0636d74fb3d6ec4d75_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/13534453_9edfe30f2f541ef7c8d4034acf163653_autoChange.m3u8?auth_key=1795966173-0-0-c6d9ea85c85c053a619a9e74b83a7c6b
+#EXTINF:-1 tvg-id="" tvg-name="Swansea City vs Cardiff City" tvg-logo="https://media2.16m50.tv/media/club/4145.webp" group-title="truct-tiep live",Swansea City vs Cardiff City [19:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14069171_47337925d5e34e3e6312ad4d1f8a07e3_autoChange.m3u8?auth_key=1795967732-0-0-b1885fc1081fb89c32f1560b21a17016
 #EXTINF:-1 tvg-id="" tvg-name="Neftekhimik Nizhnekamsk vs FC Pari Nizhniy Novgorod" tvg-logo="https://media2.16m50.tv/media/club/6596.webp" group-title="truct-tiep live",Neftekhimik Nizhnekamsk vs FC Pari Nizhniy Novgorod [19:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
