@@ -51,7 +51,3 @@ https://live1.hztx2020.com/live/14718513_cd61f9ed030652a7019f0233f4a09c2a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795926584-0-0-75f35c27f314a815a5750759f439549c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Independiente Santa Fe vs Atletico Nacional Medellin" tvg-logo="https://media2.16m50.tv/media/club/9296.webp" group-title="truct-tiep live",LIVE Independiente Santa Fe vs Atletico Nacional Medellin [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14718720_bc32a52a194ae8c542bac19e594b7297_autoChange.m3u8?auth_key=1795926584-0-0-b6de3a8542bca6baed6e270fd40a41fd
