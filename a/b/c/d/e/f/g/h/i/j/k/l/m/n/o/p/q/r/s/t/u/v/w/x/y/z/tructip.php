@@ -34,8 +34,8 @@ https://live4.hztx2020.com/live/14718721_40ce2a51dd56332dc2827088fabd1357_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nublense vs Cobresal" tvg-logo="https://media2.16m50.tv/media/club/1841.webp" group-title="truct-tiep live",LIVE Nublense vs Cobresal [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13457929_08d52d829d8290e9fd22046a376f9b2c_autoChange.m3u8?auth_key=1796010700-0-0-107798d6519ca0864b8c9579d2fdbcae
+https://live3.hztx2020.com/live/13457929_08d52d829d8290e9fd22046a376f9b2c_autoChange.m3u8?auth_key=1796010714-0-0-09170662b7938f130a6c7428ec18a2b2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Union La Calera vs Universidad de Concepcion" tvg-logo="https://media2.16m50.tv/media/club/1783.webp" group-title="truct-tiep live",LIVE Union La Calera vs Universidad de Concepcion [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457931_bb031294db637e0951ac6232cf7d1a58_autoChange.m3u8?auth_key=1796010700-0-0-ac456f5ce0f194259189c1378c5a1fd4
+https://live2.hztx2020.com/live/13457931_bb031294db637e0951ac6232cf7d1a58_autoChange.m3u8?auth_key=1796010714-0-0-642ca36e7f925fc1855cf0e9979e6d3b
