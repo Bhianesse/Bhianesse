@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dagon Star United vs Yangon United" tvg-logo="https://media2.16m50.tv/media/club/7407.webp" group-title="truct-tiep live",LIVE Dagon Star United vs Yangon United [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360623_14618085701dea4614cf4e88cfbec53f_autoChange.m3u8?auth_key=1795962574-0-0-f58473158ea04bae613edd51b7cb84e8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE CLB Thanh Hoa vs Truong Tuoi Dong Nai" tvg-logo="https://media2.16m50.tv/media/club/1083.webp" group-title="truct-tiep live",LIVE CLB Thanh Hoa vs Truong Tuoi Dong Nai [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,7 +11,7 @@ https://live.hztx2020.com/live/2426674_e70b321102601bf0cb30868210ec24e3_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/2424685_6280add2aadfc5a8b8fa3f0b808207a0_autoChange.m3u8?auth_key=1795966172-0-0-a78b23cb7b236d95138fce79d0f5a807
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sassuolo U20 vs Inter Milan U20" tvg-logo="https://media2.16m50.tv/media/club/2435.webp" group-title="truct-tiep live",LIVE Sassuolo U20 vs Inter Milan U20 [65']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sassuolo U20 vs Inter Milan U20" tvg-logo="https://media2.16m50.tv/media/club/2435.webp" group-title="truct-tiep live",LIVE Sassuolo U20 vs Inter Milan U20 [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/527r3i4zr1ps47e_2a27f4856d5d5bfb05e0914c9ef5f961_autoChange.m3u8?auth_key=1795966175-0-0-c87bce00fdce4bce7bd2d93df1001af7
@@ -63,19 +59,3 @@ https://live.hztx2020.com/live/14437758_274ea2036d0f77327351988e924899d8_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14241051_f94c5dddf02e8d0636d74fb3d6ec4d75_autoChange.m3u8?auth_key=1795966174-0-0-e1b389ed5c4e469bfa78f39c5f51276f
-#EXTINF:-1 tvg-id="" tvg-name="Young Lions vs Lion City Sailors" tvg-logo="https://media2.16m50.tv/media/club/6039.webp" group-title="truct-tiep live",Young Lions vs Lion City Sailors [18:30 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14219312_c07acde0f29b65a98b451d9f39a635c0_autoChange.m3u8?auth_key=1795966256-0-0-a2a1077f16f937900daa09428e4dd893
-#EXTINF:-1 tvg-id="" tvg-name="FC Goa vs Kerala Blasters FC" tvg-logo="https://media2.16m50.tv/media/club/724.webp" group-title="truct-tiep live",FC Goa vs Kerala Blasters FC [18:30 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14512665_957415cdd89c3c4096e170feb7bac902_autoChange.m3u8?auth_key=1795966256-0-0-4906f943c1ab63b1faa8035388fa2ee7
-#EXTINF:-1 tvg-id="" tvg-name="Tampines Rovers FC vs FC Jurong" tvg-logo="https://media2.16m50.tv/media/club/740.webp" group-title="truct-tiep live",Tampines Rovers FC vs FC Jurong [18:30 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14219313_93f676e4e119220f42ddc84d0653ca45_autoChange.m3u8?auth_key=1795966256-0-0-1dffd1971949490e19c6382e9de472c9
-#EXTINF:-1 tvg-id="" tvg-name="Udinese vs Fiorentina" tvg-logo="https://media2.16m50.tv/media/club/4644.webp" group-title="truct-tiep live",Udinese vs Fiorentina [18:30 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13980690_0f621cfea313968505bc195abfb2686b_autoChange.m3u8?auth_key=1795966256-0-0-32c383a4ecceb1de6d2f665c1fb2176d
