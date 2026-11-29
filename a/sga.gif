@@ -88,46 +88,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 #EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker UK Championship | 30-11-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker UK Championship | 30-11-2026 02:00 WIB
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bead6f48e36e975d89c47a96a3867679:8d815c3f250cdcc1a7193a222567d33f
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | Players Champ: Day 3 Evening Session [HD] | 30-11-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | Players Champ: Day 3 Evening Session [HD] | 30-11-2026 02:00 WIB
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhwclgcp9d/out/v1/a7ac9281b7a8433195ca265c62573519/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bead6f48e36e975d89c47a96a3867679:8d815c3f250cdcc1a7193a222567d33f
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | Players Champ: Day 3 Evening Session [HD] | 30-11-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | Players Champ: Day 3 Evening Session [HD] | 30-11-2026 02:00 WIB
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhwclgcp9d/out/v1/a7ac9281b7a8433195ca265c62573519/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bead6f48e36e975d89c47a96a3867679:8d815c3f250cdcc1a7193a222567d33f
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | Players Champ: Day 3 Evening Session [Deutsch] [HD] | 30-11-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | Players Champ: Day 3 Evening Session [Deutsch] [HD] | 30-11-2026 02:00 WIB
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhwclgcp9d/out/v1/a7ac9281b7a8433195ca265c62573519/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bead6f48e36e975d89c47a96a3867679:8d815c3f250cdcc1a7193a222567d33f
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | Players Champ: Day 3 Evening Session | 30-11-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | Players Champ: Day 3 Evening Session | 30-11-2026 02:00 WIB
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhwclgcp9d/out/v1/a7ac9281b7a8433195ca265c62573519/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bead6f48e36e975d89c47a96a3867679:8d815c3f250cdcc1a7193a222567d33f
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | Players Champ: Day 3 Evening Session [Deutsch] | 30-11-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | Players Champ: Day 3 Evening Session [Deutsch] | 30-11-2026 02:00 WIB
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhwclgcp9d/out/v1/a7ac9281b7a8433195ca265c62573519/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -335,3 +295,43 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 #EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Boston Bruins vs Vancouver Canucks | 30-11-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Boston Bruins vs Vancouver Canucks | 30-11-2026 05:00 WIB
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Boca Juniors vs Gimnasia La Plata [HD] | 30-11-2026 06:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Boca Juniors vs Gimnasia La Plata [HD] | 30-11-2026 06:30 WIB
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Boca Juniors vs Gimnasia La Plata [HD] | 30-11-2026 06:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Boca Juniors vs Gimnasia La Plata [HD] | 30-11-2026 06:30 WIB
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Boca Juniors vs Gimnasia La Plata [Español] [HD] | 30-11-2026 06:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Boca Juniors vs Gimnasia La Plata [Español] [HD] | 30-11-2026 06:30 WIB
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Boca Juniors vs Gimnasia La Plata | 30-11-2026 06:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Boca Juniors vs Gimnasia La Plata | 30-11-2026 06:30 WIB
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Boca Juniors vs Gimnasia La Plata [Español] | 30-11-2026 06:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Boca Juniors vs Gimnasia La Plata [Español] | 30-11-2026 06:30 WIB
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
