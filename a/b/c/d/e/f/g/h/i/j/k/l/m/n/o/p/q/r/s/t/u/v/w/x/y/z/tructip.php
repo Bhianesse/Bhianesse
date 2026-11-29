@@ -38,20 +38,20 @@ https://live.hztx2020.com/live/14718720_bc32a52a194ae8c542bac19e594b7297_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Real Esteli vs Sebaco" tvg-logo="https://media2.16m50.tv/media/club/967.webp" group-title="truct-tiep live",Real Esteli vs Sebaco [08:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/77243754_111864ff1a3ff34a7a2051faa015f0ad_autoChange.m3u8?auth_key=1795928627-0-0-16a37f7cb9c4c1e0ada873b1bdee7ffe
+https://live1.hztx2020.com/live/77243754_111864ff1a3ff34a7a2051faa015f0ad_autoChange.m3u8?auth_key=1795928734-0-0-53683c336110779f9e97b48fea91e304
 #EXTINF:-1 tvg-id="" tvg-name="Atlas vs Toluca" tvg-logo="https://media2.16m50.tv/media/club/681.webp" group-title="truct-tiep live",Atlas vs Toluca [08:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14727189_91db4a6006c272cc53e4138f601a7c0b_autoChange.m3u8?auth_key=1795928627-0-0-e8cd656bad285cf32ac28d1bd3229599
+https://live4.hztx2020.com/live/14727189_91db4a6006c272cc53e4138f601a7c0b_autoChange.m3u8?auth_key=1795928734-0-0-36c0d3837e2c0e3303184b8515071270
 #EXTINF:-1 tvg-id="" tvg-name="Instituto de Córdoba vs River Plate" tvg-logo="https://media2.16m50.tv/media/club/5063.webp" group-title="truct-tiep live",Instituto de Córdoba vs River Plate [08:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14671130_07fff7a9da73b8185e46b153568770cf_autoChange.m3u8?auth_key=1795928627-0-0-d17a2cae495781344b92a5c6a055276a
+https://live3.hztx2020.com/live/14671130_07fff7a9da73b8185e46b153568770cf_autoChange.m3u8?auth_key=1795928734-0-0-3139c7359ad728e51dd5fc8dfd49bae5
 #EXTINF:-1 tvg-id="" tvg-name="Napier City Rovers vs Eastern Suburbs AFC" tvg-logo="https://media2.16m50.tv/media/club/12259.webp" group-title="truct-tiep live",Napier City Rovers vs Eastern Suburbs AFC [08:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14438058_ad8235d248b62180e0cb7c448c4344d1_autoChange.m3u8?auth_key=1795928627-0-0-b8463f2b645953c158aa60ae55adb6f5
+https://live.hztx2020.com/live/14438058_ad8235d248b62180e0cb7c448c4344d1_autoChange.m3u8?auth_key=1795928734-0-0-4fb686208e2a4fb0edc2e34f22fd905d
 #EXTINF:-1 tvg-id="" tvg-name="Cashmere Technical vs Auckland United" tvg-logo="https://media2.16m50.tv/media/club/8343.webp" group-title="truct-tiep live",Cashmere Technical vs Auckland United [08:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14441110_d1e56b52940e5b85612a707f097ffe2b_autoChange.m3u8?auth_key=1795928627-0-0-56ce9bf518d9ec1cdf8e52aaf6a00c69
+https://live5.hztx2020.com/live/14441110_d1e56b52940e5b85612a707f097ffe2b_autoChange.m3u8?auth_key=1795928734-0-0-f915ea0c2cfdc9d350ad264823754792
