@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Thái Lan vs Hong Kong Trung quốc" tvg-logo="https://media2.16m50.tv/media/club/12390.webp" group-title="truct-tiep live",LIVE Thái Lan vs Hong Kong Trung quốc [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14416873_98dae4a86f4cf5f7649b6be5ccc81a81_autoChange.m3u8?auth_key=1795960205-0-0-2bfe3ce50ac8c9b64132e09eb7031a88
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kaohsiung Attackers Women vs Taichung Sakura Women" tvg-logo="https://media2.16m50.tv/media/club/10364.webp" group-title="truct-tiep live",LIVE Kaohsiung Attackers Women vs Taichung Sakura Women [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
