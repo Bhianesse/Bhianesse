@@ -19,7 +19,7 @@ https://live.hztx2020.com/live/14438058_ad8235d248b62180e0cb7c448c4344d1_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14441110_d1e56b52940e5b85612a707f097ffe2b_autoChange.m3u8?auth_key=1795933772-0-0-b72a3caf6f2278350a78b41628091738
-#EXTINF:-1 tvg-id="" tvg-name="LIVE CD FAS vs CD Platense Municipal Zacatecoluca" tvg-logo="https://media2.16m50.tv/media/club/7357.webp" group-title="truct-tiep live",LIVE CD FAS vs CD Platense Municipal Zacatecoluca [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE CD FAS vs CD Platense Municipal Zacatecoluca" tvg-logo="https://media2.16m50.tv/media/club/7357.webp" group-title="truct-tiep live",LIVE CD FAS vs CD Platense Municipal Zacatecoluca [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14727927_0b6c78666882e76481f93bb3c2c95b45_autoChange.m3u8?auth_key=1795933773-0-0-d26f95d336fffb869fa8e36b01eefc5e
