@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE D. Concepcion vs Universidad de Chile" tvg-logo="https://media2.16m50.tv/media/club/1840.webp" group-title="truct-tiep live",LIVE D. Concepcion vs Universidad de Chile [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796005740-0-0-a09e78f7790f6ccfe266e66fd549c971
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bolivar vs Always Ready" tvg-logo="https://media2.16m50.tv/media/club/1472.webp" group-title="truct-tiep live",LIVE Bolivar vs Always Ready [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,7 +15,7 @@ https://live.hztx2020.com/live/13391563_1e12e296ed81475e4f4b24f701b01d54_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13391567_e81779b7c3e7a6a706d318133b51ce59_autoChange.m3u8?auth_key=1796005738-0-0-0b717fe431e8feeee0e0e093556c4241
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Municipal Grecia vs AD Sarchi" tvg-logo="https://media2.16m50.tv/media/club/20992.webp" group-title="truct-tiep live",LIVE Municipal Grecia vs AD Sarchi [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Municipal Grecia vs AD Sarchi" tvg-logo="https://media2.16m50.tv/media/club/20992.webp" group-title="truct-tiep live",LIVE Municipal Grecia vs AD Sarchi [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14708781_0d09c4ee6931bba9da8fae47a509e811_autoChange.m3u8?auth_key=1796005738-0-0-ac2776c734a869ad56bcf76912e33389
@@ -31,7 +27,7 @@ https://live1.hztx2020.com/live/13391560_a19c349720b1258f4385a844848492fb_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoChange.m3u8?auth_key=1796005738-0-0-e1b3cb69062fe3ecda57d8ce29816a51
-#EXTINF:-1 tvg-id="" tvg-name="Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",Sportivo San Lorenzo vs Sportivo Ameliano [06:00 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",LIVE Sportivo San Lorenzo vs Sportivo Ameliano [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoChange.m3u8?auth_key=1796007911-0-0-8b5823a055037725e807aafb474d48ca
