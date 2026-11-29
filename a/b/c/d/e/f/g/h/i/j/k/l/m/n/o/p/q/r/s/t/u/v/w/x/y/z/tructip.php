@@ -26,7 +26,7 @@ https://live.hztx2020.com/live/14360624_a5eccbc90691df2247b28b2c9923434d_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nay Pyi Taw FC vs Junior Lions" tvg-logo="https://media2.16m50.tv/media/club/26494.webp" group-title="truct-tiep live",LIVE Nay Pyi Taw FC vs Junior Lions [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/75811890_fcdc8943d26e0d845ca52aa121744769_autoChange.m3u8?auth_key=1795961137-0-0-0fd2aec70f5f84e433f66fc8a6eee7a0
+https://live.hztx2020.com/live/75811890_fcdc8943d26e0d845ca52aa121744769_autoChange.m3u8?auth_key=1795961386-0-0-6f2b1aabc636d6c60fa02612b744aa60
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dagon Star United vs Yangon United" tvg-logo="https://media2.16m50.tv/media/club/7407.webp" group-title="truct-tiep live",LIVE Dagon Star United vs Yangon United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -34,8 +34,8 @@ https://live.hztx2020.com/live/14360623_14618085701dea4614cf4e88cfbec53f_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC HOGO Hertha Wels vs FAC WIEN" tvg-logo="https://media2.16m50.tv/media/club/3557.webp" group-title="truct-tiep live",LIVE FC HOGO Hertha Wels vs FAC WIEN [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14086727_bd98bbdcb48056c20f37e358970beefb_autoChange.m3u8?auth_key=1795961137-0-0-d06262f3ddc21e87913d6adcdcfa23be
+https://live1.hztx2020.com/live/14086727_bd98bbdcb48056c20f37e358970beefb_autoChange.m3u8?auth_key=1795961386-0-0-879bcf93d5323439320ca39d854ff27a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE CLB Thanh Hoa vs Truong Tuoi Dong Nai" tvg-logo="https://media2.16m50.tv/media/club/1083.webp" group-title="truct-tiep live",LIVE CLB Thanh Hoa vs Truong Tuoi Dong Nai [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360823_abebc315d6b78f0902a8a373d044f2b2_autoChange.m3u8?auth_key=1795961267-0-0-ef785dc791e2fb9e84da2cb4b14c0f4d
+https://live.hztx2020.com/live/14360823_abebc315d6b78f0902a8a373d044f2b2_autoChange.m3u8?auth_key=1795961384-0-0-9bc7e2697901c48f8181a14a7dbbf2ef
