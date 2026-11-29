@@ -50,8 +50,8 @@ https://live2.hztx2020.com/live/13457925_541a1b7219ced10b9089ee04e321ac50_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nacional Potosi vs Oriente Petrolero" tvg-logo="https://media2.16m50.tv/media/club/620.webp" group-title="truct-tiep live",LIVE Nacional Potosi vs Oriente Petrolero [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14559559_21fcf9a962544061205d991e345131cd_autoChange.m3u8?auth_key=1795925629-0-0-fd59e906ba74af2321d82ff484062b47
+https://live.hztx2020.com/live/14559559_21fcf9a962544061205d991e345131cd_autoChange.m3u8?auth_key=1795925752-0-0-5960d745c29f273a68bc390f5e38b23c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Botafogo - RJ vs Bahia - BA" tvg-logo="https://media2.16m50.tv/media/club/14323.webp" group-title="truct-tiep live",LIVE Botafogo - RJ vs Bahia - BA [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795925630-0-0-f2d041fb1953b88f88eec86f638dc0ca
+https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795925752-0-0-91040778641453ceca0a7d4e57656391
