@@ -94,7 +94,7 @@ https://live1.hztx2020.com/live/14099737_3bcf085f5bafeac29887f9d1eb527940_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Antalyaspor vs Karagumruk" tvg-logo="https://media2.16m50.tv/media/club/834.webp" group-title="truct-tiep live",LIVE Antalyaspor vs Karagumruk [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14159197_8e34a56368a4dfe10eefdf93815a2aa5_autoChange.m3u8?auth_key=1795973861-0-0-082d46eb0dbc466b8d3eb536aa170981
+https://live3.hztx2020.com/live/14159197_8e34a56368a4dfe10eefdf93815a2aa5_autoChange.m3u8?auth_key=1795973934-0-0-a990621e36674462163bd565aa754ba1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lyngby BK vs Viborg" tvg-logo="https://media2.16m50.tv/media/club/21902.webp" group-title="truct-tiep live",LIVE Lyngby BK vs Viborg [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
