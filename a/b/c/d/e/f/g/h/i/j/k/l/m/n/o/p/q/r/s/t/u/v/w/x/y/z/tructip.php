@@ -62,4 +62,4 @@ https://live2.hztx2020.com/live/14241051_f94c5dddf02e8d0636d74fb3d6ec4d75_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="HNK Cibalia vs NK Opatija" tvg-logo="https://media2.16m50.tv/media/club/5944.webp" group-title="truct-tiep live",HNK Cibalia vs NK Opatija [18:45 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14167839_99c5d79bc946fd19adcf704900c17d15_autoChange.m3u8?auth_key=1795967145-0-0-df006a97e2ba34168189adf49304adc0
+https://live.hztx2020.com/live/14167839_99c5d79bc946fd19adcf704900c17d15_autoChange.m3u8?auth_key=1795967255-0-0-2323aa8bdb74cefada0f51c8ca4cf247
