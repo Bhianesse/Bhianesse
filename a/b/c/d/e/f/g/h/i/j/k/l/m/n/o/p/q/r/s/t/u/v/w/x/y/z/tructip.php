@@ -66,8 +66,8 @@ https://live5.hztx2020.com/live/13534453_9edfe30f2f541ef7c8d4034acf163653_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Neftekhimik Nizhnekamsk vs FC Pari Nizhniy Novgorod" tvg-logo="https://media2.16m50.tv/media/club/6596.webp" group-title="truct-tiep live",Neftekhimik Nizhnekamsk vs FC Pari Nizhniy Novgorod [19:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/2424345_e6ba1b233f827dcf5198d7e07550a969_autoChange.m3u8?auth_key=1795967511-0-0-f4b801abcf16e1bafd025094e861b6b7
+https://live5.hztx2020.com/live/2424345_e6ba1b233f827dcf5198d7e07550a969_autoChange.m3u8?auth_key=1795967621-0-0-7d5b12dfb9149dbdb639d1331b14ed8b
 #EXTINF:-1 tvg-id="" tvg-name="Rotor Volgograd vs KAMAZ Naberezhnye Chelny" tvg-logo="https://media2.16m50.tv/media/club/7416.webp" group-title="truct-tiep live",Rotor Volgograd vs KAMAZ Naberezhnye Chelny [19:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/2424346_c5ef25f72b3f33721d8fc7d23f939ff0_autoChange.m3u8?auth_key=1795967511-0-0-7c9cd1a1b503f5b2df31bb99f4dbb279
+https://live4.hztx2020.com/live/2424346_c5ef25f72b3f33721d8fc7d23f939ff0_autoChange.m3u8?auth_key=1795967621-0-0-a188c40d823704e02adad21da2580e29
