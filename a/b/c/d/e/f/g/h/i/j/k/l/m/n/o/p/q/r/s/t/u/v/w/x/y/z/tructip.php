@@ -59,10 +59,6 @@ https://live4.hztx2020.com/live/14091316_0135d6d11b5f2ef7cd563548a1c56919_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14215775_eb7860ec6e7c418eb95a2fd1cf2bb1b5_autoChange.m3u8?auth_key=1795973862-0-0-a47263aa04dbca2e388a3161e88d047d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Star City Football Club vs Kuala Lumpur City FC" tvg-logo="https://media2.16m50.tv/media/club/22105.webp" group-title="truct-tiep live",LIVE Star City Football Club vs Kuala Lumpur City FC [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14207966_6d77a26dbebf015259fe5def3f609b53_autoChange.m3u8?auth_key=1795973669-0-0-8a2306f8df64f6ccfc62cdc010a66d2c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Boluspor vs Esenler Erokspor" tvg-logo="https://media2.16m50.tv/media/club/6161.webp" group-title="truct-tiep live",LIVE Boluspor vs Esenler Erokspor [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
