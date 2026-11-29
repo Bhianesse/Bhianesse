@@ -1,20 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ningdu Team vs Zhanggong Team" tvg-logo="https://media2.16m50.tv/media/club/26135.webp" group-title="truct-tiep live",LIVE Ningdu Team vs Zhanggong Team [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/m2q15i8233rse76_ca0ce310f1e3fa4e1df9bb1dd3c40f4c_autoChange.m3u8?auth_key=1795973372-0-0-bd58092987757b03a0dd2c988b2e1c1e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Changjiang Team vs Sansha Team" tvg-logo="https://media2.16m50.tv/media/club/26181.webp" group-title="truct-tiep live",LIVE Changjiang Team vs Sansha Team [61']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/jr7owiyxereagq0_98639d31bca2597960fc1fdd5352adca_autoChange.m3u8?auth_key=1795973372-0-0-9b0588c73e3bec2fa1b005196abc5d82
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Xiangtan Team vs Loudi Team" tvg-logo="https://media2.16m50.tv/media/club/20131.webp" group-title="truct-tiep live",LIVE Xiangtan Team vs Loudi Team [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/jek33im6wwji9ko_9d2c984809daf11c89145c097ec555cd_autoChange.m3u8?auth_key=1795973372-0-0-97b9aaf62b2983e52ba0f3a2ee5e2faf
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Changsha Team vs Yongzhou Team" tvg-logo="https://media2.16m50.tv/media/club/20128.webp" group-title="truct-tiep live",LIVE Changsha Team vs Yongzhou Team [71']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/34kgmig23dmheko_d0af4a7279ddf6975acb03526addf108_autoChange.m3u8?auth_key=1795973372-0-0-529409fa7951174fad7e4e2633d010b4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Swansea City vs Cardiff City" tvg-logo="https://media2.16m50.tv/media/club/4145.webp" group-title="truct-tiep live",LIVE Swansea City vs Cardiff City [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -79,11 +63,15 @@ https://live2.hztx2020.com/live/14099734_4513ace7962fb770ff66a53bf0b19b1d_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14039588_2c97a3edf4ed19ac428339e1a7ac931b_autoChange.m3u8?auth_key=1795973507-0-0-058873269e068b34b2e2d78d6cfd2056
-#EXTINF:-1 tvg-id="" tvg-name="LIVE 1. FC Magdeburg vs Energie Cottbus" tvg-logo="https://media2.16m50.tv/media/club/1375.webp" group-title="truct-tiep live",LIVE 1. FC Magdeburg vs Energie Cottbus [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE 1. FC Magdeburg vs Energie Cottbus" tvg-logo="https://media2.16m50.tv/media/club/1375.webp" group-title="truct-tiep live",LIVE 1. FC Magdeburg vs Energie Cottbus [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14099737_3bcf085f5bafeac29887f9d1eb527940_autoChange.m3u8?auth_key=1795973577-0-0-927230fdb1d6c643e06e3a1463163ac6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Lyngby BK vs Viborg" tvg-logo="https://media2.16m50.tv/media/club/21902.webp" group-title="truct-tiep live",LIVE Lyngby BK vs Viborg [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Antalyaspor vs Karagumruk" tvg-logo="https://media2.16m50.tv/media/club/834.webp" group-title="truct-tiep live",LIVE Antalyaspor vs Karagumruk [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14159197_8e34a56368a4dfe10eefdf93815a2aa5_autoChange.m3u8?auth_key=1795973934-0-0-a990621e36674462163bd565aa754ba1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Lyngby BK vs Viborg" tvg-logo="https://media2.16m50.tv/media/club/21902.webp" group-title="truct-tiep live",LIVE Lyngby BK vs Viborg [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/13972165_bf8975e30487ab253c52fa9770742351_autoChange.m3u8?auth_key=1795973669-0-0-e763e86b95ad20b08e9d9ff9a2d8db4a
