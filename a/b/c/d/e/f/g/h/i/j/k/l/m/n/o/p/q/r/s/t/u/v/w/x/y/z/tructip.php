@@ -50,11 +50,11 @@ https://live.hztx2020.com/live/13534457_dfc3918d42dfefa313f9083c6f7725e2_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="FC Leningradets vs Volga Ulyanovsk" tvg-logo="https://media2.16m50.tv/media/club/5845.webp" group-title="truct-tiep live",FC Leningradets vs Volga Ulyanovsk [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/2424344_6fb7ce6bc133fb2e0d982b9257983369_autoChange.m3u8?auth_key=1795964390-0-0-9180e806060ede468c32db397458ad4d
+https://live3.hztx2020.com/live/2424344_6fb7ce6bc133fb2e0d982b9257983369_autoChange.m3u8?auth_key=1795964477-0-0-d1363dedb3eb5b4fc06a7c7cb64ec11e
 #EXTINF:-1 tvg-id="" tvg-name="Penafiel vs SL Benfica B" tvg-logo="https://media2.16m50.tv/media/club/4396.webp" group-title="truct-tiep live",Penafiel vs SL Benfica B [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14103251_1a82a1010c8b12363c48395b98a0a3cf_autoChange.m3u8?auth_key=1795964390-0-0-187e86cf506300e5a1ff49c735796445
+https://live4.hztx2020.com/live/14103251_1a82a1010c8b12363c48395b98a0a3cf_autoChange.m3u8?auth_key=1795964477-0-0-6134465d5eae8d32082167c06e311a54
 #EXTINF:-1 tvg-id="" tvg-name="XM Hai Phong FC vs The Cong-Viettel" tvg-logo="https://media2.16m50.tv/media/club/2551.webp" group-title="truct-tiep live",XM Hai Phong FC vs The Cong-Viettel [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -63,10 +63,14 @@ https://live.hztx2020.com/live/14360824_be7dcafe5947c3f3c68d589f6cef7172_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14437758_274ea2036d0f77327351988e924899d8_autoChange.m3u8?auth_key=1795964478-0-0-fd622f85793bc5027e4be533fa40f604
+#EXTINF:-1 tvg-id="" tvg-name="Nakhon Ratchasima Mazda FC vs TPF Uttaradit" tvg-logo="https://media2.16m50.tv/media/club/3025.webp" group-title="truct-tiep live",Nakhon Ratchasima Mazda FC vs TPF Uttaradit [18:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14241051_f94c5dddf02e8d0636d74fb3d6ec4d75_autoChange.m3u8?auth_key=1795964478-0-0-ea51743354c04975ae66ee240cca6b4b
 #EXTINF:-1 tvg-id="" tvg-name="FK Andijon vs Bunyodkor" tvg-logo="https://media2.16m50.tv/media/club/22.webp" group-title="truct-tiep live",FK Andijon vs Bunyodkor [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/13534453_9edfe30f2f541ef7c8d4034acf163653_autoChange.m3u8?auth_key=1795964390-0-0-67f87cf15125b2b2b60f8956a2801d97
+https://live5.hztx2020.com/live/13534453_9edfe30f2f541ef7c8d4034acf163653_autoChange.m3u8?auth_key=1795964477-0-0-f3a015ecfa8c0d56af7fb994276085aa
 #EXTINF:-1 tvg-id="" tvg-name="Jiangsu Changjin vs Zhejiang Professional FC U20" tvg-logo="https://media2.16m50.tv/media/club/14719.webp" group-title="truct-tiep live",Jiangsu Changjin vs Zhejiang Professional FC U20 [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
