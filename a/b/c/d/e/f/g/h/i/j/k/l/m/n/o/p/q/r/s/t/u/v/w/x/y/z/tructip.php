@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Salcedo FC vs Moca FC" tvg-logo="https://media2.16m50.tv/media/club/5060.webp" group-title="truct-tiep live",LIVE Salcedo FC vs Moca FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Salcedo FC vs Moca FC" tvg-logo="https://media2.16m50.tv/media/club/5060.webp" group-title="truct-tiep live",LIVE Salcedo FC vs Moca FC [137']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14669214_72a5bb795031c00c946bcbfb99b0838a_autoChange.m3u8?auth_key=1796001958-0-0-0aef015150bd689a712f0bd1bb36bfa7
@@ -43,7 +43,7 @@ https://live4.hztx2020.com/live/14574106_396310610de7594387b60227be72e4a5_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14090800_6444700e83667899387f2d2ffcc01f59_autoChange.m3u8?auth_key=1796001959-0-0-19283c6e4b687ba54155930dc6d722b2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cerro Porteno vs Club Guaraní" tvg-logo="https://media2.16m50.tv/media/club/5170.webp" group-title="truct-tiep live",LIVE Cerro Porteno vs Club Guaraní [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cerro Porteno vs Club Guaraní" tvg-logo="https://media2.16m50.tv/media/club/5170.webp" group-title="truct-tiep live",LIVE Cerro Porteno vs Club Guaraní [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14342721_dbcf3e527286eac1f34f39ae6c20c105_autoChange.m3u8?auth_key=1796001956-0-0-523ced77cd0bb182e0de8b88bb88a7c9
@@ -63,15 +63,15 @@ https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14559561_4b395809167de7d403a8201688c39b07_autoChange.m3u8?auth_key=1796001956-0-0-11b6a97baf1452f6c82ff8b5dcc32fe0
-#EXTINF:-1 tvg-id="" tvg-name="Internacional - RS vs Red Bull Bragantino" tvg-logo="https://media2.16m50.tv/media/club/14862.webp" group-title="truct-tiep live",Internacional - RS vs Red Bull Bragantino [04:30 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Internacional - RS vs Red Bull Bragantino" tvg-logo="https://media2.16m50.tv/media/club/14862.webp" group-title="truct-tiep live",LIVE Internacional - RS vs Red Bull Bragantino [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13391566_971e6097e6af0270dd549bf22cc2a4d4_autoChange.m3u8?auth_key=1796001956-0-0-b8d74ed42ded2cdf7dd3105d322bb852
-#EXTINF:-1 tvg-id="" tvg-name="Corinthians - SP vs Grêmio - RS" tvg-logo="https://media2.16m50.tv/media/club/14325.webp" group-title="truct-tiep live",Corinthians - SP vs Grêmio - RS [04:30 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Corinthians - SP vs Grêmio - RS" tvg-logo="https://media2.16m50.tv/media/club/14325.webp" group-title="truct-tiep live",LIVE Corinthians - SP vs Grêmio - RS [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13391563_1e12e296ed81475e4f4b24f701b01d54_autoChange.m3u8?auth_key=1796001956-0-0-a9232e52ad87950fc9fa12afa83656a1
-#EXTINF:-1 tvg-id="" tvg-name="Mirassol - SP vs Athletico Paranaense - PR" tvg-logo="https://media2.16m50.tv/media/club/14327.webp" group-title="truct-tiep live",Mirassol - SP vs Athletico Paranaense - PR [04:30 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Mirassol - SP vs Athletico Paranaense - PR" tvg-logo="https://media2.16m50.tv/media/club/14327.webp" group-title="truct-tiep live",LIVE Mirassol - SP vs Athletico Paranaense - PR [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13391567_e81779b7c3e7a6a706d318133b51ce59_autoChange.m3u8?auth_key=1796001956-0-0-59437c3a01b32ebc1cf04da956047c41
