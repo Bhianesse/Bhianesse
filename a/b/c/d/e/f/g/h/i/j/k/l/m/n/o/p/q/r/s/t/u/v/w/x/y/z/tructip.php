@@ -18,12 +18,16 @@ https://live2.hztx2020.com/live/14062073_75d48cf8136394954c9fb83566a61a58_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Verspah Oita vs Okinawa SV" tvg-logo="https://media2.16m50.tv/media/club/10139.webp" group-title="truct-tiep live",LIVE Verspah Oita vs Okinawa SV [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14239386_50a00de04bd6351086884be574c5eebe_autoChange.m3u8?auth_key=1795950821-0-0-30e3384bbbc7bccb0a285824c87eb5ce
+https://live2.hztx2020.com/live/14239386_50a00de04bd6351086884be574c5eebe_autoChange.m3u8?auth_key=1795951425-0-0-cf22e2497977463dc78f8f75d4683186
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kowloon City vs Eastern District" tvg-logo="https://media2.16m50.tv/media/club/22071.webp" group-title="truct-tiep live",LIVE Kowloon City vs Eastern District [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14243931_64f9d5aed826eb9187d15b6bfc75bfdc_autoChange.m3u8?auth_key=1795950821-0-0-e839ca538ead4e08e5a671a469b57e2c
+https://live3.hztx2020.com/live/14243931_64f9d5aed826eb9187d15b6bfc75bfdc_autoChange.m3u8?auth_key=1795951425-0-0-ba69782dd5a9ff81380ca5beef94e6f2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Machida Zelvia vs Tokyo Verdy" tvg-logo="https://media2.16m50.tv/media/club/7593.webp" group-title="truct-tiep live",LIVE Machida Zelvia vs Tokyo Verdy [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14062071_ad111c683e14f0b9e0d5954f131efe48_autoChange.m3u8?auth_key=1795950803-0-0-313f85f85fb761b2a4d3886049f37fb0
+https://live1.hztx2020.com/live/14062071_ad111c683e14f0b9e0d5954f131efe48_autoChange.m3u8?auth_key=1795951425-0-0-ba2edd9be063a240452ef5afa919ba60
+#EXTINF:-1 tvg-id="" tvg-name="Incheon United Club vs Gangwon FC" tvg-logo="https://media2.16m50.tv/media/club/2163.webp" group-title="truct-tiep live",Incheon United Club vs Gangwon FC [14:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14624251_709dddded9a4997c6b606361c171690c_autoChange.m3u8?auth_key=1795951426-0-0-8d4085c628dd238a077017e4feac7d3d
