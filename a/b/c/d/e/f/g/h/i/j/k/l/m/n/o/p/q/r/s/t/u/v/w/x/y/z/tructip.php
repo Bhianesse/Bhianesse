@@ -1,16 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Birkenhead United vs Miramar Rangers" tvg-logo="https://media2.16m50.tv/media/club/10623.webp" group-title="truct-tiep live",LIVE Birkenhead United vs Miramar Rangers [45']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Birkenhead United vs Miramar Rangers" tvg-logo="https://media2.16m50.tv/media/club/10623.webp" group-title="truct-tiep live",LIVE Birkenhead United vs Miramar Rangers [60']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14438036_105f67c0efa975a8c9ad38b5e99f4876_autoChange.m3u8?auth_key=1795940978-0-0-f506b4169397aa98e233e13191c27912
+#EXTINF:-1 tvg-id="" tvg-name="LIVE New Zealand Women vs Philippines Women" tvg-logo="https://media2.16m50.tv/media/club/674.webp" group-title="truct-tiep live",LIVE New Zealand Women vs Philippines Women [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14598960_4eedf63eed4e1228b614fad7a6e3ee6c_autoChange.m3u8?auth_key=1795940978-0-0-758851889f87c0043612fa6a63491013
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Club Atletico La Paz vs Atletico Morelia" tvg-logo="https://media2.16m50.tv/media/club/683.webp" group-title="truct-tiep live",LIVE Club Atletico La Paz vs Atletico Morelia [70']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14702798_8f2f93fbfc77f6714603ef778cf023f2_autoChange.m3u8?auth_key=1795940978-0-0-1ff7670485c284fffb748286a4e0e9c2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE New Zealand Women vs Philippines Women" tvg-logo="https://media2.16m50.tv/media/club/674.webp" group-title="truct-tiep live",LIVE New Zealand Women vs Philippines Women [74']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14598960_4eedf63eed4e1228b614fad7a6e3ee6c_autoChange.m3u8?auth_key=1795940978-0-0-758851889f87c0043612fa6a63491013
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Club America vs Rayados de Monterrey" tvg-logo="https://media2.16m50.tv/media/club/677.webp" group-title="truct-tiep live",LIVE Club America vs Rayados de Monterrey [70']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -43,3 +43,7 @@ https://live4.hztx2020.com/live/14239382_a53c12597e7f093569418e0812a24978_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14239384_41844886c59ca0fff3d876f967511d23_autoChange.m3u8?auth_key=1795940977-0-0-a94455afabb9c70fe80dbd414a24c0fa
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Nankatsu SC vs Gakunan F Mosuperio" tvg-logo="https://media2.16m50.tv/media/club/14069.webp" group-title="truct-tiep live",LIVE Nankatsu SC vs Gakunan F Mosuperio [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/m2q15i8e2dlfe76_1abe8617b7e35df6df8cc17ad1987dfb_autoChange.m3u8?auth_key=1795940977-0-0-349d15b85e91d3fccc43ce94342d5f4d
