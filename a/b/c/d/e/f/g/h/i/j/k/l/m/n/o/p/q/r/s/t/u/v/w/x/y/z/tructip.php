@@ -35,6 +35,10 @@ https://live.hztx2020.com/live/jek33im6pw8c9ko_00ecbb2ccaf0cd2bfd85035d15cc5992_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14075762_00539ed0b020bc8774398daec148928c_autoChange.m3u8?auth_key=1795969783-0-0-2bb4f49dc87346ca67d3579532e13e4e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Skala 1911 Stryi vs Bratslav Vinnytsia" tvg-logo="https://media2.16m50.tv/media/club/782.webp" group-title="truct-tiep live",LIVE Skala 1911 Stryi vs Bratslav Vinnytsia [69']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/ezk96i32zlrh1kn_42ad5a8e20e8588c9095b0bb3830a807_autoChange.m3u8?auth_key=1795969785-0-0-c7912df4fff512fd73149651f56a7bc9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Veles Moscow vs FC Ufa" tvg-logo="https://media2.16m50.tv/media/club/19644.webp" group-title="truct-tiep live",LIVE Veles Moscow vs FC Ufa [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
