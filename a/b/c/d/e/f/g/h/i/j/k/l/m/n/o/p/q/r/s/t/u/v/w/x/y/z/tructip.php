@@ -27,6 +27,14 @@ https://live3.hztx2020.com/live/14243931_64f9d5aed826eb9187d15b6bfc75bfdc_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14062071_ad111c683e14f0b9e0d5954f131efe48_autoChange.m3u8?auth_key=1795951784-0-0-f219d572d9c3660807e0b9536cf0691f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ding an Team vs Chengmai Team" tvg-logo="https://media2.16m50.tv/media/club/26263.webp" group-title="truct-tiep live",LIVE Ding an Team vs Chengmai Team [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/o17pji465jmby7j_081db3f890e6819617da37e0b22ece29_autoChange.m3u8?auth_key=1795953232-0-0-7088f5bfef3edf141abb8ca60115b0f1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Wenchang Team vs Qionghai Team" tvg-logo="https://media2.16m50.tv/media/club/26183.webp" group-title="truct-tiep live",LIVE Wenchang Team vs Qionghai Team [2']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/jr7owiyxer4sgq0_de86edc67248a5bd0b1b89d426e9cc0a_autoChange.m3u8?auth_key=1795953232-0-0-d1693dfaf481652ccde02d1db5baaefe
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Incheon United Club vs Gangwon FC" tvg-logo="https://media2.16m50.tv/media/club/2163.webp" group-title="truct-tiep live",LIVE Incheon United Club vs Gangwon FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
