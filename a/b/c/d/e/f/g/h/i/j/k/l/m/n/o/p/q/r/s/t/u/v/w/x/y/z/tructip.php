@@ -1,8 +1,20 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE CA Rosario Central vs CA Barracas Central" tvg-logo="https://media2.16m50.tv/media/club/21855.webp" group-title="truct-tiep live",LIVE CA Rosario Central vs CA Barracas Central [125']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE CA Rosario Central vs CA Barracas Central" tvg-logo="https://media2.16m50.tv/media/club/21855.webp" group-title="truct-tiep live",LIVE CA Rosario Central vs CA Barracas Central [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14671128_a5cd43d846d5325d89c30289ebb2168c_autoChange.m3u8?auth_key=1796005739-0-0-d2ab86d495c393324d660f935e55dd58
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cleveland Cavaliers vs Miami Heat" tvg-logo="https://media2.16m50.tv/media/club/12589.webp" group-title="truct-tiep live",LIVE Cleveland Cavaliers vs Miami Heat [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330323_734c12bc17b62ce945a8be13c6db54e0_autoChange.m3u8?auth_key=1796006425-0-0-f6f79b25f5b7b41fb670a180dd6f00f0
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Memphis Grizzlies vs Los Angeles Lakers" tvg-logo="https://media2.16m50.tv/media/club/11844.webp" group-title="truct-tiep live",LIVE Memphis Grizzlies vs Los Angeles Lakers [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330320_76b5a982f6652ef494d5747c6440adbb_autoChange.m3u8?auth_key=1796006425-0-0-e2fdabb97f88b75e2644f1812e283351
+#EXTINF:-1 tvg-id="" tvg-name="LIVE San Antonio Spurs vs Đội bóng rổ Boston Celtics" tvg-logo="https://media2.16m50.tv/media/club/12660.webp" group-title="truct-tiep live",LIVE San Antonio Spurs vs Đội bóng rổ Boston Celtics [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14330321_dd5c93833d72598a80b4f90e88492803_autoChange.m3u8?auth_key=1796006425-0-0-a10de20f91ecf416e21aba5fe47742fc
 #EXTINF:-1 tvg-id="" tvg-name="LIVE D. Concepcion vs Universidad de Chile" tvg-logo="https://media2.16m50.tv/media/club/1840.webp" group-title="truct-tiep live",LIVE D. Concepcion vs Universidad de Chile [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,7 +27,7 @@ https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14559561_4b395809167de7d403a8201688c39b07_autoChange.m3u8?auth_key=1796005738-0-0-a6ee7a4b268ff8b17cea84e05343a13a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Internacional - RS vs Red Bull Bragantino" tvg-logo="https://media2.16m50.tv/media/club/14862.webp" group-title="truct-tiep live",LIVE Internacional - RS vs Red Bull Bragantino [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Internacional - RS vs Red Bull Bragantino" tvg-logo="https://media2.16m50.tv/media/club/14862.webp" group-title="truct-tiep live",LIVE Internacional - RS vs Red Bull Bragantino [70']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13391566_971e6097e6af0270dd549bf22cc2a4d4_autoChange.m3u8?auth_key=1796005738-0-0-dbe2708a845056ff8c3196e174f3a79b
@@ -23,7 +35,7 @@ https://live2.hztx2020.com/live/13391566_971e6097e6af0270dd549bf22cc2a4d4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13391563_1e12e296ed81475e4f4b24f701b01d54_autoChange.m3u8?auth_key=1796005738-0-0-791df1553f42e911a5f066e6ebbd1b83
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Mirassol - SP vs Athletico Paranaense - PR" tvg-logo="https://media2.16m50.tv/media/club/14327.webp" group-title="truct-tiep live",LIVE Mirassol - SP vs Athletico Paranaense - PR [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Mirassol - SP vs Athletico Paranaense - PR" tvg-logo="https://media2.16m50.tv/media/club/14327.webp" group-title="truct-tiep live",LIVE Mirassol - SP vs Athletico Paranaense - PR [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13391567_e81779b7c3e7a6a706d318133b51ce59_autoChange.m3u8?auth_key=1796005738-0-0-0b717fe431e8feeee0e0e093556c4241
