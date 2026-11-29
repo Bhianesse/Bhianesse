@@ -42,7 +42,7 @@ https://live.hztx2020.com/live/jek33im6pw8c9ko_00ecbb2ccaf0cd2bfd85035d15cc5992_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FK Epitsentr Dunayivtsi vs LNZ Cherkasy" tvg-logo="https://media2.16m50.tv/media/club/2620.webp" group-title="truct-tiep live",LIVE FK Epitsentr Dunayivtsi vs LNZ Cherkasy [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14075762_00539ed0b020bc8774398daec148928c_autoChange.m3u8?auth_key=1795969546-0-0-60c26eefa9bf8e17d23a5538ab38dd0a
+https://live.hztx2020.com/live/14075762_00539ed0b020bc8774398daec148928c_autoChange.m3u8?auth_key=1795969661-0-0-bcf40ddbbb422040c2773613b8b1a4ae
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Skala 1911 Stryi vs Bratslav Vinnytsia" tvg-logo="https://media2.16m50.tv/media/club/782.webp" group-title="truct-tiep live",LIVE Skala 1911 Stryi vs Bratslav Vinnytsia [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -54,7 +54,7 @@ https://live2.hztx2020.com/live/2424349_3639cde3e3eb8a991f7ca79a0a5a7861_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hutnik Krakow vs Sandecja Nowy Sacz" tvg-logo="https://media2.16m50.tv/media/club/4461.webp" group-title="truct-tiep live",LIVE Hutnik Krakow vs Sandecja Nowy Sacz [60']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14072731_01fd63bac9470a7a480f1550e6566a09_autoChange.m3u8?auth_key=1795969549-0-0-7956fe75362114f66f908d54e81d7446
+https://live.hztx2020.com/live/14072731_01fd63bac9470a7a480f1550e6566a09_autoChange.m3u8?auth_key=1795969664-0-0-05bb914285f7d5f1b7210745047dc333
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sukhothai FC vs True Bangkok United" tvg-logo="https://media2.16m50.tv/media/club/22897.webp" group-title="truct-tiep live",LIVE Sukhothai FC vs True Bangkok United [74']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -63,27 +63,19 @@ https://live.hztx2020.com/live/14184616_9a5cca67b5800d67476a37f127f3ca2e_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14241050_bdcf915ae612ff838095f5d16735ea4f_autoChange.m3u8?auth_key=1795966257-0-0-04b1dd32f46bacaf6aebffe8ba025be4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Mông Cổ vs Malaysia" tvg-logo="https://media2.16m50.tv/media/club/21977.webp" group-title="truct-tiep live",LIVE Mông Cổ vs Malaysia [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14416870_641b341ba25480241663a0d304ccda40_autoChange.m3u8?auth_key=1795969537-0-0-8ada10ead0045e271ae2d777f804cdce
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jordan vs Australia" tvg-logo="https://media2.16m50.tv/media/club/11685.webp" group-title="truct-tiep live",LIVE Jordan vs Australia [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14158940_7d8066e3b8d14a3dc9107824b8cdc967_autoChange.m3u8?auth_key=1795969536-0-0-4fc82472a610b82fe68f31713c154e91
 #EXTINF:-1 tvg-id="" tvg-name="SpVgg Greuther Fürth vs Arminia Bielefeld" tvg-logo="https://media2.16m50.tv/media/club/6041.webp" group-title="truct-tiep live",SpVgg Greuther Fürth vs Arminia Bielefeld [19:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14099487_1198385e70adeb26f2fb98ed67f55aeb_autoChange.m3u8?auth_key=1795969551-0-0-df06a5690a867b9fb633c62b5b09e34b
+https://live.hztx2020.com/live/14099487_1198385e70adeb26f2fb98ed67f55aeb_autoChange.m3u8?auth_key=1795969658-0-0-e9b2fcf4452737a31ed0a680cb9a1fea
 #EXTINF:-1 tvg-id="" tvg-name="Eintracht Braunschweig vs VfL Wolfsburg" tvg-logo="https://media2.16m50.tv/media/club/2928.webp" group-title="truct-tiep live",Eintracht Braunschweig vs VfL Wolfsburg [19:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14099734_4513ace7962fb770ff66a53bf0b19b1d_autoChange.m3u8?auth_key=1795969551-0-0-7ee138476d5cd65528f6b7b0f6e43f04
+https://live2.hztx2020.com/live/14099734_4513ace7962fb770ff66a53bf0b19b1d_autoChange.m3u8?auth_key=1795969658-0-0-807c750ed7123adae744e0f49bad1610
 #EXTINF:-1 tvg-id="" tvg-name="Sint-Truidense vs Racing Genk" tvg-logo="https://media2.16m50.tv/media/club/7154.webp" group-title="truct-tiep live",Sint-Truidense vs Racing Genk [19:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14039588_2c97a3edf4ed19ac428339e1a7ac931b_autoChange.m3u8?auth_key=1795969551-0-0-7778f1be3dbaae2750bc62a86c4649aa
+https://live3.hztx2020.com/live/14039588_2c97a3edf4ed19ac428339e1a7ac931b_autoChange.m3u8?auth_key=1795969658-0-0-b52e144760aebf43f816de65de4aa08f
 #EXTINF:-1 tvg-id="" tvg-name="1. FC Magdeburg vs Energie Cottbus" tvg-logo="https://media2.16m50.tv/media/club/1375.webp" group-title="truct-tiep live",1. FC Magdeburg vs Energie Cottbus [19:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14099737_3bcf085f5bafeac29887f9d1eb527940_autoChange.m3u8?auth_key=1795969551-0-0-cb8d3c78f22f2900659ab45ffffa5077
+https://live1.hztx2020.com/live/14099737_3bcf085f5bafeac29887f9d1eb527940_autoChange.m3u8?auth_key=1795969658-0-0-223cd16ea5b60cc99b12b2281ea4244d
