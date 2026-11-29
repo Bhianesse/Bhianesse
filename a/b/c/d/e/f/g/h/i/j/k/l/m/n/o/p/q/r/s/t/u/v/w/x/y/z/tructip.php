@@ -63,11 +63,15 @@ https://live.hztx2020.com/live/14090800_6444700e83667899387f2d2ffcc01f59_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14342721_dbcf3e527286eac1f34f39ae6c20c105_autoChange.m3u8?auth_key=1795998579-0-0-f14f800f06263f2e2713b8e5fdbbf19e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Porto vs Sporting CP" tvg-logo="https://media2.16m50.tv/media/club/7135.webp" group-title="truct-tiep live",LIVE FC Porto vs Sporting CP [2']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14102821_842510797818457c5b51b6c8e6e1a009_autoChange.m3u8?auth_key=1795998579-0-0-aa33d440d8d4d10f36876a26b47945e9
 #EXTINF:-1 tvg-id="" tvg-name="D. Concepcion vs Universidad de Chile" tvg-logo="https://media2.16m50.tv/media/club/1840.webp" group-title="truct-tiep live",D. Concepcion vs Universidad de Chile [04:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796000275-0-0-5ff61dd572945b4528df2316a13a8209
+https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796000382-0-0-aa01b83e21723e6ef5533f8d8a345463
 #EXTINF:-1 tvg-id="" tvg-name="Univ Catolica vs Huachipato" tvg-logo="https://media2.16m50.tv/media/club/5256.webp" group-title="truct-tiep live",Univ Catolica vs Huachipato [04:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796000275-0-0-146e002899a1ba2d638741bdfe2a6e02
+https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796000382-0-0-56ff0d9551b36d9a6a0513a26d497f27
