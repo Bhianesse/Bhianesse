@@ -1,8 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bolivar vs Always Ready" tvg-logo="https://media2.16m50.tv/media/club/1472.webp" group-title="truct-tiep live",LIVE Bolivar vs Always Ready [63']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cleveland Cavaliers vs Miami Heat" tvg-logo="https://media2.16m50.tv/media/club/12589.webp" group-title="truct-tiep live",LIVE Cleveland Cavaliers vs Miami Heat [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14559561_4b395809167de7d403a8201688c39b07_autoChange.m3u8?auth_key=1796005738-0-0-a6ee7a4b268ff8b17cea84e05343a13a
+https://live.hztx2020.com/live/14330323_734c12bc17b62ce945a8be13c6db54e0_autoChange.m3u8?auth_key=1796007910-0-0-bba8f6a77a0b6f47a1afcee6d3a6bbc4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Internacional - RS vs Red Bull Bragantino" tvg-logo="https://media2.16m50.tv/media/club/14862.webp" group-title="truct-tiep live",LIVE Internacional - RS vs Red Bull Bragantino [70']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,12 +30,8 @@ https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",LIVE Sportivo San Lorenzo vs Sportivo Ameliano [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoChange.m3u8?auth_key=1796008424-0-0-8c4e52ef23b570156865c87b5d507197
+https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoChange.m3u8?auth_key=1796008463-0-0-c0c35a1efefce0e221f53cbd7cae6ae5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Club Libertad Asunción vs Club Sportivo 2 de Mayo" tvg-logo="https://media2.16m50.tv/media/club/5250.webp" group-title="truct-tiep live",LIVE Club Libertad Asunción vs Club Sportivo 2 de Mayo [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14342717_30fb44127e38d3c6c6ecec97ab518f59_autoChange.m3u8?auth_key=1796008424-0-0-26a2a1a24070fc8d34b03a8ad4ff377b
-#EXTINF:-1 tvg-id="" tvg-name="Argentina Women vs Germany Women" tvg-logo="https://media2.16m50.tv/media/club/518.webp" group-title="truct-tiep live",Argentina Women vs Germany Women [06:15 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14636671_f518a5af6a9b9d23a64034183c6cac4d_autoChange.m3u8?auth_key=1796008424-0-0-b9bfa0f747dc5790d8d92e49f970fd69
+https://live.hztx2020.com/live/14342717_30fb44127e38d3c6c6ecec97ab518f59_autoChange.m3u8?auth_key=1796008463-0-0-eb7a89f823becddc6a10c9ef419cc92e
