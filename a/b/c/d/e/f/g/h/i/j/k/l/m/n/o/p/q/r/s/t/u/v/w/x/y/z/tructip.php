@@ -47,10 +47,6 @@ https://live4.hztx2020.com/live/14159201_2699270894787dd9b40e618910fdbcb2_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13972167_451eb95e6f0121997d06ad13cbad4a70_autoChange.m3u8?auth_key=1795973717-0-0-c3da3d7a7a1887f9575193cfe9087918
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Qatar vs Nhật Bản" tvg-logo="https://media2.16m50.tv/media/club/11149.webp" group-title="truct-tiep live",LIVE Qatar vs Nhật Bản [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14158937_79a4d8802bf54e7830dbdca1416bfe63_autoChange.m3u8?auth_key=1795976479-0-0-a8010c61d1f56fb06fbfca43ab87c19d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Simba Sports Club vs Orlando Pirates" tvg-logo="https://media2.16m50.tv/media/club/807.webp" group-title="truct-tiep live",LIVE Simba Sports Club vs Orlando Pirates [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
