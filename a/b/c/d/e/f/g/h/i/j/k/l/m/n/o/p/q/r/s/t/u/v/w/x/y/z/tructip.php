@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE NEC Nijmegen vs FC Twente Enschede" tvg-logo="https://media2.16m50.tv/media/club/7208.webp" group-title="truct-tiep live",LIVE NEC Nijmegen vs FC Twente Enschede [66']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/13995677_8858150cffe2e406a73a3f2691581cdb_autoChange.m3u8?auth_key=1795998578-0-0-a1034bd5b374fa44c346d18df9a57ff0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Vitória - BA vs Santos FC - SP" tvg-logo="https://media2.16m50.tv/media/club/14349.webp" group-title="truct-tiep live",LIVE Vitória - BA vs Santos FC - SP [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -51,7 +55,7 @@ https://live3.hztx2020.com/live/14728005_4e60ffa5d156aeeac9ab0438f819e17f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14574107_15368a2a13371bca7d65fafdab7b2b2c_autoChange.m3u8?auth_key=1795998582-0-0-a11e036fdd6f628c360c57de59bb4683
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Almeria vs Sporting Gijon" tvg-logo="https://media2.16m50.tv/media/club/7552.webp" group-title="truct-tiep live",LIVE Almeria vs Sporting Gijon [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Almeria vs Sporting Gijon" tvg-logo="https://media2.16m50.tv/media/club/7552.webp" group-title="truct-tiep live",LIVE Almeria vs Sporting Gijon [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14091312_f3b6541fd310b1d47afeaee9a79fc4d1_autoChange.m3u8?auth_key=1795998582-0-0-85c35fdf5aca3adcab45212b2e719d6e
@@ -63,6 +67,14 @@ https://live.hztx2020.com/live/14574104_5efa063f839c599e453daef4da365942_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14574106_396310610de7594387b60227be72e4a5_autoChange.m3u8?auth_key=1795998582-0-0-8f53a9bbcf0dfe9addc639f06f069b54
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Real Sociedad vs Sevilla FC" tvg-logo="https://media2.16m50.tv/media/club/453.webp" group-title="truct-tiep live",LIVE Real Sociedad vs Sevilla FC [4']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14090800_6444700e83667899387f2d2ffcc01f59_autoChange.m3u8?auth_key=1795998582-0-0-7079fe6ee618e63e060f506b664a0018
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cerro Porteno vs Club Guaraní" tvg-logo="https://media2.16m50.tv/media/club/5170.webp" group-title="truct-tiep live",LIVE Cerro Porteno vs Club Guaraní [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14342721_dbcf3e527286eac1f34f39ae6c20c105_autoChange.m3u8?auth_key=1795998579-0-0-f14f800f06263f2e2713b8e5fdbbf19e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Porto vs Sporting CP" tvg-logo="https://media2.16m50.tv/media/club/7135.webp" group-title="truct-tiep live",LIVE FC Porto vs Sporting CP [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
