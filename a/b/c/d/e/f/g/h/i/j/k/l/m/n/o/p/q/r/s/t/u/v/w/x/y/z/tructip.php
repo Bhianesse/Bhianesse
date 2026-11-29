@@ -15,10 +15,6 @@ https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14342717_30fb44127e38d3c6c6ecec97ab518f59_autoChange.m3u8?auth_key=1796009248-0-0-5c19e7cdfb5e128d51d3618173e24eec
-#EXTINF:-1 tvg-id="" tvg-name="LIVE New York Knicks vs Atlanta Hawks" tvg-logo="https://media2.16m50.tv/media/club/11751.webp" group-title="truct-tiep live",LIVE New York Knicks vs Atlanta Hawks [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14330325_c7ffd6bc8daa4939f7cba416ee3401d2_autoChange.m3u8?auth_key=1796010714-0-0-4ba162db73329bec07454cf4c5b64765
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Argentina Women vs Germany Women" tvg-logo="https://media2.16m50.tv/media/club/518.webp" group-title="truct-tiep live",LIVE Argentina Women vs Germany Women [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
