@@ -86,15 +86,23 @@ https://live2.hztx2020.com/live/14075843_497366d69208dabea192f32a6c7c6957_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="HNK Gorica vs Dinamo Zagreb" tvg-logo="https://media2.16m50.tv/media/club/96.webp" group-title="truct-tiep live",HNK Gorica vs Dinamo Zagreb [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13971872_28ddb24e3e9c1dee3d8c05f8c136fc4a_autoChange.m3u8?auth_key=1795974821-0-0-f61bf05c22b2e96e543ea1dcd7164f70
+https://live.hztx2020.com/live/13971872_28ddb24e3e9c1dee3d8c05f8c136fc4a_autoChange.m3u8?auth_key=1795974945-0-0-df9545adb4bb0eb20b3aa1e1d51d0072
+#EXTINF:-1 tvg-id="" tvg-name="East Bengal FC vs Mohun Bagan Super Giant" tvg-logo="https://media2.16m50.tv/media/club/723.webp" group-title="truct-tiep live",East Bengal FC vs Mohun Bagan Super Giant [21:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/14512664_ed2c2baf1f034564b81678a3ad3187a8_autoChange.m3u8?auth_key=1795974946-0-0-fc4d33641d8ac773ae63959b76839317
 #EXTINF:-1 tvg-id="" tvg-name="Vasteras SK FK vs Hammarby" tvg-logo="https://media2.16m50.tv/media/club/7530.webp" group-title="truct-tiep live",Vasteras SK FK vs Hammarby [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/13537506_0c48a93e9342ed0c31f4b35c854097f3_autoChange.m3u8?auth_key=1795974820-0-0-f3dfd3d5f591f9466812c128cb6baeec
+https://live4.hztx2020.com/live/13537506_0c48a93e9342ed0c31f4b35c854097f3_autoChange.m3u8?auth_key=1795974945-0-0-ba20e387131c7504f4c22b2ff4610ace
+#EXTINF:-1 tvg-id="" tvg-name="Sassuolo vs Napoli" tvg-logo="https://media2.16m50.tv/media/club/7556.webp" group-title="truct-tiep live",Sassuolo vs Napoli [21:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/13980692_8d1476b5d9f0b6da5a92ab2247648441_autoChange.m3u8?auth_key=1795975042-0-0-0511d97831f9650712ed666217d2bcb8
 #EXTINF:-1 tvg-id="" tvg-name="Al Jolan SC vs Erbil SC" tvg-logo="https://media2.16m50.tv/media/club/7145.webp" group-title="truct-tiep live",Al Jolan SC vs Erbil SC [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/75949160_a0a6b44b63f259bb7d7c74a7d965ed94_autoChange.m3u8?auth_key=1795974823-0-0-c84495058771c89064c4e458516bd403
+https://live1.hztx2020.com/live/75949160_a0a6b44b63f259bb7d7c74a7d965ed94_autoChange.m3u8?auth_key=1795974946-0-0-6f2297c385621e99ff9948249350399c
 #EXTINF:-1 tvg-id="" tvg-name="FC Felgueiras vs Porto B" tvg-logo="https://media2.16m50.tv/media/club/5873.webp" group-title="truct-tiep live",FC Felgueiras vs Porto B [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
