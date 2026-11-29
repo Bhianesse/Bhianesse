@@ -19,10 +19,6 @@ https://live1.hztx2020.com/live/13391564_94e016f254a46edcc771f76a2d268d7b_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14058563_2f7277d9b37ed9b5128c89024e1facc0_autoChange.m3u8?auth_key=1795998581-0-0-eb0a4b3a6fd7f340a7c8019c79afebed
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Como vs Juventus" tvg-logo="https://media2.16m50.tv/media/club/3677.webp" group-title="truct-tiep live",LIVE Como vs Juventus [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13980697_81f848f9d36172bd1e388bb5b52bc5c5_autoChange.m3u8?auth_key=1795998581-0-0-81fc508bd2a31b0872a91084e6a16a00
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lyon vs AS Monaco" tvg-logo="https://media2.16m50.tv/media/club/923.webp" group-title="truct-tiep live",LIVE Lyon vs AS Monaco [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -74,4 +70,4 @@ https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Univ Catolica vs Huachipato" tvg-logo="https://media2.16m50.tv/media/club/5256.webp" group-title="truct-tiep live",Univ Catolica vs Huachipato [04:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796000382-0-0-56ff0d9551b36d9a6a0513a26d497f27
+https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796000516-0-0-8a2ff40575c9e296ef7fa87f33b17136
