@@ -1,13 +1,17 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Washington Wizards vs Orlando Magic" tvg-logo="https://media2.16m50.tv/media/club/12398.webp" group-title="truct-tiep live",LIVE Washington Wizards vs Orlando Magic [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330315_5c8283fb86e07ababb71cacff75ee1e2_autoChange.m3u8?auth_key=1795925375-0-0-8dfbd8f7eb05ab4b6c08e124637c6ad9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cibao FC vs Atletico Vega Real" tvg-logo="https://media2.16m50.tv/media/club/7245.webp" group-title="truct-tiep live",LIVE Cibao FC vs Atletico Vega Real [110']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoChange.m3u8?auth_key=1795922988-0-0-045915040d9e14f0dba797defa532600
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Club Sportivo Trinidense vs Deportivo Recoleta" tvg-logo="https://media2.16m50.tv/media/club/645.webp" group-title="truct-tiep live",LIVE Club Sportivo Trinidense vs Deportivo Recoleta [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Club Sportivo Trinidense vs Deportivo Recoleta" tvg-logo="https://media2.16m50.tv/media/club/645.webp" group-title="truct-tiep live",LIVE Club Sportivo Trinidense vs Deportivo Recoleta [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14342720_79aa0c35a23a3aa65a08b9c0bf5513c7_autoChange.m3u8?auth_key=1795922987-0-0-be4aea502927713d3e3150e9e96e14f4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",LIVE Velez Sarsfield vs CA Independiente [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",LIVE Velez Sarsfield vs CA Independiente [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoChange.m3u8?auth_key=1795922987-0-0-9bf7ffbe5f30e6ce3921e9cc65c6e47d
@@ -15,7 +19,7 @@ https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14042851_616050a072f76bc84268de5445d66df5_autoChange.m3u8?auth_key=1795922987-0-0-40b4284368967f933d51bc35ad2e5698
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Brooklyn City Women vs Lexington SC Women" tvg-logo="https://media2.16m50.tv/media/club/4936.webp" group-title="truct-tiep live",LIVE Brooklyn City Women vs Lexington SC Women [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Brooklyn City Women vs Lexington SC Women" tvg-logo="https://media2.16m50.tv/media/club/4936.webp" group-title="truct-tiep live",LIVE Brooklyn City Women vs Lexington SC Women [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14042848_dcd030a9db38fd7dc36a2790885987d8_autoChange.m3u8?auth_key=1795922987-0-0-931d0417df8b77f28e5fbb6a58212695
@@ -23,7 +27,7 @@ https://live2.hztx2020.com/live/14042848_dcd030a9db38fd7dc36a2790885987d8_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14042850_609d4363e76521f6e76dac6fcdf72472_autoChange.m3u8?auth_key=1795922987-0-0-42f650419ac30074122dce03b4c84352
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Fortaleza vs Criciuma" tvg-logo="https://media2.16m50.tv/media/club/7300.webp" group-title="truct-tiep live",LIVE Fortaleza vs Criciuma [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Fortaleza vs Criciuma" tvg-logo="https://media2.16m50.tv/media/club/7300.webp" group-title="truct-tiep live",LIVE Fortaleza vs Criciuma [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoChange.m3u8?auth_key=1795922987-0-0-f03392e725dc0dcffccd79b4f0e7c6e9
