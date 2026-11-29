@@ -15,3 +15,15 @@ https://live.hztx2020.com/live/14598960_4eedf63eed4e1228b614fad7a6e3ee6c_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14727190_f79c6098101d07c5ff115b40cdb4455a_autoChange.m3u8?auth_key=1795937385-0-0-d4b9e4995558e888bceb6df58a7bfac1
+#EXTINF:-1 tvg-id="" tvg-name="Vanraure Hachinohe FC vs Fujieda MYFC" tvg-logo="https://media2.16m50.tv/media/club/5374.webp" group-title="truct-tiep live",Vanraure Hachinohe FC vs Fujieda MYFC [11:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14067944_11af6019bd2c8df83f79921c1415db8f_autoChange.m3u8?auth_key=1795938954-0-0-867a0fc02b9db6cc5b50a2bca027cb21
+#EXTINF:-1 tvg-id="" tvg-name="Briobecca Urayasu vs FC Tiamo Hirakata" tvg-logo="https://media2.16m50.tv/media/club/10141.webp" group-title="truct-tiep live",Briobecca Urayasu vs FC Tiamo Hirakata [11:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14239382_a53c12597e7f093569418e0812a24978_autoChange.m3u8?auth_key=1795938954-0-0-d90470da613572e99997c13c63d64c55
+#EXTINF:-1 tvg-id="" tvg-name="J-Lease FC vs Maruyasu Okazaki" tvg-logo="https://media2.16m50.tv/media/club/10632.webp" group-title="truct-tiep live",J-Lease FC vs Maruyasu Okazaki [11:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14239384_41844886c59ca0fff3d876f967511d23_autoChange.m3u8?auth_key=1795938954-0-0-71b4c19ad3e7814de1216dae071084d6
