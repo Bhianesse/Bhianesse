@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Iran vs Philippines" tvg-logo="https://media2.16m50.tv/media/club/11416.webp" group-title="truct-tiep live",LIVE Iran vs Philippines [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14158939_70c94528f361ebbd62dcabb7654be892_autoChange.m3u8?auth_key=1795963681-0-0-1908ec9e8683d8ec07cfaa6e3ad3b03a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Termez Surkhon vs Lokomotiv Tashkent" tvg-logo="https://media2.16m50.tv/media/club/787.webp" group-title="truct-tiep live",LIVE Termez Surkhon vs Lokomotiv Tashkent [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,11 +27,7 @@ https://live1.hztx2020.com/live/14086727_bd98bbdcb48056c20f37e358970beefb_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360823_abebc315d6b78f0902a8a373d044f2b2_autoChange.m3u8?auth_key=1795962589-0-0-f8cda19640f4cd951f9c5921b6a7043e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Orenburg vs Rodina Moscow" tvg-logo="https://media2.16m50.tv/media/club/20573.webp" group-title="truct-tiep live",LIVE FC Orenburg vs Rodina Moscow [4']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2426674_e70b321102601bf0cb30868210ec24e3_autoChange.m3u8?auth_key=1795962588-0-0-c2596c755d5619f5d2c3a6e2d0b0bfba
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Slavia Mozyr vs Dinamo Brest" tvg-logo="https://media2.16m50.tv/media/club/6242.webp" group-title="truct-tiep live",LIVE Slavia Mozyr vs Dinamo Brest [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Slavia Mozyr vs Dinamo Brest" tvg-logo="https://media2.16m50.tv/media/club/6242.webp" group-title="truct-tiep live",LIVE Slavia Mozyr vs Dinamo Brest [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/2424685_6280add2aadfc5a8b8fa3f0b808207a0_autoChange.m3u8?auth_key=1795962588-0-0-5065d91afb3bf91e7248d5b974182e73
@@ -35,11 +35,11 @@ https://live2.hztx2020.com/live/2424685_6280add2aadfc5a8b8fa3f0b808207a0_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/527r3i4zr1ps47e_2a27f4856d5d5bfb05e0914c9ef5f961_autoChange.m3u8?auth_key=1795962587-0-0-ba7406749d41822a2cbc0e5f53da4b37
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Neman Grodno vs FC Gomel" tvg-logo="https://media2.16m50.tv/media/club/2430.webp" group-title="truct-tiep live",LIVE Neman Grodno vs FC Gomel [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Neman Grodno vs FC Gomel" tvg-logo="https://media2.16m50.tv/media/club/2430.webp" group-title="truct-tiep live",LIVE Neman Grodno vs FC Gomel [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/2424689_27dbfa9929aacd1c698dc59525c91fcf_autoChange.m3u8?auth_key=1795962588-0-0-1f542738c26c636886953df9a3e5732c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Torpedo Zhodino vs FC Baranovichi" tvg-logo="https://media2.16m50.tv/media/club/2614.webp" group-title="truct-tiep live",LIVE FC Torpedo Zhodino vs FC Baranovichi [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Torpedo Zhodino vs FC Baranovichi" tvg-logo="https://media2.16m50.tv/media/club/2614.webp" group-title="truct-tiep live",LIVE FC Torpedo Zhodino vs FC Baranovichi [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/2424683_aca74bf3275ce86f66562a245a304606_autoChange.m3u8?auth_key=1795962588-0-0-be720535c06296317887c88b756a4977
