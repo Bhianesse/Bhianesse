@@ -39,6 +39,10 @@ https://live2.hztx2020.com/live/77219186_9dd0214104da180b391052f40feed221_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14219312_c07acde0f29b65a98b451d9f39a635c0_autoChange.m3u8?auth_key=1795969787-0-0-104e604d566bb790c01ec1fa8ff979c4
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Arzignano Valchiampo vs Trento" tvg-logo="https://media2.16m50.tv/media/club/3573.webp" group-title="truct-tiep live",LIVE Arzignano Valchiampo vs Trento [62']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14298479_142742c99a0a5e7987891fc6f01452bb_autoChange.m3u8?auth_key=1795971568-0-0-2473bee31b07fd9e97505c46d79911ff
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Barletta vs Inter Milan U23" tvg-logo="https://media2.16m50.tv/media/club/9740.webp" group-title="truct-tiep live",LIVE Barletta vs Inter Milan U23 [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -103,10 +107,6 @@ https://live4.hztx2020.com/live/2424346_c5ef25f72b3f33721d8fc7d23f939ff0_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/jr7owip4on5fgq0_78fff6a14ea73ebd8cafe0feb5095185_autoChange.m3u8?auth_key=1795969870-0-0-3a09a0c6641452b7340293d17c4a155c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jordan vs Australia" tvg-logo="https://media2.16m50.tv/media/club/11685.webp" group-title="truct-tiep live",LIVE Jordan vs Australia [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14158940_7d8066e3b8d14a3dc9107824b8cdc967_autoChange.m3u8?auth_key=1795971455-0-0-f3372a95a8f3e162921817242fab0471
 #EXTINF:-1 tvg-id="" tvg-name="LIVE SK Slavia Praha vs FC Baník Ostrava" tvg-logo="https://media2.16m50.tv/media/club/19621.webp" group-title="truct-tiep live",LIVE SK Slavia Praha vs FC Baník Ostrava [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -134,8 +134,8 @@ https://live.hztx2020.com/live/2426675_ec917498200b6df969038b008e7d3d70_autoChan
 #EXTINF:-1 tvg-id="" tvg-name="FC Otelul Galati vs FC UT Arad" tvg-logo="https://media2.16m50.tv/media/club/6057.webp" group-title="truct-tiep live",FC Otelul Galati vs FC UT Arad [20:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14075843_497366d69208dabea192f32a6c7c6957_autoChange.m3u8?auth_key=1795971457-0-0-8ca152af435a950b46124d566d30e299
+https://live2.hztx2020.com/live/14075843_497366d69208dabea192f32a6c7c6957_autoChange.m3u8?auth_key=1795971567-0-0-f7911e91e2383ae3ce8235798193b71a
 #EXTINF:-1 tvg-id="" tvg-name="Qarabag vs Sumgayit FK" tvg-logo="https://media2.16m50.tv/media/club/27.webp" group-title="truct-tiep live",Qarabag vs Sumgayit FK [20:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14215775_eb7860ec6e7c418eb95a2fd1cf2bb1b5_autoChange.m3u8?auth_key=1795971457-0-0-81f145887ac9b4f78a7b159ea4af2fd6
+https://live2.hztx2020.com/live/14215775_eb7860ec6e7c418eb95a2fd1cf2bb1b5_autoChange.m3u8?auth_key=1795971567-0-0-8421961495a0378040a59111b2bb66df
