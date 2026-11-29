@@ -54,8 +54,8 @@ https://live1.hztx2020.com/live/14102821_842510797818457c5b51b6c8e6e1a009_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE D. Concepcion vs Universidad de Chile" tvg-logo="https://media2.16m50.tv/media/club/1840.webp" group-title="truct-tiep live",LIVE D. Concepcion vs Universidad de Chile [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796000723-0-0-c3a20354394045ef71761abbc61770f3
+https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796000841-0-0-b376575c036f3f0a6e4f74d6f370bcdb
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Univ Catolica vs Huachipato" tvg-logo="https://media2.16m50.tv/media/club/5256.webp" group-title="truct-tiep live",LIVE Univ Catolica vs Huachipato [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796000723-0-0-6f1e80ac93417a25f4ad69b2deb11d68
+https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796000833-0-0-cb38c6b2a76c7ce5edff5d942e04f969
