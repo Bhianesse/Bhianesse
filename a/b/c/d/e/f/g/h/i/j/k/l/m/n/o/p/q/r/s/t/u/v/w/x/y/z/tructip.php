@@ -62,20 +62,24 @@ https://live3.hztx2020.com/live/14302912_47f3bd71947bb120a322b9e93be6e9b1_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Nasaf Qarshi vs FC OKMK Olmaliq" tvg-logo="https://media2.16m50.tv/media/club/1267.webp" group-title="truct-tiep live",Nasaf Qarshi vs FC OKMK Olmaliq [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13534457_dfc3918d42dfefa313f9083c6f7725e2_autoChange.m3u8?auth_key=1795964020-0-0-24821d72136bee6b431108265188057c
+https://live.hztx2020.com/live/13534457_dfc3918d42dfefa313f9083c6f7725e2_autoChange.m3u8?auth_key=1795964150-0-0-be1ef5e4cc857e6461fecce87832fb3c
+#EXTINF:-1 tvg-id="" tvg-name="FC Leningradets vs Volga Ulyanovsk" tvg-logo="https://media2.16m50.tv/media/club/5845.webp" group-title="truct-tiep live",FC Leningradets vs Volga Ulyanovsk [18:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/2424344_6fb7ce6bc133fb2e0d982b9257983369_autoChange.m3u8?auth_key=1795964150-0-0-bea922cbe7bd86e46af122e259e9a039
 #EXTINF:-1 tvg-id="" tvg-name="Penafiel vs SL Benfica B" tvg-logo="https://media2.16m50.tv/media/club/4396.webp" group-title="truct-tiep live",Penafiel vs SL Benfica B [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14103251_1a82a1010c8b12363c48395b98a0a3cf_autoChange.m3u8?auth_key=1795964020-0-0-ef5fca363a900b78519db00fbcb27cfd
+https://live4.hztx2020.com/live/14103251_1a82a1010c8b12363c48395b98a0a3cf_autoChange.m3u8?auth_key=1795964150-0-0-0382d0d581269cb066ed56d384448899
 #EXTINF:-1 tvg-id="" tvg-name="Valenzuela PB-Mendiola vs Philippine Army FC" tvg-logo="https://media2.16m50.tv/media/club/22873.webp" group-title="truct-tiep live",Valenzuela PB-Mendiola vs Philippine Army FC [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14437758_274ea2036d0f77327351988e924899d8_autoChange.m3u8?auth_key=1795964020-0-0-b5aebca411c0c3d4d062b139373bd8f4
+https://live.hztx2020.com/live/14437758_274ea2036d0f77327351988e924899d8_autoChange.m3u8?auth_key=1795964151-0-0-377eb31807cd106913addb148cbe854d
 #EXTINF:-1 tvg-id="" tvg-name="FK Andijon vs Bunyodkor" tvg-logo="https://media2.16m50.tv/media/club/22.webp" group-title="truct-tiep live",FK Andijon vs Bunyodkor [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/13534453_9edfe30f2f541ef7c8d4034acf163653_autoChange.m3u8?auth_key=1795964020-0-0-48fc5bd9b5ac9489ff62c739d0efba96
+https://live5.hztx2020.com/live/13534453_9edfe30f2f541ef7c8d4034acf163653_autoChange.m3u8?auth_key=1795964150-0-0-d0d66eaed66db9eceae7891a89273d10
 #EXTINF:-1 tvg-id="" tvg-name="Jiangsu Changjin vs Zhejiang Professional FC U20" tvg-logo="https://media2.16m50.tv/media/club/14719.webp" group-title="truct-tiep live",Jiangsu Changjin vs Zhejiang Professional FC U20 [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/jek33im6pw8c9ko_00ecbb2ccaf0cd2bfd85035d15cc5992_autoChange.m3u8?auth_key=1795964019-0-0-082db39919ed8c06c78e03e2f063280e
+https://live.hztx2020.com/live/jek33im6pw8c9ko_00ecbb2ccaf0cd2bfd85035d15cc5992_autoChange.m3u8?auth_key=1795964150-0-0-f2037a04cfa72f5f4ffb5acfa1008232
