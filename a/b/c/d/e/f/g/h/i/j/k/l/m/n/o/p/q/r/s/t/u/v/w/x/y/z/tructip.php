@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cleveland Cavaliers vs Miami Heat" tvg-logo="https://media2.16m50.tv/media/club/12589.webp" group-title="truct-tiep live",LIVE Cleveland Cavaliers vs Miami Heat [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14330323_734c12bc17b62ce945a8be13c6db54e0_autoChange.m3u8?auth_key=1796007910-0-0-bba8f6a77a0b6f47a1afcee6d3a6bbc4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Internacional - RS vs Red Bull Bragantino" tvg-logo="https://media2.16m50.tv/media/club/14862.webp" group-title="truct-tiep live",LIVE Internacional - RS vs Red Bull Bragantino [70']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,3 +31,7 @@ https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14342717_30fb44127e38d3c6c6ecec97ab518f59_autoChange.m3u8?auth_key=1796008892-0-0-4b0f098df5cf0d5dddf56a386c2d5fed
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Argentina Women vs Germany Women" tvg-logo="https://media2.16m50.tv/media/club/518.webp" group-title="truct-tiep live",LIVE Argentina Women vs Germany Women [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14636671_f518a5af6a9b9d23a64034183c6cac4d_autoChange.m3u8?auth_key=1796008892-0-0-bf8b27d2daf6c20039ba8296136f1160
