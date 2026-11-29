@@ -103,3 +103,11 @@ https://live4.hztx2020.com/live/14512665_957415cdd89c3c4096e170feb7bac902_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14241049_6fada5fdeb2a460cee59a6fca051912e_autoChange.m3u8?auth_key=1795969787-0-0-c4a9b42a0e6d4c56b59a422c6757f0cc
+#EXTINF:-1 tvg-id="" tvg-name="FC Otelul Galati vs FC UT Arad" tvg-logo="https://media2.16m50.tv/media/club/6057.webp" group-title="truct-tiep live",FC Otelul Galati vs FC UT Arad [20:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14075843_497366d69208dabea192f32a6c7c6957_autoChange.m3u8?auth_key=1795971328-0-0-f757e3b83e94b42b60df62d9d8b0d374
+#EXTINF:-1 tvg-id="" tvg-name="Qarabag vs Sumgayit FK" tvg-logo="https://media2.16m50.tv/media/club/27.webp" group-title="truct-tiep live",Qarabag vs Sumgayit FK [20:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14215775_eb7860ec6e7c418eb95a2fd1cf2bb1b5_autoChange.m3u8?auth_key=1795971328-0-0-a0f5eb70cb620de272bfea9089a01da4
