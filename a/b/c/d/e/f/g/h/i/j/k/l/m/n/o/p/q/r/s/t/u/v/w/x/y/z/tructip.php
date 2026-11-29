@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Botafogo - RJ vs Bahia - BA" tvg-logo="https://media2.16m50.tv/media/club/14323.webp" group-title="truct-tiep live",LIVE Botafogo - RJ vs Bahia - BA [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795930182-0-0-29da196248c5c6e6c6aa4a117fdbeb7c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Independiente Santa Fe vs Atletico Nacional Medellin" tvg-logo="https://media2.16m50.tv/media/club/9296.webp" group-title="truct-tiep live",LIVE Independiente Santa Fe vs Atletico Nacional Medellin [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,6 +31,10 @@ https://live2.hztx2020.com/live/14727927_0b6c78666882e76481f93bb3c2c95b45_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14471770_599c76fcbf2489d1fa7eba267c6170fa_autoChange.m3u8?auth_key=1795930184-0-0-eb4345c8aa3b54b608b64f7c3bdc29a5
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Houston Rockets vs Philadelphia 76ers" tvg-logo="https://media2.16m50.tv/media/club/12587.webp" group-title="truct-tiep live",LIVE Houston Rockets vs Philadelphia 76ers [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330319_fd75c1804e946c6666afb3300a73c9e7_autoChange.m3u8?auth_key=1795932108-0-0-c68759aaccd02c8f017c28599b4e663c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Los Angeles FC vs St. Louis City SC" tvg-logo="https://media2.16m50.tv/media/club/5358.webp" group-title="truct-tiep live",LIVE Los Angeles FC vs St. Louis City SC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
