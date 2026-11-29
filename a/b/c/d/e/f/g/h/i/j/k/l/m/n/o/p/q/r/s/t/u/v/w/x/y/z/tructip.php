@@ -30,8 +30,12 @@ https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",LIVE Sportivo San Lorenzo vs Sportivo Ameliano [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoChange.m3u8?auth_key=1796007911-0-0-8b5823a055037725e807aafb474d48ca
+https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoChange.m3u8?auth_key=1796008308-0-0-97a834ae46e23024245764bb6fd829d1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Club Libertad Asunción vs Club Sportivo 2 de Mayo" tvg-logo="https://media2.16m50.tv/media/club/5250.webp" group-title="truct-tiep live",LIVE Club Libertad Asunción vs Club Sportivo 2 de Mayo [3']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14342717_30fb44127e38d3c6c6ecec97ab518f59_autoChange.m3u8?auth_key=1796008308-0-0-c8d5c12132e1ee16a6e59990cd3b0dc3
 #EXTINF:-1 tvg-id="" tvg-name="Argentina Women vs Germany Women" tvg-logo="https://media2.16m50.tv/media/club/518.webp" group-title="truct-tiep live",Argentina Women vs Germany Women [06:15 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14636671_f518a5af6a9b9d23a64034183c6cac4d_autoChange.m3u8?auth_key=1796007908-0-0-a893525e453925fec6815fec66643129
+https://live.hztx2020.com/live/14636671_f518a5af6a9b9d23a64034183c6cac4d_autoChange.m3u8?auth_key=1796008308-0-0-5178739fabb349a33b6eb00b5e573b94
