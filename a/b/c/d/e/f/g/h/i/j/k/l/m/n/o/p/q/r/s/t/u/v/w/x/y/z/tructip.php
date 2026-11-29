@@ -7,10 +7,14 @@ https://live.hztx2020.com/live/14718720_bc32a52a194ae8c542bac19e594b7297_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77243754_111864ff1a3ff34a7a2051faa015f0ad_autoChange.m3u8?auth_key=1795930183-0-0-cc2bbdd2cf8750cdcab659e537c597a5
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Atlas vs Toluca" tvg-logo="https://media2.16m50.tv/media/club/681.webp" group-title="truct-tiep live",LIVE Atlas vs Toluca [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Atlas vs Toluca" tvg-logo="https://media2.16m50.tv/media/club/681.webp" group-title="truct-tiep live",LIVE Atlas vs Toluca [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14727189_91db4a6006c272cc53e4138f601a7c0b_autoChange.m3u8?auth_key=1795930182-0-0-237861dbd63dc95de1008f50a7f42d41
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Milwaukee Bucks vs Oklahoma City Thunder" tvg-logo="https://media2.16m50.tv/media/club/10847.webp" group-title="truct-tiep live",LIVE Milwaukee Bucks vs Oklahoma City Thunder [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330318_3ecac748bae451d6940699aa50e35f35_autoChange.m3u8?auth_key=1795933184-0-0-17986f13bcba810849b1294be2ed555b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Instituto de Córdoba vs River Plate" tvg-logo="https://media2.16m50.tv/media/club/5063.webp" group-title="truct-tiep live",LIVE Instituto de Córdoba vs River Plate [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -27,7 +31,7 @@ https://live5.hztx2020.com/live/14441110_d1e56b52940e5b85612a707f097ffe2b_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14727927_0b6c78666882e76481f93bb3c2c95b45_autoChange.m3u8?auth_key=1795930184-0-0-f2d0f3186c6a83a44b76056d8799d44f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Tokyo U21 vs V-Varen Nagasaki U21" tvg-logo="https://media2.16m50.tv/media/club/25240.webp" group-title="truct-tiep live",LIVE FC Tokyo U21 vs V-Varen Nagasaki U21 [4']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Tokyo U21 vs V-Varen Nagasaki U21" tvg-logo="https://media2.16m50.tv/media/club/25240.webp" group-title="truct-tiep live",LIVE FC Tokyo U21 vs V-Varen Nagasaki U21 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14471770_599c76fcbf2489d1fa7eba267c6170fa_autoChange.m3u8?auth_key=1795930184-0-0-eb4345c8aa3b54b608b64f7c3bdc29a5
@@ -35,3 +39,7 @@ https://live3.hztx2020.com/live/14471770_599c76fcbf2489d1fa7eba267c6170fa_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14666903_811f37eae2d5e2124e5eb1494db9ccf8_autoChange.m3u8?auth_key=1795930184-0-0-608c188f6afc1daaa367942f1b1e983e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Houston Rockets vs Philadelphia 76ers" tvg-logo="https://media2.16m50.tv/media/club/12587.webp" group-title="truct-tiep live",LIVE Houston Rockets vs Philadelphia 76ers [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330319_fd75c1804e946c6666afb3300a73c9e7_autoChange.m3u8?auth_key=1795933183-0-0-c67d27584dbfb2b1291bdacee19fd739
