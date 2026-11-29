@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Real Esteli vs HYH Export Sebaco FC" tvg-logo="https://media2.16m50.tv/media/club/967.webp" group-title="truct-tiep live",LIVE Real Esteli vs HYH Export Sebaco FC [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/77243754_111864ff1a3ff34a7a2051faa015f0ad_autoChange.m3u8?auth_key=1795933772-0-0-6510acba906ec0900c4b2137ffbf7d7a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Atlas vs Toluca" tvg-logo="https://media2.16m50.tv/media/club/681.webp" group-title="truct-tiep live",LIVE Atlas vs Toluca [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -27,7 +23,15 @@ https://live2.hztx2020.com/live/14727927_0b6c78666882e76481f93bb3c2c95b45_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14471770_599c76fcbf2489d1fa7eba267c6170fa_autoChange.m3u8?auth_key=1795933773-0-0-4f463645f75d43a37646535d12bc5af1
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Los Angeles FC vs St. Louis City SC" tvg-logo="https://media2.16m50.tv/media/club/5358.webp" group-title="truct-tiep live",LIVE Los Angeles FC vs St. Louis City SC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Los Angeles FC vs St. Louis City SC" tvg-logo="https://media2.16m50.tv/media/club/5358.webp" group-title="truct-tiep live",LIVE Los Angeles FC vs St. Louis City SC [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14666903_811f37eae2d5e2124e5eb1494db9ccf8_autoChange.m3u8?auth_key=1795933773-0-0-c803c44df7eb3d99d0d53da9cdf7e3cd
+#EXTINF:-1 tvg-id="" tvg-name="Birkenhead United vs Miramar Rangers" tvg-logo="https://media2.16m50.tv/media/club/10623.webp" group-title="truct-tiep live",Birkenhead United vs Miramar Rangers [10:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14438036_105f67c0efa975a8c9ad38b5e99f4876_autoChange.m3u8?auth_key=1795935536-0-0-0a2c5338e4fdfd36aad8d93056ef2294
+#EXTINF:-1 tvg-id="" tvg-name="Club Atletico La Paz vs Atletico Morelia" tvg-logo="https://media2.16m50.tv/media/club/683.webp" group-title="truct-tiep live",Club Atletico La Paz vs Atletico Morelia [10:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14702798_8f2f93fbfc77f6714603ef778cf023f2_autoChange.m3u8?auth_key=1795935536-0-0-a3000a82d9881f7390d159e2b0282eb9
