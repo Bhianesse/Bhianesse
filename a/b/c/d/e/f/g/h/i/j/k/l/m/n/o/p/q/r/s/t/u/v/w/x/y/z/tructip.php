@@ -3,6 +3,10 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14342720_79aa0c35a23a3aa65a08b9c0bf5513c7_autoChange.m3u8?auth_key=1795926582-0-0-97d1f96f4e69d60722e173ed4d80799e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Charlotte Hornets vs Brooklyn Nets" tvg-logo="https://media2.16m50.tv/media/club/11750.webp" group-title="truct-tiep live",LIVE Charlotte Hornets vs Brooklyn Nets [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330316_bf19c36e73af77063bd7f7172bb96ea9_autoChange.m3u8?auth_key=1795927313-0-0-a8a48723c179e12feaf56a27a7ba9e9f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",LIVE Velez Sarsfield vs CA Independiente [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,7 +39,7 @@ https://live5.hztx2020.com/live/14710625_f1b112529fb7032169f6dbb4c0bbf86e_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795926582-0-0-c88103e824abda8e9c1468beb6c43dcd
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Colo Colo vs Deportes La Serena" tvg-logo="https://media2.16m50.tv/media/club/5158.webp" group-title="truct-tiep live",LIVE Colo Colo vs Deportes La Serena [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Colo Colo vs Deportes La Serena" tvg-logo="https://media2.16m50.tv/media/club/5158.webp" group-title="truct-tiep live",LIVE Colo Colo vs Deportes La Serena [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13457925_541a1b7219ced10b9089ee04e321ac50_autoChange.m3u8?auth_key=1795926584-0-0-5a31e9a7a53eabb40dbaa09ff42afcd6
