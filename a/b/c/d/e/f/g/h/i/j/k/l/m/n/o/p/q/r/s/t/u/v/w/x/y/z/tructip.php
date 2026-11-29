@@ -2,11 +2,11 @@
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Internacional - RS vs Red Bull Bragantino" tvg-logo="https://media2.16m50.tv/media/club/14862.webp" group-title="truct-tiep live",LIVE Internacional - RS vs Red Bull Bragantino [70']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13391566_971e6097e6af0270dd549bf22cc2a4d4_autoChange.m3u8?auth_key=1796005738-0-0-dbe2708a845056ff8c3196e174f3a79b
+https://live2.hztx2020.com/live/13391566_971e6097e6af0270dd549bf22cc2a4d4_autoChange.m3u8?auth_key=1796009248-0-0-fb5a583677b3f86d73991040a1d635c7
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Corinthians - SP vs Grêmio - RS" tvg-logo="https://media2.16m50.tv/media/club/14325.webp" group-title="truct-tiep live",LIVE Corinthians - SP vs Grêmio - RS [73']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13391563_1e12e296ed81475e4f4b24f701b01d54_autoChange.m3u8?auth_key=1796005738-0-0-791df1553f42e911a5f066e6ebbd1b83
+https://live.hztx2020.com/live/13391563_1e12e296ed81475e4f4b24f701b01d54_autoChange.m3u8?auth_key=1796009248-0-0-ba1184b4d0162c915a373d9dd11b842b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mirassol - SP vs Athletico Paranaense - PR" tvg-logo="https://media2.16m50.tv/media/club/14327.webp" group-title="truct-tiep live",LIVE Mirassol - SP vs Athletico Paranaense - PR [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -14,15 +14,15 @@ https://live1.hztx2020.com/live/13391567_e81779b7c3e7a6a706d318133b51ce59_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Municipal Grecia vs AD Sarchi" tvg-logo="https://media2.16m50.tv/media/club/20992.webp" group-title="truct-tiep live",LIVE Municipal Grecia vs AD Sarchi [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14708781_0d09c4ee6931bba9da8fae47a509e811_autoChange.m3u8?auth_key=1796005738-0-0-ac2776c734a869ad56bcf76912e33389
+https://live.hztx2020.com/live/14708781_0d09c4ee6931bba9da8fae47a509e811_autoChange.m3u8?auth_key=1796009248-0-0-635817919d1a2f68d2fdb44aead8ba94
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Atlético Mineiro - MG vs Vasco da Gama Saf - RJ" tvg-logo="https://media2.16m50.tv/media/club/14410.webp" group-title="truct-tiep live",LIVE Atlético Mineiro - MG vs Vasco da Gama Saf - RJ [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13391560_a19c349720b1258f4385a844848492fb_autoChange.m3u8?auth_key=1796005738-0-0-c4ff111cada5774867772d110fa558c8
+https://live1.hztx2020.com/live/13391560_a19c349720b1258f4385a844848492fb_autoChange.m3u8?auth_key=1796009248-0-0-b4d055b3a8a07054b356130dbccd1ab8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Deportivo Tachira vs Carabobo" tvg-logo="https://media2.16m50.tv/media/club/5211.webp" group-title="truct-tiep live",LIVE Deportivo Tachira vs Carabobo [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoChange.m3u8?auth_key=1796005738-0-0-e1b3cb69062fe3ecda57d8ce29816a51
+https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoChange.m3u8?auth_key=1796009248-0-0-7876ebb8d5f0e19559058761939c8aca
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",LIVE Sportivo San Lorenzo vs Sportivo Ameliano [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
