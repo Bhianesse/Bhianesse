@@ -63,10 +63,6 @@ https://live.hztx2020.com/live/14278617_0b995d216864cd9a9723b8600b777141_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14040176_c94036cb9336a32f556f3620eb294fe8_autoChange.m3u8?auth_key=1795973372-0-0-a7a9e6bfa23c487899eeae2bf59942ad
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jordan vs Australia" tvg-logo="https://media2.16m50.tv/media/club/11685.webp" group-title="truct-tiep live",LIVE Jordan vs Australia [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14158940_7d8066e3b8d14a3dc9107824b8cdc967_autoChange.m3u8?auth_key=1795973482-0-0-20da117e73b9f24185ea910b6bc46e23
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Arda vs CSKA 1948 Sofia" tvg-logo="https://media2.16m50.tv/media/club/14.webp" group-title="truct-tiep live",LIVE Arda vs CSKA 1948 Sofia [45']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -78,7 +74,7 @@ https://live.hztx2020.com/live/2426675_ec917498200b6df969038b008e7d3d70_autoChan
 #EXTINF:-1 tvg-id="" tvg-name="LIVE SpVgg Greuther Fürth vs Arminia Bielefeld" tvg-logo="https://media2.16m50.tv/media/club/6041.webp" group-title="truct-tiep live",LIVE SpVgg Greuther Fürth vs Arminia Bielefeld [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14099487_1198385e70adeb26f2fb98ed67f55aeb_autoChange.m3u8?auth_key=1795969881-0-0-7309aeee2e1c30f7242e481d3017367c
+https://live.hztx2020.com/live/14099487_1198385e70adeb26f2fb98ed67f55aeb_autoChange.m3u8?auth_key=1795973577-0-0-1882be46ec162c32ee3924bb41075b0c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Viktoria Köln vs Fortuna Köln" tvg-logo="https://media2.16m50.tv/media/club/1441.webp" group-title="truct-tiep live",LIVE FC Viktoria Köln vs Fortuna Köln [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -98,8 +94,8 @@ https://live1.hztx2020.com/live/14099737_3bcf085f5bafeac29887f9d1eb527940_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Antalyaspor vs Karagumruk" tvg-logo="https://media2.16m50.tv/media/club/834.webp" group-title="truct-tiep live",LIVE Antalyaspor vs Karagumruk [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14159197_8e34a56368a4dfe10eefdf93815a2aa5_autoChange.m3u8?auth_key=1795973621-0-0-3163858140d2556da812b36a931676a7
+https://live3.hztx2020.com/live/14159197_8e34a56368a4dfe10eefdf93815a2aa5_autoChange.m3u8?auth_key=1795973731-0-0-2e952c94a6c2b20f4646be9c056c18b8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lyngby BK vs Viborg" tvg-logo="https://media2.16m50.tv/media/club/21902.webp" group-title="truct-tiep live",LIVE Lyngby BK vs Viborg [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13972165_bf8975e30487ab253c52fa9770742351_autoChange.m3u8?auth_key=1795973619-0-0-f26aab4a89511390807dae04daa1f024
+https://live3.hztx2020.com/live/13972165_bf8975e30487ab253c52fa9770742351_autoChange.m3u8?auth_key=1795973669-0-0-e763e86b95ad20b08e9d9ff9a2d8db4a
