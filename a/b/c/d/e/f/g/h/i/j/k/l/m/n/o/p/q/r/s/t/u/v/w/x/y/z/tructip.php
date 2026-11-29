@@ -15,10 +15,6 @@ https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14042851_616050a072f76bc84268de5445d66df5_autoChange.m3u8?auth_key=1795922987-0-0-40b4284368967f933d51bc35ad2e5698
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Brooklyn City Women vs Lexington SC Women" tvg-logo="https://media2.16m50.tv/media/club/4936.webp" group-title="truct-tiep live",LIVE Brooklyn City Women vs Lexington SC Women [69']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14042848_dcd030a9db38fd7dc36a2790885987d8_autoChange.m3u8?auth_key=1795922987-0-0-931d0417df8b77f28e5fbb6a58212695
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fort Lauderdale Utd Women vs DC Power Women" tvg-logo="https://media2.16m50.tv/media/club/26834.webp" group-title="truct-tiep live",LIVE Fort Lauderdale Utd Women vs DC Power Women [70']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -27,14 +23,14 @@ https://live1.hztx2020.com/live/14042850_609d4363e76521f6e76dac6fcdf72472_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoChange.m3u8?auth_key=1795922987-0-0-f03392e725dc0dcffccd79b4f0e7c6e9
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Carolina Ascent Women vs Dallas Trinity Women" tvg-logo="https://media2.16m50.tv/media/club/8471.webp" group-title="truct-tiep live",LIVE Carolina Ascent Women vs Dallas Trinity Women [71']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14042849_37340c5fe99561270799590119a12c47_autoChange.m3u8?auth_key=1795922987-0-0-d92a65236e01ba556053eec67331a6c6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Deportivo Madryn vs Gimnasia Jujuy" tvg-logo="https://media2.16m50.tv/media/club/7261.webp" group-title="truct-tiep live",LIVE Deportivo Madryn vs Gimnasia Jujuy [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14710625_f1b112529fb7032169f6dbb4c0bbf86e_autoChange.m3u8?auth_key=1795922987-0-0-7078233826e55b9f23bb2dbd02f3e62e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Auckland FC Reserves vs Auckland City" tvg-logo="https://media2.16m50.tv/media/club/8601.webp" group-title="truct-tiep live",LIVE Auckland FC Reserves vs Auckland City [61']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795922987-0-0-4a642be5d9298995a86acd72f2179d38
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Cincinnati vs Nashville SC" tvg-logo="https://media2.16m50.tv/media/club/7362.webp" group-title="truct-tiep live",LIVE FC Cincinnati vs Nashville SC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -46,12 +42,12 @@ https://live2.hztx2020.com/live/13457925_541a1b7219ced10b9089ee04e321ac50_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nacional Potosi vs Oriente Petrolero" tvg-logo="https://media2.16m50.tv/media/club/620.webp" group-title="truct-tiep live",LIVE Nacional Potosi vs Oriente Petrolero [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14559559_21fcf9a962544061205d991e345131cd_autoChange.m3u8?auth_key=1795926098-0-0-2de0b8a05d1132f3b904f9e08b2ff119
+https://live.hztx2020.com/live/14559559_21fcf9a962544061205d991e345131cd_autoChange.m3u8?auth_key=1795926347-0-0-5a212d271d9ea04056587a322b05349e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Botafogo - RJ vs Bahia - BA" tvg-logo="https://media2.16m50.tv/media/club/14323.webp" group-title="truct-tiep live",LIVE Botafogo - RJ vs Bahia - BA [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795926098-0-0-79b43b776d521654c8e9c3e46ba107f3
+https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795926237-0-0-3b94082aa3d79bf4027fbcd4f0498c0a
 #EXTINF:-1 tvg-id="" tvg-name="Independiente Santa Fe vs Atletico Nacional Medellin" tvg-logo="https://media2.16m50.tv/media/club/9296.webp" group-title="truct-tiep live",Independiente Santa Fe vs Atletico Nacional Medellin [07:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14718720_bc32a52a194ae8c542bac19e594b7297_autoChange.m3u8?auth_key=1795926099-0-0-b318cdc4553c55ef12d803fab47fec0c
+https://live.hztx2020.com/live/14718720_bc32a52a194ae8c542bac19e594b7297_autoChange.m3u8?auth_key=1795926238-0-0-2cd8c2b580e73cf27528996c684c5f40
