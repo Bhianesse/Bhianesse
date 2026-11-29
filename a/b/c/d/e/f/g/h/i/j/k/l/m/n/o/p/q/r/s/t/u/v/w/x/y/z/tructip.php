@@ -15,6 +15,10 @@ https://live3.hztx2020.com/live/2424344_6fb7ce6bc133fb2e0d982b9257983369_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14103251_1a82a1010c8b12363c48395b98a0a3cf_autoChange.m3u8?auth_key=1795969775-0-0-e2bceeb299b3425790e47faceb8211c3
+#EXTINF:-1 tvg-id="" tvg-name="LIVE XM Hai Phong FC vs The Cong-Viettel" tvg-logo="https://media2.16m50.tv/media/club/2551.webp" group-title="truct-tiep live",LIVE XM Hai Phong FC vs The Cong-Viettel [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14360824_be7dcafe5947c3f3c68d589f6cef7172_autoChange.m3u8?auth_key=1795969771-0-0-8ada6bc23ce7339f038c8a28c3956c06
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Valenzuela PB-Mendiola vs Philippine Army FC" tvg-logo="https://media2.16m50.tv/media/club/22873.webp" group-title="truct-tiep live",LIVE Valenzuela PB-Mendiola vs Philippine Army FC [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
