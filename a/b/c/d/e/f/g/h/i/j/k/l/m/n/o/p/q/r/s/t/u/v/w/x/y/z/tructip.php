@@ -50,11 +50,11 @@ https://live.hztx2020.com/live/13980697_81f848f9d36172bd1e388bb5b52bc5c5_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lyon vs AS Monaco" tvg-logo="https://media2.16m50.tv/media/club/923.webp" group-title="truct-tiep live",LIVE Lyon vs AS Monaco [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13998874_e3a3a2f86c8b99e845f10c9a2beb1aa0_autoChange.m3u8?auth_key=1795998341-0-0-2129f6528a67410956e222b9da14f14f
+https://live1.hztx2020.com/live/13998874_e3a3a2f86c8b99e845f10c9a2beb1aa0_autoChange.m3u8?auth_key=1795998462-0-0-367766b49b34e3cf2ed4a8435e569544
 #EXTINF:-1 tvg-id="" tvg-name="LIVE UTS Union Touarga Sport Rabat vs KACM Marrakech" tvg-logo="https://media2.16m50.tv/media/club/7336.webp" group-title="truct-tiep live",LIVE UTS Union Touarga Sport Rabat vs KACM Marrakech [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14729822_0d4b87f9837af360f351f8ce6c79b79c_autoChange.m3u8?auth_key=1795998342-0-0-434762464617b4e2b823b231cf5c17ee
+https://live.hztx2020.com/live/14729822_0d4b87f9837af360f351f8ce6c79b79c_autoChange.m3u8?auth_key=1795998463-0-0-5cb976c7aa19b8922710f52c5cc47b6b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE CA Rosario Central vs CA Barracas Central" tvg-logo="https://media2.16m50.tv/media/club/21855.webp" group-title="truct-tiep live",LIVE CA Rosario Central vs CA Barracas Central [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -75,6 +75,10 @@ https://live2.hztx2020.com/live/14091312_f3b6541fd310b1d47afeaee9a79fc4d1_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14574104_5efa063f839c599e453daef4da365942_autoChange.m3u8?auth_key=1795998341-0-0-48d3e1f8b08b1287904dea35652a2f2a
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Humble Lions vs Montego Bay Utd" tvg-logo="https://media2.16m50.tv/media/club/23988.webp" group-title="truct-tiep live",LIVE Humble Lions vs Montego Bay Utd [3']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14574106_396310610de7594387b60227be72e4a5_autoChange.m3u8?auth_key=1795998341-0-0-85b1175f6877a68889d89217a52a7a5e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Real Sociedad vs Sevilla FC" tvg-logo="https://media2.16m50.tv/media/club/453.webp" group-title="truct-tiep live",LIVE Real Sociedad vs Sevilla FC [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -86,4 +90,4 @@ https://live2.hztx2020.com/live/14342721_dbcf3e527286eac1f34f39ae6c20c105_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="FC Porto vs Sporting CP" tvg-logo="https://media2.16m50.tv/media/club/7135.webp" group-title="truct-tiep live",FC Porto vs Sporting CP [03:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14102821_842510797818457c5b51b6c8e6e1a009_autoChange.m3u8?auth_key=1795998338-0-0-c2c65bda210644427428ea0d6212c326
+https://live1.hztx2020.com/live/14102821_842510797818457c5b51b6c8e6e1a009_autoChange.m3u8?auth_key=1795998439-0-0-5fa0692906b011fe8be6f75855f17f44
