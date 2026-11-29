@@ -46,7 +46,7 @@ https://live.hztx2020.com/live/jek33im6pw8c9ko_00ecbb2ccaf0cd2bfd85035d15cc5992_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FK Epitsentr Dunayivtsi vs LNZ Cherkasy" tvg-logo="https://media2.16m50.tv/media/club/2620.webp" group-title="truct-tiep live",LIVE FK Epitsentr Dunayivtsi vs LNZ Cherkasy [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14075762_00539ed0b020bc8774398daec148928c_autoChange.m3u8?auth_key=1795968693-0-0-3bb0ac29c2d2318063eaace341a58598
+https://live.hztx2020.com/live/14075762_00539ed0b020bc8774398daec148928c_autoChange.m3u8?auth_key=1795968812-0-0-927cd75d374656c8c322f241c31cc6ef
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Skala 1911 Stryi vs Bratslav Vinnytsia" tvg-logo="https://media2.16m50.tv/media/club/782.webp" group-title="truct-tiep live",LIVE Skala 1911 Stryi vs Bratslav Vinnytsia [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -58,7 +58,7 @@ https://live2.hztx2020.com/live/2424349_3639cde3e3eb8a991f7ca79a0a5a7861_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hutnik Krakow vs Sandecja Nowy Sacz" tvg-logo="https://media2.16m50.tv/media/club/4461.webp" group-title="truct-tiep live",LIVE Hutnik Krakow vs Sandecja Nowy Sacz [60']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14072731_01fd63bac9470a7a480f1550e6566a09_autoChange.m3u8?auth_key=1795968687-0-0-ee2b1582465dd018d4a83c8eb57f70d1
+https://live.hztx2020.com/live/14072731_01fd63bac9470a7a480f1550e6566a09_autoChange.m3u8?auth_key=1795968815-0-0-630733d48a1c8af5f7517c4521219bd2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sukhothai FC vs True Bangkok United" tvg-logo="https://media2.16m50.tv/media/club/22897.webp" group-title="truct-tiep live",LIVE Sukhothai FC vs True Bangkok United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -70,4 +70,4 @@ https://live1.hztx2020.com/live/14241050_bdcf915ae612ff838095f5d16735ea4f_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="FK Rostov vs FK Krasnodar" tvg-logo="https://media2.16m50.tv/media/club/59.webp" group-title="truct-tiep live",FK Rostov vs FK Krasnodar [19:15 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2426675_ec917498200b6df969038b008e7d3d70_autoChange.m3u8?auth_key=1795968688-0-0-664bbc7e0b18e327fbfa18ac75576de2
+https://live.hztx2020.com/live/2426675_ec917498200b6df969038b008e7d3d70_autoChange.m3u8?auth_key=1795968816-0-0-b2081fee3b8a84d07cf58e92060ea693
