@@ -1,20 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FK Rostov vs FK Krasnodar" tvg-logo="https://media2.16m50.tv/media/club/59.webp" group-title="truct-tiep live",LIVE FK Rostov vs FK Krasnodar [70']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2426675_ec917498200b6df969038b008e7d3d70_autoChange.m3u8?auth_key=1795973506-0-0-6c7b9928430f5d291131ba59d99de1bf
-#EXTINF:-1 tvg-id="" tvg-name="LIVE SpVgg Greuther Fürth vs Arminia Bielefeld" tvg-logo="https://media2.16m50.tv/media/club/6041.webp" group-title="truct-tiep live",LIVE SpVgg Greuther Fürth vs Arminia Bielefeld [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14099487_1198385e70adeb26f2fb98ed67f55aeb_autoChange.m3u8?auth_key=1795973577-0-0-1882be46ec162c32ee3924bb41075b0c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Viktoria Köln vs Fortuna Köln" tvg-logo="https://media2.16m50.tv/media/club/1441.webp" group-title="truct-tiep live",LIVE FC Viktoria Köln vs Fortuna Köln [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14142782_dd56bdceb9650d3ff49de79657394b02_autoChange.m3u8?auth_key=1795973507-0-0-3c710a3f5fabc84c2c5200ea1bbf2590
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Eintracht Braunschweig vs VfL Wolfsburg" tvg-logo="https://media2.16m50.tv/media/club/2928.webp" group-title="truct-tiep live",LIVE Eintracht Braunschweig vs VfL Wolfsburg [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14099734_4513ace7962fb770ff66a53bf0b19b1d_autoChange.m3u8?auth_key=1795973507-0-0-022e6593a9cc7d2f9ed3cb0da775f3bc
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sint-Truidense vs Racing Genk" tvg-logo="https://media2.16m50.tv/media/club/7154.webp" group-title="truct-tiep live",LIVE Sint-Truidense vs Racing Genk [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -63,3 +47,11 @@ https://live4.hztx2020.com/live/14159201_2699270894787dd9b40e618910fdbcb2_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13972167_451eb95e6f0121997d06ad13cbad4a70_autoChange.m3u8?auth_key=1795973717-0-0-c3da3d7a7a1887f9575193cfe9087918
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Qatar vs Nhật Bản" tvg-logo="https://media2.16m50.tv/media/club/11149.webp" group-title="truct-tiep live",LIVE Qatar vs Nhật Bản [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14158937_79a4d8802bf54e7830dbdca1416bfe63_autoChange.m3u8?auth_key=1795976479-0-0-a8010c61d1f56fb06fbfca43ab87c19d
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Simba Sports Club vs Orlando Pirates" tvg-logo="https://media2.16m50.tv/media/club/807.webp" group-title="truct-tiep live",LIVE Simba Sports Club vs Orlando Pirates [66']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/14632578_a84403ffdf86e4f21a992b16844d6e1a_autoChange.m3u8?auth_key=1795973707-0-0-8320a51c842ebb72aff13a97fbb1a975
