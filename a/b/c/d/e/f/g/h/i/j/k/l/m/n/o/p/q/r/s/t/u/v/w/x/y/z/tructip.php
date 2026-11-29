@@ -63,3 +63,15 @@ https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14559561_4b395809167de7d403a8201688c39b07_autoChange.m3u8?auth_key=1796001652-0-0-51828e963c5f8ab34b1f307d67ebe0f6
+#EXTINF:-1 tvg-id="" tvg-name="Internacional - RS vs Red Bull Bragantino" tvg-logo="https://media2.16m50.tv/media/club/14862.webp" group-title="truct-tiep live",Internacional - RS vs Red Bull Bragantino [04:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/13391566_971e6097e6af0270dd549bf22cc2a4d4_autoChange.m3u8?auth_key=1796001652-0-0-252e199b6857e82476855e189506b19f
+#EXTINF:-1 tvg-id="" tvg-name="Corinthians - SP vs Grêmio - RS" tvg-logo="https://media2.16m50.tv/media/club/14325.webp" group-title="truct-tiep live",Corinthians - SP vs Grêmio - RS [04:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/13391563_1e12e296ed81475e4f4b24f701b01d54_autoChange.m3u8?auth_key=1796001652-0-0-1d834e911e0919faee949175183c4a7f
+#EXTINF:-1 tvg-id="" tvg-name="Mirassol - SP vs Athletico Paranaense - PR" tvg-logo="https://media2.16m50.tv/media/club/14327.webp" group-title="truct-tiep live",Mirassol - SP vs Athletico Paranaense - PR [04:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/13391567_e81779b7c3e7a6a706d318133b51ce59_autoChange.m3u8?auth_key=1796001652-0-0-ef0bc959e47e70ffcc69390e5e81cfa8
