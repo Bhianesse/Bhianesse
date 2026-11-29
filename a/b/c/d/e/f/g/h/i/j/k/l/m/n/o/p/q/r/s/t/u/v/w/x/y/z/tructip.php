@@ -119,10 +119,6 @@ https://live.hztx2020.com/live/14241048_e491300fa08c576a30004642ff7de492_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14623111_264f32869a781220814133b8ef09a086_autoChange.m3u8?auth_key=1795969876-0-0-7b2fb97be0cc59af9360725b99d40e3c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Nyva Ternopil vs UCSA" tvg-logo="https://media2.16m50.tv/media/club/8881.webp" group-title="truct-tiep live",LIVE Nyva Ternopil vs UCSA [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14278617_0b995d216864cd9a9723b8600b777141_autoChange.m3u8?auth_key=1795969876-0-0-ecb1514c0c46d920013f4393da5b565b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Everton vs Liverpool" tvg-logo="https://media2.16m50.tv/media/club/9155.webp" group-title="truct-tiep live",LIVE Everton vs Liverpool [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
