@@ -19,10 +19,6 @@ https://live.hztx2020.com/live/14729822_0d4b87f9837af360f351f8ce6c79b79c_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14671128_a5cd43d846d5325d89c30289ebb2168c_autoChange.m3u8?auth_key=1795998582-0-0-6718982b187a81eb34d1e8c4b9ee063c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sport Huancayo vs Universitario De Deportes" tvg-logo="https://media2.16m50.tv/media/club/4833.webp" group-title="truct-tiep live",LIVE Sport Huancayo vs Universitario De Deportes [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14728005_4e60ffa5d156aeeac9ab0438f819e17f_autoChange.m3u8?auth_key=1795998582-0-0-3097002318114e0f65d2ae4ed1e4fda0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dunbeholden FC vs Racing United" tvg-logo="https://media2.16m50.tv/media/club/7276.webp" group-title="truct-tiep live",LIVE Dunbeholden FC vs Racing United [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -54,12 +50,12 @@ https://live1.hztx2020.com/live/14102821_842510797818457c5b51b6c8e6e1a009_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE D. Concepcion vs Universidad de Chile" tvg-logo="https://media2.16m50.tv/media/club/1840.webp" group-title="truct-tiep live",LIVE D. Concepcion vs Universidad de Chile [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796001462-0-0-60f8e920c9f4eed964998570f54250e8
+https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796001590-0-0-141e4de9e0011fad04e36d1f4c330144
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Univ Catolica vs Huachipato" tvg-logo="https://media2.16m50.tv/media/club/5256.webp" group-title="truct-tiep live",LIVE Univ Catolica vs Huachipato [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796001462-0-0-866d62dcbcb71de1e07e3360c4b34fd3
+https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796001590-0-0-381e380472e0eeff16f6944d1a1a51bc
 #EXTINF:-1 tvg-id="" tvg-name="Bolivar vs Always Ready" tvg-logo="https://media2.16m50.tv/media/club/1472.webp" group-title="truct-tiep live",Bolivar vs Always Ready [04:15 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14559561_4b395809167de7d403a8201688c39b07_autoChange.m3u8?auth_key=1796001462-0-0-1e0726abd53e76884dbcf1b196583c70
+https://live.hztx2020.com/live/14559561_4b395809167de7d403a8201688c39b07_autoChange.m3u8?auth_key=1796001590-0-0-ef6f9fd9a0489172d081b77364d1e83a
