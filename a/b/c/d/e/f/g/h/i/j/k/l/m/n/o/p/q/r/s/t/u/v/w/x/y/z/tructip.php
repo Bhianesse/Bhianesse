@@ -47,6 +47,10 @@ https://live.hztx2020.com/live/2424689_27dbfa9929aacd1c698dc59525c91fcf_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/2424683_aca74bf3275ce86f66562a245a304606_autoChange.m3u8?auth_key=1795962588-0-0-be720535c06296317887c88b756a4977
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Pendikspor vs Iğdır FK" tvg-logo="https://media2.16m50.tv/media/club/1364.webp" group-title="truct-tiep live",LIVE Pendikspor vs Iğdır FK [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14159196_56aaffbd9d3c30ab512cad2cc7291e4e_autoChange.m3u8?auth_key=1795962587-0-0-b2d3939e87f8173f5036da91a648019d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Shamakhi FK vs FK Gilan Gabala" tvg-logo="https://media2.16m50.tv/media/club/28.webp" group-title="truct-tiep live",LIVE Shamakhi FK vs FK Gilan Gabala [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
