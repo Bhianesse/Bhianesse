@@ -50,7 +50,7 @@ https://live.hztx2020.com/live/jek33im6pw8c9ko_00ecbb2ccaf0cd2bfd85035d15cc5992_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FK Epitsentr Dunayivtsi vs LNZ Cherkasy" tvg-logo="https://media2.16m50.tv/media/club/2620.webp" group-title="truct-tiep live",LIVE FK Epitsentr Dunayivtsi vs LNZ Cherkasy [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14075762_00539ed0b020bc8774398daec148928c_autoChange.m3u8?auth_key=1795967969-0-0-af649452f21c6db9970ad111b6ca317f
+https://live.hztx2020.com/live/14075762_00539ed0b020bc8774398daec148928c_autoChange.m3u8?auth_key=1795968096-0-0-bf8eed3425576848c68689918560f8e7
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Skala 1911 Stryi vs Bratslav Vinnytsia" tvg-logo="https://media2.16m50.tv/media/club/782.webp" group-title="truct-tiep live",LIVE Skala 1911 Stryi vs Bratslav Vinnytsia [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -62,7 +62,7 @@ https://live2.hztx2020.com/live/2424349_3639cde3e3eb8a991f7ca79a0a5a7861_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hutnik Krakow vs Sandecja Nowy Sacz" tvg-logo="https://media2.16m50.tv/media/club/4461.webp" group-title="truct-tiep live",LIVE Hutnik Krakow vs Sandecja Nowy Sacz [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14072731_01fd63bac9470a7a480f1550e6566a09_autoChange.m3u8?auth_key=1795967968-0-0-7b35afdbb2727e288547e6303a4a1ad7
+https://live.hztx2020.com/live/14072731_01fd63bac9470a7a480f1550e6566a09_autoChange.m3u8?auth_key=1795968098-0-0-4b5da9512bb2b28f141fb74f7509d401
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sukhothai FC vs True Bangkok United" tvg-logo="https://media2.16m50.tv/media/club/22897.webp" group-title="truct-tiep live",LIVE Sukhothai FC vs True Bangkok United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -70,11 +70,11 @@ https://live.hztx2020.com/live/14184616_9a5cca67b5800d67476a37f127f3ca2e_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Swansea City vs Cardiff City" tvg-logo="https://media2.16m50.tv/media/club/4145.webp" group-title="truct-tiep live",Swansea City vs Cardiff City [19:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14069171_47337925d5e34e3e6312ad4d1f8a07e3_autoChange.m3u8?auth_key=1795967970-0-0-397e2cc507d22af6f2dabc6be4110416
+https://live3.hztx2020.com/live/14069171_47337925d5e34e3e6312ad4d1f8a07e3_autoChange.m3u8?auth_key=1795968095-0-0-248c5141eb39f555e55e1d3e77beae5d
 #EXTINF:-1 tvg-id="" tvg-name="Borneo FC Samarinda vs Persatuan sepak bola Indonesia Kediri" tvg-logo="https://media2.16m50.tv/media/club/21966.webp" group-title="truct-tiep live",Borneo FC Samarinda vs Persatuan sepak bola Indonesia Kediri [19:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14302270_1ecb3095c1b42fe710ac0e5aa9f18e0b_autoChange.m3u8?auth_key=1795967970-0-0-dc75c9c708f3a49b4d9a3f74da684e3e
+https://live.hztx2020.com/live/14302270_1ecb3095c1b42fe710ac0e5aa9f18e0b_autoChange.m3u8?auth_key=1795968096-0-0-4be59aa9593eec5bc6879522990fa5e4
 #EXTINF:-1 tvg-id="" tvg-name="Neftekhimik Nizhnekamsk vs FC Pari Nizhniy Novgorod" tvg-logo="https://media2.16m50.tv/media/club/6596.webp" group-title="truct-tiep live",Neftekhimik Nizhnekamsk vs FC Pari Nizhniy Novgorod [19:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
