@@ -31,3 +31,7 @@ https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoChange.m3u8?auth_key=1796007911-0-0-8b5823a055037725e807aafb474d48ca
+#EXTINF:-1 tvg-id="" tvg-name="Argentina Women vs Germany Women" tvg-logo="https://media2.16m50.tv/media/club/518.webp" group-title="truct-tiep live",Argentina Women vs Germany Women [06:15 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14636671_f518a5af6a9b9d23a64034183c6cac4d_autoChange.m3u8?auth_key=1796007908-0-0-a893525e453925fec6815fec66643129
