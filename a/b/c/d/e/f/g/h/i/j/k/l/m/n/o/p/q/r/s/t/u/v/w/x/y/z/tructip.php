@@ -3,6 +3,10 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14342720_79aa0c35a23a3aa65a08b9c0bf5513c7_autoChange.m3u8?auth_key=1795926582-0-0-97d1f96f4e69d60722e173ed4d80799e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",LIVE Velez Sarsfield vs CA Independiente [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoChange.m3u8?auth_key=1795926582-0-0-412bc44ef28374c460c0b2c2ae3c9e72
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Tampa Bay Sun Women vs Sporting JAX Women" tvg-logo="https://media2.16m50.tv/media/club/8472.webp" group-title="truct-tiep live",LIVE Tampa Bay Sun Women vs Sporting JAX Women [73']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -47,3 +51,11 @@ https://live1.hztx2020.com/live/14718513_cd61f9ed030652a7019f0233f4a09c2a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795926584-0-0-75f35c27f314a815a5750759f439549c
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Independiente Santa Fe vs Atletico Nacional Medellin" tvg-logo="https://media2.16m50.tv/media/club/9296.webp" group-title="truct-tiep live",LIVE Independiente Santa Fe vs Atletico Nacional Medellin [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14718720_bc32a52a194ae8c542bac19e594b7297_autoChange.m3u8?auth_key=1795926584-0-0-b6de3a8542bca6baed6e270fd40a41fd
+#EXTINF:-1 tvg-id="" tvg-name="Atlas vs Toluca" tvg-logo="https://media2.16m50.tv/media/club/681.webp" group-title="truct-tiep live",Atlas vs Toluca [08:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14727189_91db4a6006c272cc53e4138f601a7c0b_autoChange.m3u8?auth_key=1795928026-0-0-375d8a0b692d097ff82c05015f1c840f
