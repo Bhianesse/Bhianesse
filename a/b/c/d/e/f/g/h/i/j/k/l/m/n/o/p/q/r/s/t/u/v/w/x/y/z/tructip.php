@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cibao FC vs Atletico Vega Real" tvg-logo="https://media2.16m50.tv/media/club/7245.webp" group-title="truct-tiep live",LIVE Cibao FC vs Atletico Vega Real [110']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14669213_17e19ad7d8ea1976cfee079c0a783538_autoChange.m3u8?auth_key=1795922988-0-0-045915040d9e14f0dba797defa532600
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Club Sportivo Trinidense vs Deportivo Recoleta" tvg-logo="https://media2.16m50.tv/media/club/645.webp" group-title="truct-tiep live",LIVE Club Sportivo Trinidense vs Deportivo Recoleta [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -11,6 +15,10 @@ https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14042851_616050a072f76bc84268de5445d66df5_autoChange.m3u8?auth_key=1795922987-0-0-40b4284368967f933d51bc35ad2e5698
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Brooklyn City Women vs Lexington SC Women" tvg-logo="https://media2.16m50.tv/media/club/4936.webp" group-title="truct-tiep live",LIVE Brooklyn City Women vs Lexington SC Women [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14042848_dcd030a9db38fd7dc36a2790885987d8_autoChange.m3u8?auth_key=1795922987-0-0-931d0417df8b77f28e5fbb6a58212695
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fort Lauderdale Utd Women vs DC Power Women" tvg-logo="https://media2.16m50.tv/media/club/26834.webp" group-title="truct-tiep live",LIVE Fort Lauderdale Utd Women vs DC Power Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -39,7 +47,11 @@ https://live1.hztx2020.com/live/14718513_cd61f9ed030652a7019f0233f4a09c2a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13457925_541a1b7219ced10b9089ee04e321ac50_autoChange.m3u8?auth_key=1795922988-0-0-e05b3aa415dd8a7c9de51e79ddfc7524
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Nacional Potosi vs Oriente Petrolero" tvg-logo="https://media2.16m50.tv/media/club/620.webp" group-title="truct-tiep live",LIVE Nacional Potosi vs Oriente Petrolero [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14559559_21fcf9a962544061205d991e345131cd_autoChange.m3u8?auth_key=1795925149-0-0-b3baddf8ae10cfe3e2d6cef08ed83250
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Botafogo - RJ vs Bahia - BA" tvg-logo="https://media2.16m50.tv/media/club/14323.webp" group-title="truct-tiep live",LIVE Botafogo - RJ vs Bahia - BA [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795925032-0-0-99eeb9368f33c17a530e3ae06a1963a2
+https://live.hztx2020.com/live/13391561_a41f3cd3c255a0a589d5e1eb41d435e4_autoChange.m3u8?auth_key=1795925149-0-0-d974b2f0afaa3fbffb88bb21acdab479
