@@ -1,4 +1,24 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Machida Zelvia vs Tokyo Verdy" tvg-logo="https://media2.16m50.tv/media/club/7593.webp" group-title="truct-tiep live",LIVE Machida Zelvia vs Tokyo Verdy [65']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14062071_ad111c683e14f0b9e0d5954f131efe48_autoChange.m3u8?auth_key=1795955364-0-0-021906051cc25f1878831d0e41de644d
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ding an Team vs Chengmai Team" tvg-logo="https://media2.16m50.tv/media/club/26263.webp" group-title="truct-tiep live",LIVE Ding an Team vs Chengmai Team [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/o17pji465jmby7j_081db3f890e6819617da37e0b22ece29_autoChange.m3u8?auth_key=1795955362-0-0-390ef00e8f52fa9e478c7b77d4f4e82c
+#EXTINF:-1 tvg-id="" tvg-name="LIVE South China AA vs Hoi King" tvg-logo="https://media2.16m50.tv/media/club/5446.webp" group-title="truct-tiep live",LIVE South China AA vs Hoi King [65']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14377950_b1eec784fbd8c31dd2dab025c867815a_autoChange.m3u8?auth_key=1795957167-0-0-98c0b59f6abd45c94902cc6b42c534c7
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Wenchang Team vs Qionghai Team" tvg-logo="https://media2.16m50.tv/media/club/26183.webp" group-title="truct-tiep live",LIVE Wenchang Team vs Qionghai Team [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/jr7owiyxer4sgq0_de86edc67248a5bd0b1b89d426e9cc0a_autoChange.m3u8?auth_key=1795955362-0-0-08c1417f4bc86ef181d1e1115d2d0bb0
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Incheon United Club vs Gangwon FC" tvg-logo="https://media2.16m50.tv/media/club/2163.webp" group-title="truct-tiep live",LIVE Incheon United Club vs Gangwon FC [65']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14624251_709dddded9a4997c6b606361c171690c_autoChange.m3u8?auth_key=1795955361-0-0-fa4b792d7ce24172d5899c990365b8fe
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Tuloy FC vs Azkals Development Team" tvg-logo="https://media2.16m50.tv/media/club/5535.webp" group-title="truct-tiep live",LIVE Tuloy FC vs Azkals Development Team [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -10,11 +30,11 @@ https://live.hztx2020.com/live/14716029_5797bf1e3570bfae4e580549c66af738_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hong Kong Football Club vs Hong Kong Rangers" tvg-logo="https://media2.16m50.tv/media/club/22876.webp" group-title="truct-tiep live",LIVE Hong Kong Football Club vs Hong Kong Rangers [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14243932_6009e6f48adc7898092881e518a017e0_autoChange.m3u8?auth_key=1795957046-0-0-2fc62aba7f751d2cf908d19d9cd3551e
+https://live.hztx2020.com/live/14243932_6009e6f48adc7898092881e518a017e0_autoChange.m3u8?auth_key=1795957169-0-0-26d37fb652c294a9cf95f4e0b17da5e6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSIS Semarang vs PSGC Ciamis" tvg-logo="https://media2.16m50.tv/media/club/12304.webp" group-title="truct-tiep live",LIVE PSIS Semarang vs PSGC Ciamis [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14362681_81a0812d39e9d8943957dc91d8401d7c_autoChange.m3u8?auth_key=1795957046-0-0-3453b4744a21804b81393c2a02f61b40
+https://live1.hztx2020.com/live/14362681_81a0812d39e9d8943957dc91d8401d7c_autoChange.m3u8?auth_key=1795957169-0-0-6fc1f224139525d39440363f3d0fa54a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Arema FC vs Persebaya Surabaya" tvg-logo="https://media2.16m50.tv/media/club/1235.webp" group-title="truct-tiep live",LIVE Arema FC vs Persebaya Surabaya [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -26,4 +46,4 @@ https://live1.hztx2020.com/live/14302262_55c2a73846a58cdacf3d8b8b54cf12a2_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Termez Surkhon vs Lokomotiv Tashkent" tvg-logo="https://media2.16m50.tv/media/club/787.webp" group-title="truct-tiep live",Termez Surkhon vs Lokomotiv Tashkent [16:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13534461_302ef82c80a139fb62614553d4b064de_autoChange.m3u8?auth_key=1795957047-0-0-b3ea2938ec4a362ad5fe086488f6abdf
+https://live1.hztx2020.com/live/13534461_302ef82c80a139fb62614553d4b064de_autoChange.m3u8?auth_key=1795957189-0-0-904edcc122125b2a8551fb57b5f8fc05
