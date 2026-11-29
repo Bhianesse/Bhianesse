@@ -15,6 +15,10 @@ https://live1.hztx2020.com/live/14062071_ad111c683e14f0b9e0d5954f131efe48_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/o17pji465jmby7j_081db3f890e6819617da37e0b22ece29_autoChange.m3u8?auth_key=1795955362-0-0-390ef00e8f52fa9e478c7b77d4f4e82c
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Wenchang Team vs Qionghai Team" tvg-logo="https://media2.16m50.tv/media/club/26183.webp" group-title="truct-tiep live",LIVE Wenchang Team vs Qionghai Team [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/jr7owiyxer4sgq0_de86edc67248a5bd0b1b89d426e9cc0a_autoChange.m3u8?auth_key=1795955362-0-0-08c1417f4bc86ef181d1e1115d2d0bb0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dongfang Team vs Sanya Team" tvg-logo="https://media2.16m50.tv/media/club/26262.webp" group-title="truct-tiep live",LIVE Dongfang Team vs Sanya Team [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,10 +27,6 @@ https://live.hztx2020.com/live/527r3i308ngi47e_e131d8cbbacd426dd28794100104aef7_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14624251_709dddded9a4997c6b606361c171690c_autoChange.m3u8?auth_key=1795955361-0-0-fa4b792d7ce24172d5899c990365b8fe
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Thái Lan vs Hong Kong Trung quốc" tvg-logo="https://media2.16m50.tv/media/club/12390.webp" group-title="truct-tiep live",LIVE Thái Lan vs Hong Kong Trung quốc [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14416873_98dae4a86f4cf5f7649b6be5ccc81a81_autoChange.m3u8?auth_key=1795956469-0-0-34e5fca5db05965bbd9896262e876cec
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Tuloy FC vs Azkals Development Team" tvg-logo="https://media2.16m50.tv/media/club/5535.webp" group-title="truct-tiep live",LIVE Tuloy FC vs Azkals Development Team [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -38,7 +38,15 @@ https://live.hztx2020.com/live/14716029_5797bf1e3570bfae4e580549c66af738_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hong Kong Football Club vs Hong Kong Rangers" tvg-logo="https://media2.16m50.tv/media/club/22876.webp" group-title="truct-tiep live",LIVE Hong Kong Football Club vs Hong Kong Rangers [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14243932_6009e6f48adc7898092881e518a017e0_autoChange.m3u8?auth_key=1795956468-0-0-fdfc9b83c2a4c9bafe325086ae4cd92e
+https://live.hztx2020.com/live/14243932_6009e6f48adc7898092881e518a017e0_autoChange.m3u8?auth_key=1795956580-0-0-451635cae0cee073df129e93d9ce5193
+#EXTINF:-1 tvg-id="" tvg-name="LIVE PSIS Semarang vs PSGC Ciamis" tvg-logo="https://media2.16m50.tv/media/club/12304.webp" group-title="truct-tiep live",LIVE PSIS Semarang vs PSGC Ciamis [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14362681_81a0812d39e9d8943957dc91d8401d7c_autoChange.m3u8?auth_key=1795956580-0-0-39c495c390ad97cbc9b460edbbfafcea
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Arema FC vs Persebaya Surabaya" tvg-logo="https://media2.16m50.tv/media/club/1235.webp" group-title="truct-tiep live",LIVE Arema FC vs Persebaya Surabaya [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14302263_7fb966f0426a941717300262f8d45733_autoChange.m3u8?auth_key=1795955384-0-0-c2b2dab7474c9e473b66a3010499369a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persita Tangerang vs Persib Bandung" tvg-logo="https://media2.16m50.tv/media/club/3492.webp" group-title="truct-tiep live",LIVE Persita Tangerang vs Persib Bandung [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
