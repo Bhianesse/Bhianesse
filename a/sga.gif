@@ -152,46 +152,6 @@ https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhwclgcp9d/
 #EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | Players Champ: Day 3 Evening Session [Deutsch] | 30-11-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | Players Champ: Day 3 Evening Session [Deutsch] | 30-11-2026 02:00 WIB
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhwclgcp9d/out/v1/a7ac9281b7a8433195ca265c62573519/cenc.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rosario Central vs Barracas Central [Español] [HD] | 30-11-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rosario Central vs Barracas Central [Español] [HD] | 30-11-2026 03:00 WIB
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rosario Central vs Barracas Central [Español] [HD] | 30-11-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rosario Central vs Barracas Central [Español] [HD] | 30-11-2026 03:00 WIB
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rosario Central vs Barracas Central [Español] [HD] | 30-11-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rosario Central vs Barracas Central [Español] [HD] | 30-11-2026 03:00 WIB
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rosario Central vs Barracas Central [Español] | 30-11-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rosario Central vs Barracas Central [Español] | 30-11-2026 03:00 WIB
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rosario Central vs Barracas Central [Español] | 30-11-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rosario Central vs Barracas Central [Español] | 30-11-2026 03:00 WIB
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -285,80 +245,40 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ubuodl7ab3/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=73db754b55dbb1cc41fa32aacf36758b:599033c93c916aa8a4bf56312e1935d6
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 1 | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 1 | 30-11-2026 04:05 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | 30-11-2026 04:05 WIB
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ubuodl7ab3/out/v1/069cf6096a054807bcfc926f585dc4c5/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 2 | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 2 | 30-11-2026 04:05 WIB
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=73db754b55dbb1cc41fa32aacf36758b:599033c93c916aa8a4bf56312e1935d6
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 1 | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 1 | 30-11-2026 04:05 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | 30-11-2026 04:05 WIB
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ubuodl7ab3/out/v1/069cf6096a054807bcfc926f585dc4c5/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 2 | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 2 | 30-11-2026 04:05 WIB
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=73db754b55dbb1cc41fa32aacf36758b:599033c93c916aa8a4bf56312e1935d6
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 1 | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 1 | 30-11-2026 04:05 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | 30-11-2026 04:05 WIB
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ubuodl7ab3/out/v1/069cf6096a054807bcfc926f585dc4c5/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 2 | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots [HD] | Video 2 | 30-11-2026 04:05 WIB
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=73db754b55dbb1cc41fa32aacf36758b:599033c93c916aa8a4bf56312e1935d6
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots | Video 1 | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots | Video 1 | 30-11-2026 04:05 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots | 30-11-2026 04:05 WIB
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ubuodl7ab3/out/v1/069cf6096a054807bcfc926f585dc4c5/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots | Video 2 | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots | Video 2 | 30-11-2026 04:05 WIB
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=73db754b55dbb1cc41fa32aacf36758b:599033c93c916aa8a4bf56312e1935d6
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots | Video 1 | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots | Video 1 | 30-11-2026 04:05 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots | 30-11-2026 04:05 WIB
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ubuodl7ab3/out/v1/069cf6096a054807bcfc926f585dc4c5/cenc.mpd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Chargers vs New England Patriots | Video 2 | 30-11-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Chargers vs New England Patriots | Video 2 | 30-11-2026 04:05 WIB
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
