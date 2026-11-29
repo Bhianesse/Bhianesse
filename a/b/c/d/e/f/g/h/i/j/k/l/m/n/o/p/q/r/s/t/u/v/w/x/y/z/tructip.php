@@ -54,24 +54,24 @@ https://live1.hztx2020.com/live/14102821_842510797818457c5b51b6c8e6e1a009_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE D. Concepcion vs Universidad de Chile" tvg-logo="https://media2.16m50.tv/media/club/1840.webp" group-title="truct-tiep live",LIVE D. Concepcion vs Universidad de Chile [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796001651-0-0-ee3a5e229dad3dcd651ad5eace930db6
+https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796001956-0-0-404d50e48ba53db2a9a45b955aabf3b2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Univ Catolica vs Huachipato" tvg-logo="https://media2.16m50.tv/media/club/5256.webp" group-title="truct-tiep live",LIVE Univ Catolica vs Huachipato [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796001651-0-0-9b10f2a99a2cdd5481767d446dd69bc4
+https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796001956-0-0-c202a470a68f83f3353c84e6921c1268
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bolivar vs Always Ready" tvg-logo="https://media2.16m50.tv/media/club/1472.webp" group-title="truct-tiep live",LIVE Bolivar vs Always Ready [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14559561_4b395809167de7d403a8201688c39b07_autoChange.m3u8?auth_key=1796001652-0-0-51828e963c5f8ab34b1f307d67ebe0f6
+https://live.hztx2020.com/live/14559561_4b395809167de7d403a8201688c39b07_autoChange.m3u8?auth_key=1796001956-0-0-11b6a97baf1452f6c82ff8b5dcc32fe0
 #EXTINF:-1 tvg-id="" tvg-name="Internacional - RS vs Red Bull Bragantino" tvg-logo="https://media2.16m50.tv/media/club/14862.webp" group-title="truct-tiep live",Internacional - RS vs Red Bull Bragantino [04:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13391566_971e6097e6af0270dd549bf22cc2a4d4_autoChange.m3u8?auth_key=1796001652-0-0-252e199b6857e82476855e189506b19f
+https://live2.hztx2020.com/live/13391566_971e6097e6af0270dd549bf22cc2a4d4_autoChange.m3u8?auth_key=1796001956-0-0-b8d74ed42ded2cdf7dd3105d322bb852
 #EXTINF:-1 tvg-id="" tvg-name="Corinthians - SP vs Grêmio - RS" tvg-logo="https://media2.16m50.tv/media/club/14325.webp" group-title="truct-tiep live",Corinthians - SP vs Grêmio - RS [04:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13391563_1e12e296ed81475e4f4b24f701b01d54_autoChange.m3u8?auth_key=1796001652-0-0-1d834e911e0919faee949175183c4a7f
+https://live.hztx2020.com/live/13391563_1e12e296ed81475e4f4b24f701b01d54_autoChange.m3u8?auth_key=1796001956-0-0-a9232e52ad87950fc9fa12afa83656a1
 #EXTINF:-1 tvg-id="" tvg-name="Mirassol - SP vs Athletico Paranaense - PR" tvg-logo="https://media2.16m50.tv/media/club/14327.webp" group-title="truct-tiep live",Mirassol - SP vs Athletico Paranaense - PR [04:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13391567_e81779b7c3e7a6a706d318133b51ce59_autoChange.m3u8?auth_key=1796001652-0-0-ef0bc959e47e70ffcc69390e5e81cfa8
+https://live1.hztx2020.com/live/13391567_e81779b7c3e7a6a706d318133b51ce59_autoChange.m3u8?auth_key=1796001956-0-0-59437c3a01b32ebc1cf04da956047c41
