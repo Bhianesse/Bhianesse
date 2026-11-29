@@ -83,3 +83,19 @@ https://live1.hztx2020.com/live/14728986_3dd71feb66b483281db3cee381e138be_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14075843_497366d69208dabea192f32a6c7c6957_autoChange.m3u8?auth_key=1795973731-0-0-da9025282591bedf3b2d93625ee6fe98
+#EXTINF:-1 tvg-id="" tvg-name="HNK Gorica vs Dinamo Zagreb" tvg-logo="https://media2.16m50.tv/media/club/96.webp" group-title="truct-tiep live",HNK Gorica vs Dinamo Zagreb [21:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/13971872_28ddb24e3e9c1dee3d8c05f8c136fc4a_autoChange.m3u8?auth_key=1795974711-0-0-faddfd99f3df9a9c099f664369541f6e
+#EXTINF:-1 tvg-id="" tvg-name="Vasteras SK FK vs Hammarby" tvg-logo="https://media2.16m50.tv/media/club/7530.webp" group-title="truct-tiep live",Vasteras SK FK vs Hammarby [21:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/13537506_0c48a93e9342ed0c31f4b35c854097f3_autoChange.m3u8?auth_key=1795974711-0-0-0a176a249018b26ac744dde9fcacec03
+#EXTINF:-1 tvg-id="" tvg-name="Al Jolan SC vs Erbil SC" tvg-logo="https://media2.16m50.tv/media/club/7145.webp" group-title="truct-tiep live",Al Jolan SC vs Erbil SC [21:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/75949160_a0a6b44b63f259bb7d7c74a7d965ed94_autoChange.m3u8?auth_key=1795974688-0-0-888778483b6d09c4ffbffd8166f4e50c
+#EXTINF:-1 tvg-id="" tvg-name="FC Felgueiras vs Porto B" tvg-logo="https://media2.16m50.tv/media/club/5873.webp" group-title="truct-tiep live",FC Felgueiras vs Porto B [21:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14103253_99f0cc9b11aeb0fd708e6564259c9d9f_autoChange.m3u8?auth_key=1795974479-0-0-0f9d5553b478f045d9ada33edad46aa0
