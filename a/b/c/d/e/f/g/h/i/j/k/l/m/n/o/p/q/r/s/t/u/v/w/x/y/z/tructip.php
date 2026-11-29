@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE UTS Union Touarga Sport Rabat vs KACM Marrakech" tvg-logo="https://media2.16m50.tv/media/club/7336.webp" group-title="truct-tiep live",LIVE UTS Union Touarga Sport Rabat vs KACM Marrakech [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14729822_0d4b87f9837af360f351f8ce6c79b79c_autoChange.m3u8?auth_key=1796001959-0-0-cc346d359ede86082848289280850606
-#EXTINF:-1 tvg-id="" tvg-name="LIVE CA Rosario Central vs CA Barracas Central" tvg-logo="https://media2.16m50.tv/media/club/21855.webp" group-title="truct-tiep live",LIVE CA Rosario Central vs CA Barracas Central [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14671128_a5cd43d846d5325d89c30289ebb2168c_autoChange.m3u8?auth_key=1796001959-0-0-aa741a8e47e06049e772af39fa9e8555
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sport Huancayo vs Universitario De Deportes" tvg-logo="https://media2.16m50.tv/media/club/4833.webp" group-title="truct-tiep live",LIVE Sport Huancayo vs Universitario De Deportes [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,14 +11,6 @@ https://live5.hztx2020.com/live/14574107_15368a2a13371bca7d65fafdab7b2b2c_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14574104_5efa063f839c599e453daef4da365942_autoChange.m3u8?auth_key=1796001959-0-0-24d913db85bda206574a73b125320197
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Humble Lions vs Montego Bay Utd" tvg-logo="https://media2.16m50.tv/media/club/23988.webp" group-title="truct-tiep live",LIVE Humble Lions vs Montego Bay Utd [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14574106_396310610de7594387b60227be72e4a5_autoChange.m3u8?auth_key=1796001959-0-0-fad8461673699a37e900f769d3b43427
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Real Sociedad vs Sevilla FC" tvg-logo="https://media2.16m50.tv/media/club/453.webp" group-title="truct-tiep live",LIVE Real Sociedad vs Sevilla FC [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14090800_6444700e83667899387f2d2ffcc01f59_autoChange.m3u8?auth_key=1796001959-0-0-19283c6e4b687ba54155930dc6d722b2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cerro Porteno vs Club Guaraní" tvg-logo="https://media2.16m50.tv/media/club/5170.webp" group-title="truct-tiep live",LIVE Cerro Porteno vs Club Guaraní [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -47,10 +31,6 @@ https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14559561_4b395809167de7d403a8201688c39b07_autoChange.m3u8?auth_key=1796001956-0-0-11b6a97baf1452f6c82ff8b5dcc32fe0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Internacional - RS vs Red Bull Bragantino" tvg-logo="https://media2.16m50.tv/media/club/14862.webp" group-title="truct-tiep live",LIVE Internacional - RS vs Red Bull Bragantino [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13391566_971e6097e6af0270dd549bf22cc2a4d4_autoChange.m3u8?auth_key=1796001956-0-0-b8d74ed42ded2cdf7dd3105d322bb852
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Corinthians - SP vs Grêmio - RS" tvg-logo="https://media2.16m50.tv/media/club/14325.webp" group-title="truct-tiep live",LIVE Corinthians - SP vs Grêmio - RS [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
