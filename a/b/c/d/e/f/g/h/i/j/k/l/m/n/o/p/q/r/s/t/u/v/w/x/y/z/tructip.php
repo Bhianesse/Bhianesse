@@ -63,10 +63,6 @@ https://live1.hztx2020.com/live/14241050_bdcf915ae612ff838095f5d16735ea4f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14196202_88d59b4aa4baac1b436eaa81eb73533b_autoChange.m3u8?auth_key=1795969785-0-0-40ebf9cea506f8fba97ac797fce71f9f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Mông Cổ vs Malaysia" tvg-logo="https://media2.16m50.tv/media/club/21977.webp" group-title="truct-tiep live",LIVE Mông Cổ vs Malaysia [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14416870_641b341ba25480241663a0d304ccda40_autoChange.m3u8?auth_key=1795970490-0-0-7175390589b277167b132864d3f5a116
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sogdiana Jizak vs Navbahor Namangan" tvg-logo="https://media2.16m50.tv/media/club/1266.webp" group-title="truct-tiep live",LIVE Sogdiana Jizak vs Navbahor Namangan [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
