@@ -38,11 +38,11 @@ https://live.hztx2020.com/live/14716029_5797bf1e3570bfae4e580549c66af738_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hong Kong Football Club vs Hong Kong Rangers" tvg-logo="https://media2.16m50.tv/media/club/22876.webp" group-title="truct-tiep live",LIVE Hong Kong Football Club vs Hong Kong Rangers [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14243932_6009e6f48adc7898092881e518a017e0_autoChange.m3u8?auth_key=1795955730-0-0-d5672a940821f902a1dc894877f6105b
+https://live.hztx2020.com/live/14243932_6009e6f48adc7898092881e518a017e0_autoChange.m3u8?auth_key=1795955851-0-0-a81479da53c807bc849063121ba51a72
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSIS Semarang vs PSGC Ciamis" tvg-logo="https://media2.16m50.tv/media/club/12304.webp" group-title="truct-tiep live",LIVE PSIS Semarang vs PSGC Ciamis [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14362681_81a0812d39e9d8943957dc91d8401d7c_autoChange.m3u8?auth_key=1795955730-0-0-13fcd6dda1c3bdece7d1ab9ace48b629
+https://live1.hztx2020.com/live/14362681_81a0812d39e9d8943957dc91d8401d7c_autoChange.m3u8?auth_key=1795955869-0-0-25debf72581c857e643631094ee66438
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Arema FC vs Persebaya Surabaya" tvg-logo="https://media2.16m50.tv/media/club/1235.webp" group-title="truct-tiep live",LIVE Arema FC vs Persebaya Surabaya [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
