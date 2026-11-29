@@ -43,3 +43,7 @@ https://live.hztx2020.com/live/14360624_a5eccbc90691df2247b28b2c9923434d_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360623_14618085701dea4614cf4e88cfbec53f_autoChange.m3u8?auth_key=1795958989-0-0-1363f5c590675d7747bc382f631b6aa5
+#EXTINF:-1 tvg-id="" tvg-name="FC HOGO Hertha Wels vs FAC WIEN" tvg-logo="https://media2.16m50.tv/media/club/3557.webp" group-title="truct-tiep live",FC HOGO Hertha Wels vs FAC WIEN [16:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14086727_bd98bbdcb48056c20f37e358970beefb_autoChange.m3u8?auth_key=1795959229-0-0-9df1b0433a32e6d2c83f47534dbd5fad
