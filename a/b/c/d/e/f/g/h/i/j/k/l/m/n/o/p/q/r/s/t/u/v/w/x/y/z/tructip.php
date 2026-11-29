@@ -23,6 +23,10 @@ https://live.hztx2020.com/live/14718720_bc32a52a194ae8c542bac19e594b7297_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77243754_111864ff1a3ff34a7a2051faa015f0ad_autoChange.m3u8?auth_key=1795930183-0-0-cc2bbdd2cf8750cdcab659e537c597a5
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Atlas vs Toluca" tvg-logo="https://media2.16m50.tv/media/club/681.webp" group-title="truct-tiep live",LIVE Atlas vs Toluca [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14727189_91db4a6006c272cc53e4138f601a7c0b_autoChange.m3u8?auth_key=1795930182-0-0-237861dbd63dc95de1008f50a7f42d41
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Instituto de Córdoba vs River Plate" tvg-logo="https://media2.16m50.tv/media/club/5063.webp" group-title="truct-tiep live",LIVE Instituto de Córdoba vs River Plate [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
