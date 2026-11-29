@@ -1,13 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE SC Poltava vs Fenix Mariupol" tvg-logo="https://media2.16m50.tv/media/club/5858.webp" group-title="truct-tiep live",LIVE SC Poltava vs Fenix Mariupol [114']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14188498_cee51ded713e0de28872cec850543808_autoChange.m3u8?auth_key=1795969774-0-0-010b2d751184517037485f83f001e797
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nasaf Qarshi vs FC OKMK Olmaliq" tvg-logo="https://media2.16m50.tv/media/club/1267.webp" group-title="truct-tiep live",LIVE Nasaf Qarshi vs FC OKMK Olmaliq [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13534457_dfc3918d42dfefa313f9083c6f7725e2_autoChange.m3u8?auth_key=1795969775-0-0-3396fde19865c2e9acbc7d9c90f10f7c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Leningradets vs Volga Ulyanovsk" tvg-logo="https://media2.16m50.tv/media/club/5845.webp" group-title="truct-tiep live",LIVE FC Leningradets vs Volga Ulyanovsk [67']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Leningradets vs Volga Ulyanovsk" tvg-logo="https://media2.16m50.tv/media/club/5845.webp" group-title="truct-tiep live",LIVE FC Leningradets vs Volga Ulyanovsk [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/2424344_6fb7ce6bc133fb2e0d982b9257983369_autoChange.m3u8?auth_key=1795969775-0-0-d39bf7c3542c2f3388b1ec2a0792ee62
@@ -59,6 +55,10 @@ https://live1.hztx2020.com/live/14241050_bdcf915ae612ff838095f5d16735ea4f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14196202_88d59b4aa4baac1b436eaa81eb73533b_autoChange.m3u8?auth_key=1795969785-0-0-40ebf9cea506f8fba97ac797fce71f9f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Mông Cổ vs Malaysia" tvg-logo="https://media2.16m50.tv/media/club/21977.webp" group-title="truct-tiep live",LIVE Mông Cổ vs Malaysia [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14416870_641b341ba25480241663a0d304ccda40_autoChange.m3u8?auth_key=1795970678-0-0-660dd2c2bb1f5a9b7a9c483dab676587
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sogdiana Jizak vs Navbahor Namangan" tvg-logo="https://media2.16m50.tv/media/club/1266.webp" group-title="truct-tiep live",LIVE Sogdiana Jizak vs Navbahor Namangan [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -95,3 +95,7 @@ https://live1.hztx2020.com/live/14184610_8f584bff813ae9b4c1ce80db9d1ad3db_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14512665_957415cdd89c3c4096e170feb7bac902_autoChange.m3u8?auth_key=1795969860-0-0-afbc77d248d74bd1eb9c8a19c6d4bb97
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Muang Loei United vs PT Satun FC" tvg-logo="https://media2.16m50.tv/media/club/2433.webp" group-title="truct-tiep live",LIVE Muang Loei United vs PT Satun FC [67']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14241049_6fada5fdeb2a460cee59a6fca051912e_autoChange.m3u8?auth_key=1795969787-0-0-c4a9b42a0e6d4c56b59a422c6757f0cc
