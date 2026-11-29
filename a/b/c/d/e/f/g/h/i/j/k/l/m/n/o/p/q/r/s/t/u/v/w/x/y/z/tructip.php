@@ -106,7 +106,7 @@ https://live.hztx2020.com/live/14099487_1198385e70adeb26f2fb98ed67f55aeb_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Viktoria Köln vs Fortuna Köln" tvg-logo="https://media2.16m50.tv/media/club/1441.webp" group-title="truct-tiep live",LIVE FC Viktoria Köln vs Fortuna Köln [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14142782_dd56bdceb9650d3ff49de79657394b02_autoChange.m3u8?auth_key=1795973136-0-0-ef29fdb75655eef5f99e0727f6a55492
+https://live.hztx2020.com/live/14142782_dd56bdceb9650d3ff49de79657394b02_autoChange.m3u8?auth_key=1795973263-0-0-4d3aa13fdb508117da224746f3b39542
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Eintracht Braunschweig vs VfL Wolfsburg" tvg-logo="https://media2.16m50.tv/media/club/2928.webp" group-title="truct-tiep live",LIVE Eintracht Braunschweig vs VfL Wolfsburg [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -122,4 +122,4 @@ https://live1.hztx2020.com/live/14099737_3bcf085f5bafeac29887f9d1eb527940_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Fredrikstad vs Aalesund FK" tvg-logo="https://media2.16m50.tv/media/club/7040.webp" group-title="truct-tiep live",Fredrikstad vs Aalesund FK [20:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13897479_5922faaa182fb22b74a910f19e56e79f_autoChange.m3u8?auth_key=1795973132-0-0-e2df9e0354534954d434eae05259ed96
+https://live.hztx2020.com/live/13897479_5922faaa182fb22b74a910f19e56e79f_autoChange.m3u8?auth_key=1795973259-0-0-0df98fbb05f11a52798dc318bc2a764b
