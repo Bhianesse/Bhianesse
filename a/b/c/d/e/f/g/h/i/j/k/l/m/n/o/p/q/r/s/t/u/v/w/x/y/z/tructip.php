@@ -3,7 +3,7 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360823_abebc315d6b78f0902a8a373d044f2b2_autoChange.m3u8?auth_key=1795966173-0-0-adf2f6b845524b19181328ac0eeb1019
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Orenburg vs Rodina Moscow" tvg-logo="https://media2.16m50.tv/media/club/20573.webp" group-title="truct-tiep live",LIVE FC Orenburg vs Rodina Moscow [70']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Orenburg vs Rodina Moscow" tvg-logo="https://media2.16m50.tv/media/club/20573.webp" group-title="truct-tiep live",LIVE FC Orenburg vs Rodina Moscow [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/2426674_e70b321102601bf0cb30868210ec24e3_autoChange.m3u8?auth_key=1795966172-0-0-b71f5c016fde58e08f7801ce5b7fdd44
@@ -11,7 +11,7 @@ https://live.hztx2020.com/live/2426674_e70b321102601bf0cb30868210ec24e3_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/2424685_6280add2aadfc5a8b8fa3f0b808207a0_autoChange.m3u8?auth_key=1795966172-0-0-a78b23cb7b236d95138fce79d0f5a807
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sassuolo U20 vs Inter Milan U20" tvg-logo="https://media2.16m50.tv/media/club/2435.webp" group-title="truct-tiep live",LIVE Sassuolo U20 vs Inter Milan U20 [66']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sassuolo U20 vs Inter Milan U20" tvg-logo="https://media2.16m50.tv/media/club/2435.webp" group-title="truct-tiep live",LIVE Sassuolo U20 vs Inter Milan U20 [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/527r3i4zr1ps47e_2a27f4856d5d5bfb05e0914c9ef5f961_autoChange.m3u8?auth_key=1795966175-0-0-c87bce00fdce4bce7bd2d93df1001af7
@@ -23,15 +23,15 @@ https://live.hztx2020.com/live/2424689_27dbfa9929aacd1c698dc59525c91fcf_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/2424683_aca74bf3275ce86f66562a245a304606_autoChange.m3u8?auth_key=1795966172-0-0-db625d0aa62588d9201cd0deef4bd7b3
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Pendikspor vs Iğdır FK" tvg-logo="https://media2.16m50.tv/media/club/1364.webp" group-title="truct-tiep live",LIVE Pendikspor vs Iğdır FK [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Pendikspor vs Iğdır FK" tvg-logo="https://media2.16m50.tv/media/club/1364.webp" group-title="truct-tiep live",LIVE Pendikspor vs Iğdır FK [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14159196_56aaffbd9d3c30ab512cad2cc7291e4e_autoChange.m3u8?auth_key=1795966176-0-0-8d4837f7cf23a0c01cc6d0d7cdebc548
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Shamakhi FK vs FK Gilan Gabala" tvg-logo="https://media2.16m50.tv/media/club/28.webp" group-title="truct-tiep live",LIVE Shamakhi FK vs FK Gilan Gabala [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Shamakhi FK vs FK Gilan Gabala" tvg-logo="https://media2.16m50.tv/media/club/28.webp" group-title="truct-tiep live",LIVE Shamakhi FK vs FK Gilan Gabala [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14215777_0a5f044f89568b0d88ce44df800a4b7d_autoChange.m3u8?auth_key=1795966176-0-0-112396a3ecb9d0086073db2d9eed4d1f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Corum FK vs Kocaelispor" tvg-logo="https://media2.16m50.tv/media/club/20121.webp" group-title="truct-tiep live",LIVE Corum FK vs Kocaelispor [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Corum FK vs Kocaelispor" tvg-logo="https://media2.16m50.tv/media/club/20121.webp" group-title="truct-tiep live",LIVE Corum FK vs Kocaelispor [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14302912_47f3bd71947bb120a322b9e93be6e9b1_autoChange.m3u8?auth_key=1795966175-0-0-9e7974adfdba26e5f7f1d57b1368769d
@@ -59,3 +59,7 @@ https://live.hztx2020.com/live/14437758_274ea2036d0f77327351988e924899d8_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14241051_f94c5dddf02e8d0636d74fb3d6ec4d75_autoChange.m3u8?auth_key=1795966174-0-0-e1b389ed5c4e469bfa78f39c5f51276f
+#EXTINF:-1 tvg-id="" tvg-name="HNK Cibalia vs NK Opatija" tvg-logo="https://media2.16m50.tv/media/club/5944.webp" group-title="truct-tiep live",HNK Cibalia vs NK Opatija [18:45 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14167839_99c5d79bc946fd19adcf704900c17d15_autoChange.m3u8?auth_key=1795966890-0-0-2a870aeca8d2722a059264f6d5cb9060
