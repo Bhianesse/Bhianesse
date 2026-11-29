@@ -11,7 +11,7 @@ https://live2.hztx2020.com/live/14247097_6b1c4ce3b6a7f9c1893c3b42847d52f2_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14067944_11af6019bd2c8df83f79921c1415db8f_autoChange.m3u8?auth_key=1795944574-0-0-74b35447b1c31a54200b8375ff713041
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Tokyo Verdy U21 vs Vissel Kobe U21" tvg-logo="https://media2.16m50.tv/media/club/25166.webp" group-title="truct-tiep live",LIVE Tokyo Verdy U21 vs Vissel Kobe U21 [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Tokyo Verdy U21 vs Vissel Kobe U21" tvg-logo="https://media2.16m50.tv/media/club/25166.webp" group-title="truct-tiep live",LIVE Tokyo Verdy U21 vs Vissel Kobe U21 [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/2426568_e46e32d0fb77091a496c2683e4b455a4_autoChange.m3u8?auth_key=1795944574-0-0-6108dd32a5dd914c11bd6feb1db7335f
@@ -19,66 +19,62 @@ https://live.hztx2020.com/live/2426568_e46e32d0fb77091a496c2683e4b455a4_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14239383_4f47618f034c3c58f1af6827635759dd_autoChange.m3u8?auth_key=1795944574-0-0-69c32d1aea28f761c0141ccddc493f72
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Briobecca Urayasu vs FC Tiamo Hirakata" tvg-logo="https://media2.16m50.tv/media/club/10141.webp" group-title="truct-tiep live",LIVE Briobecca Urayasu vs FC Tiamo Hirakata [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14239382_a53c12597e7f093569418e0812a24978_autoChange.m3u8?auth_key=1795944574-0-0-5575a5e70a99d9de258f89d7ffa797b0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE J-Lease FC vs Maruyasu Okazaki" tvg-logo="https://media2.16m50.tv/media/club/10632.webp" group-title="truct-tiep live",LIVE J-Lease FC vs Maruyasu Okazaki [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14239384_41844886c59ca0fff3d876f967511d23_autoChange.m3u8?auth_key=1795944574-0-0-bd705b3da9af4af624e56b4b43c102cd
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Nankatsu SC vs Gakunan F Mosuperio" tvg-logo="https://media2.16m50.tv/media/club/14069.webp" group-title="truct-tiep live",LIVE Nankatsu SC vs Gakunan F Mosuperio [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Nankatsu SC vs Gakunan F Mosuperio" tvg-logo="https://media2.16m50.tv/media/club/14069.webp" group-title="truct-tiep live",LIVE Nankatsu SC vs Gakunan F Mosuperio [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/m2q15i8e2dlfe76_1abe8617b7e35df6df8cc17ad1987dfb_autoChange.m3u8?auth_key=1795944574-0-0-a27aff155c3cdc5ea722e96d5b3b7c04
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Japan Women vs Brazil Women" tvg-logo="https://media2.16m50.tv/media/club/2637.webp" group-title="truct-tiep live",LIVE Japan Women vs Brazil Women [5']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Japan Women vs Brazil Women" tvg-logo="https://media2.16m50.tv/media/club/2637.webp" group-title="truct-tiep live",LIVE Japan Women vs Brazil Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14470413_280eed6d0deb29811d8ef7c19889d2bb_autoChange.m3u8?auth_key=1795944575-0-0-e3288a21bd6c4ab1bdbae5088f1e105e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Yokohama F. Marinos vs FC Tokyo" tvg-logo="https://media2.16m50.tv/media/club/1993.webp" group-title="truct-tiep live",LIVE Yokohama F. Marinos vs FC Tokyo [4']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14062076_765b2c4fb7f1537fa7688a0ea3ac8ba8_autoChange.m3u8?auth_key=1795944575-0-0-1ee5eefea9b10562ebf954c9b734e63f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Mito Hollyhock vs V-Varen Nagasaki" tvg-logo="https://media2.16m50.tv/media/club/2073.webp" group-title="truct-tiep live",LIVE Mito Hollyhock vs V-Varen Nagasaki [3']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14062072_96b1e0fb456496ec3e66e434d5f82962_autoChange.m3u8?auth_key=1795944575-0-0-6fe985573a12081be73401a70eeb0f71
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Chungnam Asan vs Busan I Park" tvg-logo="https://media2.16m50.tv/media/club/8635.webp" group-title="truct-tiep live",LIVE Chungnam Asan vs Busan I Park [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13533566_806ef6e95e1b3d020f6c50df3ff0f828_autoChange.m3u8?auth_key=1795944568-0-0-942455beb1579f7b71b8bf6f43bd37db
-#EXTINF:-1 tvg-id="" tvg-name="LIVE AC Nagano Parceiro vs Giravanz Kitakyushu" tvg-logo="https://media2.16m50.tv/media/club/5415.webp" group-title="truct-tiep live",LIVE AC Nagano Parceiro vs Giravanz Kitakyushu [3']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Reilac Shiga FC vs Ehime FC" tvg-logo="https://media2.16m50.tv/media/club/5432.webp" group-title="truct-tiep live",LIVE Reilac Shiga FC vs Ehime FC [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14247093_b53c81a98d0661c1fa0509fced41a01c_autoChange.m3u8?auth_key=1795945296-0-0-533d5a822da9b1732118a2da773efa2c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Gimpo FC vs Hwaseong FC" tvg-logo="https://media2.16m50.tv/media/club/5485.webp" group-title="truct-tiep live",LIVE Gimpo FC vs Hwaseong FC [Đang đá]
+https://live3.hztx2020.com/live/14247091_3973e8b55a682a42feeef8c210a514a3_autoChange.m3u8?auth_key=1795944569-0-0-e8e6b74cc7046ca6df4b13d10d873d4a
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Gyeongnam FC vs Seoul E-Land FC" tvg-logo="https://media2.16m50.tv/media/club/1991.webp" group-title="truct-tiep live",LIVE Gyeongnam FC vs Seoul E-Land FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13533568_cadbabfe84b8b849ff46fcbbfcf5ea83_autoChange.m3u8?auth_key=1795944568-0-0-5200c50615f55eede1a77a5efd2ad5bb
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Blaublitz Akita vs Yokohama FC" tvg-logo="https://media2.16m50.tv/media/club/5411.webp" group-title="truct-tiep live",LIVE Blaublitz Akita vs Yokohama FC [3']
+https://live1.hztx2020.com/live/13533569_0baf80f69bfe50a98fa94d74806d3cc0_autoChange.m3u8?auth_key=1795944568-0-0-ccd57affbbf23d19cac16bfc21a97baf
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Albirex Niigata vs Ventforet Kofu" tvg-logo="https://media2.16m50.tv/media/club/2010.webp" group-title="truct-tiep live",LIVE Albirex Niigata vs Ventforet Kofu [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14067936_54cab7ec73f66ed6dd861b6d694db3db_autoChange.m3u8?auth_key=1795944567-0-0-cd4feaa8398f1d996c119f4ef66f113b
+https://live1.hztx2020.com/live/14067937_e4c93eb9a4b792980819ff45304facfc_autoChange.m3u8?auth_key=1795944567-0-0-1bcaab3d90d7c46f03453312663d061b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Jeonnam Dragons vs Suwon Samsung Bluewings" tvg-logo="https://media2.16m50.tv/media/club/2159.webp" group-title="truct-tiep live",LIVE Jeonnam Dragons vs Suwon Samsung Bluewings [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/13533570_e229b5107574b38d5638a87e73e34d40_autoChange.m3u8?auth_key=1795944568-0-0-58aa7a0647dd9c06e916fd1a1b8fe17f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Fukushima United FC vs Gainare Tottori" tvg-logo="https://media2.16m50.tv/media/club/5414.webp" group-title="truct-tiep live",LIVE Fukushima United FC vs Gainare Tottori [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14247096_c618727908ad87c60759f3a7e7bdcedc_autoChange.m3u8?auth_key=1795944569-0-0-bac98d1e4af97b265113f7816ea90a85
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fagiano Okayama U21 vs Jubilo Iwata U21" tvg-logo="https://media2.16m50.tv/media/club/25251.webp" group-title="truct-tiep live",LIVE Fagiano Okayama U21 vs Jubilo Iwata U21 [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/74459154_9bb6c1cd7f731542f1b68ac85b9b7a7d_autoChange.m3u8?auth_key=1795944569-0-0-7602db90e9db328750cde82f4098a4a0
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cheonan City vs Daegu Football Club" tvg-logo="https://media2.16m50.tv/media/club/5484.webp" group-title="truct-tiep live",LIVE Cheonan City vs Daegu Football Club [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/13533565_164ae78d00e00b9b30a604e8d1a4252d_autoChange.m3u8?auth_key=1795944568-0-0-aa54728c9857febce745d8285cec5dc2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Shonan Bellmare vs Kataller Toyama" tvg-logo="https://media2.16m50.tv/media/club/1989.webp" group-title="truct-tiep live",LIVE Shonan Bellmare vs Kataller Toyama [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14067942_c6a7eb281d8fb7d56529b711ba3b2c8f_autoChange.m3u8?auth_key=1795944567-0-0-0319a62b9a6e89988b3fdaa77b7c4709
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Suwon Football Club vs Chungbuk Cheongju FC" tvg-logo="https://media2.16m50.tv/media/club/2164.webp" group-title="truct-tiep live",LIVE Suwon Football Club vs Chungbuk Cheongju FC [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13645592_83492e8372cff86ccd39ff5672f31bdc_autoChange.m3u8?auth_key=1795944568-0-0-fd4e0e3f77c00d98190787f5e899a1ab
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jubilo Iwata vs Tochigi City" tvg-logo="https://media2.16m50.tv/media/club/1995.webp" group-title="truct-tiep live",LIVE Jubilo Iwata vs Tochigi City [3']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Jubilo Iwata vs Tochigi City" tvg-logo="https://media2.16m50.tv/media/club/1995.webp" group-title="truct-tiep live",LIVE Jubilo Iwata vs Tochigi City [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14067939_f856a0cce8389b1e6d2618903f57efc2_autoChange.m3u8?auth_key=1795944576-0-0-2c7938e20b4bee42fcd2f484f20df2a4
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Kagoshima United vs Kamatamare Sanuki" tvg-logo="https://media2.16m50.tv/media/club/5413.webp" group-title="truct-tiep live",LIVE Kagoshima United vs Kamatamare Sanuki [4']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14247090_523ac85dc2758ee5c6a4ecd438bc4a64_autoChange.m3u8?auth_key=1795944569-0-0-e19e9e2aa79b504eebfd0bf88d71b251
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Yokogawa Musashino FC vs Iwate Grulla Morioka" tvg-logo="https://media2.16m50.tv/media/club/10142.webp" group-title="truct-tiep live",LIVE Yokogawa Musashino FC vs Iwate Grulla Morioka [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14239385_c71f4625622ba824126a0224890444ec_autoChange.m3u8?auth_key=1795944569-0-0-0b5165be7c3bbeebdcb35c92961cd419
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Tegevajaro Miyazaki vs Sagan Tosu" tvg-logo="https://media2.16m50.tv/media/club/1999.webp" group-title="truct-tiep live",LIVE Tegevajaro Miyazaki vs Sagan Tosu [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
