@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14669214_72a5bb795031c00c946bcbfb99b0838a_autoChange.m3u8?auth_key=1796001958-0-0-0aef015150bd689a712f0bd1bb36bfa7
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Como vs Juventus" tvg-logo="https://media2.16m50.tv/media/club/3677.webp" group-title="truct-tiep live",LIVE Como vs Juventus [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13980697_81f848f9d36172bd1e388bb5b52bc5c5_autoChange.m3u8?auth_key=1796001959-0-0-2ed4a3a587e41ba6b0b0d5048a181c45
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lyon vs AS Monaco" tvg-logo="https://media2.16m50.tv/media/club/923.webp" group-title="truct-tiep live",LIVE Lyon vs AS Monaco [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -47,7 +43,7 @@ https://live.hztx2020.com/live/14090800_6444700e83667899387f2d2ffcc01f59_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14342721_dbcf3e527286eac1f34f39ae6c20c105_autoChange.m3u8?auth_key=1796001956-0-0-523ced77cd0bb182e0de8b88bb88a7c9
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Porto vs Sporting CP" tvg-logo="https://media2.16m50.tv/media/club/7135.webp" group-title="truct-tiep live",LIVE FC Porto vs Sporting CP [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Porto vs Sporting CP" tvg-logo="https://media2.16m50.tv/media/club/7135.webp" group-title="truct-tiep live",LIVE FC Porto vs Sporting CP [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14102821_842510797818457c5b51b6c8e6e1a009_autoChange.m3u8?auth_key=1796001956-0-0-b36b1792eece39cc6ad31c41520719e8
@@ -55,10 +51,6 @@ https://live1.hztx2020.com/live/14102821_842510797818457c5b51b6c8e6e1a009_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796001956-0-0-404d50e48ba53db2a9a45b955aabf3b2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Univ Catolica vs Huachipato" tvg-logo="https://media2.16m50.tv/media/club/5256.webp" group-title="truct-tiep live",LIVE Univ Catolica vs Huachipato [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796001956-0-0-c202a470a68f83f3353c84e6921c1268
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bolivar vs Always Ready" tvg-logo="https://media2.16m50.tv/media/club/1472.webp" group-title="truct-tiep live",LIVE Bolivar vs Always Ready [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
