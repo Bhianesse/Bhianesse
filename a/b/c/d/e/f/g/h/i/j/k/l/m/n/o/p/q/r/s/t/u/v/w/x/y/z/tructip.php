@@ -15,10 +15,6 @@ https://live.hztx2020.com/live/14302263_7fb966f0426a941717300262f8d45733_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14302262_55c2a73846a58cdacf3d8b8b54cf12a2_autoChange.m3u8?auth_key=1795958965-0-0-ed35137e28ddd1549a4cb05472e7aab9
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Iran vs Philippines" tvg-logo="https://media2.16m50.tv/media/club/11416.webp" group-title="truct-tiep live",LIVE Iran vs Philippines [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14158939_70c94528f361ebbd62dcabb7654be892_autoChange.m3u8?auth_key=1795961385-0-0-94305f0e38803392a1b213ad9acb22be
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Termez Surkhon vs Lokomotiv Tashkent" tvg-logo="https://media2.16m50.tv/media/club/787.webp" group-title="truct-tiep live",LIVE Termez Surkhon vs Lokomotiv Tashkent [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,7 +26,7 @@ https://live.hztx2020.com/live/14360624_a5eccbc90691df2247b28b2c9923434d_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nay Pyi Taw FC vs Junior Lions" tvg-logo="https://media2.16m50.tv/media/club/26494.webp" group-title="truct-tiep live",LIVE Nay Pyi Taw FC vs Junior Lions [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/75811890_fcdc8943d26e0d845ca52aa121744769_autoChange.m3u8?auth_key=1795961386-0-0-6f2b1aabc636d6c60fa02612b744aa60
+https://live.hztx2020.com/live/75811890_fcdc8943d26e0d845ca52aa121744769_autoChange.m3u8?auth_key=1795961511-0-0-96834f2d1c5a42241a64a32d91607196
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dagon Star United vs Yangon United" tvg-logo="https://media2.16m50.tv/media/club/7407.webp" group-title="truct-tiep live",LIVE Dagon Star United vs Yangon United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -38,28 +34,28 @@ https://live.hztx2020.com/live/14360623_14618085701dea4614cf4e88cfbec53f_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC HOGO Hertha Wels vs FAC WIEN" tvg-logo="https://media2.16m50.tv/media/club/3557.webp" group-title="truct-tiep live",LIVE FC HOGO Hertha Wels vs FAC WIEN [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14086727_bd98bbdcb48056c20f37e358970beefb_autoChange.m3u8?auth_key=1795961386-0-0-879bcf93d5323439320ca39d854ff27a
+https://live1.hztx2020.com/live/14086727_bd98bbdcb48056c20f37e358970beefb_autoChange.m3u8?auth_key=1795961511-0-0-5abf4c209f7cf9c2036550b9fff7a27e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE CLB Thanh Hoa vs Truong Tuoi Dong Nai" tvg-logo="https://media2.16m50.tv/media/club/1083.webp" group-title="truct-tiep live",LIVE CLB Thanh Hoa vs Truong Tuoi Dong Nai [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360823_abebc315d6b78f0902a8a373d044f2b2_autoChange.m3u8?auth_key=1795961384-0-0-9bc7e2697901c48f8181a14a7dbbf2ef
+https://live.hztx2020.com/live/14360823_abebc315d6b78f0902a8a373d044f2b2_autoChange.m3u8?auth_key=1795961509-0-0-3874672d7f4747425fa456c275ab7b9f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Orenburg vs Rodina Moscow" tvg-logo="https://media2.16m50.tv/media/club/20573.webp" group-title="truct-tiep live",LIVE FC Orenburg vs Rodina Moscow [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2426674_e70b321102601bf0cb30868210ec24e3_autoChange.m3u8?auth_key=1795961383-0-0-060c2bf9993f5a831359014923ea6eda
+https://live.hztx2020.com/live/2426674_e70b321102601bf0cb30868210ec24e3_autoChange.m3u8?auth_key=1795961511-0-0-3c8a6f4123ea9c829fda3c3e0d8aae13
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Slavia Mozyr vs Dinamo Brest" tvg-logo="https://media2.16m50.tv/media/club/6242.webp" group-title="truct-tiep live",LIVE Slavia Mozyr vs Dinamo Brest [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/2424685_6280add2aadfc5a8b8fa3f0b808207a0_autoChange.m3u8?auth_key=1795961383-0-0-b8833997fc0f44ee3d0a825a671766f1
+https://live2.hztx2020.com/live/2424685_6280add2aadfc5a8b8fa3f0b808207a0_autoChange.m3u8?auth_key=1795961511-0-0-88a7ff731c3c82b8b7f28cec5fca0988
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sassuolo U20 vs Inter Milan U20" tvg-logo="https://media2.16m50.tv/media/club/2435.webp" group-title="truct-tiep live",LIVE Sassuolo U20 vs Inter Milan U20 [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/527r3i4zr1ps47e_2a27f4856d5d5bfb05e0914c9ef5f961_autoChange.m3u8?auth_key=1795961385-0-0-40c0ec8f8cd241b6da43e43d572b8bcd
+https://live2.hztx2020.com/live/527r3i4zr1ps47e_2a27f4856d5d5bfb05e0914c9ef5f961_autoChange.m3u8?auth_key=1795961510-0-0-01154279865af73eb10aa4769d9af9cf
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Neman Grodno vs FC Gomel" tvg-logo="https://media2.16m50.tv/media/club/2430.webp" group-title="truct-tiep live",LIVE Neman Grodno vs FC Gomel [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2424689_27dbfa9929aacd1c698dc59525c91fcf_autoChange.m3u8?auth_key=1795961383-0-0-ad4b6214eed1923b4f6f2cd35999513a
+https://live.hztx2020.com/live/2424689_27dbfa9929aacd1c698dc59525c91fcf_autoChange.m3u8?auth_key=1795961511-0-0-9c21c62269d5c023ab13391658587466
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Torpedo Zhodino vs FC Baranovichi" tvg-logo="https://media2.16m50.tv/media/club/2614.webp" group-title="truct-tiep live",LIVE FC Torpedo Zhodino vs FC Baranovichi [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/2424683_aca74bf3275ce86f66562a245a304606_autoChange.m3u8?auth_key=1795961383-0-0-ee2653be7cff66d04d7f30f38b9f3fd1
+https://live1.hztx2020.com/live/2424683_aca74bf3275ce86f66562a245a304606_autoChange.m3u8?auth_key=1795961511-0-0-656e76b123d393b0594217c0d6cab612
