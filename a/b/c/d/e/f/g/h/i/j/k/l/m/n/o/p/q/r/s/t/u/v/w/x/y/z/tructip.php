@@ -22,7 +22,7 @@ https://live2.hztx2020.com/live/14219312_c07acde0f29b65a98b451d9f39a635c0_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Arzignano Valchiampo vs Trento" tvg-logo="https://media2.16m50.tv/media/club/3573.webp" group-title="truct-tiep live",LIVE Arzignano Valchiampo vs Trento [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14298479_142742c99a0a5e7987891fc6f01452bb_autoChange.m3u8?auth_key=1795972753-0-0-561211f301bfa03c3a742d099b45c233
+https://live.hztx2020.com/live/14298479_142742c99a0a5e7987891fc6f01452bb_autoChange.m3u8?auth_key=1795972903-0-0-22b8b0acc9fbbb93b2e072da1224ee87
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Barletta vs Inter Milan U23" tvg-logo="https://media2.16m50.tv/media/club/9740.webp" group-title="truct-tiep live",LIVE Barletta vs Inter Milan U23 [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -118,7 +118,7 @@ https://live.hztx2020.com/live/14099487_1198385e70adeb26f2fb98ed67f55aeb_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Viktoria Köln vs Fortuna Köln" tvg-logo="https://media2.16m50.tv/media/club/1441.webp" group-title="truct-tiep live",LIVE FC Viktoria Köln vs Fortuna Köln [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14142782_dd56bdceb9650d3ff49de79657394b02_autoChange.m3u8?auth_key=1795972778-0-0-6951842f90937c3036f04c9dfdb2c702
+https://live.hztx2020.com/live/14142782_dd56bdceb9650d3ff49de79657394b02_autoChange.m3u8?auth_key=1795972899-0-0-c00fb24370fbe193d52c7cca29dddb74
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Eintracht Braunschweig vs VfL Wolfsburg" tvg-logo="https://media2.16m50.tv/media/club/2928.webp" group-title="truct-tiep live",LIVE Eintracht Braunschweig vs VfL Wolfsburg [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
