@@ -1,20 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Vitória - BA vs Santos FC - SP" tvg-logo="https://media2.16m50.tv/media/club/14349.webp" group-title="truct-tiep live",LIVE Vitória - BA vs Santos FC - SP [69']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13391569_9bfcd9f0c7ff20c358e18812165f3744_autoChange.m3u8?auth_key=1795998578-0-0-7ae8be518ce90dabca540e0339dd5dc8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Salcedo FC vs Moca FC" tvg-logo="https://media2.16m50.tv/media/club/5060.webp" group-title="truct-tiep live",LIVE Salcedo FC vs Moca FC [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14669214_72a5bb795031c00c946bcbfb99b0838a_autoChange.m3u8?auth_key=1795998579-0-0-b2aa516c5fa059b58ce249b50d3811d4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE USM Alger vs AS Real Bamako" tvg-logo="https://media2.16m50.tv/media/club/526.webp" group-title="truct-tiep live",LIVE USM Alger vs AS Real Bamako [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14630835_6d93e6c4123fc90adc3e934a474c82c3_autoChange.m3u8?auth_key=1795998578-0-0-8db4d87cb24528d29e7d7738d2d7c8d6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Coritiba SAF - PR vs Flamengo - RJ" tvg-logo="https://media2.16m50.tv/media/club/14710.webp" group-title="truct-tiep live",LIVE Coritiba SAF - PR vs Flamengo - RJ [73']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13391564_94e016f254a46edcc771f76a2d268d7b_autoChange.m3u8?auth_key=1795998582-0-0-5774ce18f99d47486df159977b560d24
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Jagiellonia Bialystok vs Radomiak Radom" tvg-logo="https://media2.16m50.tv/media/club/1668.webp" group-title="truct-tiep live",LIVE Jagiellonia Bialystok vs Radomiak Radom [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -43,7 +27,7 @@ https://live3.hztx2020.com/live/14728005_4e60ffa5d156aeeac9ab0438f819e17f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14574107_15368a2a13371bca7d65fafdab7b2b2c_autoChange.m3u8?auth_key=1795998582-0-0-a11e036fdd6f628c360c57de59bb4683
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Almeria vs Sporting Gijon" tvg-logo="https://media2.16m50.tv/media/club/7552.webp" group-title="truct-tiep live",LIVE Almeria vs Sporting Gijon [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Almeria vs Sporting Gijon" tvg-logo="https://media2.16m50.tv/media/club/7552.webp" group-title="truct-tiep live",LIVE Almeria vs Sporting Gijon [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14091312_f3b6541fd310b1d47afeaee9a79fc4d1_autoChange.m3u8?auth_key=1795998582-0-0-85c35fdf5aca3adcab45212b2e719d6e
@@ -67,11 +51,11 @@ https://live2.hztx2020.com/live/14342721_dbcf3e527286eac1f34f39ae6c20c105_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14102821_842510797818457c5b51b6c8e6e1a009_autoChange.m3u8?auth_key=1795998579-0-0-aa33d440d8d4d10f36876a26b47945e9
-#EXTINF:-1 tvg-id="" tvg-name="D. Concepcion vs Universidad de Chile" tvg-logo="https://media2.16m50.tv/media/club/1840.webp" group-title="truct-tiep live",D. Concepcion vs Universidad de Chile [04:00 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE D. Concepcion vs Universidad de Chile" tvg-logo="https://media2.16m50.tv/media/club/1840.webp" group-title="truct-tiep live",LIVE D. Concepcion vs Universidad de Chile [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796000632-0-0-9103b9d253f2374b6456666da7ca8287
-#EXTINF:-1 tvg-id="" tvg-name="Univ Catolica vs Huachipato" tvg-logo="https://media2.16m50.tv/media/club/5256.webp" group-title="truct-tiep live",Univ Catolica vs Huachipato [04:00 WIB]
+https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796000723-0-0-c3a20354394045ef71761abbc61770f3
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Univ Catolica vs Huachipato" tvg-logo="https://media2.16m50.tv/media/club/5256.webp" group-title="truct-tiep live",LIVE Univ Catolica vs Huachipato [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796000632-0-0-048eaa76846c362d4d865d9a775c5d7b
+https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796000723-0-0-6f1e80ac93417a25f4ad69b2deb11d68
