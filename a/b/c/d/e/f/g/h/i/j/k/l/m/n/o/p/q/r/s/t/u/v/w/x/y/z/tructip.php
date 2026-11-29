@@ -18,7 +18,7 @@ https://live4.hztx2020.com/live/13537506_0c48a93e9342ed0c31f4b35c854097f3_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Sassuolo vs Napoli" tvg-logo="https://media2.16m50.tv/media/club/7556.webp" group-title="truct-tiep live",Sassuolo vs Napoli [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13980692_8d1476b5d9f0b6da5a92ab2247648441_autoChange.m3u8?auth_key=1795975067-0-0-2835778ae8333dd4020e6e77efb09237
+https://live1.hztx2020.com/live/13980692_8d1476b5d9f0b6da5a92ab2247648441_autoChange.m3u8?auth_key=1795975178-0-0-f03591b80bc22910a1f356b4aa2f4326
 #EXTINF:-1 tvg-id="" tvg-name="Al Jolan SC vs Erbil SC" tvg-logo="https://media2.16m50.tv/media/club/7145.webp" group-title="truct-tiep live",Al Jolan SC vs Erbil SC [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
