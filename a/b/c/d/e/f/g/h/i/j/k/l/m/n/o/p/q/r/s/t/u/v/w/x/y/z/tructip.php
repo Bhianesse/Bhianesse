@@ -27,6 +27,10 @@ https://live3.hztx2020.com/live/14728005_4e60ffa5d156aeeac9ab0438f819e17f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14574107_15368a2a13371bca7d65fafdab7b2b2c_autoChange.m3u8?auth_key=1795998582-0-0-a11e036fdd6f628c360c57de59bb4683
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Almeria vs Sporting Gijon" tvg-logo="https://media2.16m50.tv/media/club/7552.webp" group-title="truct-tiep live",LIVE Almeria vs Sporting Gijon [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14091312_f3b6541fd310b1d47afeaee9a79fc4d1_autoChange.m3u8?auth_key=1795998582-0-0-85c35fdf5aca3adcab45212b2e719d6e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cavalier FC vs Tru-Juice FC" tvg-logo="https://media2.16m50.tv/media/club/1842.webp" group-title="truct-tiep live",LIVE Cavalier FC vs Tru-Juice FC [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -50,8 +54,8 @@ https://live1.hztx2020.com/live/14102821_842510797818457c5b51b6c8e6e1a009_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE D. Concepcion vs Universidad de Chile" tvg-logo="https://media2.16m50.tv/media/club/1840.webp" group-title="truct-tiep live",LIVE D. Concepcion vs Universidad de Chile [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796001229-0-0-bc9d60f8155f0299d5865449c057e60f
+https://live3.hztx2020.com/live/13457927_f081474cc9199a160be9bf3fdad854c7_autoChange.m3u8?auth_key=1796001351-0-0-3cb8bcd9b85a56b9ff9b88e59d5a655b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Univ Catolica vs Huachipato" tvg-logo="https://media2.16m50.tv/media/club/5256.webp" group-title="truct-tiep live",LIVE Univ Catolica vs Huachipato [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796001229-0-0-0aa61ba265050f92d8e8e5a273d8b97c
+https://live2.hztx2020.com/live/13457930_39528a0a32eb68cfacb633a5b0aa4f40_autoChange.m3u8?auth_key=1796001351-0-0-1c9825a7ae86f248f0c72ef8634f7907
