@@ -95,3 +95,7 @@ https://live1.hztx2020.com/live/14728986_3dd71feb66b483281db3cee381e138be_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14075843_497366d69208dabea192f32a6c7c6957_autoChange.m3u8?auth_key=1795973731-0-0-da9025282591bedf3b2d93625ee6fe98
+#EXTINF:-1 tvg-id="" tvg-name="Lech Poznan vs Pogon Szczecin" tvg-logo="https://media2.16m50.tv/media/club/419.webp" group-title="truct-tiep live",Lech Poznan vs Pogon Szczecin [20:45 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14058561_a584edfa6b2c962002a66de69fe88503_autoChange.m3u8?auth_key=1795974453-0-0-d5cbf1f1a777de2d6b3e9c0c8b8a45db
