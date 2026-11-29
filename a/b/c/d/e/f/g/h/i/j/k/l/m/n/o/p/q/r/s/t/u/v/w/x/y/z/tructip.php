@@ -35,3 +35,7 @@ https://live1.hztx2020.com/live/13391560_a19c349720b1258f4385a844848492fb_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoChange.m3u8?auth_key=1796005738-0-0-e1b3cb69062fe3ecda57d8ce29816a51
+#EXTINF:-1 tvg-id="" tvg-name="Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",Sportivo San Lorenzo vs Sportivo Ameliano [06:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoChange.m3u8?auth_key=1796007045-0-0-0d55be188cd8123a36613b2526efe768
