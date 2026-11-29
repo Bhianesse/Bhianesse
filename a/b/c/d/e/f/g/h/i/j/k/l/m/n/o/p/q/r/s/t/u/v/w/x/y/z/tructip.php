@@ -35,7 +35,3 @@ https://live3.hztx2020.com/live/14471770_599c76fcbf2489d1fa7eba267c6170fa_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14666903_811f37eae2d5e2124e5eb1494db9ccf8_autoChange.m3u8?auth_key=1795930184-0-0-608c188f6afc1daaa367942f1b1e983e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Houston Rockets vs Philadelphia 76ers" tvg-logo="https://media2.16m50.tv/media/club/12587.webp" group-title="truct-tiep live",LIVE Houston Rockets vs Philadelphia 76ers [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14330319_fd75c1804e946c6666afb3300a73c9e7_autoChange.m3u8?auth_key=1795933183-0-0-c67d27584dbfb2b1291bdacee19fd739
