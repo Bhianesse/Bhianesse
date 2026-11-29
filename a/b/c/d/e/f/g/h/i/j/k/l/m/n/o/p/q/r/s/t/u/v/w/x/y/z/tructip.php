@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",LIVE Velez Sarsfield vs CA Independiente [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoChange.m3u8?auth_key=1795930184-0-0-ac3f4a1587cf6476ac72c461ddc86d02
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Cincinnati vs Nashville SC" tvg-logo="https://media2.16m50.tv/media/club/7362.webp" group-title="truct-tiep live",LIVE FC Cincinnati vs Nashville SC [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14718513_cd61f9ed030652a7019f0233f4a09c2a_autoChange.m3u8?auth_key=1795930182-0-0-d4edbd18e12704b795674459d65688d7
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Botafogo - RJ vs Bahia - BA" tvg-logo="https://media2.16m50.tv/media/club/14323.webp" group-title="truct-tiep live",LIVE Botafogo - RJ vs Bahia - BA [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,6 +15,10 @@ https://live1.hztx2020.com/live/77243754_111864ff1a3ff34a7a2051faa015f0ad_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14727189_91db4a6006c272cc53e4138f601a7c0b_autoChange.m3u8?auth_key=1795930182-0-0-237861dbd63dc95de1008f50a7f42d41
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Milwaukee Bucks vs Oklahoma City Thunder" tvg-logo="https://media2.16m50.tv/media/club/10847.webp" group-title="truct-tiep live",LIVE Milwaukee Bucks vs Oklahoma City Thunder [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330318_3ecac748bae451d6940699aa50e35f35_autoChange.m3u8?auth_key=1795931272-0-0-8e2eb763d1c72704011c216fe27d8c10
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Instituto de Córdoba vs River Plate" tvg-logo="https://media2.16m50.tv/media/club/5063.webp" group-title="truct-tiep live",LIVE Instituto de Córdoba vs River Plate [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -43,3 +39,11 @@ https://live2.hztx2020.com/live/14727927_0b6c78666882e76481f93bb3c2c95b45_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14471770_599c76fcbf2489d1fa7eba267c6170fa_autoChange.m3u8?auth_key=1795930184-0-0-eb4345c8aa3b54b608b64f7c3bdc29a5
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Los Angeles FC vs St. Louis City SC" tvg-logo="https://media2.16m50.tv/media/club/5358.webp" group-title="truct-tiep live",LIVE Los Angeles FC vs St. Louis City SC [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14666903_811f37eae2d5e2124e5eb1494db9ccf8_autoChange.m3u8?auth_key=1795930184-0-0-608c188f6afc1daaa367942f1b1e983e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Houston Rockets vs Philadelphia 76ers" tvg-logo="https://media2.16m50.tv/media/club/12587.webp" group-title="truct-tiep live",LIVE Houston Rockets vs Philadelphia 76ers [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330319_fd75c1804e946c6666afb3300a73c9e7_autoChange.m3u8?auth_key=1795931145-0-0-bb49731ce9782d22fcaabd0d79de521b
