@@ -1,9 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Club Sportivo Trinidense vs Deportivo Recoleta" tvg-logo="https://media2.16m50.tv/media/club/645.webp" group-title="truct-tiep live",LIVE Club Sportivo Trinidense vs Deportivo Recoleta [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14342720_79aa0c35a23a3aa65a08b9c0bf5513c7_autoChange.m3u8?auth_key=1795926582-0-0-97d1f96f4e69d60722e173ed4d80799e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",LIVE Velez Sarsfield vs CA Independiente [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Velez Sarsfield vs CA Independiente" tvg-logo="https://media2.16m50.tv/media/club/1808.webp" group-title="truct-tiep live",LIVE Velez Sarsfield vs CA Independiente [117']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoChange.m3u8?auth_key=1795926582-0-0-412bc44ef28374c460c0b2c2ae3c9e72
@@ -11,10 +7,6 @@ https://live1.hztx2020.com/live/14727175_425471333a96fb798477bc0488baf2a4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14042851_616050a072f76bc84268de5445d66df5_autoChange.m3u8?auth_key=1795926583-0-0-bfc17c6ea4ba3472c63f7afbbfe9aa9c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Fortaleza vs Criciuma" tvg-logo="https://media2.16m50.tv/media/club/7300.webp" group-title="truct-tiep live",LIVE Fortaleza vs Criciuma [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14695707_bdd226d924c34da14dffb4fb097f4eda_autoChange.m3u8?auth_key=1795926582-0-0-da11122e8d99bf1990e35784abe7ccf4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Carolina Ascent Women vs Dallas Trinity Women" tvg-logo="https://media2.16m50.tv/media/club/8471.webp" group-title="truct-tiep live",LIVE Carolina Ascent Women vs Dallas Trinity Women [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,10 +15,6 @@ https://live.hztx2020.com/live/14042849_37340c5fe99561270799590119a12c47_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14710625_f1b112529fb7032169f6dbb4c0bbf86e_autoChange.m3u8?auth_key=1795926582-0-0-70d521fd15d3db817e1b2787c57eed36
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Auckland FC Reserves vs Auckland City" tvg-logo="https://media2.16m50.tv/media/club/8601.webp" group-title="truct-tiep live",LIVE Auckland FC Reserves vs Auckland City [61']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14438037_e20f3880786d5f9aef3060921bb1431e_autoChange.m3u8?auth_key=1795926582-0-0-c88103e824abda8e9c1468beb6c43dcd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Colo Colo vs Deportes La Serena" tvg-logo="https://media2.16m50.tv/media/club/5158.webp" group-title="truct-tiep live",LIVE Colo Colo vs Deportes La Serena [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -50,12 +38,12 @@ https://live.hztx2020.com/live/14718720_bc32a52a194ae8c542bac19e594b7297_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Real Esteli vs Sebaco" tvg-logo="https://media2.16m50.tv/media/club/967.webp" group-title="truct-tiep live",Real Esteli vs Sebaco [08:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/77243754_111864ff1a3ff34a7a2051faa015f0ad_autoChange.m3u8?auth_key=1795928145-0-0-81b792a8da5e2f4fc12aa56fb139eff1
+https://live1.hztx2020.com/live/77243754_111864ff1a3ff34a7a2051faa015f0ad_autoChange.m3u8?auth_key=1795928267-0-0-7f85ca17627a64137cf3bbc8ef44dde0
 #EXTINF:-1 tvg-id="" tvg-name="Atlas vs Toluca" tvg-logo="https://media2.16m50.tv/media/club/681.webp" group-title="truct-tiep live",Atlas vs Toluca [08:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14727189_91db4a6006c272cc53e4138f601a7c0b_autoChange.m3u8?auth_key=1795928145-0-0-5d4fe60a6f3cce00eb81301c71950293
+https://live4.hztx2020.com/live/14727189_91db4a6006c272cc53e4138f601a7c0b_autoChange.m3u8?auth_key=1795928266-0-0-5fb9879f4b1b7aeb429faa93568b568b
 #EXTINF:-1 tvg-id="" tvg-name="Instituto de Córdoba vs River Plate" tvg-logo="https://media2.16m50.tv/media/club/5063.webp" group-title="truct-tiep live",Instituto de Córdoba vs River Plate [08:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14671130_07fff7a9da73b8185e46b153568770cf_autoChange.m3u8?auth_key=1795928145-0-0-30c780ca7be01402c6bfcfb13f0b8994
+https://live3.hztx2020.com/live/14671130_07fff7a9da73b8185e46b153568770cf_autoChange.m3u8?auth_key=1795928266-0-0-a4d790818b0ba621a99c05dbcd82195f
