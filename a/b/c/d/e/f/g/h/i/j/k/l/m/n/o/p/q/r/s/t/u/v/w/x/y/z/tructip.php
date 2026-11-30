@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Lillestrom vs Ham-Kam" tvg-logo="https://media2.16m50.tv/media/club/4678.webp" group-title="truct-tiep live",LIVE Lillestrom vs Ham-Kam [66']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/13897480_14adec05c0e225d844ee80991f04dbc8_autoChange.m3u8?auth_key=1796081371-0-0-07d64d7896edc5ba9c546c12a9e94dbb
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Besiktas JK vs Galatasaray" tvg-logo="https://media2.16m50.tv/media/club/161.webp" group-title="truct-tiep live",LIVE Besiktas JK vs Galatasaray [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
