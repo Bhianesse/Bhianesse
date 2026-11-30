@@ -19,6 +19,10 @@ https://live3.hztx2020.com/live/14139742_80b7216c8d3b14a8e071e9918515db18_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14075846_2d89bf4f16d32bd547039e8c5298b022_autoChange.m3u8?auth_key=1796077740-0-0-81f8c0bead92ba910e453dd45d911148
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Odense BK vs Nordsjaelland" tvg-logo="https://media2.16m50.tv/media/club/9443.webp" group-title="truct-tiep live",LIVE Odense BK vs Nordsjaelland [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/13972166_e49337a9dbf77f89e556bf43d108c15d_autoChange.m3u8?auth_key=1796077740-0-0-31bd10048fb9a64693cca07253f70f9e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Korona Kielce vs Cracovia Krakow" tvg-logo="https://media2.16m50.tv/media/club/3605.webp" group-title="truct-tiep live",LIVE Korona Kielce vs Cracovia Krakow [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -34,8 +38,12 @@ https://live.hztx2020.com/live/14410843_7f1e1436cbfb6b928818e6784a09fe03_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kecskemeti TE vs Soroksar" tvg-logo="https://media2.16m50.tv/media/club/7541.webp" group-title="truct-tiep live",LIVE Kecskemeti TE vs Soroksar [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14725365_7253c4adae6c4a9f6e729c84090ce32e_autoChange.m3u8?auth_key=1796081138-0-0-d3b741ed3d17a96c915b1ef1fe38a22c
+https://live.hztx2020.com/live/14725365_7253c4adae6c4a9f6e729c84090ce32e_autoChange.m3u8?auth_key=1796081270-0-0-0fadaa5ad53e511f3ca2866549c9d421
 #EXTINF:-1 tvg-id="" tvg-name="Latina Calcio 1932 vs Grosseto" tvg-logo="https://media2.16m50.tv/media/club/816.webp" group-title="truct-tiep live",Latina Calcio 1932 vs Grosseto [02:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14302801_dffd93df74c19311ffcc405015728ba1_autoChange.m3u8?auth_key=1796081138-0-0-815e2dbe895e97e43b86cf4a45f54898
+https://live3.hztx2020.com/live/14302801_dffd93df74c19311ffcc405015728ba1_autoChange.m3u8?auth_key=1796081270-0-0-403888f5ae1ba45f83fcffba2a64b5b5
+#EXTINF:-1 tvg-id="" tvg-name="Real Oviedo vs Celta Vigo B" tvg-logo="https://media2.16m50.tv/media/club/208.webp" group-title="truct-tiep live",Real Oviedo vs Celta Vigo B [02:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14313234_73b00e773b46ec9caa039e790baafeeb_autoChange.m3u8?auth_key=1796081270-0-0-1e237054b06aada7297f697c7a574b67
