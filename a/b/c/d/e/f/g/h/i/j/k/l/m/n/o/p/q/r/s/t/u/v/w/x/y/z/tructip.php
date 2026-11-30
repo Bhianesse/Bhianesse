@@ -1,20 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Songkhla FC vs Muangthong United" tvg-logo="https://media2.16m50.tv/media/club/3007.webp" group-title="truct-tiep live",LIVE Songkhla FC vs Muangthong United [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14241047_1da8bc7ecd34caf62c18148c1cf80be8_autoChange.m3u8?auth_key=1796059780-0-0-4736aceb2f7b440212c6f62be47e37dc
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Anwar Club vs Al Zulfi" tvg-logo="https://media2.16m50.tv/media/club/7176.webp" group-title="truct-tiep live",LIVE Al-Anwar Club vs Al Zulfi [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14237775_f95d9118304a640f290b6c1155f8e054_autoChange.m3u8?auth_key=1796059781-0-0-b2a6368bb9a405e280469dbea37f4265
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U17 vs Tajikistan U17" tvg-logo="https://media2.16m50.tv/media/club/11065.webp" group-title="truct-tiep live",LIVE Italy U17 vs Tajikistan U17 [72']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/77147190_016462590e056a15dbf462cce2389d8f_autoChange.m3u8?auth_key=1796059781-0-0-9606f0618913efaacbf9f9e1c20ac0a4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Marek Dupnitza vs Fratria" tvg-logo="https://media2.16m50.tv/media/club/3513.webp" group-title="truct-tiep live",LIVE Marek Dupnitza vs Fratria [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14126089_9184f7fe4f557c715640a258dd207d0d_autoChange.m3u8?auth_key=1796059782-0-0-ad699d3d665a9abc85fdffd988fe7806
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Metaloglobus vs Cetate Suceava" tvg-logo="https://media2.16m50.tv/media/club/3009.webp" group-title="truct-tiep live",LIVE Metaloglobus vs Cetate Suceava [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -39,7 +23,7 @@ https://live1.hztx2020.com/live/77226416_d576de2e1460e08e95f68ee53e95a198_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14592747_9fa84d093b9d14de5e3611ea51f4da53_autoChange.m3u8?auth_key=1796059780-0-0-7c3433ca7069d834dc6a7d04277e5644
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Brazil U17 vs Mozambique U17" tvg-logo="https://media2.16m50.tv/media/club/13272.webp" group-title="truct-tiep live",LIVE Brazil U17 vs Mozambique U17 [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Brazil U17 vs Mozambique U17" tvg-logo="https://media2.16m50.tv/media/club/13272.webp" group-title="truct-tiep live",LIVE Brazil U17 vs Mozambique U17 [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoChange.m3u8?auth_key=1796059781-0-0-d3469f1b1b213e7a962fbe45a29e40ef
@@ -47,11 +31,11 @@ https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/77147186_12acc591784f77df0684626c80376eed_autoChange.m3u8?auth_key=1796059781-0-0-ca78a8b27b3a762f12d217be69f8a504
-#EXTINF:-1 tvg-id="" tvg-name="Northeast United FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/24824.webp" group-title="truct-tiep live",Northeast United FC vs Minerva Punjab [21:00 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Northeast United FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/24824.webp" group-title="truct-tiep live",LIVE Northeast United FC vs Minerva Punjab [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14512662_143e3f46cbc603f0f1e613e9b18a5006_autoChange.m3u8?auth_key=1796061627-0-0-99307bfdae54085c12fef659d2dcbd58
-#EXTINF:-1 tvg-id="" tvg-name="Ural Yekaterinburg vs Shinnik Yaroslavl" tvg-logo="https://media2.16m50.tv/media/club/7417.webp" group-title="truct-tiep live",Ural Yekaterinburg vs Shinnik Yaroslavl [21:00 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ural Yekaterinburg vs Shinnik Yaroslavl" tvg-logo="https://media2.16m50.tv/media/club/7417.webp" group-title="truct-tiep live",LIVE Ural Yekaterinburg vs Shinnik Yaroslavl [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/2424343_2c5db6e40e0b15f608433aa3eaa6a625_autoChange.m3u8?auth_key=1796061627-0-0-ae58d2ec1cc95ef1bba76ee3f100e623
