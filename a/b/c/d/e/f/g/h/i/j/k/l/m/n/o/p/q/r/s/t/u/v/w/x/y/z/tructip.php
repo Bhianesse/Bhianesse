@@ -10,7 +10,7 @@ https://live3.hztx2020.com/live/14302801_dffd93df74c19311ffcc405015728ba1_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Catanzaro vs Avellino" tvg-logo="https://media2.16m50.tv/media/club/182.webp" group-title="truct-tiep live",LIVE Catanzaro vs Avellino [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoChange.m3u8?auth_key=1796084372-0-0-4f440470e76ae9f59483d41110810716
+https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoChange.m3u8?auth_key=1796084505-0-0-2176a93ee9a388e6d0886697ea752d73
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Real Oviedo vs Celta Vigo B" tvg-logo="https://media2.16m50.tv/media/club/208.webp" group-title="truct-tiep live",LIVE Real Oviedo vs Celta Vigo B [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -18,20 +18,20 @@ https://live2.hztx2020.com/live/14313234_73b00e773b46ec9caa039e790baafeeb_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE A.C. Reggiana 1919 vs AS Ostia Mare" tvg-logo="https://media2.16m50.tv/media/club/4557.webp" group-title="truct-tiep live",LIVE A.C. Reggiana 1919 vs AS Ostia Mare [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14302797_6544b9fcd109d83cafa6dfb1f1ec8ae7_autoChange.m3u8?auth_key=1796084372-0-0-31ab25cf6813b2ca3227ab48c5743354
+https://live1.hztx2020.com/live/14302797_6544b9fcd109d83cafa6dfb1f1ec8ae7_autoChange.m3u8?auth_key=1796084505-0-0-456e17bf2df7c4be046e31cec7b85100
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cagliari vs AC Milan" tvg-logo="https://media2.16m50.tv/media/club/3676.webp" group-title="truct-tiep live",LIVE Cagliari vs AC Milan [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13980698_5cc3ea55d9ef9128a9f2d32e11a9207d_autoChange.m3u8?auth_key=1796084372-0-0-39496f565388bc22bc9f91556178199f
+https://live.hztx2020.com/live/13980698_5cc3ea55d9ef9128a9f2d32e11a9207d_autoChange.m3u8?auth_key=1796084505-0-0-24178134a61ce3dafd885464a0266693
 #EXTINF:-1 tvg-id="" tvg-name="LIVE RCD Espanyol de Barcelona vs Getafe" tvg-logo="https://media2.16m50.tv/media/club/7559.webp" group-title="truct-tiep live",LIVE RCD Espanyol de Barcelona vs Getafe [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14090796_1848f19bff068fcf92111ce85bdc53b0_autoChange.m3u8?auth_key=1796084373-0-0-397ad7c50233dd3e9b55171d4dc20c1e
+https://live.hztx2020.com/live/14090796_1848f19bff068fcf92111ce85bdc53b0_autoChange.m3u8?auth_key=1796084505-0-0-e3b5d756487cbb25fc9a424494a8b04c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Benfica vs FC Famalicao" tvg-logo="https://media2.16m50.tv/media/club/7134.webp" group-title="truct-tiep live",LIVE Benfica vs FC Famalicao [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14102819_a50bd32d30f47ded74cf93a9ff8166f3_autoChange.m3u8?auth_key=1796084373-0-0-8243b271d2525f7b3c736f0379b5a51d
+https://live1.hztx2020.com/live/14102819_a50bd32d30f47ded74cf93a9ff8166f3_autoChange.m3u8?auth_key=1796084505-0-0-ebc897cb1c2953a9578b148238164d88
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Casa Pia AC vs Sporting Braga" tvg-logo="https://media2.16m50.tv/media/club/5120.webp" group-title="truct-tiep live",LIVE Casa Pia AC vs Sporting Braga [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14102820_4ae4d811b12dec49efb7e0ed7b98d5ac_autoChange.m3u8?auth_key=1796084373-0-0-985f908e309e2d6d9554bd583956f504
+https://live.hztx2020.com/live/14102820_4ae4d811b12dec49efb7e0ed7b98d5ac_autoChange.m3u8?auth_key=1796084505-0-0-51303197a36b1ad2d66649eff25de892
