@@ -14,12 +14,12 @@ https://live.hztx2020.com/live/14592746_dac30eef494a5f0bdf21c8ea075e9f54_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kudrivka vs Metalist 1925 Kharkiv" tvg-logo="https://media2.16m50.tv/media/club/6289.webp" group-title="truct-tiep live",LIVE Kudrivka vs Metalist 1925 Kharkiv [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14075765_2b0540ac7e03d0a091e68a0a3e84f65f_autoChange.m3u8?auth_key=1796052146-0-0-d593f6670e940c5fdccccf78c09827b1
+https://live1.hztx2020.com/live/14075765_2b0540ac7e03d0a091e68a0a3e84f65f_autoChange.m3u8?auth_key=1796052454-0-0-d4afc6e6240a2304effb643695b495b6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sadarakpat vs Ararat-Armenia FC" tvg-logo="https://media2.16m50.tv/media/club/7478.webp" group-title="truct-tiep live",LIVE Sadarakpat vs Ararat-Armenia FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14115398_7e152704f8257da9278b27fdff35274d_autoChange.m3u8?auth_key=1796052146-0-0-7296cbeac1311a7dc760cd21dcb8a15c
+https://live2.hztx2020.com/live/14115398_7e152704f8257da9278b27fdff35274d_autoChange.m3u8?auth_key=1796052454-0-0-044991ef6f2ea3110b40610502dfbfc1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Epitsentr U21 vs LNZ Cherkasy U21" tvg-logo="https://media2.16m50.tv/media/club/1053.webp" group-title="truct-tiep live",LIVE Epitsentr U21 vs LNZ Cherkasy U21 [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/73301492_fc86269847a9ad31d5f55507ff9c71bb_autoChange.m3u8?auth_key=1796052146-0-0-f0f0e8d8028daa8d9b6a3179e431202c
+https://live.hztx2020.com/live/73301492_fc86269847a9ad31d5f55507ff9c71bb_autoChange.m3u8?auth_key=1796052454-0-0-9d34fe124c0d907deb4186845bfc5fcb
