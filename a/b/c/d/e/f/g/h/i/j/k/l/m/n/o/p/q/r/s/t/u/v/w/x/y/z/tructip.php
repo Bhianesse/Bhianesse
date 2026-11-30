@@ -42,4 +42,4 @@ https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Marek Dupnitza vs Fratria" tvg-logo="https://media2.16m50.tv/media/club/3513.webp" group-title="truct-tiep live",Marek Dupnitza vs Fratria [19:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14126089_9184f7fe4f557c715640a258dd207d0d_autoChange.m3u8?auth_key=1796056294-0-0-d87d52bccd4da16ffe85047304e3b8fc
+https://live.hztx2020.com/live/14126089_9184f7fe4f557c715640a258dd207d0d_autoChange.m3u8?auth_key=1796056416-0-0-50a28c2d00d9ae7146de54f1548dddea
