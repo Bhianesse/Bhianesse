@@ -15,15 +15,15 @@ https://live4.hztx2020.com/live/73301488_849733f92140e78330e811ec58f49dab_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14592746_dac30eef494a5f0bdf21c8ea075e9f54_autoChange.m3u8?auth_key=1796048818-0-0-64a4b8a37bcbb6a4d54d7f77426820ad
-#EXTINF:-1 tvg-id="" tvg-name="Kudrivka vs Metalist 1925 Kharkiv" tvg-logo="https://media2.16m50.tv/media/club/6289.webp" group-title="truct-tiep live",Kudrivka vs Metalist 1925 Kharkiv [18:00 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Kudrivka vs Metalist 1925 Kharkiv" tvg-logo="https://media2.16m50.tv/media/club/6289.webp" group-title="truct-tiep live",LIVE Kudrivka vs Metalist 1925 Kharkiv [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14075765_2b0540ac7e03d0a091e68a0a3e84f65f_autoChange.m3u8?auth_key=1796051147-0-0-e9de68ed6c4f5499718e0d1d59eb06f3
-#EXTINF:-1 tvg-id="" tvg-name="Sadarakpat vs Ararat-Armenia FC" tvg-logo="https://media2.16m50.tv/media/club/7478.webp" group-title="truct-tiep live",Sadarakpat vs Ararat-Armenia FC [18:00 WIB]
+https://live1.hztx2020.com/live/14075765_2b0540ac7e03d0a091e68a0a3e84f65f_autoChange.m3u8?auth_key=1796051248-0-0-7e2c1074695dafb5a0f5789a98376d43
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sadarakpat vs Ararat-Armenia FC" tvg-logo="https://media2.16m50.tv/media/club/7478.webp" group-title="truct-tiep live",LIVE Sadarakpat vs Ararat-Armenia FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14115398_7e152704f8257da9278b27fdff35274d_autoChange.m3u8?auth_key=1796051147-0-0-673ade452df568c7452f3521e0a2981a
-#EXTINF:-1 tvg-id="" tvg-name="Epitsentr U21 vs LNZ Cherkasy U21" tvg-logo="https://media2.16m50.tv/media/club/1053.webp" group-title="truct-tiep live",Epitsentr U21 vs LNZ Cherkasy U21 [18:00 WIB]
+https://live2.hztx2020.com/live/14115398_7e152704f8257da9278b27fdff35274d_autoChange.m3u8?auth_key=1796051263-0-0-80908c0d4dfd1161b34dda85b0231243
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Epitsentr U21 vs LNZ Cherkasy U21" tvg-logo="https://media2.16m50.tv/media/club/1053.webp" group-title="truct-tiep live",LIVE Epitsentr U21 vs LNZ Cherkasy U21 [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/73301492_fc86269847a9ad31d5f55507ff9c71bb_autoChange.m3u8?auth_key=1796051147-0-0-aacabce30919095830a6daf045f3bd2f
+https://live.hztx2020.com/live/73301492_fc86269847a9ad31d5f55507ff9c71bb_autoChange.m3u8?auth_key=1796051263-0-0-f8ce65ce1d7fc584a270ab2e8e1d882a
