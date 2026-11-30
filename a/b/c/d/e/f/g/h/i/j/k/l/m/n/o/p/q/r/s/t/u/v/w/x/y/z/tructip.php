@@ -23,6 +23,10 @@ https://live.hztx2020.com/live/14706610_cf584dd019b2a4cbe611bdee39a4d0f5_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/ndkz6i28zv8sxq3_519d7765cb4a68a08b622ab38755bc7e_autoChange.m3u8?auth_key=1796063473-0-0-6a5009dbc275deacfbb1bf278c136b8a
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Tekstilshchik Ivanovo vs Yenisey Krasnoyarsk" tvg-logo="https://media2.16m50.tv/media/club/5894.webp" group-title="truct-tiep live",LIVE Tekstilshchik Ivanovo vs Yenisey Krasnoyarsk [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/72578474_bde99a4f0bb8576e6eadc17d7d5a9b48_autoChange.m3u8?auth_key=1796065209-0-0-d79177fe7edc5dd5d924964d06a98c0e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Kutaisi vs Gagra FC" tvg-logo="https://media2.16m50.tv/media/club/4085.webp" group-title="truct-tiep live",LIVE Torpedo Kutaisi vs Gagra FC [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
