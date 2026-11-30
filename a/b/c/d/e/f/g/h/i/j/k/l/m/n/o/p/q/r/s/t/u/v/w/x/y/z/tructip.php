@@ -22,12 +22,12 @@ https://live.hztx2020.com/live/14360622_c55a2b99c4cbf051396252f6b1838b26_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="FC Chernigiv vs Probiy Horodenka" tvg-logo="https://media2.16m50.tv/media/club/9882.webp" group-title="truct-tiep live",FC Chernigiv vs Probiy Horodenka [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14188494_7db9583e34fa6eeecff9df8741a48b5a_autoChange.m3u8?auth_key=1796046788-0-0-f553d5f8e104d326548143c49db0f010
+https://live1.hztx2020.com/live/14188494_7db9583e34fa6eeecff9df8741a48b5a_autoChange.m3u8?auth_key=1796047180-0-0-fbada52f5c1a5db4d8cd31bfac02d17f
 #EXTINF:-1 tvg-id="" tvg-name="Karpaty U21 vs Polissya Zhytomyr U21" tvg-logo="https://media2.16m50.tv/media/club/2286.webp" group-title="truct-tiep live",Karpaty U21 vs Polissya Zhytomyr U21 [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/73301488_849733f92140e78330e811ec58f49dab_autoChange.m3u8?auth_key=1796046788-0-0-4baa15136f91fd00782f0ad4efa45190
+https://live4.hztx2020.com/live/73301488_849733f92140e78330e811ec58f49dab_autoChange.m3u8?auth_key=1796047180-0-0-bdd1436ccf650dbb29c1045a05112ca3
 #EXTINF:-1 tvg-id="" tvg-name="Kryvbas U21 vs Veres Rivne Youth" tvg-logo="https://media2.16m50.tv/media/club/1273.webp" group-title="truct-tiep live",Kryvbas U21 vs Veres Rivne Youth [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/73301480_e2c675dde6056b47666b5a221497a3cf_autoChange.m3u8?auth_key=1796046788-0-0-70aaa58b06cf7db9b77e5908bd14c4f6
+https://live3.hztx2020.com/live/73301480_e2c675dde6056b47666b5a221497a3cf_autoChange.m3u8?auth_key=1796047180-0-0-967fbd55406803cb2656fb423ae4e8c6
