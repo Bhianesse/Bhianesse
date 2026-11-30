@@ -2,4 +2,4 @@
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Waterhouse FC vs Molynes United" tvg-logo="https://media2.16m50.tv/media/club/926.webp" group-title="truct-tiep live",LIVE Waterhouse FC vs Molynes United [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14574103_95c7cde83877bf195cecb2879c850f45_autoChange.m3u8?auth_key=1796095310-0-0-befb3ece9c0d18827c4a66af7d08d7e0
+https://live.hztx2020.com/live/14574103_95c7cde83877bf195cecb2879c850f45_autoChange.m3u8?auth_key=1796095427-0-0-f65f033d4e993e03d8ccf28a9723151f
