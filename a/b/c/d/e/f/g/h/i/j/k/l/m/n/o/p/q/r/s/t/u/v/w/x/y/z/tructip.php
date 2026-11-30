@@ -11,11 +11,11 @@ https://live1.hztx2020.com/live/14139744_f1dd2168e35ccc7e1c876ca8297e12cf_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796074059-0-0-13b83c1d47a42cd0534c1c3bdfa298fa
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Fakel Voronezh vs Spartak Moscow" tvg-logo="https://media2.16m50.tv/media/club/6597.webp" group-title="truct-tiep live",LIVE Fakel Voronezh vs Spartak Moscow [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Fakel Voronezh vs Spartak Moscow" tvg-logo="https://media2.16m50.tv/media/club/6597.webp" group-title="truct-tiep live",LIVE Fakel Voronezh vs Spartak Moscow [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/2427183_5818855456b24eade271e9978bb3658a_autoChange.m3u8?auth_key=1796074059-0-0-070be9d15bbaa55b2694d0b9ac78e908
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Kazma vs Al Fahaheel SC" tvg-logo="https://media2.16m50.tv/media/club/7161.webp" group-title="truct-tiep live",LIVE Kazma vs Al Fahaheel SC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Kazma vs Al Fahaheel SC" tvg-logo="https://media2.16m50.tv/media/club/7161.webp" group-title="truct-tiep live",LIVE Kazma vs Al Fahaheel SC [58']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14706682_c167ac617dac838da09582b8456b1e16_autoChange.m3u8?auth_key=1796074059-0-0-af8c990d5cefc128e853722099935656
@@ -30,4 +30,4 @@ https://live.hztx2020.com/live/13980694_c885f0d16bd3d8f58df696ad2d8f7cd8_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sporting CP U23 vs Portimonense U23" tvg-logo="https://media2.16m50.tv/media/club/7653.webp" group-title="truct-tiep live",LIVE Sporting CP U23 vs Portimonense U23 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14246341_06f19acaf4ba73cdebebb50045d9a49f_autoChange.m3u8?auth_key=1796074791-0-0-75c43101c91716bbc86b0d418452e1f9
+https://live1.hztx2020.com/live/14246341_06f19acaf4ba73cdebebb50045d9a49f_autoChange.m3u8?auth_key=1796074958-0-0-aed0fd43b0773e5459d2f12dbb74c6ab
