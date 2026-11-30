@@ -43,3 +43,11 @@ https://live4.hztx2020.com/live/13490454_810984ab1bde445bba1d7d841de1d5ae_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14115395_1bff4f7a97ba49558f6a7fbaeb23eea9_autoChange.m3u8?auth_key=1796066478-0-0-e26da1c5d520b720aba4ad4e8e767101
+#EXTINF:-1 tvg-id="" tvg-name="Spain U17 vs Uzbekistan U17" tvg-logo="https://media2.16m50.tv/media/club/9809.webp" group-title="truct-tiep live",Spain U17 vs Uzbekistan U17 [22:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/77147194_a0525c1cca2416fba6a54cba99699df0_autoChange.m3u8?auth_key=1796066479-0-0-c6a8ccb1c7bc55f34c8cbdf6ca5de180
+#EXTINF:-1 tvg-id="" tvg-name="Chile U17 vs Morocco U17" tvg-logo="https://media2.16m50.tv/media/club/9865.webp" group-title="truct-tiep live",Chile U17 vs Morocco U17 [22:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/77147196_26299ca3b3e01040498e3f96fcbf29cb_autoChange.m3u8?auth_key=1796066479-0-0-ed69063c3f266b58d8d4497625738c24
