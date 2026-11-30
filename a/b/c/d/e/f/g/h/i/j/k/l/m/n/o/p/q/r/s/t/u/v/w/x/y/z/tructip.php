@@ -27,6 +27,10 @@ https://live.hztx2020.com/live/13980698_5cc3ea55d9ef9128a9f2d32e11a9207d_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14090796_1848f19bff068fcf92111ce85bdc53b0_autoChange.m3u8?auth_key=1796084977-0-0-fb9e901db953da0f7c831cf664b2afb8
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Benfica vs FC Famalicao" tvg-logo="https://media2.16m50.tv/media/club/7134.webp" group-title="truct-tiep live",LIVE Benfica vs FC Famalicao [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14102819_a50bd32d30f47ded74cf93a9ff8166f3_autoChange.m3u8?auth_key=1796084986-0-0-52f3c08b8f10cde9150fe0d23d4747b1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Casa Pia AC vs Sporting Braga" tvg-logo="https://media2.16m50.tv/media/club/5120.webp" group-title="truct-tiep live",LIVE Casa Pia AC vs Sporting Braga [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -34,4 +38,4 @@ https://live.hztx2020.com/live/14102820_4ae4d811b12dec49efb7e0ed7b98d5ac_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mushuc Runa vs Tecnico Universitario" tvg-logo="https://media2.16m50.tv/media/club/5186.webp" group-title="truct-tiep live",LIVE Mushuc Runa vs Tecnico Universitario [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14462518_97ccb0ee5ad5dd8ffac333fc910aa486_autoChange.m3u8?auth_key=1796086183-0-0-38e03f1445aa23a020646341a17f10e2
+https://live.hztx2020.com/live/14462518_97ccb0ee5ad5dd8ffac333fc910aa486_autoChange.m3u8?auth_key=1796086308-0-0-1f40b5bb94edf2b0860216f2130d90c0
