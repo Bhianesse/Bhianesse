@@ -38,4 +38,4 @@ https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Okhdood vs Hajer" tvg-logo="https://media2.16m50.tv/media/club/4938.webp" group-title="truct-tiep live",LIVE Al Okhdood vs Hajer [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796057632-0-0-d21cb3641c247945fa84a794dadda655
+https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796057656-0-0-693b590c377df53ea95235fbfb2f8cc8
