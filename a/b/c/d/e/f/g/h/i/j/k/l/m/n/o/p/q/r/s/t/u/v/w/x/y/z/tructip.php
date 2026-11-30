@@ -11,10 +11,6 @@ https://live1.hztx2020.com/live/13391560_a19c349720b1258f4385a844848492fb_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoChange.m3u8?auth_key=1796009248-0-0-7876ebb8d5f0e19559058761939c8aca
-#EXTINF:-1 tvg-id="" tvg-name="LIVE New York Knicks vs Atlanta Hawks" tvg-logo="https://media2.16m50.tv/media/club/11751.webp" group-title="truct-tiep live",LIVE New York Knicks vs Atlanta Hawks [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14330325_c7ffd6bc8daa4939f7cba416ee3401d2_autoChange.m3u8?auth_key=1796011428-0-0-a2fe6c573fe1cb330ef5a212d0811750
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Toronto Raptors vs Denver Nuggets" tvg-logo="https://media2.16m50.tv/media/club/10806.webp" group-title="truct-tiep live",LIVE Toronto Raptors vs Denver Nuggets [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
