@@ -18,7 +18,7 @@ https://live.hztx2020.com/live/14360622_c55a2b99c4cbf051396252f6b1838b26_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ahrobiznes Volochysk vs Kolos Kovalivka II" tvg-logo="https://media2.16m50.tv/media/club/2608.webp" group-title="truct-tiep live",LIVE Ahrobiznes Volochysk vs Kolos Kovalivka II [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14188497_4732db2955e1b00177f2bad9f4c1c7ee_autoChange.m3u8?auth_key=1796047905-0-0-9996e1f1ecbbfe451075668fbca3551a
+https://live2.hztx2020.com/live/14188497_4732db2955e1b00177f2bad9f4c1c7ee_autoChange.m3u8?auth_key=1796048027-0-0-93a510ec7fac92fcdc41269144591a99
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Chernigiv vs Probiy Horodenka" tvg-logo="https://media2.16m50.tv/media/club/9882.webp" group-title="truct-tiep live",LIVE FC Chernigiv vs Probiy Horodenka [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
