@@ -27,10 +27,6 @@ https://live5.hztx2020.com/live/14075846_2d89bf4f16d32bd547039e8c5298b022_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13972166_e49337a9dbf77f89e556bf43d108c15d_autoChange.m3u8?auth_key=1796077740-0-0-31bd10048fb9a64693cca07253f70f9e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Korona Kielce vs Cracovia Krakow" tvg-logo="https://media2.16m50.tv/media/club/3605.webp" group-title="truct-tiep live",LIVE Korona Kielce vs Cracovia Krakow [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14058569_381ec7ad14b953501062fc27b9349a5c_autoChange.m3u8?auth_key=1796077740-0-0-5b9e100ab0a1d923663a679b46c81a5a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Academica Coimbra vs SCU Torreense" tvg-logo="https://media2.16m50.tv/media/club/4788.webp" group-title="truct-tiep live",LIVE Academica Coimbra vs SCU Torreense [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
