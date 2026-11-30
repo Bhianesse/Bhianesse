@@ -34,4 +34,4 @@ https://live.hztx2020.com/live/14102820_4ae4d811b12dec49efb7e0ed7b98d5ac_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mushuc Runa vs Tecnico Universitario" tvg-logo="https://media2.16m50.tv/media/club/5186.webp" group-title="truct-tiep live",LIVE Mushuc Runa vs Tecnico Universitario [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14462518_97ccb0ee5ad5dd8ffac333fc910aa486_autoChange.m3u8?auth_key=1796087144-0-0-6ed0ac7631d3c804951cd4dd023d793a
+https://live.hztx2020.com/live/14462518_97ccb0ee5ad5dd8ffac333fc910aa486_autoChange.m3u8?auth_key=1796087274-0-0-2b8d93631aff9388f0426354cab95ec3
