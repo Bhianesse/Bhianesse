@@ -38,7 +38,7 @@ https://live3.hztx2020.com/live/14302801_dffd93df74c19311ffcc405015728ba1_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Catanzaro vs Avellino" tvg-logo="https://media2.16m50.tv/media/club/182.webp" group-title="truct-tiep live",LIVE Catanzaro vs Avellino [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoChange.m3u8?auth_key=1796082435-0-0-97a0df815c7ed6ba9362b75295633d76
+https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoChange.m3u8?auth_key=1796082944-0-0-98e741d21897053bc39afabd2b8d807c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Real Oviedo vs Celta Vigo B" tvg-logo="https://media2.16m50.tv/media/club/208.webp" group-title="truct-tiep live",LIVE Real Oviedo vs Celta Vigo B [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -46,8 +46,12 @@ https://live2.hztx2020.com/live/14313234_73b00e773b46ec9caa039e790baafeeb_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE A.C. Reggiana 1919 vs AS Ostia Mare" tvg-logo="https://media2.16m50.tv/media/club/4557.webp" group-title="truct-tiep live",LIVE A.C. Reggiana 1919 vs AS Ostia Mare [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14302797_6544b9fcd109d83cafa6dfb1f1ec8ae7_autoChange.m3u8?auth_key=1796082435-0-0-fa8f5520fc2a0d5b425337a890dfff6a
+https://live1.hztx2020.com/live/14302797_6544b9fcd109d83cafa6dfb1f1ec8ae7_autoChange.m3u8?auth_key=1796082944-0-0-6e950d36d4142e0deb134b810938afc4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cagliari vs AC Milan" tvg-logo="https://media2.16m50.tv/media/club/3676.webp" group-title="truct-tiep live",LIVE Cagliari vs AC Milan [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13980698_5cc3ea55d9ef9128a9f2d32e11a9207d_autoChange.m3u8?auth_key=1796082435-0-0-61fda58c13b7813cde8bf0c421c3d397
+https://live.hztx2020.com/live/13980698_5cc3ea55d9ef9128a9f2d32e11a9207d_autoChange.m3u8?auth_key=1796082944-0-0-3558756d1084fc8c370eb15a8b4207a6
+#EXTINF:-1 tvg-id="" tvg-name="RCD Espanyol de Barcelona vs Getafe" tvg-logo="https://media2.16m50.tv/media/club/7559.webp" group-title="truct-tiep live",RCD Espanyol de Barcelona vs Getafe [03:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14090796_1848f19bff068fcf92111ce85bdc53b0_autoChange.m3u8?auth_key=1796082944-0-0-5126dce5d9b9fd03f43f1d1f3320fc4a
