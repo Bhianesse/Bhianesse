@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Argentina Women vs Germany Women" tvg-logo="https://media2.16m50.tv/media/club/518.webp" group-title="truct-tiep live",LIVE Argentina Women vs Germany Women [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14636671_f518a5af6a9b9d23a64034183c6cac4d_autoChange.m3u8?auth_key=1796012988-0-0-43a40e954f7321c62580f6fcce3e0b1a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Boca Juniors vs Gimnasia La Plata" tvg-logo="https://media2.16m50.tv/media/club/630.webp" group-title="truct-tiep live",LIVE Boca Juniors vs Gimnasia La Plata [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,7 +15,7 @@ https://live3.hztx2020.com/live/13457929_08d52d829d8290e9fd22046a376f9b2c_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13457931_bb031294db637e0951ac6232cf7d1a58_autoChange.m3u8?auth_key=1796012988-0-0-4f30bb73145a8c1b1f978115a32b3f7c
-#EXTINF:-1 tvg-id="" tvg-name="Club Deportivo Guadalajara vs Pachuca" tvg-logo="https://media2.16m50.tv/media/club/5305.webp" group-title="truct-tiep live",Club Deportivo Guadalajara vs Pachuca [08:00 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Club Deportivo Guadalajara vs Pachuca" tvg-logo="https://media2.16m50.tv/media/club/5305.webp" group-title="truct-tiep live",LIVE Club Deportivo Guadalajara vs Pachuca [7']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14727192_cc811a30c679965f029198e9034052cc_autoChange.m3u8?auth_key=1796015251-0-0-beb9bb67b732565fcc2f6923f99e77c9
+https://live.hztx2020.com/live/14727192_cc811a30c679965f029198e9034052cc_autoChange.m3u8?auth_key=1796015388-0-0-9f2827565eecdf84e2522c08d444e45e
