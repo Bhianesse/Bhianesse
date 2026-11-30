@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14075765_2b0540ac7e03d0a091e68a0a3e84f65f_autoChange.m3u8?auth_key=1796056193-0-0-146d22dcbe0328286865e633489ec40e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sadarakpat vs Ararat-Armenia FC" tvg-logo="https://media2.16m50.tv/media/club/7478.webp" group-title="truct-tiep live",LIVE Sadarakpat vs Ararat-Armenia FC [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14115398_7e152704f8257da9278b27fdff35274d_autoChange.m3u8?auth_key=1796056193-0-0-78b13a392439855848e569fab803dc1d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Epitsentr U21 vs LNZ Cherkasy U21" tvg-logo="https://media2.16m50.tv/media/club/1053.webp" group-title="truct-tiep live",LIVE Epitsentr U21 vs LNZ Cherkasy U21 [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,11 +31,11 @@ https://live4.hztx2020.com/live/77147190_016462590e056a15dbf462cce2389d8f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14732820_3984ad3a2fa5b40d5d6b0183c8353ad6_autoChange.m3u8?auth_key=1796056194-0-0-06a53728752b6f106af1ce9cd5b0c673
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Croatia U17 vs Uruguay U17" tvg-logo="https://media2.16m50.tv/media/club/11059.webp" group-title="truct-tiep live",LIVE Croatia U17 vs Uruguay U17 [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Croatia U17 vs Uruguay U17" tvg-logo="https://media2.16m50.tv/media/club/11059.webp" group-title="truct-tiep live",LIVE Croatia U17 vs Uruguay U17 [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoChange.m3u8?auth_key=1796056194-0-0-5af79c56d29d36ae4b08663b0ded3ec8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Okhdood vs Hajer" tvg-logo="https://media2.16m50.tv/media/club/4938.webp" group-title="truct-tiep live",LIVE Al Okhdood vs Hajer [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796057379-0-0-9625f09b520be43d52071bfdc65284b3
+https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796057495-0-0-5aef4bc8b03947639cb66ac9f33f8fdd
