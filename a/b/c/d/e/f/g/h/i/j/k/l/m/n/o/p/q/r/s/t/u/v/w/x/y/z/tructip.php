@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoChange.m3u8?auth_key=1796063377-0-0-c8b7d1f6f516310e91ec238f2b95a940
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Zemun vs Radnicki 1923 Kragujevac" tvg-logo="https://media2.16m50.tv/media/club/6003.webp" group-title="truct-tiep live",LIVE Zemun vs Radnicki 1923 Kragujevac [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14746759_1b00ac6a71a8ce77147019d5820d8a7c_autoChange.m3u8?auth_key=1796063378-0-0-62075467800301f27513679966f3812b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Burayo Ketema vs Menge Belashangul" tvg-logo="https://media2.16m50.tv/media/club/3928.webp" group-title="truct-tiep live",LIVE Burayo Ketema vs Menge Belashangul [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
