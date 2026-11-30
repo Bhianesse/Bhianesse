@@ -31,7 +31,7 @@ https://live1.hztx2020.com/live/77226416_d576de2e1460e08e95f68ee53e95a198_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14592747_9fa84d093b9d14de5e3611ea51f4da53_autoChange.m3u8?auth_key=1796059780-0-0-7c3433ca7069d834dc6a7d04277e5644
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Brazil U17 vs Mozambique U17" tvg-logo="https://media2.16m50.tv/media/club/13272.webp" group-title="truct-tiep live",LIVE Brazil U17 vs Mozambique U17 [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Brazil U17 vs Mozambique U17" tvg-logo="https://media2.16m50.tv/media/club/13272.webp" group-title="truct-tiep live",LIVE Brazil U17 vs Mozambique U17 [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoChange.m3u8?auth_key=1796059781-0-0-d3469f1b1b213e7a962fbe45a29e40ef
@@ -42,16 +42,16 @@ https://live.hztx2020.com/live/77147186_12acc591784f77df0684626c80376eed_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Northeast United FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/24824.webp" group-title="truct-tiep live",LIVE Northeast United FC vs Minerva Punjab [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14512662_143e3f46cbc603f0f1e613e9b18a5006_autoChange.m3u8?auth_key=1796062778-0-0-67e89868b92ec73cfcb612d3b7d9e50a
+https://live1.hztx2020.com/live/14512662_143e3f46cbc603f0f1e613e9b18a5006_autoChange.m3u8?auth_key=1796062915-0-0-0f1d38a919d932ef5ae660a8b1ee983a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ural Yekaterinburg vs Shinnik Yaroslavl" tvg-logo="https://media2.16m50.tv/media/club/7417.webp" group-title="truct-tiep live",LIVE Ural Yekaterinburg vs Shinnik Yaroslavl [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2424343_2c5db6e40e0b15f608433aa3eaa6a625_autoChange.m3u8?auth_key=1796062778-0-0-18c8ede1601b7fc7346bbd57a33e8a98
-#EXTINF:-1 tvg-id="" tvg-name="Al Rayyan B vs Al Bidda SC" tvg-logo="https://media2.16m50.tv/media/club/21864.webp" group-title="truct-tiep live",Al Rayyan B vs Al Bidda SC [21:15 WIB]
+https://live.hztx2020.com/live/2424343_2c5db6e40e0b15f608433aa3eaa6a625_autoChange.m3u8?auth_key=1796062915-0-0-214a1c94202918836ad0672653d445f9
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Rayyan B vs Al Bidda SC" tvg-logo="https://media2.16m50.tv/media/club/21864.webp" group-title="truct-tiep live",LIVE Al Rayyan B vs Al Bidda SC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14300235_6744d586e01901d8843a684ce2ad1266_autoChange.m3u8?auth_key=1796062778-0-0-8d3f32fe0085cd1f538470ae47a30b74
-#EXTINF:-1 tvg-id="" tvg-name="Al-Salibikhaet vs Al Qadisiya SC" tvg-logo="https://media2.16m50.tv/media/club/852.webp" group-title="truct-tiep live",Al-Salibikhaet vs Al Qadisiya SC [21:20 WIB]
+https://live.hztx2020.com/live/14300235_6744d586e01901d8843a684ce2ad1266_autoChange.m3u8?auth_key=1796062905-0-0-75012602035e8c389d4c275369505c9f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Salibikhaet vs Al Qadisiya SC" tvg-logo="https://media2.16m50.tv/media/club/852.webp" group-title="truct-tiep live",LIVE Al-Salibikhaet vs Al Qadisiya SC [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14706610_cf584dd019b2a4cbe611bdee39a4d0f5_autoChange.m3u8?auth_key=1796062778-0-0-2edca88757e7c4a3d8b1fb96a2eb849d
+https://live.hztx2020.com/live/14706610_cf584dd019b2a4cbe611bdee39a4d0f5_autoChange.m3u8?auth_key=1796062905-0-0-b793698e6790b8aa3f20721f072dddbd
