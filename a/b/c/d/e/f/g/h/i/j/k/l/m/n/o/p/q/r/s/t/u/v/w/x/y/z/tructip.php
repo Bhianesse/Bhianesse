@@ -1,13 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Songkhla FC vs Muangthong United" tvg-logo="https://media2.16m50.tv/media/club/3007.webp" group-title="truct-tiep live",LIVE Songkhla FC vs Muangthong United [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Songkhla FC vs Muangthong United" tvg-logo="https://media2.16m50.tv/media/club/3007.webp" group-title="truct-tiep live",LIVE Songkhla FC vs Muangthong United [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14241047_1da8bc7ecd34caf62c18148c1cf80be8_autoChange.m3u8?auth_key=1796056193-0-0-5975553f1d0057d63441c6ab7e8e7918
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bekasi City vs Semen Padang" tvg-logo="https://media2.16m50.tv/media/club/12271.webp" group-title="truct-tiep live",LIVE FC Bekasi City vs Semen Padang [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bekasi City vs Semen Padang" tvg-logo="https://media2.16m50.tv/media/club/12271.webp" group-title="truct-tiep live",LIVE FC Bekasi City vs Semen Padang [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14452421_d328da08682674d29a4b343c2968eb0c_autoChange.m3u8?auth_key=1796056193-0-0-500fa43ec39e6bb16478812f925c877c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Gresik United vs Persipa Pati" tvg-logo="https://media2.16m50.tv/media/club/27236.webp" group-title="truct-tiep live",LIVE Gresik United vs Persipa Pati [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Gresik United vs Persipa Pati" tvg-logo="https://media2.16m50.tv/media/club/27236.webp" group-title="truct-tiep live",LIVE Gresik United vs Persipa Pati [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/2434124_d6c03ab1d625007f682ae42b45ed3e95_autoChange.m3u8?auth_key=1796056193-0-0-d2e5bc9d25d25d0f588e5a91cf547035
@@ -31,3 +31,11 @@ https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796058474-0-0-9c61603ddbd7c108c01e86a68caf5262
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Burayo Ketema vs Menge Belashangul" tvg-logo="https://media2.16m50.tv/media/club/3928.webp" group-title="truct-tiep live",LIVE Burayo Ketema vs Menge Belashangul [3']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/77226416_d576de2e1460e08e95f68ee53e95a198_autoChange.m3u8?auth_key=1796058474-0-0-22d0ab93e5be7a244427c5be1d50bc75
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Brazil U17 vs Mozambique U17" tvg-logo="https://media2.16m50.tv/media/club/13272.webp" group-title="truct-tiep live",LIVE Brazil U17 vs Mozambique U17 [-1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoChange.m3u8?auth_key=1796058475-0-0-a27f009369a4e0fc2d7d2965dba0d3b2
