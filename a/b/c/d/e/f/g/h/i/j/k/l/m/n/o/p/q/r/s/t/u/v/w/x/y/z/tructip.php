@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Wehda Mecca vs Al Najma(KSA)" tvg-logo="https://media2.16m50.tv/media/club/7180.webp" group-title="truct-tiep live",LIVE Al Wehda Mecca vs Al Najma(KSA) [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/8lk2dirz2pguz73_ca191ace3938fd5fddfd67711e9a70b5_autoChange.m3u8?auth_key=1796070441-0-0-0c56c154d5891ace6af4f34e79a3102b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Spain U17 vs Uzbekistan U17" tvg-logo="https://media2.16m50.tv/media/club/9809.webp" group-title="truct-tiep live",LIVE Spain U17 vs Uzbekistan U17 [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,15 +11,11 @@ https://live3.hztx2020.com/live/9gklzi18rwofm7x_b8b7a166bb1d858ce8adad1b9a24c7df
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/oj7x9ixpr05s47g_5e002d11ae67262d884d9ac438f53c29_autoChange.m3u8?auth_key=1796070441-0-0-23b66576376b4ed04d01ff886e7ea644
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chile U17 vs Morocco U17" tvg-logo="https://media2.16m50.tv/media/club/9865.webp" group-title="truct-tiep live",LIVE Chile U17 vs Morocco U17 [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/m2q15i8e268he76_a874a7508c75d5b585f06bee43fea569_autoChange.m3u8?auth_key=1796070441-0-0-032f8f2209d3b0cdf43478e103aaf480
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Hala vs Um Alhassam" tvg-logo="https://media2.16m50.tv/media/club/7123.webp" group-title="truct-tiep live",LIVE Al-Hala vs Um Alhassam [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoChange.m3u8?auth_key=1796070440-0-0-7cd5d013591bd1867ca3fe3bd28cd59f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Goztepe vs Trabzonspor" tvg-logo="https://media2.16m50.tv/media/club/3384.webp" group-title="truct-tiep live",LIVE Goztepe vs Trabzonspor [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Goztepe vs Trabzonspor" tvg-logo="https://media2.16m50.tv/media/club/3384.webp" group-title="truct-tiep live",LIVE Goztepe vs Trabzonspor [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14139744_f1dd2168e35ccc7e1c876ca8297e12cf_autoChange.m3u8?auth_key=1796070440-0-0-004f1b00656a4fed90ee4446a7fb5153
@@ -38,8 +30,4 @@ https://live.hztx2020.com/live/2427183_5818855456b24eade271e9978bb3658a_autoChan
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kazma vs Al Fahaheel SC" tvg-logo="https://media2.16m50.tv/media/club/7161.webp" group-title="truct-tiep live",LIVE Kazma vs Al Fahaheel SC [-5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14706682_c167ac617dac838da09582b8456b1e16_autoChange.m3u8?auth_key=1796073339-0-0-2cb671746b4e4643c469a1bd4224a347
-#EXTINF:-1 tvg-id="" tvg-name="Germany U23 Women vs USA U23 Women" tvg-logo="https://media2.16m50.tv/media/club/28286.webp" group-title="truct-tiep live",Germany U23 Women vs USA U23 Women [00:15 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14697908_7f741962a27709c79e6535dae40fb44a_autoChange.m3u8?auth_key=1796073227-0-0-ca1d05bf3eb170a950234d10da0e2729
+https://live.hztx2020.com/live/14706682_c167ac617dac838da09582b8456b1e16_autoChange.m3u8?auth_key=1796073397-0-0-b5008ce125946e185cae91a1555241e9
