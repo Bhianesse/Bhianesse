@@ -2,4 +2,4 @@
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Real Bengaluru vs FC United Stars" tvg-logo="https://media2.16m50.tv/media/club/24276.webp" group-title="truct-tiep live",LIVE Real Bengaluru vs FC United Stars [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/g6763ipvgl1so7r_45cb36da48c117b2c68c31feab9479cb_autoChange.m3u8?auth_key=1796032417-0-0-03553439200cf8e68c2b74fa9539a72b
+https://live.hztx2020.com/live/g6763ipvgl1so7r_45cb36da48c117b2c68c31feab9479cb_autoChange.m3u8?auth_key=1796032450-0-0-56bd587c910d1cb5be30cc0a731f3b7c
