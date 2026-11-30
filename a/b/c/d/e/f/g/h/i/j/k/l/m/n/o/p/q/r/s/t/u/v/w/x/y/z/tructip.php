@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Club Deportivo Guadalajara vs Pachuca" tvg-logo="https://media2.16m50.tv/media/club/5305.webp" group-title="truct-tiep live",LIVE Club Deportivo Guadalajara vs Pachuca [75']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14727192_cc811a30c679965f029198e9034052cc_autoChange.m3u8?auth_key=1796020191-0-0-a72ec3e1a0dd6f531cb6d32c9b9789bf
 #EXTINF:-1 tvg-id="" tvg-name="LIVE North Korea U15 Women vs Korea Repulic U15 Women" tvg-logo="https://media2.16m50.tv/media/club/28271.webp" group-title="truct-tiep live",LIVE North Korea U15 Women vs Korea Repulic U15 Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -10,4 +14,4 @@ https://live.hztx2020.com/live/m2q15i82pezfe76_6ff480a451ef4e6f1f650498104fe5cb_
 #EXTINF:-1 tvg-id="" tvg-name="Cruz Azul vs Club Leon" tvg-logo="https://media2.16m50.tv/media/club/5243.webp" group-title="truct-tiep live",Cruz Azul vs Club Leon [10:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14727191_16226716ef97d9cd3f85190d1ea2fbd1_autoChange.m3u8?auth_key=1796021868-0-0-525c97b762a80372270b05a87f690d8e
+https://live.hztx2020.com/live/14727191_16226716ef97d9cd3f85190d1ea2fbd1_autoChange.m3u8?auth_key=1796021979-0-0-41432c5863ae1ab6f56b00b0b1c8680f
