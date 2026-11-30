@@ -43,11 +43,11 @@ https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14313234_73b00e773b46ec9caa039e790baafeeb_autoChange.m3u8?auth_key=1796081371-0-0-5cb7c6b87ef746a02eec788bae6d2753
-#EXTINF:-1 tvg-id="" tvg-name="A.C. Reggiana 1919 vs AS Ostia Mare" tvg-logo="https://media2.16m50.tv/media/club/4557.webp" group-title="truct-tiep live",A.C. Reggiana 1919 vs AS Ostia Mare [02:45 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE A.C. Reggiana 1919 vs AS Ostia Mare" tvg-logo="https://media2.16m50.tv/media/club/4557.webp" group-title="truct-tiep live",LIVE A.C. Reggiana 1919 vs AS Ostia Mare [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14302797_6544b9fcd109d83cafa6dfb1f1ec8ae7_autoChange.m3u8?auth_key=1796082435-0-0-fa8f5520fc2a0d5b425337a890dfff6a
-#EXTINF:-1 tvg-id="" tvg-name="Cagliari vs AC Milan" tvg-logo="https://media2.16m50.tv/media/club/3676.webp" group-title="truct-tiep live",Cagliari vs AC Milan [02:45 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cagliari vs AC Milan" tvg-logo="https://media2.16m50.tv/media/club/3676.webp" group-title="truct-tiep live",LIVE Cagliari vs AC Milan [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13980698_5cc3ea55d9ef9128a9f2d32e11a9207d_autoChange.m3u8?auth_key=1796082435-0-0-61fda58c13b7813cde8bf0c421c3d397
