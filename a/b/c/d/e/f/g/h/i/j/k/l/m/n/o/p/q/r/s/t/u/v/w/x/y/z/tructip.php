@@ -31,22 +31,10 @@ https://live3.hztx2020.com/live/9gklzi18rwofm7x_b8b7a166bb1d858ce8adad1b9a24c7df
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/oj7x9ixpr05s47g_5e002d11ae67262d884d9ac438f53c29_autoChange.m3u8?auth_key=1796070441-0-0-23b66576376b4ed04d01ff886e7ea644
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chile U17 vs Morocco U17" tvg-logo="https://media2.16m50.tv/media/club/9865.webp" group-title="truct-tiep live",LIVE Chile U17 vs Morocco U17 [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/m2q15i8e268he76_a874a7508c75d5b585f06bee43fea569_autoChange.m3u8?auth_key=1796070441-0-0-032f8f2209d3b0cdf43478e103aaf480
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Hala vs Um Alhassam" tvg-logo="https://media2.16m50.tv/media/club/7123.webp" group-title="truct-tiep live",LIVE Al-Hala vs Um Alhassam [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoChange.m3u8?auth_key=1796070440-0-0-7cd5d013591bd1867ca3fe3bd28cd59f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Goztepe vs Trabzonspor" tvg-logo="https://media2.16m50.tv/media/club/3384.webp" group-title="truct-tiep live",LIVE Goztepe vs Trabzonspor [3']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14139744_f1dd2168e35ccc7e1c876ca8297e12cf_autoChange.m3u8?auth_key=1796070440-0-0-004f1b00656a4fed90ee4446a7fb5153
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796070440-0-0-ffdfa716f21d0f06a6ed603f78284adb
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fakel Voronezh vs Spartak Moscow" tvg-logo="https://media2.16m50.tv/media/club/6597.webp" group-title="truct-tiep live",LIVE Fakel Voronezh vs Spartak Moscow [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -54,4 +42,4 @@ https://live.hztx2020.com/live/2427183_5818855456b24eade271e9978bb3658a_autoChan
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kazma vs Al Fahaheel SC" tvg-logo="https://media2.16m50.tv/media/club/7161.webp" group-title="truct-tiep live",LIVE Kazma vs Al Fahaheel SC [-5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14706682_c167ac617dac838da09582b8456b1e16_autoChange.m3u8?auth_key=1796072006-0-0-1386a9be8a07975a18f765e0a7d4133f
+https://live.hztx2020.com/live/14706682_c167ac617dac838da09582b8456b1e16_autoChange.m3u8?auth_key=1796072337-0-0-7ce8ad21ea3d33d367343f6c5ab65b74
