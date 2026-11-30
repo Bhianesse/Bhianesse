@@ -15,10 +15,6 @@ https://live.hztx2020.com/live/2434124_d6c03ab1d625007f682ae42b45ed3e95_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14237775_f95d9118304a640f290b6c1155f8e054_autoChange.m3u8?auth_key=1796056194-0-0-55d2774374d13a3525a41d83f5286c9f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U17 vs Tajikistan U17" tvg-logo="https://media2.16m50.tv/media/club/11065.webp" group-title="truct-tiep live",LIVE Italy U17 vs Tajikistan U17 [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/77147190_016462590e056a15dbf462cce2389d8f_autoChange.m3u8?auth_key=1796056194-0-0-f645585bda3ea09df5980704dfeccc9c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Metaloglobus vs Cetate Suceava" tvg-logo="https://media2.16m50.tv/media/club/3009.webp" group-title="truct-tiep live",LIVE Metaloglobus vs Cetate Suceava [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
