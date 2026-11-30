@@ -54,4 +54,4 @@ https://live.hztx2020.com/live/77147186_12acc591784f77df0684626c80376eed_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Italy U23 Women vs Portugal U23 Women" tvg-logo="https://media2.16m50.tv/media/club/28283.webp" group-title="truct-tiep live",Italy U23 Women vs Portugal U23 Women [20:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14712295_9b5ee7e714a05604d6c3c1cf6c9a89af_autoChange.m3u8?auth_key=1796059914-0-0-fe3985f0e064f80ed66e4044765b9faa
+https://live.hztx2020.com/live/14712295_9b5ee7e714a05604d6c3c1cf6c9a89af_autoChange.m3u8?auth_key=1796060013-0-0-705e967a82218e09abf95609ef53115d
