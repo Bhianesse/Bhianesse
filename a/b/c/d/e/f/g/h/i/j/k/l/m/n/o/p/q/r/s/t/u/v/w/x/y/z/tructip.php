@@ -15,7 +15,3 @@ https://live.hztx2020.com/live/14633253_16ff28e3b67c05b810bab33a3d432ee3_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360622_c55a2b99c4cbf051396252f6b1838b26_autoChange.m3u8?auth_key=1796045314-0-0-fc5f711ff1affb190cfa9b076ebeb88e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Woori Wibee Nữ vs S-Birds Nữ" tvg-logo="https://media2.16m50.tv/media/club/28248.webp" group-title="truct-tiep live",LIVE Woori Wibee Nữ vs S-Birds Nữ [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14524772_da637d67db27977631b5aa6dc1db3042_autoChange.m3u8?auth_key=1796047312-0-0-089e1db3f6951a5502d3cb768f5ac88c
