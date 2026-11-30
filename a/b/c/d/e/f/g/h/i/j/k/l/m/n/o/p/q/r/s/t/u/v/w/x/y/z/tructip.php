@@ -22,16 +22,16 @@ https://live.hztx2020.com/live/73301492_fc86269847a9ad31d5f55507ff9c71bb_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Songkhla FC vs Muangthong United" tvg-logo="https://media2.16m50.tv/media/club/3007.webp" group-title="truct-tiep live",LIVE Songkhla FC vs Muangthong United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14241047_1da8bc7ecd34caf62c18148c1cf80be8_autoChange.m3u8?auth_key=1796055635-0-0-22b9b4854b0da7fecda79c8b48d1c1a2
+https://live1.hztx2020.com/live/14241047_1da8bc7ecd34caf62c18148c1cf80be8_autoChange.m3u8?auth_key=1796055950-0-0-76e0920b5a4300b85f8b2c8f7ae0164a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bekasi City vs Semen Padang" tvg-logo="https://media2.16m50.tv/media/club/12271.webp" group-title="truct-tiep live",LIVE FC Bekasi City vs Semen Padang [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14452421_d328da08682674d29a4b343c2968eb0c_autoChange.m3u8?auth_key=1796055635-0-0-a2f9b29b32695f4a9beef3ac3f6afaa4
+https://live2.hztx2020.com/live/14452421_d328da08682674d29a4b343c2968eb0c_autoChange.m3u8?auth_key=1796055950-0-0-3d336a53aadc3bb19f6055e19e75726c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Gresik United vs Persipa Pati" tvg-logo="https://media2.16m50.tv/media/club/27236.webp" group-title="truct-tiep live",LIVE Gresik United vs Persipa Pati [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2434124_d6c03ab1d625007f682ae42b45ed3e95_autoChange.m3u8?auth_key=1796055635-0-0-07f0afdd5e9855bab7259b34b65dcce1
+https://live.hztx2020.com/live/2434124_d6c03ab1d625007f682ae42b45ed3e95_autoChange.m3u8?auth_key=1796055949-0-0-5e1100e81bd60299515da87f4efc2407
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Anwar Club vs Al Zulfi" tvg-logo="https://media2.16m50.tv/media/club/7176.webp" group-title="truct-tiep live",LIVE Al-Anwar Club vs Al Zulfi [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14237775_f95d9118304a640f290b6c1155f8e054_autoChange.m3u8?auth_key=1796055635-0-0-cd8a6b28fb66711b059aed369caa391a
+https://live.hztx2020.com/live/14237775_f95d9118304a640f290b6c1155f8e054_autoChange.m3u8?auth_key=1796055950-0-0-89994ff7cbf7d553a32da18c2fa9992c
