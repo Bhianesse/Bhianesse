@@ -19,6 +19,10 @@ https://live1.hztx2020.com/live/13897480_14adec05c0e225d844ee80991f04dbc8_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14139742_80b7216c8d3b14a8e071e9918515db18_autoChange.m3u8?auth_key=1796077740-0-0-de2fe7ca5e52ce6cf649c6b15a3c6b24
+#EXTINF:-1 tvg-id="" tvg-name="LIVE CS Universitatea Craiova vs FC Dinamo 1948" tvg-logo="https://media2.16m50.tv/media/club/281.webp" group-title="truct-tiep live",LIVE CS Universitatea Craiova vs FC Dinamo 1948 [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/14075846_2d89bf4f16d32bd547039e8c5298b022_autoChange.m3u8?auth_key=1796077740-0-0-81f8c0bead92ba910e453dd45d911148
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Odense BK vs Nordsjaelland" tvg-logo="https://media2.16m50.tv/media/club/9443.webp" group-title="truct-tiep live",LIVE Odense BK vs Nordsjaelland [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
