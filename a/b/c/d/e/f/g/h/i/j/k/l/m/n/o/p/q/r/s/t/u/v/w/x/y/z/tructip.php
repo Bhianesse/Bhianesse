@@ -23,3 +23,7 @@ https://live2.hztx2020.com/live/14115398_7e152704f8257da9278b27fdff35274d_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/73301492_fc86269847a9ad31d5f55507ff9c71bb_autoChange.m3u8?auth_key=1796052596-0-0-a6b5787da453f49c57d736f1884afdf3
+#EXTINF:-1 tvg-id="" tvg-name="Songkhla FC vs Muangthong United" tvg-logo="https://media2.16m50.tv/media/club/3007.webp" group-title="truct-tiep live",Songkhla FC vs Muangthong United [19:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14241047_1da8bc7ecd34caf62c18148c1cf80be8_autoChange.m3u8?auth_key=1796054490-0-0-ad80cbfc3a4d2989793518c050b45f14
