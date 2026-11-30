@@ -15,7 +15,7 @@ https://live.hztx2020.com/live/2434124_d6c03ab1d625007f682ae42b45ed3e95_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14237775_f95d9118304a640f290b6c1155f8e054_autoChange.m3u8?auth_key=1796059781-0-0-b2a6368bb9a405e280469dbea37f4265
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U17 vs Tajikistan U17" tvg-logo="https://media2.16m50.tv/media/club/11065.webp" group-title="truct-tiep live",LIVE Italy U17 vs Tajikistan U17 [65']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U17 vs Tajikistan U17" tvg-logo="https://media2.16m50.tv/media/club/11065.webp" group-title="truct-tiep live",LIVE Italy U17 vs Tajikistan U17 [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/77147190_016462590e056a15dbf462cce2389d8f_autoChange.m3u8?auth_key=1796059781-0-0-9606f0618913efaacbf9f9e1c20ac0a4
@@ -31,10 +31,6 @@ https://live.hztx2020.com/live/14732820_3984ad3a2fa5b40d5d6b0183c8353ad6_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoChange.m3u8?auth_key=1796059781-0-0-3306f1599e57aae135162d52a3631538
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Okhdood vs Hajer" tvg-logo="https://media2.16m50.tv/media/club/4938.webp" group-title="truct-tiep live",LIVE Al Okhdood vs Hajer [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796059780-0-0-7eb5ec5d017ea8d3936ee718bb6cad2a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Zemun vs Radnicki 1923 Kragujevac" tvg-logo="https://media2.16m50.tv/media/club/6003.webp" group-title="truct-tiep live",LIVE Zemun vs Radnicki 1923 Kragujevac [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -47,7 +43,7 @@ https://live1.hztx2020.com/live/77226416_d576de2e1460e08e95f68ee53e95a198_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14592747_9fa84d093b9d14de5e3611ea51f4da53_autoChange.m3u8?auth_key=1796059780-0-0-7c3433ca7069d834dc6a7d04277e5644
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Brazil U17 vs Mozambique U17" tvg-logo="https://media2.16m50.tv/media/club/13272.webp" group-title="truct-tiep live",LIVE Brazil U17 vs Mozambique U17 [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Brazil U17 vs Mozambique U17" tvg-logo="https://media2.16m50.tv/media/club/13272.webp" group-title="truct-tiep live",LIVE Brazil U17 vs Mozambique U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoChange.m3u8?auth_key=1796059781-0-0-d3469f1b1b213e7a962fbe45a29e40ef
@@ -55,7 +51,3 @@ https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/77147186_12acc591784f77df0684626c80376eed_autoChange.m3u8?auth_key=1796059781-0-0-ca78a8b27b3a762f12d217be69f8a504
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U23 Women vs Portugal U23 Women" tvg-logo="https://media2.16m50.tv/media/club/28283.webp" group-title="truct-tiep live",LIVE Italy U23 Women vs Portugal U23 Women [2']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14712295_9b5ee7e714a05604d6c3c1cf6c9a89af_autoChange.m3u8?auth_key=1796060875-0-0-36d8c45cd2a41bec16bd9a7a221afbc4
