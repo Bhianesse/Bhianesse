@@ -58,12 +58,12 @@ https://live.hztx2020.com/live/77147186_12acc591784f77df0684626c80376eed_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U23 Women vs Portugal U23 Women" tvg-logo="https://media2.16m50.tv/media/club/28283.webp" group-title="truct-tiep live",LIVE Italy U23 Women vs Portugal U23 Women [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14712295_9b5ee7e714a05604d6c3c1cf6c9a89af_autoChange.m3u8?auth_key=1796061230-0-0-ce853a4ab6d1d29cf1c35d9003ab3ea0
+https://live.hztx2020.com/live/14712295_9b5ee7e714a05604d6c3c1cf6c9a89af_autoChange.m3u8?auth_key=1796061339-0-0-ac251868e8d10ff8cb38b84b0572f61c
 #EXTINF:-1 tvg-id="" tvg-name="Northeast United FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/24824.webp" group-title="truct-tiep live",Northeast United FC vs Minerva Punjab [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14512662_143e3f46cbc603f0f1e613e9b18a5006_autoChange.m3u8?auth_key=1796061230-0-0-1d0b38a25f43faddb77184f08484146a
+https://live1.hztx2020.com/live/14512662_143e3f46cbc603f0f1e613e9b18a5006_autoChange.m3u8?auth_key=1796061339-0-0-5a1346ef1d4fb62074a7a0d0834de43d
 #EXTINF:-1 tvg-id="" tvg-name="Ural Yekaterinburg vs Shinnik Yaroslavl" tvg-logo="https://media2.16m50.tv/media/club/7417.webp" group-title="truct-tiep live",Ural Yekaterinburg vs Shinnik Yaroslavl [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2424343_2c5db6e40e0b15f608433aa3eaa6a625_autoChange.m3u8?auth_key=1796061230-0-0-a5b6b394661761b068455fc2e28c421b
+https://live.hztx2020.com/live/2424343_2c5db6e40e0b15f608433aa3eaa6a625_autoChange.m3u8?auth_key=1796061339-0-0-d15ff3152845f0c60926701c3b5b4d51
