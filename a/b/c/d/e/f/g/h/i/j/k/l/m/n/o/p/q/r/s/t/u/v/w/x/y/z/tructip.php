@@ -26,20 +26,20 @@ https://live.hztx2020.com/live/ndkz6i28zv8sxq3_519d7765cb4a68a08b622ab38755bc7e_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Tekstilshchik Ivanovo vs Yenisey Krasnoyarsk" tvg-logo="https://media2.16m50.tv/media/club/5894.webp" group-title="truct-tiep live",LIVE Tekstilshchik Ivanovo vs Yenisey Krasnoyarsk [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/72578474_bde99a4f0bb8576e6eadc17d7d5a9b48_autoChange.m3u8?auth_key=1796066271-0-0-4fe289c7a43585a689da5f39f81d7d3c
+https://live3.hztx2020.com/live/72578474_bde99a4f0bb8576e6eadc17d7d5a9b48_autoChange.m3u8?auth_key=1796066383-0-0-be73b2e0ab92cacdfeed8eaa03c5253d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Kutaisi vs Gagra FC" tvg-logo="https://media2.16m50.tv/media/club/4085.webp" group-title="truct-tiep live",LIVE Torpedo Kutaisi vs Gagra FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/13490452_9427d7ef741643e347002232d996d61b_autoChange.m3u8?auth_key=1796066271-0-0-097d93ca4f5dfc024ed32eb91122ae1b
+https://live5.hztx2020.com/live/13490452_9427d7ef741643e347002232d996d61b_autoChange.m3u8?auth_key=1796066383-0-0-b7be4ba96f8fbb9d5d4788e8ca8eee1c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mexico U17 vs Argentina U17" tvg-logo="https://media2.16m50.tv/media/club/16909.webp" group-title="truct-tiep live",LIVE Mexico U17 vs Argentina U17 [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/77147192_e77469177dfa72bae96a425c173c5541_autoChange.m3u8?auth_key=1796066270-0-0-05b79b8e865fd31f0d28c2c256303eac
+https://live1.hztx2020.com/live/77147192_e77469177dfa72bae96a425c173c5541_autoChange.m3u8?auth_key=1796066382-0-0-f895c781888882f14a0ce256bf9e7e63
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Metalurgi Rustavi vs Spaeri FC" tvg-logo="https://media2.16m50.tv/media/club/4084.webp" group-title="truct-tiep live",LIVE FC Metalurgi Rustavi vs Spaeri FC [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/13490454_810984ab1bde445bba1d7d841de1d5ae_autoChange.m3u8?auth_key=1796066271-0-0-bbd7e8b14116b5067fa668b755afb97e
+https://live4.hztx2020.com/live/13490454_810984ab1bde445bba1d7d841de1d5ae_autoChange.m3u8?auth_key=1796066383-0-0-131a0bf2e9ee6546515791b194993f2b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Gandzasar Kapan vs Alashkert Yerevan" tvg-logo="https://media2.16m50.tv/media/club/1229.webp" group-title="truct-tiep live",LIVE Gandzasar Kapan vs Alashkert Yerevan [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14115395_1bff4f7a97ba49558f6a7fbaeb23eea9_autoChange.m3u8?auth_key=1796066271-0-0-cfb427c231ff0a5ca0f2d4427099977a
+https://live.hztx2020.com/live/14115395_1bff4f7a97ba49558f6a7fbaeb23eea9_autoChange.m3u8?auth_key=1796066383-0-0-6f2d98ca6ab24e00768eac9d8feb2f3d
