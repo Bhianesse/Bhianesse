@@ -11,6 +11,10 @@ https://live3.hztx2020.com/live/9gklzi18rwofm7x_b8b7a166bb1d858ce8adad1b9a24c7df
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/oj7x9ixpr05s47g_5e002d11ae67262d884d9ac438f53c29_autoChange.m3u8?auth_key=1796070441-0-0-23b66576376b4ed04d01ff886e7ea644
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Chile U17 vs Morocco U17" tvg-logo="https://media2.16m50.tv/media/club/9865.webp" group-title="truct-tiep live",LIVE Chile U17 vs Morocco U17 [65']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/m2q15i8e268he76_a874a7508c75d5b585f06bee43fea569_autoChange.m3u8?auth_key=1796070441-0-0-032f8f2209d3b0cdf43478e103aaf480
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Hala vs Um Alhassam" tvg-logo="https://media2.16m50.tv/media/club/7123.webp" group-title="truct-tiep live",LIVE Al-Hala vs Um Alhassam [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
