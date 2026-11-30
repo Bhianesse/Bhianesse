@@ -7,10 +7,10 @@ https://live.hztx2020.com/live/14708781_0d09c4ee6931bba9da8fae47a509e811_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13391560_a19c349720b1258f4385a844848492fb_autoChange.m3u8?auth_key=1796009248-0-0-b4d055b3a8a07054b356130dbccd1ab8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE New York Knicks vs Atlanta Hawks" tvg-logo="https://media2.16m50.tv/media/club/11751.webp" group-title="truct-tiep live",LIVE New York Knicks vs Atlanta Hawks [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Deportivo Tachira vs Carabobo" tvg-logo="https://media2.16m50.tv/media/club/5211.webp" group-title="truct-tiep live",LIVE Deportivo Tachira vs Carabobo [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14330325_c7ffd6bc8daa4939f7cba416ee3401d2_autoChange.m3u8?auth_key=1796012387-0-0-5a89f9d92258b116a63e1e6495785a23
+https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoChange.m3u8?auth_key=1796009248-0-0-7876ebb8d5f0e19559058761939c8aca
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",LIVE Sportivo San Lorenzo vs Sportivo Ameliano [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -34,8 +34,8 @@ https://live4.hztx2020.com/live/14718721_40ce2a51dd56332dc2827088fabd1357_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nublense vs Cobresal" tvg-logo="https://media2.16m50.tv/media/club/1841.webp" group-title="truct-tiep live",LIVE Nublense vs Cobresal [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13457929_08d52d829d8290e9fd22046a376f9b2c_autoChange.m3u8?auth_key=1796012386-0-0-4f0a3ee6bc8fcf9c023f9e2a5e51d531
+https://live3.hztx2020.com/live/13457929_08d52d829d8290e9fd22046a376f9b2c_autoChange.m3u8?auth_key=1796012497-0-0-ba62447d3dedaf8f89d912bc0d4eb538
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Union La Calera vs Universidad de Concepcion" tvg-logo="https://media2.16m50.tv/media/club/1783.webp" group-title="truct-tiep live",LIVE Union La Calera vs Universidad de Concepcion [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457931_bb031294db637e0951ac6232cf7d1a58_autoChange.m3u8?auth_key=1796012388-0-0-ed4befca1972bcedbb5e587dce3eb118
+https://live2.hztx2020.com/live/13457931_bb031294db637e0951ac6232cf7d1a58_autoChange.m3u8?auth_key=1796012497-0-0-206dcf83fe7b23d9df946a2e8051eb60
