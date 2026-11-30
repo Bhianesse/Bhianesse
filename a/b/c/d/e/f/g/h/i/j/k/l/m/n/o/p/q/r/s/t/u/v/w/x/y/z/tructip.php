@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Germany U23 Women vs USA U23 Women" tvg-logo="https://media2.16m50.tv/media/club/28286.webp" group-title="truct-tiep live",LIVE Germany U23 Women vs USA U23 Women [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14697908_7f741962a27709c79e6535dae40fb44a_autoChange.m3u8?auth_key=1796077740-0-0-5fb087c77e5307122e61cd854ef910a0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lecce vs Atalanta" tvg-logo="https://media2.16m50.tv/media/club/5926.webp" group-title="truct-tiep live",LIVE Lecce vs Atalanta [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,3 +31,11 @@ https://live4.hztx2020.com/live/14058569_381ec7ad14b953501062fc27b9349a5c_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14103258_a7b5d55411c5a5b7834e8728ff2553ea_autoChange.m3u8?auth_key=1796077740-0-0-62d4c4458f7eaba6ab860be71ab013ae
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Maccabi Netanya vs Hapoel Beer Sheva" tvg-logo="https://media2.16m50.tv/media/club/3048.webp" group-title="truct-tiep live",LIVE Maccabi Netanya vs Hapoel Beer Sheva [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14410843_7f1e1436cbfb6b928818e6784a09fe03_autoChange.m3u8?auth_key=1796077740-0-0-b4409236c78ef82add3c44a928b6ac22
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Kecskemeti TE vs Soroksar" tvg-logo="https://media2.16m50.tv/media/club/7541.webp" group-title="truct-tiep live",LIVE Kecskemeti TE vs Soroksar [2']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14725365_7253c4adae6c4a9f6e729c84090ce32e_autoChange.m3u8?auth_key=1796080775-0-0-d06340701012a25ac438d7c12eb5bc25
