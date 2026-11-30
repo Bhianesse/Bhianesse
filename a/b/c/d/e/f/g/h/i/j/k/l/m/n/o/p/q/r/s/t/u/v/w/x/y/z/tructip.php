@@ -31,3 +31,7 @@ https://live.hztx2020.com/live/14706610_cf584dd019b2a4cbe611bdee39a4d0f5_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/ndkz6i28zv8sxq3_519d7765cb4a68a08b622ab38755bc7e_autoChange.m3u8?auth_key=1796063473-0-0-6a5009dbc275deacfbb1bf278c136b8a
+#EXTINF:-1 tvg-id="" tvg-name="Mexico U17 vs Argentina U17" tvg-logo="https://media2.16m50.tv/media/club/16909.webp" group-title="truct-tiep live",Mexico U17 vs Argentina U17 [22:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/77147192_e77469177dfa72bae96a425c173c5541_autoChange.m3u8?auth_key=1796065209-0-0-b7e2e80de51881770bec15907b63d63b
