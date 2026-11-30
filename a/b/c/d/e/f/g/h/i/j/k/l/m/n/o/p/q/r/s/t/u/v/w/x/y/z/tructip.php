@@ -22,4 +22,4 @@ https://live2.hztx2020.com/live/14188497_4732db2955e1b00177f2bad9f4c1c7ee_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Chernigiv vs Probiy Horodenka" tvg-logo="https://media2.16m50.tv/media/club/9882.webp" group-title="truct-tiep live",LIVE FC Chernigiv vs Probiy Horodenka [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14188494_7db9583e34fa6eeecff9df8741a48b5a_autoChange.m3u8?auth_key=1796048027-0-0-02d3f7e70587a6e16bc1bfe479294d3a
+https://live1.hztx2020.com/live/14188494_7db9583e34fa6eeecff9df8741a48b5a_autoChange.m3u8?auth_key=1796048149-0-0-41bede5d4157a6c9f1d448790c562f85
