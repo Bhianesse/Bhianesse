@@ -11,10 +11,14 @@ https://live.hztx2020.com/live/2424343_2c5db6e40e0b15f608433aa3eaa6a625_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14300235_6744d586e01901d8843a684ce2ad1266_autoChange.m3u8?auth_key=1796063447-0-0-bfccd452d1536135b96c09c0faa463b4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Salibikhaet vs Al Qadisiya SC" tvg-logo="https://media2.16m50.tv/media/club/852.webp" group-title="truct-tiep live",LIVE Al-Salibikhaet vs Al Qadisiya SC [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ireland U17 vs Cote d'Ivoire U17" tvg-logo="https://media2.16m50.tv/media/club/11079.webp" group-title="truct-tiep live",LIVE Ireland U17 vs Cote d'Ivoire U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14706610_cf584dd019b2a4cbe611bdee39a4d0f5_autoChange.m3u8?auth_key=1796063447-0-0-b58f0cac3ad162c938e5016fb3aed750
+https://live.hztx2020.com/live/ndkz6i28zv8sxq3_519d7765cb4a68a08b622ab38755bc7e_autoChange.m3u8?auth_key=1796063473-0-0-6a5009dbc275deacfbb1bf278c136b8a
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Kutaisi vs Gagra FC" tvg-logo="https://media2.16m50.tv/media/club/4085.webp" group-title="truct-tiep live",LIVE Torpedo Kutaisi vs Gagra FC [-1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/13490452_9427d7ef741643e347002232d996d61b_autoChange.m3u8?auth_key=1796065209-0-0-a2585c0b82643618df1383449e42cd10
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mexico U17 vs Argentina U17" tvg-logo="https://media2.16m50.tv/media/club/16909.webp" group-title="truct-tiep live",LIVE Mexico U17 vs Argentina U17 [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
