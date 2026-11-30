@@ -19,6 +19,14 @@ https://live2.hztx2020.com/live/14313234_73b00e773b46ec9caa039e790baafeeb_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14302797_6544b9fcd109d83cafa6dfb1f1ec8ae7_autoChange.m3u8?auth_key=1796084976-0-0-71565a13902b8e3e1b8545754f7d6dd1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cagliari vs AC Milan" tvg-logo="https://media2.16m50.tv/media/club/3676.webp" group-title="truct-tiep live",LIVE Cagliari vs AC Milan [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/13980698_5cc3ea55d9ef9128a9f2d32e11a9207d_autoChange.m3u8?auth_key=1796084976-0-0-7401f831710b98a723a4e135f1bacb2b
+#EXTINF:-1 tvg-id="" tvg-name="LIVE RCD Espanyol de Barcelona vs Getafe" tvg-logo="https://media2.16m50.tv/media/club/7559.webp" group-title="truct-tiep live",LIVE RCD Espanyol de Barcelona vs Getafe [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14090796_1848f19bff068fcf92111ce85bdc53b0_autoChange.m3u8?auth_key=1796084977-0-0-fb9e901db953da0f7c831cf664b2afb8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Casa Pia AC vs Sporting Braga" tvg-logo="https://media2.16m50.tv/media/club/5120.webp" group-title="truct-tiep live",LIVE Casa Pia AC vs Sporting Braga [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -26,4 +34,4 @@ https://live.hztx2020.com/live/14102820_4ae4d811b12dec49efb7e0ed7b98d5ac_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mushuc Runa vs Tecnico Universitario" tvg-logo="https://media2.16m50.tv/media/club/5186.webp" group-title="truct-tiep live",LIVE Mushuc Runa vs Tecnico Universitario [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14462518_97ccb0ee5ad5dd8ffac333fc910aa486_autoChange.m3u8?auth_key=1796086064-0-0-0e2a28802605c3e2b2dfab608b1bb401
+https://live.hztx2020.com/live/14462518_97ccb0ee5ad5dd8ffac333fc910aa486_autoChange.m3u8?auth_key=1796086183-0-0-38e03f1445aa23a020646341a17f10e2
