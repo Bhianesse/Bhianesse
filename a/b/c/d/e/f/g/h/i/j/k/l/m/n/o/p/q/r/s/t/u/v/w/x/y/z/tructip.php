@@ -30,4 +30,4 @@ https://live.hztx2020.com/live/13980694_c885f0d16bd3d8f58df696ad2d8f7cd8_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sporting CP U23 vs Portimonense U23" tvg-logo="https://media2.16m50.tv/media/club/7653.webp" group-title="truct-tiep live",LIVE Sporting CP U23 vs Portimonense U23 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14246341_06f19acaf4ba73cdebebb50045d9a49f_autoChange.m3u8?auth_key=1796075387-0-0-54124c10fffdd67a84bb09e9182776cb
+https://live1.hztx2020.com/live/14246341_06f19acaf4ba73cdebebb50045d9a49f_autoChange.m3u8?auth_key=1796075504-0-0-bd470b0c502b15e3544c4edaa592578d
