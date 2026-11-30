@@ -50,12 +50,12 @@ https://live2.hztx2020.com/live/77147196_26299ca3b3e01040498e3f96fcbf29cb_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Hala vs Um Alhassam" tvg-logo="https://media2.16m50.tv/media/club/7123.webp" group-title="truct-tiep live",LIVE Al-Hala vs Um Alhassam [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoChange.m3u8?auth_key=1796069509-0-0-36d1de058a909939dcbe14f52685d9dc
+https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoChange.m3u8?auth_key=1796069554-0-0-cdac8325a9d744766593128e42405f87
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Goztepe vs Trabzonspor" tvg-logo="https://media2.16m50.tv/media/club/3384.webp" group-title="truct-tiep live",LIVE Goztepe vs Trabzonspor [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14139744_f1dd2168e35ccc7e1c876ca8297e12cf_autoChange.m3u8?auth_key=1796069201-0-0-c8010e19ae664b756803a677eb2b8128
+https://live1.hztx2020.com/live/14139744_f1dd2168e35ccc7e1c876ca8297e12cf_autoChange.m3u8?auth_key=1796069554-0-0-101214d396433315e2a837d124e3ec2c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796069509-0-0-af48f8471be4707e99706a47e904be70
+https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796069554-0-0-fd4eea27983f001e7f7eab45f5203c2b
