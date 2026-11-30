@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Northeast United FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/24824.webp" group-title="truct-tiep live",LIVE Northeast United FC vs Minerva Punjab [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14512662_143e3f46cbc603f0f1e613e9b18a5006_autoChange.m3u8?auth_key=1796066800-0-0-bdbf0c7ff6ff8aad8cc4ba7515cc11c1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ural Yekaterinburg vs Shinnik Yaroslavl" tvg-logo="https://media2.16m50.tv/media/club/7417.webp" group-title="truct-tiep live",LIVE Ural Yekaterinburg vs Shinnik Yaroslavl [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -31,10 +27,6 @@ https://live5.hztx2020.com/live/13490452_9427d7ef741643e347002232d996d61b_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77147192_e77469177dfa72bae96a425c173c5541_autoChange.m3u8?auth_key=1796066800-0-0-df5dcab957c5738aef4fa682f2ace42c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Metalurgi Rustavi vs Spaeri FC" tvg-logo="https://media2.16m50.tv/media/club/4084.webp" group-title="truct-tiep live",LIVE FC Metalurgi Rustavi vs Spaeri FC [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/13490454_810984ab1bde445bba1d7d841de1d5ae_autoChange.m3u8?auth_key=1796066800-0-0-e2bb7274561f9253ee207e2e8889848b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Gandzasar Kapan vs Alashkert Yerevan" tvg-logo="https://media2.16m50.tv/media/club/1229.webp" group-title="truct-tiep live",LIVE Gandzasar Kapan vs Alashkert Yerevan [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -62,8 +54,8 @@ https://live2.hztx2020.com/live/77147196_26299ca3b3e01040498e3f96fcbf29cb_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Al-Hala vs Um Alhassam" tvg-logo="https://media2.16m50.tv/media/club/7123.webp" group-title="truct-tiep live",Al-Hala vs Um Alhassam [23:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoChange.m3u8?auth_key=1796068656-0-0-b34ef4f2c800d211ce52a716a3c82b5b
+https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoChange.m3u8?auth_key=1796068782-0-0-ac0f1e6314134757605aecddeb846c26
 #EXTINF:-1 tvg-id="" tvg-name="FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi [23:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796068656-0-0-32445807d4557f868953500f52912865
+https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796068782-0-0-e1e0d3d7668fe8ffa6acc6f7d0708895
