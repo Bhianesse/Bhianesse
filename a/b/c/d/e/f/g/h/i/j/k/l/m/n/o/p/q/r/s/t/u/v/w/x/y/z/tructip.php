@@ -14,4 +14,4 @@ https://live.hztx2020.com/live/m2q15i82pezfe76_6ff480a451ef4e6f1f650498104fe5cb_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cruz Azul vs Club Leon" tvg-logo="https://media2.16m50.tv/media/club/5243.webp" group-title="truct-tiep live",LIVE Cruz Azul vs Club Leon [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14727191_16226716ef97d9cd3f85190d1ea2fbd1_autoChange.m3u8?auth_key=1796022583-0-0-f273e83f64f79a5f732395c574d98ba5
+https://live.hztx2020.com/live/14727191_16226716ef97d9cd3f85190d1ea2fbd1_autoChange.m3u8?auth_key=1796022714-0-0-8dd2793a31e3eb243920cd93a10e6505
