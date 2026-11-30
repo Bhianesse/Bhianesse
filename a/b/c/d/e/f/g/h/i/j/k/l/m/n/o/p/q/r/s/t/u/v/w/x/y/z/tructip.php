@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Songkhla FC vs Muangthong United" tvg-logo="https://media2.16m50.tv/media/club/3007.webp" group-title="truct-tiep live",LIVE Songkhla FC vs Muangthong United [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14241047_1da8bc7ecd34caf62c18148c1cf80be8_autoChange.m3u8?auth_key=1796059780-0-0-4736aceb2f7b440212c6f62be47e37dc
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bekasi City vs Semen Padang" tvg-logo="https://media2.16m50.tv/media/club/12271.webp" group-title="truct-tiep live",LIVE FC Bekasi City vs Semen Padang [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,15 +11,19 @@ https://live.hztx2020.com/live/2434124_d6c03ab1d625007f682ae42b45ed3e95_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14237775_f95d9118304a640f290b6c1155f8e054_autoChange.m3u8?auth_key=1796059781-0-0-b2a6368bb9a405e280469dbea37f4265
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U17 vs Tajikistan U17" tvg-logo="https://media2.16m50.tv/media/club/11065.webp" group-title="truct-tiep live",LIVE Italy U17 vs Tajikistan U17 [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U17 vs Tajikistan U17" tvg-logo="https://media2.16m50.tv/media/club/11065.webp" group-title="truct-tiep live",LIVE Italy U17 vs Tajikistan U17 [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/77147190_016462590e056a15dbf462cce2389d8f_autoChange.m3u8?auth_key=1796059781-0-0-9606f0618913efaacbf9f9e1c20ac0a4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Metaloglobus vs Cetate Suceava" tvg-logo="https://media2.16m50.tv/media/club/3009.webp" group-title="truct-tiep live",LIVE Metaloglobus vs Cetate Suceava [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Marek Dupnitza vs Fratria" tvg-logo="https://media2.16m50.tv/media/club/3513.webp" group-title="truct-tiep live",LIVE Marek Dupnitza vs Fratria [62']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14126089_9184f7fe4f557c715640a258dd207d0d_autoChange.m3u8?auth_key=1796059782-0-0-ad699d3d665a9abc85fdffd988fe7806
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Metaloglobus vs Cetate Suceava" tvg-logo="https://media2.16m50.tv/media/club/3009.webp" group-title="truct-tiep live",LIVE Metaloglobus vs Cetate Suceava [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14732820_3984ad3a2fa5b40d5d6b0183c8353ad6_autoChange.m3u8?auth_key=1796059782-0-0-3631ca690be8b8b8eba670c1a3b1f1f4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Croatia U17 vs Uruguay U17" tvg-logo="https://media2.16m50.tv/media/club/11059.webp" group-title="truct-tiep live",LIVE Croatia U17 vs Uruguay U17 [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Croatia U17 vs Uruguay U17" tvg-logo="https://media2.16m50.tv/media/club/11059.webp" group-title="truct-tiep live",LIVE Croatia U17 vs Uruguay U17 [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoChange.m3u8?auth_key=1796059781-0-0-3306f1599e57aae135162d52a3631538
@@ -47,11 +47,11 @@ https://live.hztx2020.com/live/14592747_9fa84d093b9d14de5e3611ea51f4da53_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoChange.m3u8?auth_key=1796059781-0-0-d3469f1b1b213e7a962fbe45a29e40ef
-#EXTINF:-1 tvg-id="" tvg-name="Belgium U17 vs Saudi Arabia U17" tvg-logo="https://media2.16m50.tv/media/club/11027.webp" group-title="truct-tiep live",Belgium U17 vs Saudi Arabia U17 [20:30 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Belgium U17 vs Saudi Arabia U17" tvg-logo="https://media2.16m50.tv/media/club/11027.webp" group-title="truct-tiep live",LIVE Belgium U17 vs Saudi Arabia U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/77147186_12acc591784f77df0684626c80376eed_autoChange.m3u8?auth_key=1796059781-0-0-ca78a8b27b3a762f12d217be69f8a504
-#EXTINF:-1 tvg-id="" tvg-name="Italy U23 Women vs Portugal U23 Women" tvg-logo="https://media2.16m50.tv/media/club/28283.webp" group-title="truct-tiep live",Italy U23 Women vs Portugal U23 Women [20:30 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U23 Women vs Portugal U23 Women" tvg-logo="https://media2.16m50.tv/media/club/28283.webp" group-title="truct-tiep live",LIVE Italy U23 Women vs Portugal U23 Women [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14712295_9b5ee7e714a05604d6c3c1cf6c9a89af_autoChange.m3u8?auth_key=1796060013-0-0-705e967a82218e09abf95609ef53115d
