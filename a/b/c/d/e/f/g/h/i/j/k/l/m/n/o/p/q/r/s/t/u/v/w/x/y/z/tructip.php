@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ireland U17 vs Cote d'Ivoire U17" tvg-logo="https://media2.16m50.tv/media/club/11079.webp" group-title="truct-tiep live",LIVE Ireland U17 vs Cote d'Ivoire U17 [65']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ireland U17 vs Cote d'Ivoire U17" tvg-logo="https://media2.16m50.tv/media/club/11079.webp" group-title="truct-tiep live",LIVE Ireland U17 vs Cote d'Ivoire U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/ndkz6i28zv8sxq3_519d7765cb4a68a08b622ab38755bc7e_autoChange.m3u8?auth_key=1796066799-0-0-529926f1f7c0fc99d3ac1de85490154c
@@ -23,7 +23,7 @@ https://live4.hztx2020.com/live/13490454_810984ab1bde445bba1d7d841de1d5ae_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14115395_1bff4f7a97ba49558f6a7fbaeb23eea9_autoChange.m3u8?auth_key=1796066800-0-0-3f83c24c5c4986abfd748124430c2f84
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Wehda Mecca vs Al Najma(KSA)" tvg-logo="https://media2.16m50.tv/media/club/7180.webp" group-title="truct-tiep live",LIVE Al Wehda Mecca vs Al Najma(KSA) [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Wehda Mecca vs Al Najma(KSA)" tvg-logo="https://media2.16m50.tv/media/club/7180.webp" group-title="truct-tiep live",LIVE Al Wehda Mecca vs Al Najma(KSA) [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14237772_ecc53fe7bdf5ca5afcf51fb911e94d09_autoChange.m3u8?auth_key=1796066800-0-0-44f4abc462fbd8bb6e3d406ffdea82d3
@@ -31,7 +31,7 @@ https://live.hztx2020.com/live/14237772_ecc53fe7bdf5ca5afcf51fb911e94d09_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77147194_a0525c1cca2416fba6a54cba99699df0_autoChange.m3u8?auth_key=1796066800-0-0-56d501477daddb9bb86e7e6d8278cfb6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Benfica U23 vs Famalicao U23" tvg-logo="https://media2.16m50.tv/media/club/70.webp" group-title="truct-tiep live",LIVE Benfica U23 vs Famalicao U23 [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Benfica U23 vs Famalicao U23" tvg-logo="https://media2.16m50.tv/media/club/70.webp" group-title="truct-tiep live",LIVE Benfica U23 vs Famalicao U23 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14246334_d409b82cbcebae91bfb8b3c5aef35747_autoChange.m3u8?auth_key=1796066800-0-0-e05e2a3f89c72981ff28121449830c52
@@ -39,23 +39,23 @@ https://live3.hztx2020.com/live/14246334_d409b82cbcebae91bfb8b3c5aef35747_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/2424348_ebba3b093f68acea85938e969944edcd_autoChange.m3u8?auth_key=1796066800-0-0-f2fa3c53ae89b1f7f8fb51c4cb581889
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chile U17 vs Morocco U17" tvg-logo="https://media2.16m50.tv/media/club/9865.webp" group-title="truct-tiep live",LIVE Chile U17 vs Morocco U17 [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Chile U17 vs Morocco U17" tvg-logo="https://media2.16m50.tv/media/club/9865.webp" group-title="truct-tiep live",LIVE Chile U17 vs Morocco U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/77147196_26299ca3b3e01040498e3f96fcbf29cb_autoChange.m3u8?auth_key=1796066800-0-0-19644c8661ad6b238cd0780a9ad8c11a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Hala vs Um Alhassam" tvg-logo="https://media2.16m50.tv/media/club/7123.webp" group-title="truct-tiep live",LIVE Al-Hala vs Um Alhassam [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoChange.m3u8?auth_key=1796070340-0-0-ca045f966cbafc6cc7d61605cae569a9
+https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoChange.m3u8?auth_key=1796070440-0-0-7cd5d013591bd1867ca3fe3bd28cd59f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Goztepe vs Trabzonspor" tvg-logo="https://media2.16m50.tv/media/club/3384.webp" group-title="truct-tiep live",LIVE Goztepe vs Trabzonspor [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14139744_f1dd2168e35ccc7e1c876ca8297e12cf_autoChange.m3u8?auth_key=1796070340-0-0-fcf5fb87cdc295a40042300800304955
+https://live1.hztx2020.com/live/14139744_f1dd2168e35ccc7e1c876ca8297e12cf_autoChange.m3u8?auth_key=1796070440-0-0-004f1b00656a4fed90ee4446a7fb5153
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796070340-0-0-546468ec5256ae17851950d7f9d593d7
+https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796070440-0-0-ffdfa716f21d0f06a6ed603f78284adb
 #EXTINF:-1 tvg-id="" tvg-name="Fakel Voronezh vs Spartak Moscow" tvg-logo="https://media2.16m50.tv/media/club/6597.webp" group-title="truct-tiep live",Fakel Voronezh vs Spartak Moscow [23:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2427183_5818855456b24eade271e9978bb3658a_autoChange.m3u8?auth_key=1796070340-0-0-1c7a89bfb76482d5ce9931109dff4444
+https://live.hztx2020.com/live/2427183_5818855456b24eade271e9978bb3658a_autoChange.m3u8?auth_key=1796070441-0-0-2aa627903715e180c6d172c52480c3a8
