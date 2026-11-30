@@ -15,10 +15,6 @@ https://live1.hztx2020.com/live/wv78xi1dpg6bokr_ba5f497db01980fe2a4c5ac4fa5e8e1b
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/o07dni5wd2msmkn_25162fd5d2d8a4c799862de0196791a3_autoChange.m3u8?auth_key=1796070442-0-0-476a01fe1165f7127542057127d6a83c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Gandzasar Kapan vs Alashkert Yerevan" tvg-logo="https://media2.16m50.tv/media/club/1229.webp" group-title="truct-tiep live",LIVE Gandzasar Kapan vs Alashkert Yerevan [61']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/ndkz6i34x28hxq3_935697edef1fb9700e7872b31b8e36d5_autoChange.m3u8?auth_key=1796070442-0-0-a3c873a771422c2962fa6470f1a7df08
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Wehda Mecca vs Al Najma(KSA)" tvg-logo="https://media2.16m50.tv/media/club/7180.webp" group-title="truct-tiep live",LIVE Al Wehda Mecca vs Al Najma(KSA) [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -47,7 +43,7 @@ https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14139744_f1dd2168e35ccc7e1c876ca8297e12cf_autoChange.m3u8?auth_key=1796070440-0-0-004f1b00656a4fed90ee4446a7fb5153
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi [3']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796070440-0-0-ffdfa716f21d0f06a6ed603f78284adb
