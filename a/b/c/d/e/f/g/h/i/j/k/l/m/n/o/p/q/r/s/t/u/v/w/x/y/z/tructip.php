@@ -11,3 +11,7 @@ https://live.hztx2020.com/live/xvkjoi290m0t879_f34ad2704da25c06cc277faaff974a4a_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/m2q15i82pezfe76_6ff480a451ef4e6f1f650498104fe5cb_autoChange.m3u8?auth_key=1796020191-0-0-f549d91925372c8acf74516f3e49fc64
+#EXTINF:-1 tvg-id="" tvg-name="Cruz Azul vs Club Leon" tvg-logo="https://media2.16m50.tv/media/club/5243.webp" group-title="truct-tiep live",Cruz Azul vs Club Leon [10:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14727191_16226716ef97d9cd3f85190d1ea2fbd1_autoChange.m3u8?auth_key=1796021503-0-0-7b48d7482b8fd0cf972f99d0ec234c5d
