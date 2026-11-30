@@ -55,7 +55,7 @@ https://live3.hztx2020.com/live/14246334_d409b82cbcebae91bfb8b3c5aef35747_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/2424348_ebba3b093f68acea85938e969944edcd_autoChange.m3u8?auth_key=1796066800-0-0-f2fa3c53ae89b1f7f8fb51c4cb581889
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chile U17 vs Morocco U17" tvg-logo="https://media2.16m50.tv/media/club/9865.webp" group-title="truct-tiep live",LIVE Chile U17 vs Morocco U17 [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Chile U17 vs Morocco U17" tvg-logo="https://media2.16m50.tv/media/club/9865.webp" group-title="truct-tiep live",LIVE Chile U17 vs Morocco U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/77147196_26299ca3b3e01040498e3f96fcbf29cb_autoChange.m3u8?auth_key=1796066800-0-0-19644c8661ad6b238cd0780a9ad8c11a
