@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Benfica vs FC Famalicao" tvg-logo="https://media2.16m50.tv/media/club/7134.webp" group-title="truct-tiep live",LIVE Benfica vs FC Famalicao [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14102819_a50bd32d30f47ded74cf93a9ff8166f3_autoChange.m3u8?auth_key=1796088553-0-0-8c70d7a22342d90314c8940b67e21099
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Casa Pia AC vs Sporting Braga" tvg-logo="https://media2.16m50.tv/media/club/5120.webp" group-title="truct-tiep live",LIVE Casa Pia AC vs Sporting Braga [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
