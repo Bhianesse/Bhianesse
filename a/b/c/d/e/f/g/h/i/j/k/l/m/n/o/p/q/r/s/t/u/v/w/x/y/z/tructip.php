@@ -3,14 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14241047_1da8bc7ecd34caf62c18148c1cf80be8_autoChange.m3u8?auth_key=1796059780-0-0-4736aceb2f7b440212c6f62be47e37dc
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bekasi City vs Semen Padang" tvg-logo="https://media2.16m50.tv/media/club/12271.webp" group-title="truct-tiep live",LIVE FC Bekasi City vs Semen Padang [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14452421_d328da08682674d29a4b343c2968eb0c_autoChange.m3u8?auth_key=1796059780-0-0-f12bf7bcfc765e7d632380de5e4ccbbe
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Gresik United vs Persipa Pati" tvg-logo="https://media2.16m50.tv/media/club/27236.webp" group-title="truct-tiep live",LIVE Gresik United vs Persipa Pati [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2434124_d6c03ab1d625007f682ae42b45ed3e95_autoChange.m3u8?auth_key=1796059780-0-0-893af6a5fc255f4b143ab30101787bcd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Anwar Club vs Al Zulfi" tvg-logo="https://media2.16m50.tv/media/club/7176.webp" group-title="truct-tiep live",LIVE Al-Anwar Club vs Al Zulfi [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -39,7 +31,7 @@ https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14746759_1b00ac6a71a8ce77147019d5820d8a7c_autoChange.m3u8?auth_key=1796059780-0-0-714cc3f21f9e663f4647dbd697ffd6e8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Burayo Ketema vs Menge Belashangul" tvg-logo="https://media2.16m50.tv/media/club/3928.webp" group-title="truct-tiep live",LIVE Burayo Ketema vs Menge Belashangul [3']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Burayo Ketema vs Menge Belashangul" tvg-logo="https://media2.16m50.tv/media/club/3928.webp" group-title="truct-tiep live",LIVE Burayo Ketema vs Menge Belashangul [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77226416_d576de2e1460e08e95f68ee53e95a198_autoChange.m3u8?auth_key=1796059780-0-0-673d0962cfa9ee80fd97344c632058cb
@@ -58,12 +50,12 @@ https://live.hztx2020.com/live/77147186_12acc591784f77df0684626c80376eed_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U23 Women vs Portugal U23 Women" tvg-logo="https://media2.16m50.tv/media/club/28283.webp" group-title="truct-tiep live",LIVE Italy U23 Women vs Portugal U23 Women [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14712295_9b5ee7e714a05604d6c3c1cf6c9a89af_autoChange.m3u8?auth_key=1796061339-0-0-ac251868e8d10ff8cb38b84b0572f61c
+https://live.hztx2020.com/live/14712295_9b5ee7e714a05604d6c3c1cf6c9a89af_autoChange.m3u8?auth_key=1796061464-0-0-6a304cc961bd5dbe5a9e99a212cff6ef
 #EXTINF:-1 tvg-id="" tvg-name="Northeast United FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/24824.webp" group-title="truct-tiep live",Northeast United FC vs Minerva Punjab [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14512662_143e3f46cbc603f0f1e613e9b18a5006_autoChange.m3u8?auth_key=1796061339-0-0-5a1346ef1d4fb62074a7a0d0834de43d
+https://live1.hztx2020.com/live/14512662_143e3f46cbc603f0f1e613e9b18a5006_autoChange.m3u8?auth_key=1796061464-0-0-c5dcb7be1b67536016267856c4b15875
 #EXTINF:-1 tvg-id="" tvg-name="Ural Yekaterinburg vs Shinnik Yaroslavl" tvg-logo="https://media2.16m50.tv/media/club/7417.webp" group-title="truct-tiep live",Ural Yekaterinburg vs Shinnik Yaroslavl [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2424343_2c5db6e40e0b15f608433aa3eaa6a625_autoChange.m3u8?auth_key=1796061339-0-0-d15ff3152845f0c60926701c3b5b4d51
+https://live.hztx2020.com/live/2424343_2c5db6e40e0b15f608433aa3eaa6a625_autoChange.m3u8?auth_key=1796061464-0-0-19c15cac8ce8b3b076eb742e91471404
