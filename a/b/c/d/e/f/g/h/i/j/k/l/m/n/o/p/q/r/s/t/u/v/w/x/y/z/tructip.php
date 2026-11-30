@@ -18,7 +18,7 @@ https://live.hztx2020.com/live/13980694_c885f0d16bd3d8f58df696ad2d8f7cd8_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sporting CP U23 vs Portimonense U23" tvg-logo="https://media2.16m50.tv/media/club/7653.webp" group-title="truct-tiep live",LIVE Sporting CP U23 vs Portimonense U23 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14246341_06f19acaf4ba73cdebebb50045d9a49f_autoChange.m3u8?auth_key=1796077419-0-0-b9405f4b0a843c6774446f9d961a76f9
+https://live1.hztx2020.com/live/14246341_06f19acaf4ba73cdebebb50045d9a49f_autoChange.m3u8?auth_key=1796077433-0-0-d57b088062776dceea1ca8c784ab8bd4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lillestrom vs Ham-Kam" tvg-logo="https://media2.16m50.tv/media/club/4678.webp" group-title="truct-tiep live",LIVE Lillestrom vs Ham-Kam [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,11 +30,11 @@ https://live3.hztx2020.com/live/14139742_80b7216c8d3b14a8e071e9918515db18_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Odense BK vs Nordsjaelland" tvg-logo="https://media2.16m50.tv/media/club/9443.webp" group-title="truct-tiep live",LIVE Odense BK vs Nordsjaelland [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13972166_e49337a9dbf77f89e556bf43d108c15d_autoChange.m3u8?auth_key=1796077418-0-0-02663a3d9cdebca01856ceb12dce4fb2
+https://live2.hztx2020.com/live/13972166_e49337a9dbf77f89e556bf43d108c15d_autoChange.m3u8?auth_key=1796077433-0-0-f719d11330e51d88241582eb7a8b9ea6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Korona Kielce vs Cracovia Krakow" tvg-logo="https://media2.16m50.tv/media/club/3605.webp" group-title="truct-tiep live",LIVE Korona Kielce vs Cracovia Krakow [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14058569_381ec7ad14b953501062fc27b9349a5c_autoChange.m3u8?auth_key=1796077418-0-0-da8bbd8513234fc640423b4ba3fd0cd4
+https://live4.hztx2020.com/live/14058569_381ec7ad14b953501062fc27b9349a5c_autoChange.m3u8?auth_key=1796077433-0-0-0e41b3337eb3967b8d9cfc5ef7964179
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Academica Coimbra vs SCU Torreense" tvg-logo="https://media2.16m50.tv/media/club/4788.webp" group-title="truct-tiep live",LIVE Academica Coimbra vs SCU Torreense [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
