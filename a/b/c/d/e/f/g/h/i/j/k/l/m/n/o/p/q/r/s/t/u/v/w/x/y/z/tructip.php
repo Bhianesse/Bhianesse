@@ -10,16 +10,16 @@ https://live.hztx2020.com/live/77034286_c5723203415364a599810097e3e10f3e_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Pasuruan United vs PSN Ngada" tvg-logo="https://media2.16m50.tv/media/club/17514.webp" group-title="truct-tiep live",LIVE Pasuruan United vs PSN Ngada [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14633252_8752b316152b851edf66e508c5761fd8_autoChange.m3u8?auth_key=1796042988-0-0-71318ee34839511fbdb2ba0e37f01c33
+https://live.hztx2020.com/live/14633252_8752b316152b851edf66e508c5761fd8_autoChange.m3u8?auth_key=1796043226-0-0-932b1ef50176f8110096ad505dde7150
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persibangga Purbalingga vs Persiba Bantul" tvg-logo="https://media2.16m50.tv/media/club/17126.webp" group-title="truct-tiep live",LIVE Persibangga Purbalingga vs Persiba Bantul [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14633249_5e8945f21d77a6be99552dda3e64e1e6_autoChange.m3u8?auth_key=1796042988-0-0-ba6218a988b81ad6a099f1cca9bb94fa
+https://live.hztx2020.com/live/14633249_5e8945f21d77a6be99552dda3e64e1e6_autoChange.m3u8?auth_key=1796043226-0-0-096ca2f441f8a5966fa645aa233e2f8c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persinab Nabire vs Persikutim United" tvg-logo="https://media2.16m50.tv/media/club/27725.webp" group-title="truct-tiep live",LIVE Persinab Nabire vs Persikutim United [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14633253_16ff28e3b67c05b810bab33a3d432ee3_autoChange.m3u8?auth_key=1796042988-0-0-802cb8a819ad1b0aa77288239e2b6818
+https://live.hztx2020.com/live/14633253_16ff28e3b67c05b810bab33a3d432ee3_autoChange.m3u8?auth_key=1796043226-0-0-fae00a28867de5b1cc088588f579dce2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persiku Kudus vs PSMS Medan" tvg-logo="https://media2.16m50.tv/media/club/12270.webp" group-title="truct-tiep live",LIVE Persiku Kudus vs PSMS Medan [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14362683_a7dff10520e943fab21c48a36b001587_autoChange.m3u8?auth_key=1796042988-0-0-52789082f3bc16537c27cc0f3977d152
+https://live.hztx2020.com/live/14362683_a7dff10520e943fab21c48a36b001587_autoChange.m3u8?auth_key=1796043226-0-0-5062c64a16e1683f65fd7cbf3fc25b60
