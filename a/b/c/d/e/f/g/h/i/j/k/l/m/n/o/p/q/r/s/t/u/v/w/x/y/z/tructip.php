@@ -30,12 +30,12 @@ https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Okhdood vs Hajer" tvg-logo="https://media2.16m50.tv/media/club/4938.webp" group-title="truct-tiep live",LIVE Al Okhdood vs Hajer [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796058474-0-0-9c61603ddbd7c108c01e86a68caf5262
+https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796058519-0-0-5dd85c961abeb2982f51c61f6d067f7d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Burayo Ketema vs Menge Belashangul" tvg-logo="https://media2.16m50.tv/media/club/3928.webp" group-title="truct-tiep live",LIVE Burayo Ketema vs Menge Belashangul [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/77226416_d576de2e1460e08e95f68ee53e95a198_autoChange.m3u8?auth_key=1796058474-0-0-22d0ab93e5be7a244427c5be1d50bc75
+https://live1.hztx2020.com/live/77226416_d576de2e1460e08e95f68ee53e95a198_autoChange.m3u8?auth_key=1796058519-0-0-fca0da77ccc3929b780756afbbdecb23
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Brazil U17 vs Mozambique U17" tvg-logo="https://media2.16m50.tv/media/club/13272.webp" group-title="truct-tiep live",LIVE Brazil U17 vs Mozambique U17 [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoChange.m3u8?auth_key=1796058475-0-0-a27f009369a4e0fc2d7d2965dba0d3b2
+https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoChange.m3u8?auth_key=1796058520-0-0-7a5ad53f183e504ee143b745b7f00e75
