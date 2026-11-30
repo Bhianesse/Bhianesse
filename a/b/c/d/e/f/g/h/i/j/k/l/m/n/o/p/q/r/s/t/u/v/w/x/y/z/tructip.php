@@ -15,7 +15,7 @@ https://live.hztx2020.com/live/14633252_8752b316152b851edf66e508c5761fd8_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14633249_5e8945f21d77a6be99552dda3e64e1e6_autoChange.m3u8?auth_key=1796044663-0-0-1fd24956c3eadb3a5bbd4d2b3e973a94
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persinab Nabire vs Persikutim United" tvg-logo="https://media2.16m50.tv/media/club/27725.webp" group-title="truct-tiep live",LIVE Persinab Nabire vs Persikutim United [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Persinab Nabire vs Persikutim United" tvg-logo="https://media2.16m50.tv/media/club/27725.webp" group-title="truct-tiep live",LIVE Persinab Nabire vs Persikutim United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14633253_16ff28e3b67c05b810bab33a3d432ee3_autoChange.m3u8?auth_key=1796044663-0-0-e249bff6d779a4c85a46e28d05537525
