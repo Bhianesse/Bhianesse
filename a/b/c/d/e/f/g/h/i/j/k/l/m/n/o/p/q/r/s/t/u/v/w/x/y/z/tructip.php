@@ -30,20 +30,20 @@ https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Okhdood vs Hajer" tvg-logo="https://media2.16m50.tv/media/club/4938.webp" group-title="truct-tiep live",LIVE Al Okhdood vs Hajer [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796059300-0-0-712f2215caa3f458726c104d3ff69235
+https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796059426-0-0-5ba644c531a24411b2e262e46c4c899e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Zemun vs Radnicki 1923 Kragujevac" tvg-logo="https://media2.16m50.tv/media/club/6003.webp" group-title="truct-tiep live",LIVE Zemun vs Radnicki 1923 Kragujevac [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14746759_1b00ac6a71a8ce77147019d5820d8a7c_autoChange.m3u8?auth_key=1796059300-0-0-29e2c7a3c8196f1c17be58811b266f2d
+https://live.hztx2020.com/live/14746759_1b00ac6a71a8ce77147019d5820d8a7c_autoChange.m3u8?auth_key=1796059427-0-0-36d43b659db4762ef082c45d884ecb01
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Burayo Ketema vs Menge Belashangul" tvg-logo="https://media2.16m50.tv/media/club/3928.webp" group-title="truct-tiep live",LIVE Burayo Ketema vs Menge Belashangul [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/77226416_d576de2e1460e08e95f68ee53e95a198_autoChange.m3u8?auth_key=1796059300-0-0-e1c0daaeba702d0df16b2e5d27c44894
+https://live1.hztx2020.com/live/77226416_d576de2e1460e08e95f68ee53e95a198_autoChange.m3u8?auth_key=1796059427-0-0-e5930e22c05da5a94d4aa70d69091f1b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nagaland vs Dempo" tvg-logo="https://media2.16m50.tv/media/club/26481.webp" group-title="truct-tiep live",LIVE Nagaland vs Dempo [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14592747_9fa84d093b9d14de5e3611ea51f4da53_autoChange.m3u8?auth_key=1796059300-0-0-f41f3d1c24ee3c00e238550f5742c904
+https://live.hztx2020.com/live/14592747_9fa84d093b9d14de5e3611ea51f4da53_autoChange.m3u8?auth_key=1796059427-0-0-ce0033224f35477ddad26cf90f38cba3
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Brazil U17 vs Mozambique U17" tvg-logo="https://media2.16m50.tv/media/club/13272.webp" group-title="truct-tiep live",LIVE Brazil U17 vs Mozambique U17 [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoChange.m3u8?auth_key=1796059300-0-0-7d558bef947b4b2b604eb2e75eb9d68b
+https://live4.hztx2020.com/live/77147184_86f3fbe0bf89460cbb2100a18a0e99e2_autoChange.m3u8?auth_key=1796059427-0-0-aab44b664470a2971bdf166635e9dc64
