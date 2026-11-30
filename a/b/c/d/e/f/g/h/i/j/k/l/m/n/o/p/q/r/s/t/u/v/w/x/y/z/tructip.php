@@ -35,3 +35,11 @@ https://live.hztx2020.com/live/2434124_d6c03ab1d625007f682ae42b45ed3e95_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14237775_f95d9118304a640f290b6c1155f8e054_autoChange.m3u8?auth_key=1796055950-0-0-89994ff7cbf7d553a32da18c2fa9992c
+#EXTINF:-1 tvg-id="" tvg-name="Italy U17 vs Tajikistan U17" tvg-logo="https://media2.16m50.tv/media/club/11065.webp" group-title="truct-tiep live",Italy U17 vs Tajikistan U17 [19:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/77147190_016462590e056a15dbf462cce2389d8f_autoChange.m3u8?auth_key=1796056051-0-0-10432669681be5b0f5e3e9be9713e1b8
+#EXTINF:-1 tvg-id="" tvg-name="Croatia U17 vs Uruguay U17" tvg-logo="https://media2.16m50.tv/media/club/11059.webp" group-title="truct-tiep live",Croatia U17 vs Uruguay U17 [19:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoChange.m3u8?auth_key=1796056051-0-0-59a484ecd4a0403f27aa47e32728ba8d
