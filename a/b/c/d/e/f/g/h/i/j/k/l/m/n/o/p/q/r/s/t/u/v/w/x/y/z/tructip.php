@@ -42,20 +42,20 @@ https://live.hztx2020.com/live/77147186_12acc591784f77df0684626c80376eed_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Northeast United FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/24824.webp" group-title="truct-tiep live",LIVE Northeast United FC vs Minerva Punjab [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14512662_143e3f46cbc603f0f1e613e9b18a5006_autoChange.m3u8?auth_key=1796063150-0-0-904d7fa619f9d2be99a5c8c11f850b92
+https://live1.hztx2020.com/live/14512662_143e3f46cbc603f0f1e613e9b18a5006_autoChange.m3u8?auth_key=1796063378-0-0-2b666c25cfb75089283d4e7a35dc0ec8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ural Yekaterinburg vs Shinnik Yaroslavl" tvg-logo="https://media2.16m50.tv/media/club/7417.webp" group-title="truct-tiep live",LIVE Ural Yekaterinburg vs Shinnik Yaroslavl [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2424343_2c5db6e40e0b15f608433aa3eaa6a625_autoChange.m3u8?auth_key=1796063150-0-0-ed1fc8180218087378d8d15becc09e33
+https://live.hztx2020.com/live/2424343_2c5db6e40e0b15f608433aa3eaa6a625_autoChange.m3u8?auth_key=1796063378-0-0-74b96ecb17537352e7ad7a4697cb1279
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Rayyan B vs Al Bidda SC" tvg-logo="https://media2.16m50.tv/media/club/21864.webp" group-title="truct-tiep live",LIVE Al Rayyan B vs Al Bidda SC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14300235_6744d586e01901d8843a684ce2ad1266_autoChange.m3u8?auth_key=1796063149-0-0-3c0b531b0062ae815d5b98a136cca0f9
+https://live.hztx2020.com/live/14300235_6744d586e01901d8843a684ce2ad1266_autoChange.m3u8?auth_key=1796063267-0-0-e85978f752e0989413a38e3161d2d673
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Salibikhaet vs Al Qadisiya SC" tvg-logo="https://media2.16m50.tv/media/club/852.webp" group-title="truct-tiep live",LIVE Al-Salibikhaet vs Al Qadisiya SC [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14706610_cf584dd019b2a4cbe611bdee39a4d0f5_autoChange.m3u8?auth_key=1796063149-0-0-96958051f504dd25391be969c8d8788b
+https://live.hztx2020.com/live/14706610_cf584dd019b2a4cbe611bdee39a4d0f5_autoChange.m3u8?auth_key=1796063378-0-0-26ea587a2bd491c0e4ad9861af904f3a
 #EXTINF:-1 tvg-id="" tvg-name="Ireland U17 vs Cote d'Ivoire U17" tvg-logo="https://media2.16m50.tv/media/club/11079.webp" group-title="truct-tiep live",Ireland U17 vs Cote d'Ivoire U17 [21:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/ndkz6i28zv8sxq3_519d7765cb4a68a08b622ab38755bc7e_autoChange.m3u8?auth_key=1796063149-0-0-9d09655049bb7fcfa2a4ecd6b9c3d5a9
+https://live.hztx2020.com/live/ndkz6i28zv8sxq3_519d7765cb4a68a08b622ab38755bc7e_autoChange.m3u8?auth_key=1796063378-0-0-b3c7aee22f09066c1f87607f89f8a5c6
