@@ -54,4 +54,4 @@ https://live.hztx2020.com/live/2427183_5818855456b24eade271e9978bb3658a_autoChan
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kazma vs Al Fahaheel SC" tvg-logo="https://media2.16m50.tv/media/club/7161.webp" group-title="truct-tiep live",LIVE Kazma vs Al Fahaheel SC [-5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14706682_c167ac617dac838da09582b8456b1e16_autoChange.m3u8?auth_key=1796071699-0-0-2442e4829d5e503169fefb7c18779f40
+https://live.hztx2020.com/live/14706682_c167ac617dac838da09582b8456b1e16_autoChange.m3u8?auth_key=1796072006-0-0-1386a9be8a07975a18f765e0a7d4133f
