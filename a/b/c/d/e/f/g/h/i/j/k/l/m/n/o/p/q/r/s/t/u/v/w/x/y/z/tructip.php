@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Municipal Grecia vs AD Sarchi" tvg-logo="https://media2.16m50.tv/media/club/20992.webp" group-title="truct-tiep live",LIVE Municipal Grecia vs AD Sarchi [122']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Municipal Grecia vs AD Sarchi" tvg-logo="https://media2.16m50.tv/media/club/20992.webp" group-title="truct-tiep live",LIVE Municipal Grecia vs AD Sarchi [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14708781_0d09c4ee6931bba9da8fae47a509e811_autoChange.m3u8?auth_key=1796009248-0-0-635817919d1a2f68d2fdb44aead8ba94
@@ -7,10 +7,10 @@ https://live.hztx2020.com/live/14708781_0d09c4ee6931bba9da8fae47a509e811_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13391560_a19c349720b1258f4385a844848492fb_autoChange.m3u8?auth_key=1796009248-0-0-b4d055b3a8a07054b356130dbccd1ab8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Deportivo Tachira vs Carabobo" tvg-logo="https://media2.16m50.tv/media/club/5211.webp" group-title="truct-tiep live",LIVE Deportivo Tachira vs Carabobo [68']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE New York Knicks vs Atlanta Hawks" tvg-logo="https://media2.16m50.tv/media/club/11751.webp" group-title="truct-tiep live",LIVE New York Knicks vs Atlanta Hawks [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoChange.m3u8?auth_key=1796009248-0-0-7876ebb8d5f0e19559058761939c8aca
+https://live3.hztx2020.com/live/14330325_c7ffd6bc8daa4939f7cba416ee3401d2_autoChange.m3u8?auth_key=1796012387-0-0-5a89f9d92258b116a63e1e6495785a23
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",LIVE Sportivo San Lorenzo vs Sportivo Ameliano [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,7 +19,7 @@ https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14342717_30fb44127e38d3c6c6ecec97ab518f59_autoChange.m3u8?auth_key=1796009248-0-0-5c19e7cdfb5e128d51d3618173e24eec
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Argentina Women vs Germany Women" tvg-logo="https://media2.16m50.tv/media/club/518.webp" group-title="truct-tiep live",LIVE Argentina Women vs Germany Women [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Argentina Women vs Germany Women" tvg-logo="https://media2.16m50.tv/media/club/518.webp" group-title="truct-tiep live",LIVE Argentina Women vs Germany Women [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14636671_f518a5af6a9b9d23a64034183c6cac4d_autoChange.m3u8?auth_key=1796009249-0-0-0d2ec550ff82e589433913d0b959642f
