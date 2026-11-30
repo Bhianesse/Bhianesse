@@ -127,7 +127,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7a634f8ef9ceb4c22fa1f363dca8445c:d46e9923b34b991dd79460268774aa69
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/moeazpwsz4/out/v1/35267c10b51746cab4fb7f059559ae2e/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | 30-11-2026 08:20 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 1 | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 1 | 30-11-2026 08:20 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -135,7 +135,15 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/moeazpwsz4/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | 30-11-2026 08:20 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 2 | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 2 | 30-11-2026 08:20 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7a634f8ef9ceb4c22fa1f363dca8445c:d46e9923b34b991dd79460268774aa69
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/moeazpwsz4/out/v1/35267c10b51746cab4fb7f059559ae2e/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 1 | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 1 | 30-11-2026 08:20 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -143,7 +151,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | 30-11-2026 08:20 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 2 | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 2 | 30-11-2026 08:20 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7a634f8ef9ceb4c22fa1f363dca8445c:d46e9923b34b991dd79460268774aa69
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/moeazpwsz4/out/v1/35267c10b51746cab4fb7f059559ae2e/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 1 | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 1 | 30-11-2026 08:20 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -151,7 +167,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | 30-11-2026 08:20 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 2 | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders [HD] | Video 2 | 30-11-2026 08:20 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7a634f8ef9ceb4c22fa1f363dca8445c:d46e9923b34b991dd79460268774aa69
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/moeazpwsz4/out/v1/35267c10b51746cab4fb7f059559ae2e/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | Video 1 | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | Video 1 | 30-11-2026 08:20 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -159,7 +183,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | 30-11-2026 08:20 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | Video 2 | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | Video 2 | 30-11-2026 08:20 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7a634f8ef9ceb4c22fa1f363dca8445c:d46e9923b34b991dd79460268774aa69
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/moeazpwsz4/out/v1/35267c10b51746cab4fb7f059559ae2e/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | Video 1 | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | Video 1 | 30-11-2026 08:20 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -167,3 +199,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | Video 2 | 30-11-2026 08:20 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Las Vegas Raiders | Video 2 | 30-11-2026 08:20 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7a634f8ef9ceb4c22fa1f363dca8445c:d46e9923b34b991dd79460268774aa69
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/moeazpwsz4/out/v1/35267c10b51746cab4fb7f059559ae2e/cenc.mpd
