@@ -6,4 +6,4 @@ https://live.hztx2020.com/live/14574103_95c7cde83877bf195cecb2879c850f45_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bolivia Women vs Uruguay Women" tvg-logo="https://media2.16m50.tv/media/club/14276.webp" group-title="truct-tiep live",LIVE Bolivia Women vs Uruguay Women [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14718615_67aae19a77529e08a7d81889ebd71b50_autoChange.m3u8?auth_key=1796097109-0-0-766f8cf206ac475ca4392fc052006ac6
+https://live.hztx2020.com/live/14718615_67aae19a77529e08a7d81889ebd71b50_autoChange.m3u8?auth_key=1796097231-0-0-f11b3cca900dd6fcbcef26150a78f213
