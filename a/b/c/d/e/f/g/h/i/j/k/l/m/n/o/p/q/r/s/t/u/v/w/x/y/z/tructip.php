@@ -50,12 +50,16 @@ https://live2.hztx2020.com/live/77147196_26299ca3b3e01040498e3f96fcbf29cb_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Hala vs Um Alhassam" tvg-logo="https://media2.16m50.tv/media/club/7123.webp" group-title="truct-tiep live",LIVE Al-Hala vs Um Alhassam [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoChange.m3u8?auth_key=1796069921-0-0-15d953c6656dfe49320b556712a0e807
+https://live.hztx2020.com/live/14720190_f44e512ddd3e1bd259dcb2baac4d466c_autoChange.m3u8?auth_key=1796070340-0-0-ca045f966cbafc6cc7d61605cae569a9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Goztepe vs Trabzonspor" tvg-logo="https://media2.16m50.tv/media/club/3384.webp" group-title="truct-tiep live",LIVE Goztepe vs Trabzonspor [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14139744_f1dd2168e35ccc7e1c876ca8297e12cf_autoChange.m3u8?auth_key=1796070229-0-0-a9431143bd6e8948cebe73cd60891f3f
+https://live1.hztx2020.com/live/14139744_f1dd2168e35ccc7e1c876ca8297e12cf_autoChange.m3u8?auth_key=1796070340-0-0-fcf5fb87cdc295a40042300800304955
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk vs FC Bukovyna Chernivtsi [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796070229-0-0-20f93a4d2f749d8922e60c1358969d9d
+https://live.hztx2020.com/live/14704772_4d698cf20bdd30e099c6ba3c25dcaaa5_autoChange.m3u8?auth_key=1796070340-0-0-546468ec5256ae17851950d7f9d593d7
+#EXTINF:-1 tvg-id="" tvg-name="Fakel Voronezh vs Spartak Moscow" tvg-logo="https://media2.16m50.tv/media/club/6597.webp" group-title="truct-tiep live",Fakel Voronezh vs Spartak Moscow [23:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/2427183_5818855456b24eade271e9978bb3658a_autoChange.m3u8?auth_key=1796070340-0-0-1c7a89bfb76482d5ce9931109dff4444
