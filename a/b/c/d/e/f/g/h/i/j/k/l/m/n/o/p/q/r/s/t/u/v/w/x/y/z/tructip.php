@@ -38,8 +38,16 @@ https://live3.hztx2020.com/live/14302801_dffd93df74c19311ffcc405015728ba1_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Catanzaro vs Avellino" tvg-logo="https://media2.16m50.tv/media/club/182.webp" group-title="truct-tiep live",LIVE Catanzaro vs Avellino [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoChange.m3u8?auth_key=1796081780-0-0-27b72c166d879cc5e1271c0761d90ff0
+https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoChange.m3u8?auth_key=1796082083-0-0-d82d197a1a6b25db77d53280d53f476b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Real Oviedo vs Celta Vigo B" tvg-logo="https://media2.16m50.tv/media/club/208.webp" group-title="truct-tiep live",LIVE Real Oviedo vs Celta Vigo B [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14313234_73b00e773b46ec9caa039e790baafeeb_autoChange.m3u8?auth_key=1796081371-0-0-5cb7c6b87ef746a02eec788bae6d2753
+#EXTINF:-1 tvg-id="" tvg-name="A.C. Reggiana 1919 vs AS Ostia Mare" tvg-logo="https://media2.16m50.tv/media/club/4557.webp" group-title="truct-tiep live",A.C. Reggiana 1919 vs AS Ostia Mare [02:45 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14302797_6544b9fcd109d83cafa6dfb1f1ec8ae7_autoChange.m3u8?auth_key=1796082083-0-0-97b4b541ec23bdadb9186a39d51d6529
+#EXTINF:-1 tvg-id="" tvg-name="Cagliari vs AC Milan" tvg-logo="https://media2.16m50.tv/media/club/3676.webp" group-title="truct-tiep live",Cagliari vs AC Milan [02:45 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/13980698_5cc3ea55d9ef9128a9f2d32e11a9207d_autoChange.m3u8?auth_key=1796082083-0-0-9b47b20ef60e430606ab3075ecfb1207
