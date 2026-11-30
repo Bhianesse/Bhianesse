@@ -15,7 +15,11 @@ https://live4.hztx2020.com/live/73301488_849733f92140e78330e811ec58f49dab_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14592746_dac30eef494a5f0bdf21c8ea075e9f54_autoChange.m3u8?auth_key=1796048818-0-0-64a4b8a37bcbb6a4d54d7f77426820ad
+#EXTINF:-1 tvg-id="" tvg-name="Kudrivka vs Metalist 1925 Kharkiv" tvg-logo="https://media2.16m50.tv/media/club/6289.webp" group-title="truct-tiep live",Kudrivka vs Metalist 1925 Kharkiv [18:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14075765_2b0540ac7e03d0a091e68a0a3e84f65f_autoChange.m3u8?auth_key=1796051014-0-0-9c102f5fa10fd36d8a8fdc5a9cbd73ca
 #EXTINF:-1 tvg-id="" tvg-name="Sadarakpat vs Ararat-Armenia FC" tvg-logo="https://media2.16m50.tv/media/club/7478.webp" group-title="truct-tiep live",Sadarakpat vs Ararat-Armenia FC [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14115398_7e152704f8257da9278b27fdff35274d_autoChange.m3u8?auth_key=1796050914-0-0-3431230e7b5188898f302984e635729c
+https://live2.hztx2020.com/live/14115398_7e152704f8257da9278b27fdff35274d_autoChange.m3u8?auth_key=1796051014-0-0-b02cf26eae69b518b5263f474810dead
