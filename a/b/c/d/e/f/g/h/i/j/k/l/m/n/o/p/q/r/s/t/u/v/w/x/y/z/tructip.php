@@ -10,7 +10,7 @@ https://live.hztx2020.com/live/14633253_16ff28e3b67c05b810bab33a3d432ee3_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Thitsar Arman FC vs Yadanarbon FC" tvg-logo="https://media2.16m50.tv/media/club/7406.webp" group-title="truct-tiep live",LIVE Thitsar Arman FC vs Yadanarbon FC [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360622_c55a2b99c4cbf051396252f6b1838b26_autoChange.m3u8?auth_key=1796045314-0-0-fc5f711ff1affb190cfa9b076ebeb88e
+https://live.hztx2020.com/live/14360622_c55a2b99c4cbf051396252f6b1838b26_autoChange.m3u8?auth_key=1796048819-0-0-01799aad839d60ab1a568d3250dbab29
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ahrobiznes Volochysk vs Kolos Kovalivka II" tvg-logo="https://media2.16m50.tv/media/club/2608.webp" group-title="truct-tiep live",LIVE Ahrobiznes Volochysk vs Kolos Kovalivka II [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
