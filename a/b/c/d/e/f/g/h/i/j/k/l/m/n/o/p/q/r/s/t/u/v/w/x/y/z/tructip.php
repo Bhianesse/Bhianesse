@@ -18,7 +18,7 @@ https://live.hztx2020.com/live/14592746_dac30eef494a5f0bdf21c8ea075e9f54_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kudrivka vs Metalist 1925 Kharkiv" tvg-logo="https://media2.16m50.tv/media/club/6289.webp" group-title="truct-tiep live",LIVE Kudrivka vs Metalist 1925 Kharkiv [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14075765_2b0540ac7e03d0a091e68a0a3e84f65f_autoChange.m3u8?auth_key=1796051248-0-0-7e2c1074695dafb5a0f5789a98376d43
+https://live1.hztx2020.com/live/14075765_2b0540ac7e03d0a091e68a0a3e84f65f_autoChange.m3u8?auth_key=1796051263-0-0-08920136774222f2ed51a2a44327ae93
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sadarakpat vs Ararat-Armenia FC" tvg-logo="https://media2.16m50.tv/media/club/7478.webp" group-title="truct-tiep live",LIVE Sadarakpat vs Ararat-Armenia FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
