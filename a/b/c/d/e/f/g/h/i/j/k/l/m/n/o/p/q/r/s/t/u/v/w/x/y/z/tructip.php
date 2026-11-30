@@ -19,7 +19,3 @@ https://live.hztx2020.com/live/14633249_5e8945f21d77a6be99552dda3e64e1e6_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14633253_16ff28e3b67c05b810bab33a3d432ee3_autoChange.m3u8?auth_key=1796044663-0-0-e249bff6d779a4c85a46e28d05537525
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Thitsar Arman FC vs Yadanarbon FC" tvg-logo="https://media2.16m50.tv/media/club/7406.webp" group-title="truct-tiep live",LIVE Thitsar Arman FC vs Yadanarbon FC [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360622_c55a2b99c4cbf051396252f6b1838b26_autoChange.m3u8?auth_key=1796044664-0-0-1fe6058205e046aec358bdbd5ada54e3
