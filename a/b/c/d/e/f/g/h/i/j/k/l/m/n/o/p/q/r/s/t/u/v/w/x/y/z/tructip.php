@@ -15,7 +15,7 @@ https://live.hztx2020.com/live/2434124_d6c03ab1d625007f682ae42b45ed3e95_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14237775_f95d9118304a640f290b6c1155f8e054_autoChange.m3u8?auth_key=1796059781-0-0-b2a6368bb9a405e280469dbea37f4265
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U17 vs Tajikistan U17" tvg-logo="https://media2.16m50.tv/media/club/11065.webp" group-title="truct-tiep live",LIVE Italy U17 vs Tajikistan U17 [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Italy U17 vs Tajikistan U17" tvg-logo="https://media2.16m50.tv/media/club/11065.webp" group-title="truct-tiep live",LIVE Italy U17 vs Tajikistan U17 [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/77147190_016462590e056a15dbf462cce2389d8f_autoChange.m3u8?auth_key=1796059781-0-0-9606f0618913efaacbf9f9e1c20ac0a4
@@ -27,11 +27,11 @@ https://live.hztx2020.com/live/14126089_9184f7fe4f557c715640a258dd207d0d_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14732820_3984ad3a2fa5b40d5d6b0183c8353ad6_autoChange.m3u8?auth_key=1796059782-0-0-3631ca690be8b8b8eba670c1a3b1f1f4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Croatia U17 vs Uruguay U17" tvg-logo="https://media2.16m50.tv/media/club/11059.webp" group-title="truct-tiep live",LIVE Croatia U17 vs Uruguay U17 [61']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Croatia U17 vs Uruguay U17" tvg-logo="https://media2.16m50.tv/media/club/11059.webp" group-title="truct-tiep live",LIVE Croatia U17 vs Uruguay U17 [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/77147198_f68a1148fd88ab929de1f48ccb2d3167_autoChange.m3u8?auth_key=1796059781-0-0-3306f1599e57aae135162d52a3631538
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Okhdood vs Hajer" tvg-logo="https://media2.16m50.tv/media/club/4938.webp" group-title="truct-tiep live",LIVE Al Okhdood vs Hajer [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Okhdood vs Hajer" tvg-logo="https://media2.16m50.tv/media/club/4938.webp" group-title="truct-tiep live",LIVE Al Okhdood vs Hajer [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14375038_b1e96f2d0322b9df83945ae982f280c4_autoChange.m3u8?auth_key=1796059780-0-0-7eb5ec5d017ea8d3936ee718bb6cad2a
