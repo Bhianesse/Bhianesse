@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Municipal Grecia vs AD Sarchi" tvg-logo="https://media2.16m50.tv/media/club/20992.webp" group-title="truct-tiep live",LIVE Municipal Grecia vs AD Sarchi [122']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14708781_0d09c4ee6931bba9da8fae47a509e811_autoChange.m3u8?auth_key=1796009248-0-0-635817919d1a2f68d2fdb44aead8ba94
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Atlético Mineiro - MG vs Vasco da Gama Saf - RJ" tvg-logo="https://media2.16m50.tv/media/club/14410.webp" group-title="truct-tiep live",LIVE Atlético Mineiro - MG vs Vasco da Gama Saf - RJ [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -7,6 +11,14 @@ https://live1.hztx2020.com/live/13391560_a19c349720b1258f4385a844848492fb_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14690579_ac4bbe1b8a2db76cd3b42af3171b6041_autoChange.m3u8?auth_key=1796009248-0-0-7876ebb8d5f0e19559058761939c8aca
+#EXTINF:-1 tvg-id="" tvg-name="LIVE New York Knicks vs Atlanta Hawks" tvg-logo="https://media2.16m50.tv/media/club/11751.webp" group-title="truct-tiep live",LIVE New York Knicks vs Atlanta Hawks [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14330325_c7ffd6bc8daa4939f7cba416ee3401d2_autoChange.m3u8?auth_key=1796011428-0-0-a2fe6c573fe1cb330ef5a212d0811750
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Toronto Raptors vs Denver Nuggets" tvg-logo="https://media2.16m50.tv/media/club/10806.webp" group-title="truct-tiep live",LIVE Toronto Raptors vs Denver Nuggets [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14330326_6eba13e34240b84db286dc95b8aa1c10_autoChange.m3u8?auth_key=1796011428-0-0-8d3c2d04b6accef230d87d6b77ecbe97
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",LIVE Sportivo San Lorenzo vs Sportivo Ameliano [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,8 +42,8 @@ https://live4.hztx2020.com/live/14718721_40ce2a51dd56332dc2827088fabd1357_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nublense vs Cobresal" tvg-logo="https://media2.16m50.tv/media/club/1841.webp" group-title="truct-tiep live",LIVE Nublense vs Cobresal [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/13457929_08d52d829d8290e9fd22046a376f9b2c_autoChange.m3u8?auth_key=1796011033-0-0-d34424de6a95d103bf8cf0fba3e9d7b1
+https://live3.hztx2020.com/live/13457929_08d52d829d8290e9fd22046a376f9b2c_autoChange.m3u8?auth_key=1796011427-0-0-cff2f9a1277326b707dfa0077a97d80f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Union La Calera vs Universidad de Concepcion" tvg-logo="https://media2.16m50.tv/media/club/1783.webp" group-title="truct-tiep live",LIVE Union La Calera vs Universidad de Concepcion [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13457931_bb031294db637e0951ac6232cf7d1a58_autoChange.m3u8?auth_key=1796011033-0-0-6caf15cc6b47285516872aa7a9b2a9ad
+https://live2.hztx2020.com/live/13457931_bb031294db637e0951ac6232cf7d1a58_autoChange.m3u8?auth_key=1796011427-0-0-8ecf4c133d7f497a3d603b9f315bb600
