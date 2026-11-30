@@ -11,10 +11,6 @@ https://live3.hztx2020.com/live/14302801_dffd93df74c19311ffcc405015728ba1_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoChange.m3u8?auth_key=1796084976-0-0-c74436cb4c16cf9698c1d31bc4f00e67
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Real Oviedo vs Celta Vigo B" tvg-logo="https://media2.16m50.tv/media/club/208.webp" group-title="truct-tiep live",LIVE Real Oviedo vs Celta Vigo B [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14313234_73b00e773b46ec9caa039e790baafeeb_autoChange.m3u8?auth_key=1796084976-0-0-fe800ad9cdba071a720e47f5be3aea1b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE A.C. Reggiana 1919 vs AS Ostia Mare" tvg-logo="https://media2.16m50.tv/media/club/4557.webp" group-title="truct-tiep live",LIVE A.C. Reggiana 1919 vs AS Ostia Mare [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
