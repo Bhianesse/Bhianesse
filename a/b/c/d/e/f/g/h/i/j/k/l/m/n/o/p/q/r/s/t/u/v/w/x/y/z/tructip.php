@@ -18,4 +18,4 @@ https://live2.hztx2020.com/live/13457931_bb031294db637e0951ac6232cf7d1a58_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Club Deportivo Guadalajara vs Pachuca" tvg-logo="https://media2.16m50.tv/media/club/5305.webp" group-title="truct-tiep live",LIVE Club Deportivo Guadalajara vs Pachuca [7']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14727192_cc811a30c679965f029198e9034052cc_autoChange.m3u8?auth_key=1796015859-0-0-89012a3711f037e39d34e28288926a68
+https://live.hztx2020.com/live/14727192_cc811a30c679965f029198e9034052cc_autoChange.m3u8?auth_key=1796016237-0-0-505793492e5d08878af9a67b8515e44c
