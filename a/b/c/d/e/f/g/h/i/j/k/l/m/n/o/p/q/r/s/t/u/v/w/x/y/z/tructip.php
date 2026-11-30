@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Lecce vs Atalanta" tvg-logo="https://media2.16m50.tv/media/club/5926.webp" group-title="truct-tiep live",LIVE Lecce vs Atalanta [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13980694_c885f0d16bd3d8f58df696ad2d8f7cd8_autoChange.m3u8?auth_key=1796081371-0-0-d0a4df858cdb3dfe898fc1dc06dfa6c0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lillestrom vs Ham-Kam" tvg-logo="https://media2.16m50.tv/media/club/4678.webp" group-title="truct-tiep live",LIVE Lillestrom vs Ham-Kam [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,15 +31,15 @@ https://live.hztx2020.com/live/14410843_7f1e1436cbfb6b928818e6784a09fe03_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14725365_7253c4adae6c4a9f6e729c84090ce32e_autoChange.m3u8?auth_key=1796081371-0-0-58aa9f4c6815d29a6f187b3924709585
-#EXTINF:-1 tvg-id="" tvg-name="Latina Calcio 1932 vs Grosseto" tvg-logo="https://media2.16m50.tv/media/club/816.webp" group-title="truct-tiep live",Latina Calcio 1932 vs Grosseto [02:30 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Latina Calcio 1932 vs Grosseto" tvg-logo="https://media2.16m50.tv/media/club/816.webp" group-title="truct-tiep live",LIVE Latina Calcio 1932 vs Grosseto [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14302801_dffd93df74c19311ffcc405015728ba1_autoChange.m3u8?auth_key=1796081371-0-0-c79087ee0b1e72d88bdb1197084f7438
-#EXTINF:-1 tvg-id="" tvg-name="Catanzaro vs Avellino" tvg-logo="https://media2.16m50.tv/media/club/182.webp" group-title="truct-tiep live",Catanzaro vs Avellino [02:30 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Catanzaro vs Avellino" tvg-logo="https://media2.16m50.tv/media/club/182.webp" group-title="truct-tiep live",LIVE Catanzaro vs Avellino [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoChange.m3u8?auth_key=1796081751-0-0-6045aedfe77c61a752c31aa1589e19b0
-#EXTINF:-1 tvg-id="" tvg-name="Real Oviedo vs Celta Vigo B" tvg-logo="https://media2.16m50.tv/media/club/208.webp" group-title="truct-tiep live",Real Oviedo vs Celta Vigo B [02:30 WIB]
+https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoChange.m3u8?auth_key=1796081780-0-0-27b72c166d879cc5e1271c0761d90ff0
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Real Oviedo vs Celta Vigo B" tvg-logo="https://media2.16m50.tv/media/club/208.webp" group-title="truct-tiep live",LIVE Real Oviedo vs Celta Vigo B [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14313234_73b00e773b46ec9caa039e790baafeeb_autoChange.m3u8?auth_key=1796081371-0-0-5cb7c6b87ef746a02eec788bae6d2753
