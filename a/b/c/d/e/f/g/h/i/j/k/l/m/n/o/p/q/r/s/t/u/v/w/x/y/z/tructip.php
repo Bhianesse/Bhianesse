@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14643678_c98df27444b0c1945398353946c7862f_autoChange.m3u8?auth_key=1796045313-0-0-88e97829290bc2ffd13b308fd3c9261e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persinga Ngawi vs Persibo Bojonegoro" tvg-logo="https://media2.16m50.tv/media/club/17512.webp" group-title="truct-tiep live",LIVE Persinga Ngawi vs Persibo Bojonegoro [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/77034286_c5723203415364a599810097e3e10f3e_autoChange.m3u8?auth_key=1796045313-0-0-2bf2beb729b08c4787a6204dc63f849a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Pasuruan United vs PSN Ngada" tvg-logo="https://media2.16m50.tv/media/club/17514.webp" group-title="truct-tiep live",LIVE Pasuruan United vs PSN Ngada [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
