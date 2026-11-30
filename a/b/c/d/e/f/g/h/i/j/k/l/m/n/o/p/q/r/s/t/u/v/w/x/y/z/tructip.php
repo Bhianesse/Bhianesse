@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE New York Knicks vs Atlanta Hawks" tvg-logo="https://media2.16m50.tv/media/club/11751.webp" group-title="truct-tiep live",LIVE New York Knicks vs Atlanta Hawks [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14330325_c7ffd6bc8daa4939f7cba416ee3401d2_autoChange.m3u8?auth_key=1796013810-0-0-9740f1eafdf3099477b367d9d24d453d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Toronto Raptors vs Denver Nuggets" tvg-logo="https://media2.16m50.tv/media/club/10806.webp" group-title="truct-tiep live",LIVE Toronto Raptors vs Denver Nuggets [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14330326_6eba13e34240b84db286dc95b8aa1c10_autoChange.m3u8?auth_key=1796013810-0-0-d7ec4235d59cb2e4586b954f8a9efa0f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",LIVE Sportivo San Lorenzo vs Sportivo Ameliano [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
