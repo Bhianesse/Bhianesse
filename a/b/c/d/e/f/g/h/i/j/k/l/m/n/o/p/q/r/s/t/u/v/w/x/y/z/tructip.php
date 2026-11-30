@@ -3,7 +3,7 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14725365_7253c4adae6c4a9f6e729c84090ce32e_autoChange.m3u8?auth_key=1796084976-0-0-9aaedd5bfdf1f145af2e7722cf02331d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Latina Calcio 1932 vs Grosseto" tvg-logo="https://media2.16m50.tv/media/club/816.webp" group-title="truct-tiep live",LIVE Latina Calcio 1932 vs Grosseto [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Latina Calcio 1932 vs Grosseto" tvg-logo="https://media2.16m50.tv/media/club/816.webp" group-title="truct-tiep live",LIVE Latina Calcio 1932 vs Grosseto [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14302801_dffd93df74c19311ffcc405015728ba1_autoChange.m3u8?auth_key=1796084976-0-0-db72a33cef4f4b8ade2cae9a366a762f
@@ -15,7 +15,7 @@ https://live1.hztx2020.com/live/14735123_0e884112e381f1f5cb90a2cb5205426b_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14313234_73b00e773b46ec9caa039e790baafeeb_autoChange.m3u8?auth_key=1796084976-0-0-fe800ad9cdba071a720e47f5be3aea1b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE A.C. Reggiana 1919 vs AS Ostia Mare" tvg-logo="https://media2.16m50.tv/media/club/4557.webp" group-title="truct-tiep live",LIVE A.C. Reggiana 1919 vs AS Ostia Mare [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE A.C. Reggiana 1919 vs AS Ostia Mare" tvg-logo="https://media2.16m50.tv/media/club/4557.webp" group-title="truct-tiep live",LIVE A.C. Reggiana 1919 vs AS Ostia Mare [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14302797_6544b9fcd109d83cafa6dfb1f1ec8ae7_autoChange.m3u8?auth_key=1796084976-0-0-71565a13902b8e3e1b8545754f7d6dd1
