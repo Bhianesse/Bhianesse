@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13980694_c885f0d16bd3d8f58df696ad2d8f7cd8_autoChange.m3u8?auth_key=1796077740-0-0-a6b70e9a4d4b29749bbeca8809714403
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sporting CP U23 vs Portimonense U23" tvg-logo="https://media2.16m50.tv/media/club/7653.webp" group-title="truct-tiep live",LIVE Sporting CP U23 vs Portimonense U23 [61']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14246341_06f19acaf4ba73cdebebb50045d9a49f_autoChange.m3u8?auth_key=1796077740-0-0-14fc26eb2bd1493a663cb96c20fc7268
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lillestrom vs Ham-Kam" tvg-logo="https://media2.16m50.tv/media/club/4678.webp" group-title="truct-tiep live",LIVE Lillestrom vs Ham-Kam [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
