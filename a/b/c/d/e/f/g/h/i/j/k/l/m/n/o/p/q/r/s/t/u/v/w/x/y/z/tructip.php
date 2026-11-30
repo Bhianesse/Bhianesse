@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Wehda Mecca vs Al Najma(KSA)" tvg-logo="https://media2.16m50.tv/media/club/7180.webp" group-title="truct-tiep live",LIVE Al Wehda Mecca vs Al Najma(KSA) [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/8lk2dirz2pguz73_ca191ace3938fd5fddfd67711e9a70b5_autoChange.m3u8?auth_key=1796070441-0-0-0c56c154d5891ace6af4f34e79a3102b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Spain U17 vs Uzbekistan U17" tvg-logo="https://media2.16m50.tv/media/club/9809.webp" group-title="truct-tiep live",LIVE Spain U17 vs Uzbekistan U17 [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
