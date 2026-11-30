@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sportivo San Lorenzo vs Sportivo Ameliano" tvg-logo="https://media2.16m50.tv/media/club/7321.webp" group-title="truct-tiep live",LIVE Sportivo San Lorenzo vs Sportivo Ameliano [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14342718_7869291f3a74850f6fb22ea44fed1d6a_autoChange.m3u8?auth_key=1796012988-0-0-4fceb27e64eab5ffb6db6c849cd4bc92
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Club Libertad Asunción vs Club Sportivo 2 de Mayo" tvg-logo="https://media2.16m50.tv/media/club/5250.webp" group-title="truct-tiep live",LIVE Club Libertad Asunción vs Club Sportivo 2 de Mayo [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14342717_30fb44127e38d3c6c6ecec97ab518f59_autoChange.m3u8?auth_key=1796012988-0-0-7ac9533605c9878bb3b55dc35476f533
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Argentina Women vs Germany Women" tvg-logo="https://media2.16m50.tv/media/club/518.webp" group-title="truct-tiep live",LIVE Argentina Women vs Germany Women [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
