@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Latina Calcio 1932 vs Grosseto" tvg-logo="https://media2.16m50.tv/media/club/816.webp" group-title="truct-tiep live",LIVE Latina Calcio 1932 vs Grosseto [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14302801_dffd93df74c19311ffcc405015728ba1_autoChange.m3u8?auth_key=1796084976-0-0-db72a33cef4f4b8ade2cae9a366a762f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Catanzaro vs Avellino" tvg-logo="https://media2.16m50.tv/media/club/182.webp" group-title="truct-tiep live",LIVE Catanzaro vs Avellino [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,7 +19,7 @@ https://live.hztx2020.com/live/13980698_5cc3ea55d9ef9128a9f2d32e11a9207d_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14090796_1848f19bff068fcf92111ce85bdc53b0_autoChange.m3u8?auth_key=1796084977-0-0-fb9e901db953da0f7c831cf664b2afb8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Benfica vs FC Famalicao" tvg-logo="https://media2.16m50.tv/media/club/7134.webp" group-title="truct-tiep live",LIVE Benfica vs FC Famalicao [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Benfica vs FC Famalicao" tvg-logo="https://media2.16m50.tv/media/club/7134.webp" group-title="truct-tiep live",LIVE Benfica vs FC Famalicao [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14102819_a50bd32d30f47ded74cf93a9ff8166f3_autoChange.m3u8?auth_key=1796084986-0-0-52f3c08b8f10cde9150fe0d23d4747b1
@@ -34,4 +30,4 @@ https://live.hztx2020.com/live/14102820_4ae4d811b12dec49efb7e0ed7b98d5ac_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mushuc Runa vs Tecnico Universitario" tvg-logo="https://media2.16m50.tv/media/club/5186.webp" group-title="truct-tiep live",LIVE Mushuc Runa vs Tecnico Universitario [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14462518_97ccb0ee5ad5dd8ffac333fc910aa486_autoChange.m3u8?auth_key=1796087983-0-0-8b459753c2b78bf17af6a92fe55143d3
+https://live.hztx2020.com/live/14462518_97ccb0ee5ad5dd8ffac333fc910aa486_autoChange.m3u8?auth_key=1796088102-0-0-c493ba50163f3c54b16fe6b1aa64b682
