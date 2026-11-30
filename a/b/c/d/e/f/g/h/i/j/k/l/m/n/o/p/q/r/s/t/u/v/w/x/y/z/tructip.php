@@ -7,6 +7,10 @@ https://live1.hztx2020.com/live/14188494_7db9583e34fa6eeecff9df8741a48b5a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14592746_dac30eef494a5f0bdf21c8ea075e9f54_autoChange.m3u8?auth_key=1796052595-0-0-89059f909d9812ada936bdc1e08386cb
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Kudrivka vs Metalist 1925 Kharkiv" tvg-logo="https://media2.16m50.tv/media/club/6289.webp" group-title="truct-tiep live",LIVE Kudrivka vs Metalist 1925 Kharkiv [66']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14075765_2b0540ac7e03d0a091e68a0a3e84f65f_autoChange.m3u8?auth_key=1796052596-0-0-a49e19623a3b0226a6db378007653d40
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sadarakpat vs Ararat-Armenia FC" tvg-logo="https://media2.16m50.tv/media/club/7478.webp" group-title="truct-tiep live",LIVE Sadarakpat vs Ararat-Armenia FC [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,6 +23,10 @@ https://live.hztx2020.com/live/73301492_fc86269847a9ad31d5f55507ff9c71bb_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14241047_1da8bc7ecd34caf62c18148c1cf80be8_autoChange.m3u8?auth_key=1796055282-0-0-b29446524396c2c333ced5e892659eb3
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bekasi City vs Semen Padang" tvg-logo="https://media2.16m50.tv/media/club/12271.webp" group-title="truct-tiep live",LIVE FC Bekasi City vs Semen Padang [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14452421_d328da08682674d29a4b343c2968eb0c_autoChange.m3u8?auth_key=1796055282-0-0-d669a92027fae82ff6c8906a6b2f0915
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Gresik United vs Persipa Pati" tvg-logo="https://media2.16m50.tv/media/club/27236.webp" group-title="truct-tiep live",LIVE Gresik United vs Persipa Pati [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
