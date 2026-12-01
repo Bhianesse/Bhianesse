@@ -6,7 +6,7 @@ https://live.hztx2020.com/live/14643680_6001560d6514413c383fe9f1c1d53d31_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dong Tam Long An vs Lam Dong" tvg-logo="https://media2.16m50.tv/media/club/1029.webp" group-title="truct-tiep live",LIVE Dong Tam Long An vs Lam Dong [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14360452_c9417c4a36dd08e458b1795eb286dbbd_autoChange.m3u8?auth_key=1796131301-0-0-59d2a3549b0a0d6250c19912d045ad06
+https://live1.hztx2020.com/live/14360452_c9417c4a36dd08e458b1795eb286dbbd_autoChange.m3u8?auth_key=1796131419-0-0-ada6bba40318d9742dbf346379c508da
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bangladesh Police Club vs Mohammedan Dhaka" tvg-logo="https://media2.16m50.tv/media/club/1015.webp" group-title="truct-tiep live",LIVE Bangladesh Police Club vs Mohammedan Dhaka [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -22,4 +22,4 @@ https://live.hztx2020.com/live/ezk96ij0pxoa1kn_2a254afdc3a4a5f841ef43ecfb69f669_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Huda Hue vs PVF-CAND FC" tvg-logo="https://media2.16m50.tv/media/club/11248.webp" group-title="truct-tiep live",LIVE Huda Hue vs PVF-CAND FC [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14445189_56d045dd20416a06eb2ec2efc6c2821e_autoChange.m3u8?auth_key=1796131301-0-0-c5d11eede5591fa6f1e3fbd37afb213a
+https://live.hztx2020.com/live/14445189_56d045dd20416a06eb2ec2efc6c2821e_autoChange.m3u8?auth_key=1796131419-0-0-b40595b6d8e4ac6571ce13095e8cc9b0
