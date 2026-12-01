@@ -43,6 +43,10 @@ https://live.hztx2020.com/live/34kgmigy25mueko_2ddbefb6f1624c185642b826acf26c56_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14607530_374a15c09cf6e0944ee41a04765916d0_autoChange.m3u8?auth_key=1796156998-0-0-74c20766938bfb26e7574e0cfa32148f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Busaiteen vs Al-Budaiya" tvg-logo="https://media2.16m50.tv/media/club/7144.webp" group-title="truct-tiep live",LIVE Busaiteen vs Al-Budaiya [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14720187_f95b1269b83417a4655b53d7e5e83d85_autoChange.m3u8?auth_key=1796156999-0-0-3af6fcf3970249c41e7bf8d12640a4b7
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Buri vs Isa Town" tvg-logo="https://media2.16m50.tv/media/club/7528.webp" group-title="truct-tiep live",LIVE Buri vs Isa Town [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -54,7 +58,7 @@ https://live.hztx2020.com/live/77369164_f9db2a5d920f70c0eadc88162a118bbd_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Uzbekistan Women vs Ghana Women" tvg-logo="https://media2.16m50.tv/media/club/1003.webp" group-title="truct-tiep live",Uzbekistan Women vs Ghana Women [23:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/zrkn6i1m4myswql_781187b569c8fb2471523ff8b0fc1051_autoChange.m3u8?auth_key=1796157109-0-0-4ec795fd8278e12ef14a340486263460
+https://live1.hztx2020.com/live/zrkn6i1m4myswql_781187b569c8fb2471523ff8b0fc1051_autoChange.m3u8?auth_key=1796157147-0-0-159c4ebd53f04813434d51545b11c46f
 #EXTINF:-1 tvg-id="" tvg-name="Finland Women vs Italy Women" tvg-logo="https://media2.16m50.tv/media/club/3011.webp" group-title="truct-tiep live",Finland Women vs Italy Women [23:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
