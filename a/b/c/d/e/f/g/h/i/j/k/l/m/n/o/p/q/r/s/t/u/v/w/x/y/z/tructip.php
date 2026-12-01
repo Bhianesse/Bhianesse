@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Gil Vicente U23 vs Torreense U23" tvg-logo="https://media2.16m50.tv/media/club/7489.webp" group-title="truct-tiep live",LIVE Gil Vicente U23 vs Torreense U23 [71']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14246340_eccce0e24e51510f20c56d2c6bae5946_autoChange.m3u8?auth_key=1796142584-0-0-09a0604491fe1d5a501453abba3543a6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Thai Nguyen vs Xuan Thien Phu Tho" tvg-logo="https://media2.16m50.tv/media/club/24865.webp" group-title="truct-tiep live",LIVE Thai Nguyen vs Xuan Thien Phu Tho [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -71,3 +67,7 @@ https://live.hztx2020.com/live/14654896_a82b4a797cac628475b5c261e7116254_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77147206_a7b349918daf34d7c767ddd616293183_autoChange.m3u8?auth_key=1796142584-0-0-10424281e54649205f8c1a86ab8b996f
+#EXTINF:-1 tvg-id="" tvg-name="South Korea U17 vs Japan U17" tvg-logo="https://media2.16m50.tv/media/club/11324.webp" group-title="truct-tiep live",South Korea U17 vs Japan U17 [20:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/77147200_7bf499a25ce2925b3ca71016ddb9fd33_autoChange.m3u8?auth_key=1796144029-0-0-1a0bc30dc853f52fa24e757fb4353a19
