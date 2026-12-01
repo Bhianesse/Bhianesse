@@ -83,10 +83,6 @@ https://live5.hztx2020.com/live/14068529_3c5461c1352bdb396e9e97e69ad79702_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14070080_04c59017e775696049e51bfcf19828a3_autoChange.m3u8?auth_key=1796171381-0-0-52e3158ff0540f28ba851462a3a7ab01
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Blackpool vs Luton Town" tvg-logo="https://media2.16m50.tv/media/club/4119.webp" group-title="truct-tiep live",LIVE Blackpool vs Luton Town [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14068528_2b663d827f76c11584ee6b9251f41e46_autoChange.m3u8?auth_key=1796171380-0-0-c8d1ac6883a9920f8001c01cd407a946
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Burton vs Wigan Athletic" tvg-logo="https://media2.16m50.tv/media/club/4168.webp" group-title="truct-tiep live",LIVE Burton vs Wigan Athletic [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
