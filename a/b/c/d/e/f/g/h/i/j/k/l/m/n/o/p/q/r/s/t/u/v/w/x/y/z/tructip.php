@@ -138,7 +138,7 @@ https://live3.hztx2020.com/live/14670230_c595cc8d1a3307c9bd737ba460658e9e_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Coventry City vs Ipswich Town" tvg-logo="https://media2.16m50.tv/media/club/4048.webp" group-title="truct-tiep live",LIVE Coventry City vs Ipswich Town [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14040187_37d25587571989795d200dd7bb15dfe3_autoChange.m3u8?auth_key=1796171378-0-0-fea2383c72f085de835b8b9535855545
+https://live.hztx2020.com/live/14040187_37d25587571989795d200dd7bb15dfe3_autoChange.m3u8?auth_key=1796171405-0-0-915fa10bb3508363b24520a61651ec55
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Cartagena vs Elche CF" tvg-logo="https://media2.16m50.tv/media/club/6668.webp" group-title="truct-tiep live",LIVE FC Cartagena vs Elche CF [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
