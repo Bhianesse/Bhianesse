@@ -6,7 +6,7 @@ https://live1.hztx2020.com/live/14629798_c9eb8a0e94b57010d506002051889fb0_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Turkiye Women vs Cameroon Women" tvg-logo="https://media2.16m50.tv/media/club/4974.webp" group-title="truct-tiep live",LIVE Turkiye Women vs Cameroon Women [70']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/34kgmigyv2pieko_66eb4f72f3e080e2e61ade491bfc95a0_autoChange.m3u8?auth_key=1796146245-0-0-b9df49c69dd967fc883850cb1a5d8880
+https://live.hztx2020.com/live/34kgmigyv2pieko_66eb4f72f3e080e2e61ade491bfc95a0_autoChange.m3u8?auth_key=1796149685-0-0-ebe3b169aa18dc2c345135983e46ce73
 #EXTINF:-1 tvg-id="" tvg-name="LIVE South Korea U17 vs Japan U17" tvg-logo="https://media2.16m50.tv/media/club/11324.webp" group-title="truct-tiep live",LIVE South Korea U17 vs Japan U17 [82']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -14,7 +14,7 @@ https://live.hztx2020.com/live/77147200_7bf499a25ce2925b3ca71016ddb9fd33_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Serbia U17 vs China U17" tvg-logo="https://media2.16m50.tv/media/club/11101.webp" group-title="truct-tiep live",LIVE Serbia U17 vs China U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/118308417792_116b4246559f64182a7ed6b7a73a8831_autoChange.m3u8?auth_key=1796146245-0-0-b2d9ffaeb0f8bd8798e9855144447509
+https://live.hztx2020.com/live/118308417792_116b4246559f64182a7ed6b7a73a8831_autoChange.m3u8?auth_key=1796149686-0-0-486f6919e3d638ae07508ab18c195f2e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Papua New Guinea Women vs Chinese Taipei Women" tvg-logo="https://media2.16m50.tv/media/club/1204.webp" group-title="truct-tiep live",LIVE Papua New Guinea Women vs Chinese Taipei Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
