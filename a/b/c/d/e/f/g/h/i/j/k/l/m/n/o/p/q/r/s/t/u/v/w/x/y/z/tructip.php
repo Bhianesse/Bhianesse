@@ -30,20 +30,28 @@ https://live.hztx2020.com/live/118413857024_725b6e48c6da00a0da845040d12777bd_aut
 #EXTINF:-1 tvg-id="" tvg-name="Turan Tovuz vs FK Kapaz Ganca" tvg-logo="https://media2.16m50.tv/media/club/704.webp" group-title="truct-tiep live",Turan Tovuz vs FK Kapaz Ganca [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14650801_1e5510c9bcc8959382f751f34cf1e0e9_autoChange.m3u8?auth_key=1796151067-0-0-d78a98792a7ff53d18642d02b727f039
+https://live4.hztx2020.com/live/14650801_1e5510c9bcc8959382f751f34cf1e0e9_autoChange.m3u8?auth_key=1796151691-0-0-02b0acfa4c359c678ffb1a3d2c9772e8
 #EXTINF:-1 tvg-id="" tvg-name="Ispartaspor vs Alanyaspor" tvg-logo="https://media2.16m50.tv/media/club/5627.webp" group-title="truct-tiep live",Ispartaspor vs Alanyaspor [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14654899_575147bdff6b9a141d3859851db5578d_autoChange.m3u8?auth_key=1796151067-0-0-b19d36b81b1024faf32731d22adf038e
+https://live1.hztx2020.com/live/14654899_575147bdff6b9a141d3859851db5578d_autoChange.m3u8?auth_key=1796151693-0-0-2c59935b067530fa6502f2be6e5e4c81
 #EXTINF:-1 tvg-id="" tvg-name="Dila Gori vs FC Samgurali Tskhaltubo" tvg-logo="https://media2.16m50.tv/media/club/1301.webp" group-title="truct-tiep live",Dila Gori vs FC Samgurali Tskhaltubo [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14599330_fd3b849177ee792319753e9567680c92_autoChange.m3u8?auth_key=1796151067-0-0-0bc6b026ad04e49bd9c3f43edbe80eaa
+https://live2.hztx2020.com/live/14599330_fd3b849177ee792319753e9567680c92_autoChange.m3u8?auth_key=1796151693-0-0-ee2e2364412e80daa672df8cd6b44ddb
+#EXTINF:-1 tvg-id="" tvg-name="Egypt U17 vs Colombia U17" tvg-logo="https://media2.16m50.tv/media/club/9128.webp" group-title="truct-tiep live",Egypt U17 vs Colombia U17 [22:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/77147208_a3d97b3ad8aefe94a8b8f73ca2c061e6_autoChange.m3u8?auth_key=1796151693-0-0-60f32763cb6b14388650e4f95b955427
 #EXTINF:-1 tvg-id="" tvg-name="Concordia Chiajna vs CFR Cluj" tvg-logo="https://media2.16m50.tv/media/club/2416.webp" group-title="truct-tiep live",Concordia Chiajna vs CFR Cluj [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14351612_6c86a2a2d5f6b2d3fb55a42bd09581b4_autoChange.m3u8?auth_key=1796151067-0-0-1091dd69f16795b81937856ed7d3fd05
+#EXTINF:-1 tvg-id="" tvg-name="FC Iberia 1999 Tbilisi vs Dinamo Batumi" tvg-logo="https://media2.16m50.tv/media/club/1300.webp" group-title="truct-tiep live",FC Iberia 1999 Tbilisi vs Dinamo Batumi [22:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14599331_5c4bdde7be4e2b72a2cd56fc96e5e655_autoChange.m3u8?auth_key=1796151693-0-0-1365597a61f606f709d15745a05f1130
 #EXTINF:-1 tvg-id="" tvg-name="Vizela U23 vs Braga U23" tvg-logo="https://media2.16m50.tv/media/club/7490.webp" group-title="truct-tiep live",Vizela U23 vs Braga U23 [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14246339_d093d3f16d69debe690f262709a0bf03_autoChange.m3u8?auth_key=1796151067-0-0-573c52d2adf8f23a9fbb00eed5d79690
+https://live.hztx2020.com/live/14246339_d093d3f16d69debe690f262709a0bf03_autoChange.m3u8?auth_key=1796151691-0-0-f8de6dd6f319ef65121048c0877143e0
