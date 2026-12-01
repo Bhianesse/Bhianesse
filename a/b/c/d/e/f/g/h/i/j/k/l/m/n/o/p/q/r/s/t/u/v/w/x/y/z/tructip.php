@@ -47,6 +47,10 @@ https://live1.hztx2020.com/live/14670225_7dc97f061cab22ac4e8416e048114eca_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14618874_6d7d667fc6f0899fac7ce9619eacd2a7_autoChange.m3u8?auth_key=1796164193-0-0-b9f0c016ca6b78c4a02572f46c27b530
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bruhl SG vs Aarau" tvg-logo="https://media2.16m50.tv/media/club/273.webp" group-title="truct-tiep live",LIVE Bruhl SG vs Aarau [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14594019_3a98d748d3dd2e85c236d50cee2c6cbd_autoChange.m3u8?auth_key=1796164193-0-0-f9d1d0af66c49b3f058772e533660d61
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Switzerland Women vs Austria Women" tvg-logo="https://media2.16m50.tv/media/club/4829.webp" group-title="truct-tiep live",LIVE Switzerland Women vs Austria Women [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -75,6 +79,10 @@ https://live3.hztx2020.com/live/14728411_10dd5c5472567c516d34d58f9b9a5fd1_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14590640_acd79d60d3c0cad5b678022afbdb80fb_autoChange.m3u8?auth_key=1796164193-0-0-d1677b89b47b05bf42f61fdf99ae28cd
+#EXTINF:-1 tvg-id="" tvg-name="LIVE SD Huesca vs Girona FC" tvg-logo="https://media2.16m50.tv/media/club/4334.webp" group-title="truct-tiep live",LIVE SD Huesca vs Girona FC [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14728403_012bdf58c9124b461fbbb330636219ce_autoChange.m3u8?auth_key=1796164193-0-0-3d3e7da9eee9704f2e4373faaebf66b8
 #EXTINF:-1 tvg-id="" tvg-name="Greenock Morton vs Ayr United" tvg-logo="https://media2.16m50.tv/media/club/3924.webp" group-title="truct-tiep live",Greenock Morton vs Ayr United [02:45 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
