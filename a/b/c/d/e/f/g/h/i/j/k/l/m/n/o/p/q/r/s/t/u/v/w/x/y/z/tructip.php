@@ -39,6 +39,10 @@ https://live2.hztx2020.com/live/14693035_4028942d943bd819cb0e209601dbe1f2_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14246340_eccce0e24e51510f20c56d2c6bae5946_autoChange.m3u8?auth_key=1796137059-0-0-9b931163f63e0fd7a393cf1086a1bd32
+#EXTINF:-1 tvg-id="" tvg-name="Hung Yen vs Van Hien University" tvg-logo="https://media2.16m50.tv/media/club/23711.webp" group-title="truct-tiep live",Hung Yen vs Van Hien University [18:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14360453_d6c82bd1c08a9cc96d446d909273345c_autoChange.m3u8?auth_key=1796137059-0-0-56924e23d36876be928dc7a15039557f
 #EXTINF:-1 tvg-id="" tvg-name="Academico Viseu U23 vs Santa Clara U23" tvg-logo="https://media2.16m50.tv/media/club/7652.webp" group-title="truct-tiep live",Academico Viseu U23 vs Santa Clara U23 [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
