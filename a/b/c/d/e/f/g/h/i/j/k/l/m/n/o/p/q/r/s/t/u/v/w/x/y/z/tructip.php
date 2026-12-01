@@ -27,7 +27,3 @@ https://live3.hztx2020.com/live/14706685_8f3e3664df9532f43ac6822f279f8390_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14237768_f71567dd83f4a304e93d6f4f2bdc0ab7_autoChange.m3u8?auth_key=1796149686-0-0-4db2e7485add1dd41bd5b3fcfd2eff71
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Greece U17 vs Ecuador U17" tvg-logo="https://media2.16m50.tv/media/club/11047.webp" group-title="truct-tiep live",LIVE Greece U17 vs Ecuador U17 [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/118413857024_725b6e48c6da00a0da845040d12777bd_autoChange.m3u8?auth_key=1796149685-0-0-0406da118b73616fd3761de027e36694
