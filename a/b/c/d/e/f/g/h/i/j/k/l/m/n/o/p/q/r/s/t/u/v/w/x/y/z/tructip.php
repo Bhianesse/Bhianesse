@@ -31,6 +31,10 @@ https://live.hztx2020.com/live/14643677_727be40f9d4609499c24f397088ba8e8_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14592748_03387dd6ecd1985f1fc36c03977dfef9_autoChange.m3u8?auth_key=1796135267-0-0-65e7d5c8cd88f6c8c899891e05c5a4f7
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Myanmar Women vs China Hong Kong Women" tvg-logo="https://media2.16m50.tv/media/club/17285.webp" group-title="truct-tiep live",LIVE Myanmar Women vs China Hong Kong Women [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14693035_4028942d943bd819cb0e209601dbe1f2_autoChange.m3u8?auth_key=1796136723-0-0-141230a939ccb3ed65c12488e1614e39
 #EXTINF:-1 tvg-id="" tvg-name="Gil Vicente U23 vs Torreense U23" tvg-logo="https://media2.16m50.tv/media/club/7489.webp" group-title="truct-tiep live",Gil Vicente U23 vs Torreense U23 [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
