@@ -78,8 +78,8 @@ https://live.hztx2020.com/live/14594020_862cab350a19604b31fbf266af29a8b5_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="FC Bayern Munich vs Hertha Berlin" tvg-logo="https://media2.16m50.tv/media/club/1682.webp" group-title="truct-tiep live",FC Bayern Munich vs Hertha Berlin [02:45 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14645759_3da139679a7b7a07b53fb70c06660af2_autoChange.m3u8?auth_key=1796168611-0-0-105deb53426afe0b0146abd8615d9afc
+https://live1.hztx2020.com/live/14645759_3da139679a7b7a07b53fb70c06660af2_autoChange.m3u8?auth_key=1796168617-0-0-b27e07cd7476774c8dac300e9aab9c16
 #EXTINF:-1 tvg-id="" tvg-name="Borussia Monchengladbach vs SV Darmstadt 98" tvg-logo="https://media2.16m50.tv/media/club/1683.webp" group-title="truct-tiep live",Borussia Monchengladbach vs SV Darmstadt 98 [02:45 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14645760_a9e9ef16396945abfc8313689efeac40_autoChange.m3u8?auth_key=1796168611-0-0-e0eccf19af4d7282ae095b19f348e2a8
+https://live.hztx2020.com/live/14645760_a9e9ef16396945abfc8313689efeac40_autoChange.m3u8?auth_key=1796168617-0-0-dea178f196bef5cc746b69c00e1dbf23
