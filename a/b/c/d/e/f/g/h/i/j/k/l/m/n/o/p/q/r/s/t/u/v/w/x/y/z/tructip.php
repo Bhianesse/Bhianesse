@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sabah Baku vs İmişli FK" tvg-logo="https://media2.16m50.tv/media/club/776.webp" group-title="truct-tiep live",LIVE Sabah Baku vs İmişli FK [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14629798_c9eb8a0e94b57010d506002051889fb0_autoChange.m3u8?auth_key=1796146184-0-0-17aba3c5300dcea8f6a1e5ba47904cee
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan Sepakbola Indonesia Jepara vs Madura United" tvg-logo="https://media2.16m50.tv/media/club/763.webp" group-title="truct-tiep live",LIVE Persatuan Sepakbola Indonesia Jepara vs Madura United [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,10 +11,6 @@ https://live2.hztx2020.com/live/14603007_78e8d5e63f969bb202c5e499744983af_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14338905_875ae728d3e312a08e83c2e94027a111_autoChange.m3u8?auth_key=1796146185-0-0-243fcdd976ca9040a0600152b1021c17
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Buriram United vs Kyoto Sanga" tvg-logo="https://media2.16m50.tv/media/club/3026.webp" group-title="truct-tiep live",LIVE Buriram United vs Kyoto Sanga [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14338904_7f50e53dc7bb5be492496fca0d788a90_autoChange.m3u8?auth_key=1796146185-0-0-5bae0fd10ce5ba01a3812025a6fd4f96
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Beijing Guoan vs Ratchaburi FC" tvg-logo="https://media2.16m50.tv/media/club/5741.webp" group-title="truct-tiep live",LIVE Beijing Guoan vs Ratchaburi FC [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -26,7 +18,7 @@ https://live1.hztx2020.com/live/14338903_ede03bf05e0681e9558a5b5e22a0cf6a_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Tai vs Al-Jabalain" tvg-logo="https://media2.16m50.tv/media/club/7175.webp" group-title="truct-tiep live",LIVE Al-Tai vs Al-Jabalain [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14237769_0fb43f502345fe3cb2ce5d5c3e989fb3_autoChange.m3u8?auth_key=1796147510-0-0-234f0e856b9fdaf0c03e02cb81c0f275
+https://live1.hztx2020.com/live/14237769_0fb43f502345fe3cb2ce5d5c3e989fb3_autoChange.m3u8?auth_key=1796147625-0-0-26dfe7b46e5c058a21cf658c3fcf889f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Bukayriyah vs Al Ula FC" tvg-logo="https://media2.16m50.tv/media/club/4918.webp" group-title="truct-tiep live",LIVE Al Bukayriyah vs Al Ula FC [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -51,11 +43,7 @@ https://live1.hztx2020.com/live/77147206_a7b349918daf34d7c767ddd616293183_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/34kgmigyv2pieko_66eb4f72f3e080e2e61ade491bfc95a0_autoChange.m3u8?auth_key=1796146245-0-0-b9df49c69dd967fc883850cb1a5d8880
-#EXTINF:-1 tvg-id="" tvg-name="LIVE South Korea U17 vs Japan U17" tvg-logo="https://media2.16m50.tv/media/club/11324.webp" group-title="truct-tiep live",LIVE South Korea U17 vs Japan U17 [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="Papua New Guinea Women vs Chinese Taipei Women" tvg-logo="https://media2.16m50.tv/media/club/1204.webp" group-title="truct-tiep live",Papua New Guinea Women vs Chinese Taipei Women [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/77147200_7bf499a25ce2925b3ca71016ddb9fd33_autoChange.m3u8?auth_key=1796146244-0-0-795db07d859586776a0570b3749408c0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Serbia U17 vs China U17" tvg-logo="https://media2.16m50.tv/media/club/11101.webp" group-title="truct-tiep live",LIVE Serbia U17 vs China U17 [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/118308417792_116b4246559f64182a7ed6b7a73a8831_autoChange.m3u8?auth_key=1796146245-0-0-b2d9ffaeb0f8bd8798e9855144447509
+https://live.hztx2020.com/live/m2q15i82z2lie76_83820e5d1dfba916e4a1ad41231fc7b0_autoChange.m3u8?auth_key=1796147625-0-0-e0d55a0b36d00dfeda8397950f46a5ff
