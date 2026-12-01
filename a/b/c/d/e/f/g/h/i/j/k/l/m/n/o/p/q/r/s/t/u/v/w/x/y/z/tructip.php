@@ -11,10 +11,6 @@ https://live.hztx2020.com/live/14693030_e66d575a365120299f15abcb93ed325f_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14629798_c9eb8a0e94b57010d506002051889fb0_autoChange.m3u8?auth_key=1796142583-0-0-d6dadfe64204361f5749d768af4cc51f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan Sepakbola Indonesia Jepara vs Madura United" tvg-logo="https://media2.16m50.tv/media/club/763.webp" group-title="truct-tiep live",LIVE Persatuan Sepakbola Indonesia Jepara vs Madura United [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14603004_28db79e4fac0ab882ada8098e0c926e9_autoChange.m3u8?auth_key=1796142583-0-0-e4698dc188635542caac3efce674a696
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Isenmulang Kalteng vs Rans Nusantara FC" tvg-logo="https://media2.16m50.tv/media/club/22516.webp" group-title="truct-tiep live",LIVE Isenmulang Kalteng vs Rans Nusantara FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,26 +19,10 @@ https://live2.hztx2020.com/live/14603007_78e8d5e63f969bb202c5e499744983af_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14338905_875ae728d3e312a08e83c2e94027a111_autoChange.m3u8?auth_key=1796142584-0-0-73010d18b60e9f69974d816847301231
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Buriram United vs Kyoto Sanga" tvg-logo="https://media2.16m50.tv/media/club/3026.webp" group-title="truct-tiep live",LIVE Buriram United vs Kyoto Sanga [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14338904_7f50e53dc7bb5be492496fca0d788a90_autoChange.m3u8?auth_key=1796142584-0-0-32e47332b85eaaf8c4b7c026e61cfa11
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Beijing Guoan vs Ratchaburi FC" tvg-logo="https://media2.16m50.tv/media/club/5741.webp" group-title="truct-tiep live",LIVE Beijing Guoan vs Ratchaburi FC [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14338903_ede03bf05e0681e9558a5b5e22a0cf6a_autoChange.m3u8?auth_key=1796142584-0-0-40ff31085434e374dc16c2bd9483054b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Tai vs Al-Jabalain" tvg-logo="https://media2.16m50.tv/media/club/7175.webp" group-title="truct-tiep live",LIVE Al-Tai vs Al-Jabalain [2']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14237769_0fb43f502345fe3cb2ce5d5c3e989fb3_autoChange.m3u8?auth_key=1796142539-0-0-ffdfce000e87a16ab70adda1724641e4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Bukayriyah vs Al Ula FC" tvg-logo="https://media2.16m50.tv/media/club/4918.webp" group-title="truct-tiep live",LIVE Al Bukayriyah vs Al Ula FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14237770_68845ec9e0a2c7cce88f0a78567de79d_autoChange.m3u8?auth_key=1796142584-0-0-5b98d939ac67d4135ffbc5595b44df1c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Jandal vs Jeddah Sports Club" tvg-logo="https://media2.16m50.tv/media/club/4923.webp" group-title="truct-tiep live",LIVE Al-Jandal vs Jeddah Sports Club [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14237773_6660127f4cc1b3618b450fcca9615c33_autoChange.m3u8?auth_key=1796142584-0-0-a80fa26632c003f87f77b9d779fd9810
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Australia U17 vs Senegal U17" tvg-logo="https://media2.16m50.tv/media/club/13904.webp" group-title="truct-tiep live",LIVE Australia U17 vs Senegal U17 [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -62,8 +42,8 @@ https://live1.hztx2020.com/live/14592749_78495edd99ebb762641941a0fdbb9ee0_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Turkiye Women vs Cameroon Women" tvg-logo="https://media2.16m50.tv/media/club/4974.webp" group-title="truct-tiep live",Turkiye Women vs Cameroon Women [20:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/34kgmigyv2pieko_66eb4f72f3e080e2e61ade491bfc95a0_autoChange.m3u8?auth_key=1796144507-0-0-d1db474b71083f2f7f63f51dbea75bd4
+https://live.hztx2020.com/live/34kgmigyv2pieko_66eb4f72f3e080e2e61ade491bfc95a0_autoChange.m3u8?auth_key=1796144628-0-0-2d3ea5ffb9c528723ee14d70804db7ca
 #EXTINF:-1 tvg-id="" tvg-name="South Korea U17 vs Japan U17" tvg-logo="https://media2.16m50.tv/media/club/11324.webp" group-title="truct-tiep live",South Korea U17 vs Japan U17 [20:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/77147200_7bf499a25ce2925b3ca71016ddb9fd33_autoChange.m3u8?auth_key=1796144506-0-0-4c49f283c9ffdcb2e30967cca856d0fe
+https://live.hztx2020.com/live/77147200_7bf499a25ce2925b3ca71016ddb9fd33_autoChange.m3u8?auth_key=1796144628-0-0-698b7f77840eb210022ede205ff0f2c8
