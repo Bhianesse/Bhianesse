@@ -3,15 +3,11 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14607530_374a15c09cf6e0944ee41a04765916d0_autoChange.m3u8?auth_key=1796160489-0-0-0955276058b05b90a1c6e087353270d8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Busaiteen vs Al-Budaiya" tvg-logo="https://media2.16m50.tv/media/club/7144.webp" group-title="truct-tiep live",LIVE Busaiteen vs Al-Budaiya [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14720187_f95b1269b83417a4655b53d7e5e83d85_autoChange.m3u8?auth_key=1796160489-0-0-7bb107ce3c0271695e4343243c19df34
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Buri vs Isa Town" tvg-logo="https://media2.16m50.tv/media/club/7528.webp" group-title="truct-tiep live",LIVE Buri vs Isa Town [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14720186_db62862776faf6f95a5b7c6882ebc728_autoChange.m3u8?auth_key=1796160489-0-0-da24a37e3ac7035947b934d096318b0b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Estonia Women vs Lithuania Women" tvg-logo="https://media2.16m50.tv/media/club/3965.webp" group-title="truct-tiep live",LIVE Estonia Women vs Lithuania Women [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Estonia Women vs Lithuania Women" tvg-logo="https://media2.16m50.tv/media/club/3965.webp" group-title="truct-tiep live",LIVE Estonia Women vs Lithuania Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/77369164_f9db2a5d920f70c0eadc88162a118bbd_autoChange.m3u8?auth_key=1796160489-0-0-2feb2a0f9555116827c77b3c8a080281
@@ -27,11 +23,11 @@ https://live.hztx2020.com/live/14607525_53bbcbcbb0f6e9aee6dd9c9d5e5a5f56_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14645765_d893f04f5315d7448fa6a45936a98279_autoChange.m3u8?auth_key=1796160490-0-0-98bd037dda4b1d5d7c08d1f2892b744f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ukraine Women vs England Women" tvg-logo="https://media2.16m50.tv/media/club/4654.webp" group-title="truct-tiep live",LIVE Ukraine Women vs England Women [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ukraine Women vs England Women" tvg-logo="https://media2.16m50.tv/media/club/4654.webp" group-title="truct-tiep live",LIVE Ukraine Women vs England Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14607529_5ec75f6ec0cd6ee19f17b5d94834f8c8_autoChange.m3u8?auth_key=1796160490-0-0-d81e148f6d2c40e23554bd4d53d44e62
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Portugal Women vs Iceland Women" tvg-logo="https://media2.16m50.tv/media/club/4511.webp" group-title="truct-tiep live",LIVE Portugal Women vs Iceland Women [2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Portugal Women vs Iceland Women" tvg-logo="https://media2.16m50.tv/media/club/4511.webp" group-title="truct-tiep live",LIVE Portugal Women vs Iceland Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14607528_a882756155dc0989ae7059c432b79384_autoChange.m3u8?auth_key=1796160490-0-0-55f830d2faa78f9baa4d5a209cbc82b8
@@ -87,3 +83,7 @@ https://live2.hztx2020.com/live/14351615_1f223419e5bd835939f6e0994bd03f3c_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14351617_dc9a29d68d0e84116e94c8ea2204beaf_autoChange.m3u8?auth_key=1796162066-0-0-de754eeabe9f25c1e3aa26c3f3a5e6d4
+#EXTINF:-1 tvg-id="" tvg-name="Reus FC Reddis vs Racing Santander" tvg-logo="https://media2.16m50.tv/media/club/6928.webp" group-title="truct-tiep live",Reus FC Reddis vs Racing Santander [01:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14728411_10dd5c5472567c516d34d58f9b9a5fd1_autoChange.m3u8?auth_key=1796162066-0-0-f562c218ec14478793a7a3ac001091af
