@@ -86,11 +86,7 @@ https://live2.hztx2020.com/live/14070076_4b047d7be9eff589911e44bd1ce6aa82_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bradford City vs Milton Keynes Dons" tvg-logo="https://media2.16m50.tv/media/club/4204.webp" group-title="truct-tiep live",LIVE Bradford City vs Milton Keynes Dons [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14068529_3c5461c1352bdb396e9e97e69ad79702_autoChange.m3u8?auth_key=1796173301-0-0-a553492ffaca7b35ff5f1da9df8a6682
-#EXTINF:-1 tvg-id="" tvg-name="LIVE York City vs Shrewsbury Town" tvg-logo="https://media2.16m50.tv/media/club/4270.webp" group-title="truct-tiep live",LIVE York City vs Shrewsbury Town [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14070080_04c59017e775696049e51bfcf19828a3_autoChange.m3u8?auth_key=1796171381-0-0-52e3158ff0540f28ba851462a3a7ab01
+https://live5.hztx2020.com/live/14068529_3c5461c1352bdb396e9e97e69ad79702_autoChange.m3u8?auth_key=1796173418-0-0-c3b96c9c2d69786279257165253778ac
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Blackpool vs Luton Town" tvg-logo="https://media2.16m50.tv/media/club/4119.webp" group-title="truct-tiep live",LIVE Blackpool vs Luton Town [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
