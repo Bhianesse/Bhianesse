@@ -22,11 +22,11 @@ https://live4.hztx2020.com/live/14338900_a5cd6b27c7dcad07f854aa5077d8d062_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Faroe Islands Women vs Latvia Women" tvg-logo="https://media2.16m50.tv/media/club/4909.webp" group-title="truct-tiep live",LIVE Faroe Islands Women vs Latvia Women [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/jr7owiyllo6sgq0_1d00e5e22866c542fdc03aa168854993_autoChange.m3u8?auth_key=1796136226-0-0-5652ad94816d440a59f4d42793a48a2e
+https://live.hztx2020.com/live/jr7owiyllo6sgq0_1d00e5e22866c542fdc03aa168854993_autoChange.m3u8?auth_key=1796136346-0-0-70d66420290a668fd6ee442d7d47ecfe
 #EXTINF:-1 tvg-id="" tvg-name="LIVE MEG vs Bangalore Dream United FC" tvg-logo="https://media2.16m50.tv/media/club/23689.webp" group-title="truct-tiep live",LIVE MEG vs Bangalore Dream United FC [11']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14643677_727be40f9d4609499c24f397088ba8e8_autoChange.m3u8?auth_key=1796136226-0-0-63f521b7c231ea51806db9246dc01a7e
+https://live.hztx2020.com/live/14643677_727be40f9d4609499c24f397088ba8e8_autoChange.m3u8?auth_key=1796136347-0-0-25eb1cdfe9c007f922fe15ed55c706d1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Real Kashmir FC vs Samaleshwari SC" tvg-logo="https://media2.16m50.tv/media/club/26480.webp" group-title="truct-tiep live",LIVE Real Kashmir FC vs Samaleshwari SC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -34,4 +34,4 @@ https://live.hztx2020.com/live/14592748_03387dd6ecd1985f1fc36c03977dfef9_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Myanmar Women vs China Hong Kong Women" tvg-logo="https://media2.16m50.tv/media/club/17285.webp" group-title="truct-tiep live",LIVE Myanmar Women vs China Hong Kong Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14693035_4028942d943bd819cb0e209601dbe1f2_autoChange.m3u8?auth_key=1796136226-0-0-87800768cf306dc6bab05130f8dfd686
+https://live2.hztx2020.com/live/14693035_4028942d943bd819cb0e209601dbe1f2_autoChange.m3u8?auth_key=1796136347-0-0-673c7b3b36ca67bcfdb62969d0abedfd
