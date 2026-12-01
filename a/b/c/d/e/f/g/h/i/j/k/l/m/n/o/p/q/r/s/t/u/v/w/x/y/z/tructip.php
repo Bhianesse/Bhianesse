@@ -7,10 +7,6 @@ https://live.hztx2020.com/live/m2q15i82z2lie76_83820e5d1dfba916e4a1ad41231fc7b0_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14300240_2285b4cd101ddb74c9438587af299fb6_autoChange.m3u8?auth_key=1796153391-0-0-c2be15fc93f664b741f3fe7b54f8df24
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Ttadamon(KUW) vs Al-Arabi SC (Kuwait)" tvg-logo="https://media2.16m50.tv/media/club/7163.webp" group-title="truct-tiep live",LIVE Al-Ttadamon(KUW) vs Al-Arabi SC (Kuwait) [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14706685_8f3e3664df9532f43ac6822f279f8390_autoChange.m3u8?auth_key=1796153391-0-0-a3e0ae501439f40eec0b76dad106d440
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Adalah vs Al-Raed SFC" tvg-logo="https://media2.16m50.tv/media/club/4919.webp" group-title="truct-tiep live",LIVE Al-Adalah vs Al-Raed SFC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -43,6 +39,10 @@ https://live.hztx2020.com/live/14351612_6c86a2a2d5f6b2d3fb55a42bd09581b4_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14599331_5c4bdde7be4e2b72a2cd56fc96e5e655_autoChange.m3u8?auth_key=1796153392-0-0-23bea7383743ed08604603855eceff2e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bank El Ahly vs Smouha SC" tvg-logo="https://media2.16m50.tv/media/club/886.webp" group-title="truct-tiep live",LIVE Bank El Ahly vs Smouha SC [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/14618873_359663c313a5832d5209ebcf43f0f8e4_autoChange.m3u8?auth_key=1796153392-0-0-7d64ca0f9c0d12f8bec1b44e90246d5d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Vizela U23 vs Braga U23" tvg-logo="https://media2.16m50.tv/media/club/7490.webp" group-title="truct-tiep live",LIVE Vizela U23 vs Braga U23 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
