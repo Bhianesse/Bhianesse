@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Estonia Women vs Lithuania Women" tvg-logo="https://media2.16m50.tv/media/club/3965.webp" group-title="truct-tiep live",LIVE Estonia Women vs Lithuania Women [136']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Estonia Women vs Lithuania Women" tvg-logo="https://media2.16m50.tv/media/club/3965.webp" group-title="truct-tiep live",LIVE Estonia Women vs Lithuania Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/77369164_f9db2a5d920f70c0eadc88162a118bbd_autoChange.m3u8?auth_key=1796164193-0-0-66b7308c0abdde7ca8ef27ae824f635d
@@ -27,19 +27,19 @@ https://live.hztx2020.com/live/14246336_5acd187557e36262eade0ab44c3cde30_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14607524_4516a8d187125caa83598ae959034354_autoChange.m3u8?auth_key=1796164193-0-0-cb16b90cf461fcfaa4749f931f5b0b3e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ironi Tiberias vs Hapoel Ramat Gan" tvg-logo="https://media2.16m50.tv/media/club/4849.webp" group-title="truct-tiep live",LIVE Ironi Tiberias vs Hapoel Ramat Gan [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ironi Tiberias vs Hapoel Ramat Gan" tvg-logo="https://media2.16m50.tv/media/club/4849.webp" group-title="truct-tiep live",LIVE Ironi Tiberias vs Hapoel Ramat Gan [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14034377_07a34cf9f815f6b5b34cfa3ae52e1a6f_autoChange.m3u8?auth_key=1796164193-0-0-d2929c037daf1968198ac8de09e05880
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Karabuk Idman vs Konyaspor" tvg-logo="https://media2.16m50.tv/media/club/2511.webp" group-title="truct-tiep live",LIVE Karabuk Idman vs Konyaspor [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Karabuk Idman vs Konyaspor" tvg-logo="https://media2.16m50.tv/media/club/2511.webp" group-title="truct-tiep live",LIVE Karabuk Idman vs Konyaspor [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14654912_7c39d1974d1518d86f99056354489b11_autoChange.m3u8?auth_key=1796164193-0-0-9e32cce402e674b25c88d43dfee8877c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hapoel Jerusalem vs Hapoel Haifa" tvg-logo="https://media2.16m50.tv/media/club/7152.webp" group-title="truct-tiep live",LIVE Hapoel Jerusalem vs Hapoel Haifa [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Hapoel Jerusalem vs Hapoel Haifa" tvg-logo="https://media2.16m50.tv/media/club/7152.webp" group-title="truct-tiep live",LIVE Hapoel Jerusalem vs Hapoel Haifa [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14034374_f548d15b67949ffe4a6e13b9f99f90dd_autoChange.m3u8?auth_key=1796164193-0-0-5cb7013b36be4ee13165e84d74b785e4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE RKC Waalwijk vs SC Cambuur Leeuwarden" tvg-logo="https://media2.16m50.tv/media/club/1626.webp" group-title="truct-tiep live",LIVE RKC Waalwijk vs SC Cambuur Leeuwarden [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE RKC Waalwijk vs SC Cambuur Leeuwarden" tvg-logo="https://media2.16m50.tv/media/club/1626.webp" group-title="truct-tiep live",LIVE RKC Waalwijk vs SC Cambuur Leeuwarden [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14670225_7dc97f061cab22ac4e8416e048114eca_autoChange.m3u8?auth_key=1796164193-0-0-cbf47198e2480784c40c24328703753f
