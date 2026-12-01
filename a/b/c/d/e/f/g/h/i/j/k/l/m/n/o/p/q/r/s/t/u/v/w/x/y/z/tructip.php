@@ -15,7 +15,7 @@ https://live3.hztx2020.com/live/14706685_8f3e3664df9532f43ac6822f279f8390_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14237768_f71567dd83f4a304e93d6f4f2bdc0ab7_autoChange.m3u8?auth_key=1796153391-0-0-340abd1e1f5c3ef229462cb4cd6da9d2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Greece U17 vs Ecuador U17" tvg-logo="https://media2.16m50.tv/media/club/11047.webp" group-title="truct-tiep live",LIVE Greece U17 vs Ecuador U17 [63']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Greece U17 vs Ecuador U17" tvg-logo="https://media2.16m50.tv/media/club/11047.webp" group-title="truct-tiep live",LIVE Greece U17 vs Ecuador U17 [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/118413857024_725b6e48c6da00a0da845040d12777bd_autoChange.m3u8?auth_key=1796153391-0-0-d14ae1c26b2088e5389eb3fa2d337aa6
@@ -35,11 +35,11 @@ https://live2.hztx2020.com/live/14599330_fd3b849177ee792319753e9567680c92_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/77147208_a3d97b3ad8aefe94a8b8f73ca2c061e6_autoChange.m3u8?auth_key=1796153392-0-0-b3387809997fb944cfdcd96d9e6ff43c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Concordia Chiajna vs CFR Cluj" tvg-logo="https://media2.16m50.tv/media/club/2416.webp" group-title="truct-tiep live",LIVE Concordia Chiajna vs CFR Cluj [3']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Concordia Chiajna vs CFR Cluj" tvg-logo="https://media2.16m50.tv/media/club/2416.webp" group-title="truct-tiep live",LIVE Concordia Chiajna vs CFR Cluj [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14351612_6c86a2a2d5f6b2d3fb55a42bd09581b4_autoChange.m3u8?auth_key=1796153392-0-0-a9aba88ccded3b9f1f4642100f00de60
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Iberia 1999 Tbilisi vs Dinamo Batumi" tvg-logo="https://media2.16m50.tv/media/club/1300.webp" group-title="truct-tiep live",LIVE FC Iberia 1999 Tbilisi vs Dinamo Batumi [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Iberia 1999 Tbilisi vs Dinamo Batumi" tvg-logo="https://media2.16m50.tv/media/club/1300.webp" group-title="truct-tiep live",LIVE FC Iberia 1999 Tbilisi vs Dinamo Batumi [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14599331_5c4bdde7be4e2b72a2cd56fc96e5e655_autoChange.m3u8?auth_key=1796153392-0-0-23bea7383743ed08604603855eceff2e
@@ -59,7 +59,15 @@ https://live4.hztx2020.com/live/118414037248_9e61261148c41cf0c252835b571dc48f_au
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77147212_ea527461a246221a6138e9a597771481_autoChange.m3u8?auth_key=1796153391-0-0-aeffb45add20f9717b002a17bb58ce9e
+#EXTINF:-1 tvg-id="" tvg-name="Busaiteen vs Al-Budaiya" tvg-logo="https://media2.16m50.tv/media/club/7144.webp" group-title="truct-tiep live",Busaiteen vs Al-Budaiya [23:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14720187_f95b1269b83417a4655b53d7e5e83d85_autoChange.m3u8?auth_key=1796154938-0-0-1fbaad361b0909e751fab8e6675da60b
 #EXTINF:-1 tvg-id="" tvg-name="Buri vs Isa Town" tvg-logo="https://media2.16m50.tv/media/club/7528.webp" group-title="truct-tiep live",Buri vs Isa Town [23:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14720186_db62862776faf6f95a5b7c6882ebc728_autoChange.m3u8?auth_key=1796154938-0-0-4476ba2124a3b118c53ff500d231196f
+#EXTINF:-1 tvg-id="" tvg-name="Estonia Women vs Lithuania Women" tvg-logo="https://media2.16m50.tv/media/club/3965.webp" group-title="truct-tiep live",Estonia Women vs Lithuania Women [23:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/77369164_f9db2a5d920f70c0eadc88162a118bbd_autoChange.m3u8?auth_key=1796154938-0-0-cf68327671474641e6f40192c9544c0c
