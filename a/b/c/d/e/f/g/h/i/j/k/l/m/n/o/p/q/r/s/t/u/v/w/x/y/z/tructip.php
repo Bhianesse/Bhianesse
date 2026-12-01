@@ -51,10 +51,6 @@ https://live2.hztx2020.com/live/14351615_1f223419e5bd835939f6e0994bd03f3c_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14034378_92ced0dc2223fae2e4a050da522b7def_autoChange.m3u8?auth_key=1796164193-0-0-2b8f0ebd92714954ab05699df6daf036
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Fotbal Club FCSB vs FK Csikszereda Miercurea Ciuc" tvg-logo="https://media2.16m50.tv/media/club/4842.webp" group-title="truct-tiep live",LIVE Fotbal Club FCSB vs FK Csikszereda Miercurea Ciuc [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14351617_dc9a29d68d0e84116e94c8ea2204beaf_autoChange.m3u8?auth_key=1796164193-0-0-dfe1f9b46a6898a7c38f89766dfd59f3
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Reus FC Reddis vs Racing Santander" tvg-logo="https://media2.16m50.tv/media/club/6928.webp" group-title="truct-tiep live",LIVE Reus FC Reddis vs Racing Santander [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -70,7 +66,7 @@ https://live1.hztx2020.com/live/14728403_012bdf58c9124b461fbbb330636219ce_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="South Africa Women vs Ecuador Women" tvg-logo="https://media2.16m50.tv/media/club/14254.webp" group-title="truct-tiep live",South Africa Women vs Ecuador Women [02:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/oj7x9imrxr5u47g_8fe6b78cd7af13a0557efb913ae1d4c5_autoChange.m3u8?auth_key=1796165979-0-0-e68994217239d9ceb39a8b53b91a5d01
+https://live.hztx2020.com/live/oj7x9imrxr5u47g_8fe6b78cd7af13a0557efb913ae1d4c5_autoChange.m3u8?auth_key=1796166113-0-0-3c7767bb13a5fde157bb0889cc8cada5
 #EXTINF:-1 tvg-id="" tvg-name="Willem II vs Excelsior SBV" tvg-logo="https://media2.16m50.tv/media/club/6264.webp" group-title="truct-tiep live",Willem II vs Excelsior SBV [02:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -78,8 +74,8 @@ https://live4.hztx2020.com/live/14670229_6cb25774d067aa613795439f733bcd95_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Albacete Balompié SAD vs UD Las Palmas" tvg-logo="https://media2.16m50.tv/media/club/4335.webp" group-title="truct-tiep live",Albacete Balompié SAD vs UD Las Palmas [02:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14728420_f04c29d66cfa96f9c4f110ecde4cd19a_autoChange.m3u8?auth_key=1796165981-0-0-10e3e208d76d6fd9f25e5acfe114d70a
+https://live.hztx2020.com/live/14728420_f04c29d66cfa96f9c4f110ecde4cd19a_autoChange.m3u8?auth_key=1796166113-0-0-17c136a7304041615f705d0e41a3f758
 #EXTINF:-1 tvg-id="" tvg-name="Nykobing FC vs Brondby IF" tvg-logo="https://media2.16m50.tv/media/club/3290.webp" group-title="truct-tiep live",Nykobing FC vs Brondby IF [02:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14635796_a7c68cb2634ccca9a6046be5b9b97484_autoChange.m3u8?auth_key=1796165981-0-0-3f3c5e3bc86f0aa45248b11e2ea1e417
+https://live2.hztx2020.com/live/14635796_a7c68cb2634ccca9a6046be5b9b97484_autoChange.m3u8?auth_key=1796166113-0-0-0f12c4bee28e743440efa307ed29bb82
