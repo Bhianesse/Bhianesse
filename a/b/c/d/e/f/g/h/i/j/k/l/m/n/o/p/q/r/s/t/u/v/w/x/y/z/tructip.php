@@ -34,8 +34,8 @@ https://live3.hztx2020.com/live/14246338_d2beb7e3af9682b14534596cef7f8950_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Albania Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Albania Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14693030_e66d575a365120299f15abcb93ed325f_autoChange.m3u8?auth_key=1796141150-0-0-476d082c55f33422c95e6f3a7422f152
+https://live.hztx2020.com/live/14693030_e66d575a365120299f15abcb93ed325f_autoChange.m3u8?auth_key=1796141263-0-0-fc93d2dbfb6b1841a2f63b51b3dced81
 #EXTINF:-1 tvg-id="" tvg-name="Buriram United vs Kyoto Sanga" tvg-logo="https://media2.16m50.tv/media/club/3026.webp" group-title="truct-tiep live",Buriram United vs Kyoto Sanga [19:15 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14338904_7f50e53dc7bb5be492496fca0d788a90_autoChange.m3u8?auth_key=1796141151-0-0-d92075c93179d5116503e2a2c6fa131a
+https://live.hztx2020.com/live/14338904_7f50e53dc7bb5be492496fca0d788a90_autoChange.m3u8?auth_key=1796141264-0-0-59a4b726c75756824620ac1b4c92f7ad
