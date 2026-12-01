@@ -58,20 +58,20 @@ https://live1.hztx2020.com/live/14728403_012bdf58c9124b461fbbb330636219ce_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Leyton Orient vs Peterborough United" tvg-logo="https://media2.16m50.tv/media/club/4205.webp" group-title="truct-tiep live",LIVE Leyton Orient vs Peterborough United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14068533_57eb4a9b53bdb1fddd3d56ec643a0ffb_autoChange.m3u8?auth_key=1796166339-0-0-1ed9814211adda32431dbc75360e4a14
+https://live2.hztx2020.com/live/14068533_57eb4a9b53bdb1fddd3d56ec643a0ffb_autoChange.m3u8?auth_key=1796166469-0-0-321c9e50a36125d129696aa4be313413
 #EXTINF:-1 tvg-id="" tvg-name="LIVE South Africa Women vs Ecuador Women" tvg-logo="https://media2.16m50.tv/media/club/14254.webp" group-title="truct-tiep live",LIVE South Africa Women vs Ecuador Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/oj7x9imrxr5u47g_8fe6b78cd7af13a0557efb913ae1d4c5_autoChange.m3u8?auth_key=1796166339-0-0-3eef6d903897dfeb379eda22c167cb87
+https://live.hztx2020.com/live/oj7x9imrxr5u47g_8fe6b78cd7af13a0557efb913ae1d4c5_autoChange.m3u8?auth_key=1796166469-0-0-ec7bcfbb126ff03c49aa6c778348191e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Willem II vs Excelsior SBV" tvg-logo="https://media2.16m50.tv/media/club/6264.webp" group-title="truct-tiep live",LIVE Willem II vs Excelsior SBV [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14670229_6cb25774d067aa613795439f733bcd95_autoChange.m3u8?auth_key=1796166339-0-0-ec2352025c27cbdb7b18d4f8e5e06cd7
+https://live4.hztx2020.com/live/14670229_6cb25774d067aa613795439f733bcd95_autoChange.m3u8?auth_key=1796166469-0-0-a4529f0cb9842f1cacb66cb6f3cb97da
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Albacete Balompié SAD vs UD Las Palmas" tvg-logo="https://media2.16m50.tv/media/club/4335.webp" group-title="truct-tiep live",LIVE Albacete Balompié SAD vs UD Las Palmas [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14728420_f04c29d66cfa96f9c4f110ecde4cd19a_autoChange.m3u8?auth_key=1796166339-0-0-1897a57737ecbbaf2333fda31c07aacd
+https://live.hztx2020.com/live/14728420_f04c29d66cfa96f9c4f110ecde4cd19a_autoChange.m3u8?auth_key=1796166469-0-0-288cd0b5d004d7647b47780802cc8f7b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nykobing FC vs Brondby IF" tvg-logo="https://media2.16m50.tv/media/club/3290.webp" group-title="truct-tiep live",LIVE Nykobing FC vs Brondby IF [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14635796_a7c68cb2634ccca9a6046be5b9b97484_autoChange.m3u8?auth_key=1796166339-0-0-85729a2860bb56e66c1632fb5891182d
+https://live2.hztx2020.com/live/14635796_a7c68cb2634ccca9a6046be5b9b97484_autoChange.m3u8?auth_key=1796166469-0-0-581e519aef451069a05d6bdcfa2d2bd0
