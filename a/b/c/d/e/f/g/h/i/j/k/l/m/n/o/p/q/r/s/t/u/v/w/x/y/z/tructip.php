@@ -67,10 +67,6 @@ https://live.hztx2020.com/live/14645760_a9e9ef16396945abfc8313689efeac40_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14070072_8251491a347ec5f3e99b51a84b13dd05_autoChange.m3u8?auth_key=1796171381-0-0-af5c37a390120c51d4b879826b9eed3a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cambridge United vs Leicester City" tvg-logo="https://media2.16m50.tv/media/club/4321.webp" group-title="truct-tiep live",LIVE Cambridge United vs Leicester City [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14068531_1d5520e82945666e79398506c687f88c_autoChange.m3u8?auth_key=1796171381-0-0-9d9ff136c2e40fbea9956ab75fc3b8ea
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Notts County vs AFC Wimbledon" tvg-logo="https://media2.16m50.tv/media/club/4291.webp" group-title="truct-tiep live",LIVE Notts County vs AFC Wimbledon [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
