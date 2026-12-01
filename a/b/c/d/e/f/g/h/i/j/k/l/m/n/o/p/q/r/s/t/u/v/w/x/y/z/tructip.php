@@ -51,26 +51,14 @@ https://live.hztx2020.com/live/14607526_58b0b2531c264f293a7bdb92316dfb21_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14594020_862cab350a19604b31fbf266af29a8b5_autoChange.m3u8?auth_key=1796167690-0-0-2139ff3e87b87339b97580ad07dcee3d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Northampton Town vs Fleetwood Town" tvg-logo="https://media2.16m50.tv/media/club/430.webp" group-title="truct-tiep live",LIVE Northampton Town vs Fleetwood Town [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14070077_72e3dc2fec6f41c551371568e1bbc3bd_autoChange.m3u8?auth_key=1796169473-0-0-128bfa8d567942aed42c0f0a90d85567
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Barnet vs Rotherham United" tvg-logo="https://media2.16m50.tv/media/club/3002.webp" group-title="truct-tiep live",LIVE Barnet vs Rotherham United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14070069_462df8884e8a5a70dc98e1f58c159970_autoChange.m3u8?auth_key=1796169473-0-0-d97d34fa78d2e664315648eb3a5b8821
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cheltenham Town vs Rochdale" tvg-logo="https://media2.16m50.tv/media/club/1698.webp" group-title="truct-tiep live",LIVE Cheltenham Town vs Rochdale [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Accrington Stanley vs Crewe Alexandra" tvg-logo="https://media2.16m50.tv/media/club/4320.webp" group-title="truct-tiep live",LIVE Accrington Stanley vs Crewe Alexandra [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14070070_9b92ddd06b50882ced47e9ba9c518fa8_autoChange.m3u8?auth_key=1796169473-0-0-2ab48214399b7eacda5ca050d8bbedc6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Huddersfield Town vs Stevenage Borough" tvg-logo="https://media2.16m50.tv/media/club/3003.webp" group-title="truct-tiep live",LIVE Huddersfield Town vs Stevenage Borough [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14068532_5907eb01026d1f326e9755a1f0410ae5_autoChange.m3u8?auth_key=1796169472-0-0-4f1f0dba1bfc50e6586ff684eed3581b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Mansfield Town vs Stockport County" tvg-logo="https://media2.16m50.tv/media/club/2970.webp" group-title="truct-tiep live",LIVE Mansfield Town vs Stockport County [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14068534_4b51493ce1b03e55c6a5ac50546c29ff_autoChange.m3u8?auth_key=1796169472-0-0-74acfc7eb7ebc7c33b919b10391ee981
+https://live2.hztx2020.com/live/14070068_f19336ef3fd71be7cf95e422b64808a6_autoChange.m3u8?auth_key=1796169473-0-0-b841c28d9a06169d4bcfd7dd932471e4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bayern Munich vs Hertha Berlin" tvg-logo="https://media2.16m50.tv/media/club/1682.webp" group-title="truct-tiep live",LIVE FC Bayern Munich vs Hertha Berlin [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -87,22 +75,14 @@ https://live.hztx2020.com/live/14645760_a9e9ef16396945abfc8313689efeac40_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14070072_8251491a347ec5f3e99b51a84b13dd05_autoChange.m3u8?auth_key=1796169473-0-0-738d43d283546579a572971075eaf9f0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Notts County vs AFC Wimbledon" tvg-logo="https://media2.16m50.tv/media/club/4291.webp" group-title="truct-tiep live",LIVE Notts County vs AFC Wimbledon [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cambridge United vs Leicester City" tvg-logo="https://media2.16m50.tv/media/club/4321.webp" group-title="truct-tiep live",LIVE Cambridge United vs Leicester City [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14068535_b42ad8c13086be3af2b54eb5ac98e138_autoChange.m3u8?auth_key=1796169472-0-0-e476d6ca41b03ebf5f7964630159e88a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Oxford United vs Sheffield Wednesday" tvg-logo="https://media2.16m50.tv/media/club/1755.webp" group-title="truct-tiep live",LIVE Oxford United vs Sheffield Wednesday [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14068536_1bdb196d544e6eaa62b6930c4f10bb21_autoChange.m3u8?auth_key=1796169472-0-0-0f71fd5fe8943c5f13ad933e76930edf
+https://live3.hztx2020.com/live/14068531_1d5520e82945666e79398506c687f88c_autoChange.m3u8?auth_key=1796169472-0-0-6f89a4d61a16fa8fd73c8ded0b412514
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Plymouth Argyle vs Bromley" tvg-logo="https://media2.16m50.tv/media/club/4170.webp" group-title="truct-tiep live",LIVE Plymouth Argyle vs Bromley [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14068537_c36cf7a8b4ba4a8f6573981d10c70d7a_autoChange.m3u8?auth_key=1796169472-0-0-a5ca25fec69918a92304bef1ee7cf5ef
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Oldham Athletic vs Bristol Rovers" tvg-logo="https://media2.16m50.tv/media/club/4237.webp" group-title="truct-tiep live",LIVE Oldham Athletic vs Bristol Rovers [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14070078_0c24bfefe8b6ca692dbcf4df30e0f63d_autoChange.m3u8?auth_key=1796169473-0-0-50591c0b2c5d056a61f174aa7adacaa0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Crawley Town vs Port Vale" tvg-logo="https://media2.16m50.tv/media/club/4151.webp" group-title="truct-tiep live",LIVE Crawley Town vs Port Vale [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -119,14 +99,6 @@ https://live5.hztx2020.com/live/14068529_3c5461c1352bdb396e9e97e69ad79702_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14070080_04c59017e775696049e51bfcf19828a3_autoChange.m3u8?auth_key=1796169472-0-0-0ed568a3bb54e4d5139710959a00bcbd
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Blackpool vs Luton Town" tvg-logo="https://media2.16m50.tv/media/club/4119.webp" group-title="truct-tiep live",LIVE Blackpool vs Luton Town [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14068528_2b663d827f76c11584ee6b9251f41e46_autoChange.m3u8?auth_key=1796169472-0-0-b5310f7006bf3f879de63bb9b48c4621
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Burton vs Wigan Athletic" tvg-logo="https://media2.16m50.tv/media/club/4168.webp" group-title="truct-tiep live",LIVE Burton vs Wigan Athletic [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14068530_21b794aa96fd0ceb800913a77b1d61f6_autoChange.m3u8?auth_key=1796169472-0-0-5fda537cecc1f8b46d918ef7c5aa0a90
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Grimsby Town vs Colchester United" tvg-logo="https://media2.16m50.tv/media/club/3021.webp" group-title="truct-tiep live",LIVE Grimsby Town vs Colchester United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -135,10 +107,6 @@ https://live.hztx2020.com/live/14070075_1a23cfa394e1d46333c1d986e76ea5da_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14658683_663b9d7528003fb670844c69ff7a2fbc_autoChange.m3u8?auth_key=1796169473-0-0-f7d6e37e4f47192cdbe618d9bdbd79dc
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Barnsley vs Wycombe Wanderers" tvg-logo="https://media2.16m50.tv/media/club/4302.webp" group-title="truct-tiep live",LIVE Barnsley vs Wycombe Wanderers [3']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14068527_7a2e52c0d42d09f09786a69eeceba6de_autoChange.m3u8?auth_key=1796169472-0-0-859cb5e995ae3b277aa3ebc9159262ae
 #EXTINF:-1 tvg-id="" tvg-name="Inter Milan vs Genoa" tvg-logo="https://media2.16m50.tv/media/club/7240.webp" group-title="truct-tiep live",Inter Milan vs Genoa [03:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
