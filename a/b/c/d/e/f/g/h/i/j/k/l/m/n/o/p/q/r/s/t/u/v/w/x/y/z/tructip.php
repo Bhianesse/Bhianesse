@@ -23,6 +23,14 @@ https://live1.hztx2020.com/live/zrkn6i1m4myswql_781187b569c8fb2471523ff8b0fc1051
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14607525_53bbcbcbb0f6e9aee6dd9c9d5e5a5f56_autoChange.m3u8?auth_key=1796160490-0-0-277b70823d8011af53f6056cc5619307
+#EXTINF:-1 tvg-id="" tvg-name="LIVE VfB Stuttgart vs Dynamo Dresden" tvg-logo="https://media2.16m50.tv/media/club/3822.webp" group-title="truct-tiep live",LIVE VfB Stuttgart vs Dynamo Dresden [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14645765_d893f04f5315d7448fa6a45936a98279_autoChange.m3u8?auth_key=1796160490-0-0-98bd037dda4b1d5d7c08d1f2892b744f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ukraine Women vs England Women" tvg-logo="https://media2.16m50.tv/media/club/4654.webp" group-title="truct-tiep live",LIVE Ukraine Women vs England Women [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14607529_5ec75f6ec0cd6ee19f17b5d94834f8c8_autoChange.m3u8?auth_key=1796160490-0-0-d81e148f6d2c40e23554bd4d53d44e62
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Portugal Women vs Iceland Women" tvg-logo="https://media2.16m50.tv/media/club/4511.webp" group-title="truct-tiep live",LIVE Portugal Women vs Iceland Women [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -39,3 +47,11 @@ https://live.hztx2020.com/live/14246336_5acd187557e36262eade0ab44c3cde30_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14607524_4516a8d187125caa83598ae959034354_autoChange.m3u8?auth_key=1796160490-0-0-a2e527f57adb515287655e5a1b4ffcd1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ironi Tiberias vs Hapoel Ramat Gan" tvg-logo="https://media2.16m50.tv/media/club/4849.webp" group-title="truct-tiep live",LIVE Ironi Tiberias vs Hapoel Ramat Gan [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14034377_07a34cf9f815f6b5b34cfa3ae52e1a6f_autoChange.m3u8?auth_key=1796161375-0-0-2e0f8f70db06bd54548ebf8c4d33e824
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Karabuk Idman vs Konyaspor" tvg-logo="https://media2.16m50.tv/media/club/2511.webp" group-title="truct-tiep live",LIVE Karabuk Idman vs Konyaspor [2']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14654912_7c39d1974d1518d86f99056354489b11_autoChange.m3u8?auth_key=1796161375-0-0-512444867cdf729c3463452b7370b14f
