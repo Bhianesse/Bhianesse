@@ -31,7 +31,7 @@ https://live.hztx2020.com/live/14592748_03387dd6ecd1985f1fc36c03977dfef9_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14693035_4028942d943bd819cb0e209601dbe1f2_autoChange.m3u8?auth_key=1796138461-0-0-aa935391f127e8971e61b3684ad4d056
-#EXTINF:-1 tvg-id="" tvg-name="LIVE MEG vs Bangalore Dream United FC" tvg-logo="https://media2.16m50.tv/media/club/23689.webp" group-title="truct-tiep live",LIVE MEG vs Bangalore Dream United FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE MEG vs Bangalore Dream United FC" tvg-logo="https://media2.16m50.tv/media/club/23689.webp" group-title="truct-tiep live",LIVE MEG vs Bangalore Dream United FC [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14643677_727be40f9d4609499c24f397088ba8e8_autoChange.m3u8?auth_key=1796138461-0-0-1514ee8ec0ac6dc7261325681928d3de
@@ -39,10 +39,6 @@ https://live.hztx2020.com/live/14643677_727be40f9d4609499c24f397088ba8e8_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14246340_eccce0e24e51510f20c56d2c6bae5946_autoChange.m3u8?auth_key=1796138462-0-0-332815e1bf7a1253c587bb4b023d5a79
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Thai Nguyen vs Xuan Thien Phu Tho" tvg-logo="https://media2.16m50.tv/media/club/24865.webp" group-title="truct-tiep live",LIVE Thai Nguyen vs Xuan Thien Phu Tho [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14360454_73a670bbdb64474d15fd088b90969300_autoChange.m3u8?auth_key=1796138462-0-0-f2063a4806a953a61b74097ee669aeb2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hung Yen vs Van Hien University" tvg-logo="https://media2.16m50.tv/media/club/23711.webp" group-title="truct-tiep live",LIVE Hung Yen vs Van Hien University [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -55,6 +51,14 @@ https://live2.hztx2020.com/live/14246333_ca7b373ce138cb2613e5a2e5bd3ac257_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14246338_d2beb7e3af9682b14534596cef7f8950_autoChange.m3u8?auth_key=1796138462-0-0-3bbc46e12a48ae752415cbce056b39ff
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Jiang Su Yonglian Women vs Wuhan Nữ" tvg-logo="https://media2.16m50.tv/media/club/28278.webp" group-title="truct-tiep live",LIVE Jiang Su Yonglian Women vs Wuhan Nữ [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14683569_2a86f4395e38ce140259fa72fa86c6b3_autoChange.m3u8?auth_key=1796139833-0-0-e0fd3375ea721a31fa2e9f791b604d37
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Shandong Nữ vs Shanghai Nữ" tvg-logo="https://media2.16m50.tv/media/club/27897.webp" group-title="truct-tiep live",LIVE Shandong Nữ vs Shanghai Nữ [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14683570_076783f1b694f643bcf0347cf0d6bfea_autoChange.m3u8?auth_key=1796139833-0-0-b6a9e5d440d4109913656951e7fc858a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Albania Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Albania Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
