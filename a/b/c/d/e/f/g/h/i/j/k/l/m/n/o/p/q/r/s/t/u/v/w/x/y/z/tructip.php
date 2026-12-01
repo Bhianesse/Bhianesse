@@ -15,7 +15,7 @@ https://live2.hztx2020.com/live/14720186_db62862776faf6f95a5b7c6882ebc728_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/77369164_f9db2a5d920f70c0eadc88162a118bbd_autoChange.m3u8?auth_key=1796160489-0-0-2feb2a0f9555116827c77b3c8a080281
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Uzbekistan Women vs Ghana Women" tvg-logo="https://media2.16m50.tv/media/club/1003.webp" group-title="truct-tiep live",LIVE Uzbekistan Women vs Ghana Women [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Uzbekistan Women vs Ghana Women" tvg-logo="https://media2.16m50.tv/media/club/1003.webp" group-title="truct-tiep live",LIVE Uzbekistan Women vs Ghana Women [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/zrkn6i1m4myswql_781187b569c8fb2471523ff8b0fc1051_autoChange.m3u8?auth_key=1796160489-0-0-57e3c84b07a91080075b167bb5be2ccd
@@ -39,7 +39,3 @@ https://live.hztx2020.com/live/14246336_5acd187557e36262eade0ab44c3cde30_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14607524_4516a8d187125caa83598ae959034354_autoChange.m3u8?auth_key=1796160490-0-0-a2e527f57adb515287655e5a1b4ffcd1
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Karabuk Idman vs Konyaspor" tvg-logo="https://media2.16m50.tv/media/club/2511.webp" group-title="truct-tiep live",LIVE Karabuk Idman vs Konyaspor [2']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654912_7c39d1974d1518d86f99056354489b11_autoChange.m3u8?auth_key=1796161186-0-0-759266435b2c616e6188128d6dd4e3f3
