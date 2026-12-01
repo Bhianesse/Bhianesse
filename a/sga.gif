@@ -31,7 +31,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Hertha Berlin [Deutsch] [HD] | 02-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Hertha Berlin [Deutsch] [HD] | 02-12-2026 02:45 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Hertha Berlin [Deutsch] [HD] | Video 1 | 02-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Hertha Berlin [Deutsch] [HD] | Video 1 | 02-12-2026 02:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -39,6 +39,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Hertha Berlin [Deutsch] [HD] | Video 2 | 02-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Hertha Berlin [Deutsch] [HD] | Video 2 | 02-12-2026 02:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b06803fa88dbfc85e1700d82f6eb2a61:2b9c22a601cba086167854d7fd143035
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/6f4hcmroze/out/v1/29f542f1fd224ce1b62f7314e18a3f0e/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Hertha Berlin [HD] | 02-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Hertha Berlin [HD] | 02-12-2026 02:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -47,7 +55,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Hertha Berlin [HD] | 02-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Hertha Berlin [HD] | 02-12-2026 02:45 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Hertha Berlin [HD] | Video 1 | 02-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Hertha Berlin [HD] | Video 1 | 02-12-2026 02:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -55,6 +63,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Hertha Berlin [HD] | Video 2 | 02-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Hertha Berlin [HD] | Video 2 | 02-12-2026 02:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b06803fa88dbfc85e1700d82f6eb2a61:2b9c22a601cba086167854d7fd143035
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/6f4hcmroze/out/v1/29f542f1fd224ce1b62f7314e18a3f0e/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Hertha Berlin [Deutsch] [HD] | 02-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Hertha Berlin [Deutsch] [HD] | 02-12-2026 02:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
