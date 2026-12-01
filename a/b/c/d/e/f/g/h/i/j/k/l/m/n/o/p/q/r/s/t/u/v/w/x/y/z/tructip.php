@@ -50,16 +50,24 @@ https://live1.hztx2020.com/live/77147212_ea527461a246221a6138e9a597771481_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Slovenia Women vs Netherlands Women" tvg-logo="https://media2.16m50.tv/media/club/4826.webp" group-title="truct-tiep live",LIVE Slovenia Women vs Netherlands Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14607530_374a15c09cf6e0944ee41a04765916d0_autoChange.m3u8?auth_key=1796156754-0-0-4b206b7fe3174bf2bc2c4a321ea269ad
+https://live.hztx2020.com/live/14607530_374a15c09cf6e0944ee41a04765916d0_autoChange.m3u8?auth_key=1796156855-0-0-dbe3a00278680e3f321dfb0687bdd288
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Busaiteen vs Al-Budaiya" tvg-logo="https://media2.16m50.tv/media/club/7144.webp" group-title="truct-tiep live",LIVE Busaiteen vs Al-Budaiya [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14720187_f95b1269b83417a4655b53d7e5e83d85_autoChange.m3u8?auth_key=1796156755-0-0-92319e122567bdb66f901ea500cfc32e
+https://live3.hztx2020.com/live/14720187_f95b1269b83417a4655b53d7e5e83d85_autoChange.m3u8?auth_key=1796156855-0-0-99f5f755a78cb43f23ede4df8789ffc8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Buri vs Isa Town" tvg-logo="https://media2.16m50.tv/media/club/7528.webp" group-title="truct-tiep live",LIVE Buri vs Isa Town [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14720186_db62862776faf6f95a5b7c6882ebc728_autoChange.m3u8?auth_key=1796156755-0-0-2f37cbc5e9f6595734bd3b4bdef2e163
+https://live2.hztx2020.com/live/14720186_db62862776faf6f95a5b7c6882ebc728_autoChange.m3u8?auth_key=1796156855-0-0-ded3492c6652376673d4657ffb1445f8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Estonia Women vs Lithuania Women" tvg-logo="https://media2.16m50.tv/media/club/3965.webp" group-title="truct-tiep live",LIVE Estonia Women vs Lithuania Women [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/77369164_f9db2a5d920f70c0eadc88162a118bbd_autoChange.m3u8?auth_key=1796156754-0-0-a4e65e7a50ba57efb16e053bc4f91f48
+https://live.hztx2020.com/live/77369164_f9db2a5d920f70c0eadc88162a118bbd_autoChange.m3u8?auth_key=1796156854-0-0-f1a9824acacbd69c0793efde5bb5a281
+#EXTINF:-1 tvg-id="" tvg-name="Uzbekistan Women vs Ghana Women" tvg-logo="https://media2.16m50.tv/media/club/1003.webp" group-title="truct-tiep live",Uzbekistan Women vs Ghana Women [23:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/zrkn6i1m4myswql_781187b569c8fb2471523ff8b0fc1051_autoChange.m3u8?auth_key=1796156855-0-0-376bf437523baeb4534d20ecd335fe9d
+#EXTINF:-1 tvg-id="" tvg-name="Finland Women vs Italy Women" tvg-logo="https://media2.16m50.tv/media/club/3011.webp" group-title="truct-tiep live",Finland Women vs Italy Women [23:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14607525_53bbcbcbb0f6e9aee6dd9c9d5e5a5f56_autoChange.m3u8?auth_key=1796156854-0-0-fc5fc116cdd0071cebff909d2b75999e
