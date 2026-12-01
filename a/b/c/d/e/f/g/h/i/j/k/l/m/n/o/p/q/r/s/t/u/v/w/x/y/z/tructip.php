@@ -6,8 +6,8 @@ https://live.hztx2020.com/live/14574101_faac9971ba6a25577a21faa4e99e8abe_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Japan U15 Women vs North Korea U15 Women" tvg-logo="https://media2.16m50.tv/media/club/28273.webp" group-title="truct-tiep live",LIVE Japan U15 Women vs North Korea U15 Women [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/vmqy9iyjl0otgk9_d65278906108edbd47cc4bcd02479504_autoChange.m3u8?auth_key=1796106346-0-0-5667dc5eb89a93034b7a8fd155833a5c
+https://live1.hztx2020.com/live/vmqy9iyjl0otgk9_d65278906108edbd47cc4bcd02479504_autoChange.m3u8?auth_key=1796106467-0-0-9724e8cf571ca82cca7f391c7f850583
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Chinese Taipei U15 Women vs China Hong Kong U1 5 Women" tvg-logo="https://media2.16m50.tv/media/club/28274.webp" group-title="truct-tiep live",LIVE Chinese Taipei U15 Women vs China Hong Kong U1 5 Women [6']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/oj7x9imrnwvf47g_839844e8baf7ab1d67e152c1dde14212_autoChange.m3u8?auth_key=1796106346-0-0-8612e40936dadcc871f0a294ff81232f
+https://live.hztx2020.com/live/oj7x9imrnwvf47g_839844e8baf7ab1d67e152c1dde14212_autoChange.m3u8?auth_key=1796106467-0-0-7f0bdb033f1df85870fcaa45aaf5e477
