@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Turan Tovuz vs FK Kapaz Ganca" tvg-logo="https://media2.16m50.tv/media/club/704.webp" group-title="truct-tiep live",LIVE Turan Tovuz vs FK Kapaz Ganca [65']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/jr7owiylxo4igq0_fac7055ce58615acd3e6444a1f8f3ee5_autoChange.m3u8?auth_key=1796156978-0-0-e606845a3d3e8bb403c6122364577941
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ispartaspor vs Alanyaspor" tvg-logo="https://media2.16m50.tv/media/club/5627.webp" group-title="truct-tiep live",LIVE Ispartaspor vs Alanyaspor [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
