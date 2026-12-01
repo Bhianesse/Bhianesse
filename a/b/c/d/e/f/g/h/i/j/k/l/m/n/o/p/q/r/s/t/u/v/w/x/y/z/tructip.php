@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Pohang Steelers vs Shanghai Port" tvg-logo="https://media2.16m50.tv/media/club/8657.webp" group-title="truct-tiep live",LIVE Pohang Steelers vs Shanghai Port [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14338901_a01032e57a60347fdcc9562ac95d900a_autoChange.m3u8?auth_key=1796138464-0-0-e1ca2779136826000a35b1166a499f8c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Vissel Kobe vs Newcastle Jets" tvg-logo="https://media2.16m50.tv/media/club/7703.webp" group-title="truct-tiep live",LIVE Vissel Kobe vs Newcastle Jets [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -58,4 +54,4 @@ https://live3.hztx2020.com/live/14246338_d2beb7e3af9682b14534596cef7f8950_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Albania Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Albania Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14693030_e66d575a365120299f15abcb93ed325f_autoChange.m3u8?auth_key=1796140068-0-0-68afb8a8d3dcfa4f568c46830871e627
+https://live.hztx2020.com/live/14693030_e66d575a365120299f15abcb93ed325f_autoChange.m3u8?auth_key=1796140175-0-0-67219e32214d6b952e6a1872d205dcad
