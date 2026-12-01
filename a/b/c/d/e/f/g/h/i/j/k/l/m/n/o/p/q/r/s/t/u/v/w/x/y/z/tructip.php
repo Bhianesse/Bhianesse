@@ -38,51 +38,51 @@ https://live2.hztx2020.com/live/14607524_4516a8d187125caa83598ae959034354_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ironi Tiberias vs Hapoel Ramat Gan" tvg-logo="https://media2.16m50.tv/media/club/4849.webp" group-title="truct-tiep live",LIVE Ironi Tiberias vs Hapoel Ramat Gan [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14034377_07a34cf9f815f6b5b34cfa3ae52e1a6f_autoChange.m3u8?auth_key=1796163467-0-0-137d58d45fbee0d627efb78ffe6ce6d9
+https://live1.hztx2020.com/live/14034377_07a34cf9f815f6b5b34cfa3ae52e1a6f_autoChange.m3u8?auth_key=1796163520-0-0-a8a8dca1f9d4c6caafc5018b99c0e55c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Karabuk Idman vs Konyaspor" tvg-logo="https://media2.16m50.tv/media/club/2511.webp" group-title="truct-tiep live",LIVE Karabuk Idman vs Konyaspor [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654912_7c39d1974d1518d86f99056354489b11_autoChange.m3u8?auth_key=1796163467-0-0-302167ce878a825358dbb05e6c09235c
+https://live.hztx2020.com/live/14654912_7c39d1974d1518d86f99056354489b11_autoChange.m3u8?auth_key=1796163520-0-0-33beb29fd239b8a81136836b47581062
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hapoel Jerusalem vs Hapoel Haifa" tvg-logo="https://media2.16m50.tv/media/club/7152.webp" group-title="truct-tiep live",LIVE Hapoel Jerusalem vs Hapoel Haifa [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14034374_f548d15b67949ffe4a6e13b9f99f90dd_autoChange.m3u8?auth_key=1796163467-0-0-12ff17b43730e13054ce159c506bfbdc
+https://live.hztx2020.com/live/14034374_f548d15b67949ffe4a6e13b9f99f90dd_autoChange.m3u8?auth_key=1796163520-0-0-8e50647a7661d19fb5c8c2bc31c0673e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE RKC Waalwijk vs SC Cambuur Leeuwarden" tvg-logo="https://media2.16m50.tv/media/club/1626.webp" group-title="truct-tiep live",LIVE RKC Waalwijk vs SC Cambuur Leeuwarden [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14670225_7dc97f061cab22ac4e8416e048114eca_autoChange.m3u8?auth_key=1796163467-0-0-e18f14ef54f5123f38f6cd8bece155f3
+https://live1.hztx2020.com/live/14670225_7dc97f061cab22ac4e8416e048114eca_autoChange.m3u8?auth_key=1796163520-0-0-75007a2e04bc91d8daeadac58fd6ab0c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Pyramids FC vs Modern Sport FC" tvg-logo="https://media2.16m50.tv/media/club/902.webp" group-title="truct-tiep live",LIVE Pyramids FC vs Modern Sport FC [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14618874_6d7d667fc6f0899fac7ce9619eacd2a7_autoChange.m3u8?auth_key=1796163467-0-0-3bfd0cedc15d0d3f98dedb4631e445fc
+https://live.hztx2020.com/live/14618874_6d7d667fc6f0899fac7ce9619eacd2a7_autoChange.m3u8?auth_key=1796163520-0-0-0ae453171cc28a7e04b17b6806ccfa5d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bruhl SG vs Aarau" tvg-logo="https://media2.16m50.tv/media/club/273.webp" group-title="truct-tiep live",LIVE Bruhl SG vs Aarau [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14594019_3a98d748d3dd2e85c236d50cee2c6cbd_autoChange.m3u8?auth_key=1796163467-0-0-e2abd13872557fb467a7f3dff29a8bbb
+https://live.hztx2020.com/live/14594019_3a98d748d3dd2e85c236d50cee2c6cbd_autoChange.m3u8?auth_key=1796163520-0-0-d8578da7c03e90a87da5f8d61998b780
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Switzerland Women vs Austria Women" tvg-logo="https://media2.16m50.tv/media/club/4829.webp" group-title="truct-tiep live",LIVE Switzerland Women vs Austria Women [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14607527_b6acb237570b5ccd64a499dfdb7c5bb3_autoChange.m3u8?auth_key=1796163467-0-0-632a616b35579c2f7a8c90fe44e4be47
+https://live5.hztx2020.com/live/14607527_b6acb237570b5ccd64a499dfdb7c5bb3_autoChange.m3u8?auth_key=1796163520-0-0-0865e5a74891dd37f40b2b79ee342e41
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Antequera CF vs Levante" tvg-logo="https://media2.16m50.tv/media/club/4751.webp" group-title="truct-tiep live",LIVE Antequera CF vs Levante [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14728430_f077fd1712a7c5586d4cb323479e8be5_autoChange.m3u8?auth_key=1796163467-0-0-e3ab1b18ee66df8d9b3d4dcc24b996c1
+https://live4.hztx2020.com/live/14728430_f077fd1712a7c5586d4cb323479e8be5_autoChange.m3u8?auth_key=1796163520-0-0-d6090feb9fd054bfabb29efa5b4636f6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bihor Oradea vs Arges" tvg-logo="https://media2.16m50.tv/media/club/2288.webp" group-title="truct-tiep live",LIVE FC Bihor Oradea vs Arges [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14351615_1f223419e5bd835939f6e0994bd03f3c_autoChange.m3u8?auth_key=1796163467-0-0-b5c8f167e5b30adf8dfe1e135d4443e5
+https://live2.hztx2020.com/live/14351615_1f223419e5bd835939f6e0994bd03f3c_autoChange.m3u8?auth_key=1796163520-0-0-a53dfd38d389740df825dbe04219a6ad
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hapoel Kiryat Shmona vs Maccabi Tel Aviv" tvg-logo="https://media2.16m50.tv/media/club/4870.webp" group-title="truct-tiep live",LIVE Hapoel Kiryat Shmona vs Maccabi Tel Aviv [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14034378_92ced0dc2223fae2e4a050da522b7def_autoChange.m3u8?auth_key=1796163467-0-0-44915f43f6883aad74c82e123a8b2a28
+https://live2.hztx2020.com/live/14034378_92ced0dc2223fae2e4a050da522b7def_autoChange.m3u8?auth_key=1796163520-0-0-c46b93c4dc4020e09a16cb2dbe0f93e0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fotbal Club FCSB vs FK Csikszereda Miercurea Ciuc" tvg-logo="https://media2.16m50.tv/media/club/4842.webp" group-title="truct-tiep live",LIVE Fotbal Club FCSB vs FK Csikszereda Miercurea Ciuc [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14351617_dc9a29d68d0e84116e94c8ea2204beaf_autoChange.m3u8?auth_key=1796163467-0-0-4513b6963615061c3c7777b85e64da07
+https://live1.hztx2020.com/live/14351617_dc9a29d68d0e84116e94c8ea2204beaf_autoChange.m3u8?auth_key=1796163520-0-0-2fccd0ef8de2282944a9698e5ad1d729
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Reus FC Reddis vs Racing Santander" tvg-logo="https://media2.16m50.tv/media/club/6928.webp" group-title="truct-tiep live",LIVE Reus FC Reddis vs Racing Santander [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14728411_10dd5c5472567c516d34d58f9b9a5fd1_autoChange.m3u8?auth_key=1796163467-0-0-149d3a287a145a3e8178fdf794b2414b
+https://live3.hztx2020.com/live/14728411_10dd5c5472567c516d34d58f9b9a5fd1_autoChange.m3u8?auth_key=1796163520-0-0-61d182607609574c2fbcf11f962e5be5
 #EXTINF:-1 tvg-id="" tvg-name="Greenock Morton vs Ayr United" tvg-logo="https://media2.16m50.tv/media/club/3924.webp" group-title="truct-tiep live",Greenock Morton vs Ayr United [02:45 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
