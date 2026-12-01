@@ -22,7 +22,7 @@ https://live4.hztx2020.com/live/14338900_a5cd6b27c7dcad07f854aa5077d8d062_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE MEG vs Bangalore Dream United FC" tvg-logo="https://media2.16m50.tv/media/club/23689.webp" group-title="truct-tiep live",LIVE MEG vs Bangalore Dream United FC [11']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14643677_727be40f9d4609499c24f397088ba8e8_autoChange.m3u8?auth_key=1796135797-0-0-d4fad9ec501a7e12ec63852a01447985
+https://live.hztx2020.com/live/14643677_727be40f9d4609499c24f397088ba8e8_autoChange.m3u8?auth_key=1796136105-0-0-60a74e76e86c6f1f124904981bdcdccd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Real Kashmir FC vs Samaleshwari SC" tvg-logo="https://media2.16m50.tv/media/club/26480.webp" group-title="truct-tiep live",LIVE Real Kashmir FC vs Samaleshwari SC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,4 +30,4 @@ https://live.hztx2020.com/live/14592748_03387dd6ecd1985f1fc36c03977dfef9_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Myanmar Women vs China Hong Kong Women" tvg-logo="https://media2.16m50.tv/media/club/17285.webp" group-title="truct-tiep live",LIVE Myanmar Women vs China Hong Kong Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14693035_4028942d943bd819cb0e209601dbe1f2_autoChange.m3u8?auth_key=1796135797-0-0-b2bca8e1c7581acdb247220b25805532
+https://live2.hztx2020.com/live/14693035_4028942d943bd819cb0e209601dbe1f2_autoChange.m3u8?auth_key=1796136105-0-0-fa84ae43a1caee68d6f023d06c12e5b8
