@@ -71,10 +71,6 @@ https://live4.hztx2020.com/live/14728430_f077fd1712a7c5586d4cb323479e8be5_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14351615_1f223419e5bd835939f6e0994bd03f3c_autoChange.m3u8?auth_key=1796163520-0-0-a53dfd38d389740df825dbe04219a6ad
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hapoel Kiryat Shmona vs Maccabi Tel Aviv" tvg-logo="https://media2.16m50.tv/media/club/4870.webp" group-title="truct-tiep live",LIVE Hapoel Kiryat Shmona vs Maccabi Tel Aviv [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14034378_92ced0dc2223fae2e4a050da522b7def_autoChange.m3u8?auth_key=1796163520-0-0-c46b93c4dc4020e09a16cb2dbe0f93e0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fotbal Club FCSB vs FK Csikszereda Miercurea Ciuc" tvg-logo="https://media2.16m50.tv/media/club/4842.webp" group-title="truct-tiep live",LIVE Fotbal Club FCSB vs FK Csikszereda Miercurea Ciuc [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
