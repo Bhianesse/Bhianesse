@@ -1,8 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Parikrma FC vs Kodagu FC" tvg-logo="https://media2.16m50.tv/media/club/23468.webp" group-title="truct-tiep live",LIVE Parikrma FC vs Kodagu FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dong Tam Long An vs Lam Dong" tvg-logo="https://media2.16m50.tv/media/club/1029.webp" group-title="truct-tiep live",LIVE Dong Tam Long An vs Lam Dong [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14643680_6001560d6514413c383fe9f1c1d53d31_autoChange.m3u8?auth_key=1796128175-0-0-4b52f731561ab924fbfd9086006d1116
+https://live1.hztx2020.com/live/14360452_c9417c4a36dd08e458b1795eb286dbbd_autoChange.m3u8?auth_key=1796130954-0-0-8423229c7b30896336bfb94e9c05802c
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bangladesh Police Club vs Mohammedan Dhaka" tvg-logo="https://media2.16m50.tv/media/club/1015.webp" group-title="truct-tiep live",LIVE Bangladesh Police Club vs Mohammedan Dhaka [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14467013_63344a2c1f380b556654b75cdeacfc9c_autoChange.m3u8?auth_key=1796128174-0-0-29154e0de53e6f0f7458877618eb53e9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PWD Sports Club vs Dhaka Wanderers" tvg-logo="https://media2.16m50.tv/media/club/1014.webp" group-title="truct-tiep live",LIVE PWD Sports Club vs Dhaka Wanderers [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -14,4 +18,4 @@ https://live.hztx2020.com/live/ezk96ij0pxoa1kn_2a254afdc3a4a5f841ef43ecfb69f669_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Huda Hue vs PVF-CAND FC" tvg-logo="https://media2.16m50.tv/media/club/11248.webp" group-title="truct-tiep live",LIVE Huda Hue vs PVF-CAND FC [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14445189_56d045dd20416a06eb2ec2efc6c2821e_autoChange.m3u8?auth_key=1796130822-0-0-fbc8a66f51a7fbe6baec5ba436994382
+https://live.hztx2020.com/live/14445189_56d045dd20416a06eb2ec2efc6c2821e_autoChange.m3u8?auth_key=1796130954-0-0-7cfc983ee8062199fd8f293194dae8c9
