@@ -19,6 +19,10 @@ https://live2.hztx2020.com/live/77147214_7a7fd803e691689d87818c3c4bc1e6d8_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77147206_a7b349918daf34d7c767ddd616293183_autoChange.m3u8?auth_key=1796146183-0-0-c3707bf8f26826191b809baf7e15198b
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Turkiye Women vs Cameroon Women" tvg-logo="https://media2.16m50.tv/media/club/4974.webp" group-title="truct-tiep live",LIVE Turkiye Women vs Cameroon Women [71']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/34kgmigyv2pieko_66eb4f72f3e080e2e61ade491bfc95a0_autoChange.m3u8?auth_key=1796146245-0-0-b9df49c69dd967fc883850cb1a5d8880
 #EXTINF:-1 tvg-id="" tvg-name="LIVE South Korea U17 vs Japan U17" tvg-logo="https://media2.16m50.tv/media/club/11324.webp" group-title="truct-tiep live",LIVE South Korea U17 vs Japan U17 [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,8 +34,12 @@ https://live.hztx2020.com/live/118308417792_116b4246559f64182a7ed6b7a73a8831_aut
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Papua New Guinea Women vs Chinese Taipei Women" tvg-logo="https://media2.16m50.tv/media/club/1204.webp" group-title="truct-tiep live",LIVE Papua New Guinea Women vs Chinese Taipei Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/m2q15i82z2lie76_83820e5d1dfba916e4a1ad41231fc7b0_autoChange.m3u8?auth_key=1796149299-0-0-5fb119e0fc040f61cef15fa479521d02
+https://live.hztx2020.com/live/m2q15i82z2lie76_83820e5d1dfba916e4a1ad41231fc7b0_autoChange.m3u8?auth_key=1796149411-0-0-69b76eda559bbf5aae47f0527e5ed38a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Shamal B vs Umm Salal" tvg-logo="https://media2.16m50.tv/media/club/22400.webp" group-title="truct-tiep live",LIVE Al-Shamal B vs Umm Salal [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14300240_2285b4cd101ddb74c9438587af299fb6_autoChange.m3u8?auth_key=1796149299-0-0-12f126c81ddaf5a8a4d473b8f3e67e80
+https://live.hztx2020.com/live/14300240_2285b4cd101ddb74c9438587af299fb6_autoChange.m3u8?auth_key=1796149411-0-0-9bbb03de9718e2aeb30d17faebeed4a0
+#EXTINF:-1 tvg-id="" tvg-name="Al-Ttadamon(KUW) vs Al-Arabi SC (Kuwait)" tvg-logo="https://media2.16m50.tv/media/club/7163.webp" group-title="truct-tiep live",Al-Ttadamon(KUW) vs Al-Arabi SC (Kuwait) [21:20 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14706685_8f3e3664df9532f43ac6822f279f8390_autoChange.m3u8?auth_key=1796149411-0-0-fba96edbda1d991503542f65cb8955c2
