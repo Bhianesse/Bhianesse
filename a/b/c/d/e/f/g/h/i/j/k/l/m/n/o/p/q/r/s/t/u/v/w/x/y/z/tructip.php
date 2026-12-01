@@ -19,6 +19,10 @@ https://live1.hztx2020.com/live/14237768_f71567dd83f4a304e93d6f4f2bdc0ab7_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/118413857024_725b6e48c6da00a0da845040d12777bd_autoChange.m3u8?auth_key=1796153391-0-0-d14ae1c26b2088e5389eb3fa2d337aa6
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Turan Tovuz vs FK Kapaz Ganca" tvg-logo="https://media2.16m50.tv/media/club/704.webp" group-title="truct-tiep live",LIVE Turan Tovuz vs FK Kapaz Ganca [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14650801_1e5510c9bcc8959382f751f34cf1e0e9_autoChange.m3u8?auth_key=1796153392-0-0-58033d3531f47b591d566569fe7f3769
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ispartaspor vs Alanyaspor" tvg-logo="https://media2.16m50.tv/media/club/5627.webp" group-title="truct-tiep live",LIVE Ispartaspor vs Alanyaspor [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,6 +39,10 @@ https://live3.hztx2020.com/live/77147208_a3d97b3ad8aefe94a8b8f73ca2c061e6_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14351612_6c86a2a2d5f6b2d3fb55a42bd09581b4_autoChange.m3u8?auth_key=1796153392-0-0-a9aba88ccded3b9f1f4642100f00de60
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Iberia 1999 Tbilisi vs Dinamo Batumi" tvg-logo="https://media2.16m50.tv/media/club/1300.webp" group-title="truct-tiep live",LIVE FC Iberia 1999 Tbilisi vs Dinamo Batumi [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14599331_5c4bdde7be4e2b72a2cd56fc96e5e655_autoChange.m3u8?auth_key=1796153392-0-0-23bea7383743ed08604603855eceff2e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bank El Ahly vs Smouha SC" tvg-logo="https://media2.16m50.tv/media/club/886.webp" group-title="truct-tiep live",LIVE Bank El Ahly vs Smouha SC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -43,6 +51,10 @@ https://live5.hztx2020.com/live/14618873_359663c313a5832d5209ebcf43f0f8e4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14246339_d093d3f16d69debe690f262709a0bf03_autoChange.m3u8?auth_key=1796153392-0-0-a95c38f67629a885c198104198a27068
+#EXTINF:-1 tvg-id="" tvg-name="LIVE France U17 vs Uganda U17" tvg-logo="https://media2.16m50.tv/media/club/11090.webp" group-title="truct-tiep live",LIVE France U17 vs Uganda U17 [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/118414037248_9e61261148c41cf0c252835b571dc48f_autoChange.m3u8?auth_key=1796153391-0-0-27a765b75e0b7bb63860f17ded5f79ee
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Venezuela U17 vs Algeria U17" tvg-logo="https://media2.16m50.tv/media/club/10989.webp" group-title="truct-tiep live",LIVE Venezuela U17 vs Algeria U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
