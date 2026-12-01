@@ -63,19 +63,23 @@ https://live3.hztx2020.com/live/14728411_10dd5c5472567c516d34d58f9b9a5fd1_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14590640_acd79d60d3c0cad5b678022afbdb80fb_autoChange.m3u8?auth_key=1796164193-0-0-d1677b89b47b05bf42f61fdf99ae28cd
+#EXTINF:-1 tvg-id="" tvg-name="LIVE SD Huesca vs Girona FC" tvg-logo="https://media2.16m50.tv/media/club/4334.webp" group-title="truct-tiep live",LIVE SD Huesca vs Girona FC [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14728403_012bdf58c9124b461fbbb330636219ce_autoChange.m3u8?auth_key=1796164193-0-0-3d3e7da9eee9704f2e4373faaebf66b8
 #EXTINF:-1 tvg-id="" tvg-name="South Africa Women vs Ecuador Women" tvg-logo="https://media2.16m50.tv/media/club/14254.webp" group-title="truct-tiep live",South Africa Women vs Ecuador Women [02:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/oj7x9imrxr5u47g_8fe6b78cd7af13a0557efb913ae1d4c5_autoChange.m3u8?auth_key=1796165869-0-0-6d3f0d6b3305c01f0719c8f252f88e96
+https://live.hztx2020.com/live/oj7x9imrxr5u47g_8fe6b78cd7af13a0557efb913ae1d4c5_autoChange.m3u8?auth_key=1796165979-0-0-e68994217239d9ceb39a8b53b91a5d01
 #EXTINF:-1 tvg-id="" tvg-name="Willem II vs Excelsior SBV" tvg-logo="https://media2.16m50.tv/media/club/6264.webp" group-title="truct-tiep live",Willem II vs Excelsior SBV [02:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14670229_6cb25774d067aa613795439f733bcd95_autoChange.m3u8?auth_key=1796165868-0-0-c28f5315c9f3f6499811da95420f41d4
+https://live4.hztx2020.com/live/14670229_6cb25774d067aa613795439f733bcd95_autoChange.m3u8?auth_key=1796165981-0-0-0a4aefcea663eafc63c93b25fff5d6c1
 #EXTINF:-1 tvg-id="" tvg-name="Albacete Balompié SAD vs UD Las Palmas" tvg-logo="https://media2.16m50.tv/media/club/4335.webp" group-title="truct-tiep live",Albacete Balompié SAD vs UD Las Palmas [02:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14728420_f04c29d66cfa96f9c4f110ecde4cd19a_autoChange.m3u8?auth_key=1796165868-0-0-8c265733393834ffb11d80a2380924f0
+https://live.hztx2020.com/live/14728420_f04c29d66cfa96f9c4f110ecde4cd19a_autoChange.m3u8?auth_key=1796165981-0-0-10e3e208d76d6fd9f25e5acfe114d70a
 #EXTINF:-1 tvg-id="" tvg-name="Nykobing FC vs Brondby IF" tvg-logo="https://media2.16m50.tv/media/club/3290.webp" group-title="truct-tiep live",Nykobing FC vs Brondby IF [02:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14635796_a7c68cb2634ccca9a6046be5b9b97484_autoChange.m3u8?auth_key=1796165868-0-0-433ab1efe9c7d52398f4b914cec22646
+https://live2.hztx2020.com/live/14635796_a7c68cb2634ccca9a6046be5b9b97484_autoChange.m3u8?auth_key=1796165981-0-0-3f3c5e3bc86f0aa45248b11e2ea1e417
