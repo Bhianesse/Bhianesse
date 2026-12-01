@@ -26,15 +26,15 @@ https://live.hztx2020.com/live/14445189_56d045dd20416a06eb2ec2efc6c2821e_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Pohang Steelers vs Shanghai Port" tvg-logo="https://media2.16m50.tv/media/club/8657.webp" group-title="truct-tiep live",Pohang Steelers vs Shanghai Port [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14338901_a01032e57a60347fdcc9562ac95d900a_autoChange.m3u8?auth_key=1796133836-0-0-06aafd6f2530196b5851782e03976498
+https://live5.hztx2020.com/live/14338901_a01032e57a60347fdcc9562ac95d900a_autoChange.m3u8?auth_key=1796133937-0-0-48538c7ec541839357642042005b348a
 #EXTINF:-1 tvg-id="" tvg-name="Vissel Kobe vs Newcastle Jets" tvg-logo="https://media2.16m50.tv/media/club/7703.webp" group-title="truct-tiep live",Vissel Kobe vs Newcastle Jets [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14576771_09f567f53b1395a143716131d9292445_autoChange.m3u8?auth_key=1796133836-0-0-0de40e924c4ec0369705c925f1d741ec
+https://live.hztx2020.com/live/14576771_09f567f53b1395a143716131d9292445_autoChange.m3u8?auth_key=1796133937-0-0-f9b20f3ad7cafd39db09fce47aaf84c4
 #EXTINF:-1 tvg-id="" tvg-name="Karvan Evlakh vs Zira FK" tvg-logo="https://media2.16m50.tv/media/club/2566.webp" group-title="truct-tiep live",Karvan Evlakh vs Zira FK [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14650800_877aaa105c231d968a81d8405b6106bf_autoChange.m3u8?auth_key=1796133836-0-0-6aa18cce563e99b5e411afa2227b418f
+https://live1.hztx2020.com/live/14650800_877aaa105c231d968a81d8405b6106bf_autoChange.m3u8?auth_key=1796133937-0-0-9e232380780dbee56e77c28ddd87c132
 #EXTINF:-1 tvg-id="" tvg-name="Kudrivka Nyva U21 vs FC Kharkiv U21" tvg-logo="https://media2.16m50.tv/media/club/2287.webp" group-title="truct-tiep live",Kudrivka Nyva U21 vs FC Kharkiv U21 [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -42,11 +42,11 @@ https://live3.hztx2020.com/live/73301482_d31a5f9f0a218bf95a534343a3391cca_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Gemlikspor vs Caykur Rizespor" tvg-logo="https://media2.16m50.tv/media/club/25007.webp" group-title="truct-tiep live",Gemlikspor vs Caykur Rizespor [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654897_73aad2fca852f20191179fbb7fd81f07_autoChange.m3u8?auth_key=1796133836-0-0-6d5ce4fd2e8a1d3fb8df1fbe7e01a79b
+https://live.hztx2020.com/live/14654897_73aad2fca852f20191179fbb7fd81f07_autoChange.m3u8?auth_key=1796133937-0-0-f174b468aa2272004abcba9a4eaa4f2e
 #EXTINF:-1 tvg-id="" tvg-name="Kashiwa Reysol vs Cong An Ha Noi FC" tvg-logo="https://media2.16m50.tv/media/club/1957.webp" group-title="truct-tiep live",Kashiwa Reysol vs Cong An Ha Noi FC [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14338900_a5cd6b27c7dcad07f854aa5077d8d062_autoChange.m3u8?auth_key=1796133836-0-0-08466c383f05e4f948a3bade053b926d
+https://live4.hztx2020.com/live/14338900_a5cd6b27c7dcad07f854aa5077d8d062_autoChange.m3u8?auth_key=1796133937-0-0-33d75886c04acf006be91428976354d1
 #EXTINF:-1 tvg-id="" tvg-name="FC Shakhtar Donetsk Youth vs FC Bukovyna Chernivtsi U21" tvg-logo="https://media2.16m50.tv/media/club/22269.webp" group-title="truct-tiep live",FC Shakhtar Donetsk Youth vs FC Bukovyna Chernivtsi U21 [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
