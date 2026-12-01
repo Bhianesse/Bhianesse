@@ -55,11 +55,7 @@ https://live2.hztx2020.com/live/14246333_ca7b373ce138cb2613e5a2e5bd3ac257_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14246338_d2beb7e3af9682b14534596cef7f8950_autoChange.m3u8?auth_key=1796138462-0-0-3bbc46e12a48ae752415cbce056b39ff
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jiang Su Yonglian Women vs Wuhan Nữ" tvg-logo="https://media2.16m50.tv/media/club/28278.webp" group-title="truct-tiep live",LIVE Jiang Su Yonglian Women vs Wuhan Nữ [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Albania Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Albania Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14683569_2a86f4395e38ce140259fa72fa86c6b3_autoChange.m3u8?auth_key=1796139335-0-0-4a4013f426558c0f63ba6f57f8831eee
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Shandong Nữ vs Shanghai Nữ" tvg-logo="https://media2.16m50.tv/media/club/27897.webp" group-title="truct-tiep live",LIVE Shandong Nữ vs Shanghai Nữ [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14683570_076783f1b694f643bcf0347cf0d6bfea_autoChange.m3u8?auth_key=1796139335-0-0-b6efe086fca39aa1083939575c3b180e
+https://live.hztx2020.com/live/14693030_e66d575a365120299f15abcb93ed325f_autoChange.m3u8?auth_key=1796139589-0-0-51d94fbb8766cc58b8f73d252d7866b1
