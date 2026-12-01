@@ -59,3 +59,7 @@ https://live4.hztx2020.com/live/118414037248_9e61261148c41cf0c252835b571dc48f_au
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77147212_ea527461a246221a6138e9a597771481_autoChange.m3u8?auth_key=1796153391-0-0-aeffb45add20f9717b002a17bb58ce9e
+#EXTINF:-1 tvg-id="" tvg-name="Buri vs Isa Town" tvg-logo="https://media2.16m50.tv/media/club/7528.webp" group-title="truct-tiep live",Buri vs Isa Town [23:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14720186_db62862776faf6f95a5b7c6882ebc728_autoChange.m3u8?auth_key=1796154938-0-0-4476ba2124a3b118c53ff500d231196f
