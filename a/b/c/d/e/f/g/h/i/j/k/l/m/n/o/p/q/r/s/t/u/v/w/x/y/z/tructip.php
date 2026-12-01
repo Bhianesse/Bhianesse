@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hapoel Jerusalem vs Hapoel Haifa" tvg-logo="https://media2.16m50.tv/media/club/7152.webp" group-title="truct-tiep live",LIVE Hapoel Jerusalem vs Hapoel Haifa [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14034374_f548d15b67949ffe4a6e13b9f99f90dd_autoChange.m3u8?auth_key=1796167692-0-0-830a8ab42e2553bd8cfd636bfef65b40
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Pyramids FC vs Modern Sport FC" tvg-logo="https://media2.16m50.tv/media/club/902.webp" group-title="truct-tiep live",LIVE Pyramids FC vs Modern Sport FC [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,14 +11,6 @@ https://live.hztx2020.com/live/14594019_3a98d748d3dd2e85c236d50cee2c6cbd_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14607527_b6acb237570b5ccd64a499dfdb7c5bb3_autoChange.m3u8?auth_key=1796167692-0-0-fc2a6ae9cb037d14319aed51b6844339
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Antequera CF vs Levante" tvg-logo="https://media2.16m50.tv/media/club/4751.webp" group-title="truct-tiep live",LIVE Antequera CF vs Levante [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14728430_f077fd1712a7c5586d4cb323479e8be5_autoChange.m3u8?auth_key=1796167692-0-0-6932adb0af88b53bab413436442c8157
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bihor Oradea vs Arges" tvg-logo="https://media2.16m50.tv/media/club/2288.webp" group-title="truct-tiep live",LIVE FC Bihor Oradea vs Arges [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14351615_1f223419e5bd835939f6e0994bd03f3c_autoChange.m3u8?auth_key=1796167692-0-0-9b90bd45099503b696524935d48818fa
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hapoel Kiryat Shmona vs Maccabi Tel Aviv" tvg-logo="https://media2.16m50.tv/media/club/4870.webp" group-title="truct-tiep live",LIVE Hapoel Kiryat Shmona vs Maccabi Tel Aviv [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -75,11 +63,7 @@ https://live.hztx2020.com/live/14607526_58b0b2531c264f293a7bdb92316dfb21_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14594020_862cab350a19604b31fbf266af29a8b5_autoChange.m3u8?auth_key=1796167690-0-0-2139ff3e87b87339b97580ad07dcee3d
-#EXTINF:-1 tvg-id="" tvg-name="FC Bayern Munich vs Hertha Berlin" tvg-logo="https://media2.16m50.tv/media/club/1682.webp" group-title="truct-tiep live",FC Bayern Munich vs Hertha Berlin [02:45 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14645759_3da139679a7b7a07b53fb70c06660af2_autoChange.m3u8?auth_key=1796168617-0-0-b27e07cd7476774c8dac300e9aab9c16
-#EXTINF:-1 tvg-id="" tvg-name="Borussia Monchengladbach vs SV Darmstadt 98" tvg-logo="https://media2.16m50.tv/media/club/1683.webp" group-title="truct-tiep live",Borussia Monchengladbach vs SV Darmstadt 98 [02:45 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Borussia Monchengladbach vs SV Darmstadt 98" tvg-logo="https://media2.16m50.tv/media/club/1683.webp" group-title="truct-tiep live",LIVE Borussia Monchengladbach vs SV Darmstadt 98 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14645760_a9e9ef16396945abfc8313689efeac40_autoChange.m3u8?auth_key=1796168617-0-0-dea178f196bef5cc746b69c00e1dbf23
