@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chukyo University vs Fukuoka University" tvg-logo="https://media2.16m50.tv/media/club/16654.webp" group-title="truct-tiep live",LIVE Chukyo University vs Fukuoka University [68']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Chukyo University vs Fukuoka University" tvg-logo="https://media2.16m50.tv/media/club/16654.webp" group-title="truct-tiep live",LIVE Chukyo University vs Fukuoka University [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/l6kegirxemduv75_469bd1fcc468ba76c026772c80ab8ca8_autoChange.m3u8?auth_key=1796109960-0-0-96f6be6869ba644075605bd75e81ff5c
