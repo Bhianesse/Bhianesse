@@ -1,33 +1,25 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sabah Baku vs İmişli FK" tvg-logo="https://media2.16m50.tv/media/club/776.webp" group-title="truct-tiep live",LIVE Sabah Baku vs İmişli FK [120']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sabah Baku vs İmişli FK" tvg-logo="https://media2.16m50.tv/media/club/776.webp" group-title="truct-tiep live",LIVE Sabah Baku vs İmişli FK [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14629798_c9eb8a0e94b57010d506002051889fb0_autoChange.m3u8?auth_key=1796146184-0-0-17aba3c5300dcea8f6a1e5ba47904cee
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Tai vs Al-Jabalain" tvg-logo="https://media2.16m50.tv/media/club/7175.webp" group-title="truct-tiep live",LIVE Al-Tai vs Al-Jabalain [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14237769_0fb43f502345fe3cb2ce5d5c3e989fb3_autoChange.m3u8?auth_key=1796148519-0-0-94e190ef1aa8b46b5d3070f7a81fb464
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Bukayriyah vs Al Ula FC" tvg-logo="https://media2.16m50.tv/media/club/4918.webp" group-title="truct-tiep live",LIVE Al Bukayriyah vs Al Ula FC [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14237770_68845ec9e0a2c7cce88f0a78567de79d_autoChange.m3u8?auth_key=1796146185-0-0-7cda0a2978722c8ecf12261844a49ace
+https://live1.hztx2020.com/live/14237769_0fb43f502345fe3cb2ce5d5c3e989fb3_autoChange.m3u8?auth_key=1796149177-0-0-ce7922024c57298ce40d886dadee4df5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Jandal vs Jeddah Sports Club" tvg-logo="https://media2.16m50.tv/media/club/4923.webp" group-title="truct-tiep live",LIVE Al-Jandal vs Jeddah Sports Club [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14237773_6660127f4cc1b3618b450fcca9615c33_autoChange.m3u8?auth_key=1796146183-0-0-8cbc525c13c3ff00116d39ce4bf5580d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Australia U17 vs Senegal U17" tvg-logo="https://media2.16m50.tv/media/club/13904.webp" group-title="truct-tiep live",LIVE Australia U17 vs Senegal U17 [62']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Australia U17 vs Senegal U17" tvg-logo="https://media2.16m50.tv/media/club/13904.webp" group-title="truct-tiep live",LIVE Australia U17 vs Senegal U17 [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/77147214_7a7fd803e691689d87818c3c4bc1e6d8_autoChange.m3u8?auth_key=1796146183-0-0-e899cb2f0a5797944cf24b9f70decc69
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Gaziantep Futbol Kulübü vs Aliaga Futbol" tvg-logo="https://media2.16m50.tv/media/club/22236.webp" group-title="truct-tiep live",LIVE Gaziantep Futbol Kulübü vs Aliaga Futbol [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654896_a82b4a797cac628475b5c261e7116254_autoChange.m3u8?auth_key=1796146183-0-0-0462803d5a778494cabb2c7c7ad3cee9
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Mali U17 vs Dominican Republic U17" tvg-logo="https://media2.16m50.tv/media/club/15898.webp" group-title="truct-tiep live",LIVE Mali U17 vs Dominican Republic U17 [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Mali U17 vs Dominican Republic U17" tvg-logo="https://media2.16m50.tv/media/club/15898.webp" group-title="truct-tiep live",LIVE Mali U17 vs Dominican Republic U17 [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77147206_a7b349918daf34d7c767ddd616293183_autoChange.m3u8?auth_key=1796146183-0-0-c3707bf8f26826191b809baf7e15198b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Turkiye Women vs Cameroon Women" tvg-logo="https://media2.16m50.tv/media/club/4974.webp" group-title="truct-tiep live",LIVE Turkiye Women vs Cameroon Women [63']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Turkiye Women vs Cameroon Women" tvg-logo="https://media2.16m50.tv/media/club/4974.webp" group-title="truct-tiep live",LIVE Turkiye Women vs Cameroon Women [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/34kgmigyv2pieko_66eb4f72f3e080e2e61ade491bfc95a0_autoChange.m3u8?auth_key=1796146245-0-0-b9df49c69dd967fc883850cb1a5d8880
@@ -42,4 +34,8 @@ https://live.hztx2020.com/live/118308417792_116b4246559f64182a7ed6b7a73a8831_aut
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Papua New Guinea Women vs Chinese Taipei Women" tvg-logo="https://media2.16m50.tv/media/club/1204.webp" group-title="truct-tiep live",LIVE Papua New Guinea Women vs Chinese Taipei Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/m2q15i82z2lie76_83820e5d1dfba916e4a1ad41231fc7b0_autoChange.m3u8?auth_key=1796148517-0-0-1f32298e3047f3a5dc05da3686d8251c
+https://live.hztx2020.com/live/m2q15i82z2lie76_83820e5d1dfba916e4a1ad41231fc7b0_autoChange.m3u8?auth_key=1796149177-0-0-c5cb501747c8c4258e9673e28dd88b5d
+#EXTINF:-1 tvg-id="" tvg-name="Al-Ttadamon(KUW) vs Al-Arabi SC (Kuwait)" tvg-logo="https://media2.16m50.tv/media/club/7163.webp" group-title="truct-tiep live",Al-Ttadamon(KUW) vs Al-Arabi SC (Kuwait) [21:20 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14706685_8f3e3664df9532f43ac6822f279f8390_autoChange.m3u8?auth_key=1796149177-0-0-e57c9c39a4e44d81c1d36db9e2ebe363
