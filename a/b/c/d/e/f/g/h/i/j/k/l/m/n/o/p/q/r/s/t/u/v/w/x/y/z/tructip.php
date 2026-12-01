@@ -15,23 +15,23 @@ https://live3.hztx2020.com/live/14706685_8f3e3664df9532f43ac6822f279f8390_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14237768_f71567dd83f4a304e93d6f4f2bdc0ab7_autoChange.m3u8?auth_key=1796153391-0-0-340abd1e1f5c3ef229462cb4cd6da9d2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Greece U17 vs Ecuador U17" tvg-logo="https://media2.16m50.tv/media/club/11047.webp" group-title="truct-tiep live",LIVE Greece U17 vs Ecuador U17 [61']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Greece U17 vs Ecuador U17" tvg-logo="https://media2.16m50.tv/media/club/11047.webp" group-title="truct-tiep live",LIVE Greece U17 vs Ecuador U17 [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/118413857024_725b6e48c6da00a0da845040d12777bd_autoChange.m3u8?auth_key=1796153391-0-0-d14ae1c26b2088e5389eb3fa2d337aa6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Turan Tovuz vs FK Kapaz Ganca" tvg-logo="https://media2.16m50.tv/media/club/704.webp" group-title="truct-tiep live",LIVE Turan Tovuz vs FK Kapaz Ganca [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Turan Tovuz vs FK Kapaz Ganca" tvg-logo="https://media2.16m50.tv/media/club/704.webp" group-title="truct-tiep live",LIVE Turan Tovuz vs FK Kapaz Ganca [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14650801_1e5510c9bcc8959382f751f34cf1e0e9_autoChange.m3u8?auth_key=1796153392-0-0-58033d3531f47b591d566569fe7f3769
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ispartaspor vs Alanyaspor" tvg-logo="https://media2.16m50.tv/media/club/5627.webp" group-title="truct-tiep live",LIVE Ispartaspor vs Alanyaspor [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ispartaspor vs Alanyaspor" tvg-logo="https://media2.16m50.tv/media/club/5627.webp" group-title="truct-tiep live",LIVE Ispartaspor vs Alanyaspor [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14654899_575147bdff6b9a141d3859851db5578d_autoChange.m3u8?auth_key=1796153392-0-0-8eb3fbcc4799e53f6f2d772c85baa40c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dila Gori vs FC Samgurali Tskhaltubo" tvg-logo="https://media2.16m50.tv/media/club/1301.webp" group-title="truct-tiep live",LIVE Dila Gori vs FC Samgurali Tskhaltubo [2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dila Gori vs FC Samgurali Tskhaltubo" tvg-logo="https://media2.16m50.tv/media/club/1301.webp" group-title="truct-tiep live",LIVE Dila Gori vs FC Samgurali Tskhaltubo [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14599330_fd3b849177ee792319753e9567680c92_autoChange.m3u8?auth_key=1796153392-0-0-d5e1c17a5d8e398b7b1dc6479579a212
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Egypt U17 vs Colombia U17" tvg-logo="https://media2.16m50.tv/media/club/9128.webp" group-title="truct-tiep live",LIVE Egypt U17 vs Colombia U17 [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Egypt U17 vs Colombia U17" tvg-logo="https://media2.16m50.tv/media/club/9128.webp" group-title="truct-tiep live",LIVE Egypt U17 vs Colombia U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/77147208_a3d97b3ad8aefe94a8b8f73ca2c061e6_autoChange.m3u8?auth_key=1796153392-0-0-b3387809997fb944cfdcd96d9e6ff43c
