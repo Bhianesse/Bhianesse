@@ -6,7 +6,7 @@ https://live.hztx2020.com/live/14643680_6001560d6514413c383fe9f1c1d53d31_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Bangladesh Police Club vs Mohammedan Dhaka" tvg-logo="https://media2.16m50.tv/media/club/1015.webp" group-title="truct-tiep live",Bangladesh Police Club vs Mohammedan Dhaka [15:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14467013_63344a2c1f380b556654b75cdeacfc9c_autoChange.m3u8?auth_key=1796128068-0-0-c52c4278133ff6fd6730071442ac953f
+https://live.hztx2020.com/live/14467013_63344a2c1f380b556654b75cdeacfc9c_autoChange.m3u8?auth_key=1796128174-0-0-29154e0de53e6f0f7458877618eb53e9
 #EXTINF:-1 tvg-id="" tvg-name="PWD Sports Club vs Dhaka Wanderers" tvg-logo="https://media2.16m50.tv/media/club/1014.webp" group-title="truct-tiep live",PWD Sports Club vs Dhaka Wanderers [15:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
