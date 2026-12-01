@@ -11,10 +11,6 @@ https://live1.hztx2020.com/live/14650800_877aaa105c231d968a81d8405b6106bf_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14654897_73aad2fca852f20191179fbb7fd81f07_autoChange.m3u8?auth_key=1796138464-0-0-834436e46e7d50c6b15d84a832ac6160
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Kashiwa Reysol vs Cong An Ha Noi FC" tvg-logo="https://media2.16m50.tv/media/club/1957.webp" group-title="truct-tiep live",LIVE Kashiwa Reysol vs Cong An Ha Noi FC [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14338900_a5cd6b27c7dcad07f854aa5077d8d062_autoChange.m3u8?auth_key=1796138464-0-0-3662bf8c19dbb108d843fd51d47f6fc5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Faroe Islands Women vs Latvia Women" tvg-logo="https://media2.16m50.tv/media/club/4909.webp" group-title="truct-tiep live",LIVE Faroe Islands Women vs Latvia Women [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,10 +31,6 @@ https://live.hztx2020.com/live/14643677_727be40f9d4609499c24f397088ba8e8_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14246340_eccce0e24e51510f20c56d2c6bae5946_autoChange.m3u8?auth_key=1796138462-0-0-332815e1bf7a1253c587bb4b023d5a79
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Thai Nguyen vs Xuan Thien Phu Tho" tvg-logo="https://media2.16m50.tv/media/club/24865.webp" group-title="truct-tiep live",LIVE Thai Nguyen vs Xuan Thien Phu Tho [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14360454_73a670bbdb64474d15fd088b90969300_autoChange.m3u8?auth_key=1796138462-0-0-f2063a4806a953a61b74097ee669aeb2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hung Yen vs Van Hien University" tvg-logo="https://media2.16m50.tv/media/club/23711.webp" group-title="truct-tiep live",LIVE Hung Yen vs Van Hien University [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
