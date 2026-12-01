@@ -43,15 +43,23 @@ https://live.hztx2020.com/live/14645763_013e8e6285471a29b08acb7268993095_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14246336_5acd187557e36262eade0ab44c3cde30_autoChange.m3u8?auth_key=1796160490-0-0-62492b9c3cd41697ae9642a5d029bd9d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Poland Women vs Ireland Women" tvg-logo="https://media2.16m50.tv/media/club/5109.webp" group-title="truct-tiep live",LIVE Poland Women vs Ireland Women [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Poland Women vs Ireland Women" tvg-logo="https://media2.16m50.tv/media/club/5109.webp" group-title="truct-tiep live",LIVE Poland Women vs Ireland Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14607524_4516a8d187125caa83598ae959034354_autoChange.m3u8?auth_key=1796160490-0-0-a2e527f57adb515287655e5a1b4ffcd1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ironi Tiberias vs Hapoel Ramat Gan" tvg-logo="https://media2.16m50.tv/media/club/4849.webp" group-title="truct-tiep live",LIVE Ironi Tiberias vs Hapoel Ramat Gan [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14034377_07a34cf9f815f6b5b34cfa3ae52e1a6f_autoChange.m3u8?auth_key=1796161375-0-0-2e0f8f70db06bd54548ebf8c4d33e824
+https://live1.hztx2020.com/live/14034377_07a34cf9f815f6b5b34cfa3ae52e1a6f_autoChange.m3u8?auth_key=1796161901-0-0-e230e16040389ae581b4405d6c87d464
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Karabuk Idman vs Konyaspor" tvg-logo="https://media2.16m50.tv/media/club/2511.webp" group-title="truct-tiep live",LIVE Karabuk Idman vs Konyaspor [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654912_7c39d1974d1518d86f99056354489b11_autoChange.m3u8?auth_key=1796161375-0-0-512444867cdf729c3463452b7370b14f
+https://live.hztx2020.com/live/14654912_7c39d1974d1518d86f99056354489b11_autoChange.m3u8?auth_key=1796161901-0-0-a5765410f2963d7d4f330a4dd360f915
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Hapoel Jerusalem vs Hapoel Haifa" tvg-logo="https://media2.16m50.tv/media/club/7152.webp" group-title="truct-tiep live",LIVE Hapoel Jerusalem vs Hapoel Haifa [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14034374_f548d15b67949ffe4a6e13b9f99f90dd_autoChange.m3u8?auth_key=1796161901-0-0-15639593d6fb3d8fc51fa66ea13e1330
+#EXTINF:-1 tvg-id="" tvg-name="LIVE RKC Waalwijk vs SC Cambuur Leeuwarden" tvg-logo="https://media2.16m50.tv/media/club/1626.webp" group-title="truct-tiep live",LIVE RKC Waalwijk vs SC Cambuur Leeuwarden [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14670225_7dc97f061cab22ac4e8416e048114eca_autoChange.m3u8?auth_key=1796161901-0-0-a12ce8799db2697a88b16641cb7497da
