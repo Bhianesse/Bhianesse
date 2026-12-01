@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Papua New Guinea Women vs Chinese Taipei Women" tvg-logo="https://media2.16m50.tv/media/club/1204.webp" group-title="truct-tiep live",LIVE Papua New Guinea Women vs Chinese Taipei Women [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/m2q15i82z2lie76_83820e5d1dfba916e4a1ad41231fc7b0_autoChange.m3u8?auth_key=1796153391-0-0-349f7695ba29e6356a49921cb901f72e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Shamal B vs Umm Salal" tvg-logo="https://media2.16m50.tv/media/club/22400.webp" group-title="truct-tiep live",LIVE Al-Shamal B vs Umm Salal [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -11,11 +7,11 @@ https://live.hztx2020.com/live/14300240_2285b4cd101ddb74c9438587af299fb6_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14706685_8f3e3664df9532f43ac6822f279f8390_autoChange.m3u8?auth_key=1796153391-0-0-a3e0ae501439f40eec0b76dad106d440
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Adalah vs Al-Raed SFC" tvg-logo="https://media2.16m50.tv/media/club/4919.webp" group-title="truct-tiep live",LIVE Al-Adalah vs Al-Raed SFC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Adalah vs Al-Raed SFC" tvg-logo="https://media2.16m50.tv/media/club/4919.webp" group-title="truct-tiep live",LIVE Al-Adalah vs Al-Raed SFC [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14237768_f71567dd83f4a304e93d6f4f2bdc0ab7_autoChange.m3u8?auth_key=1796153391-0-0-340abd1e1f5c3ef229462cb4cd6da9d2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Greece U17 vs Ecuador U17" tvg-logo="https://media2.16m50.tv/media/club/11047.webp" group-title="truct-tiep live",LIVE Greece U17 vs Ecuador U17 [62']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Greece U17 vs Ecuador U17" tvg-logo="https://media2.16m50.tv/media/club/11047.webp" group-title="truct-tiep live",LIVE Greece U17 vs Ecuador U17 [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/118413857024_725b6e48c6da00a0da845040d12777bd_autoChange.m3u8?auth_key=1796153391-0-0-d14ae1c26b2088e5389eb3fa2d337aa6
