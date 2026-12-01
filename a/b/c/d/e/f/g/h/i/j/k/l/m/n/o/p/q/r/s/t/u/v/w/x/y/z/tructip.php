@@ -19,10 +19,6 @@ https://live.hztx2020.com/live/14654897_73aad2fca852f20191179fbb7fd81f07_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14338900_a5cd6b27c7dcad07f854aa5077d8d062_autoChange.m3u8?auth_key=1796135266-0-0-0db3b8ff6abcfefb9b83294a08f97503
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Faroe Islands Women vs Latvia Women" tvg-logo="https://media2.16m50.tv/media/club/4909.webp" group-title="truct-tiep live",LIVE Faroe Islands Women vs Latvia Women [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/jr7owiyllo6sgq0_1d00e5e22866c542fdc03aa168854993_autoChange.m3u8?auth_key=1796137785-0-0-addaf78d018c84436a1b5ac9ef7bf077
 #EXTINF:-1 tvg-id="" tvg-name="LIVE MEG vs Bangalore Dream United FC" tvg-logo="https://media2.16m50.tv/media/club/23689.webp" group-title="truct-tiep live",LIVE MEG vs Bangalore Dream United FC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -31,18 +27,10 @@ https://live.hztx2020.com/live/14643677_727be40f9d4609499c24f397088ba8e8_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14592748_03387dd6ecd1985f1fc36c03977dfef9_autoChange.m3u8?auth_key=1796135267-0-0-65e7d5c8cd88f6c8c899891e05c5a4f7
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Thai Nguyen vs Xuan Thien Phu Tho" tvg-logo="https://media2.16m50.tv/media/club/24865.webp" group-title="truct-tiep live",LIVE Thai Nguyen vs Xuan Thien Phu Tho [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14360454_73a670bbdb64474d15fd088b90969300_autoChange.m3u8?auth_key=1796137786-0-0-65f31e3c398cd652446b8a8ac98f824c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hung Yen vs Van Hien University" tvg-logo="https://media2.16m50.tv/media/club/23711.webp" group-title="truct-tiep live",LIVE Hung Yen vs Van Hien University [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360453_d6c82bd1c08a9cc96d446d909273345c_autoChange.m3u8?auth_key=1796137786-0-0-8711ded4954a129afe19c7eeacfb5a3b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Academico Viseu U23 vs Santa Clara U23" tvg-logo="https://media2.16m50.tv/media/club/7652.webp" group-title="truct-tiep live",LIVE Academico Viseu U23 vs Santa Clara U23 [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14246333_ca7b373ce138cb2613e5a2e5bd3ac257_autoChange.m3u8?auth_key=1796137786-0-0-ea69e1b4c4e342c2a6d3e25fab205e79
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Myanmar Women vs China Hong Kong Women" tvg-logo="https://media2.16m50.tv/media/club/17285.webp" group-title="truct-tiep live",LIVE Myanmar Women vs China Hong Kong Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
