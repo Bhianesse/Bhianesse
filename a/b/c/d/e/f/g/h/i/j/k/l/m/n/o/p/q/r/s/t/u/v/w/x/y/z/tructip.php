@@ -7,6 +7,14 @@ https://live1.hztx2020.com/live/69759iry3d1igk2_74639f21547c6b4dd3e1c1a2eddc968e
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/jr7owiylxo4igq0_fac7055ce58615acd3e6444a1f8f3ee5_autoChange.m3u8?auth_key=1796156978-0-0-e606845a3d3e8bb403c6122364577941
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ispartaspor vs Alanyaspor" tvg-logo="https://media2.16m50.tv/media/club/5627.webp" group-title="truct-tiep live",LIVE Ispartaspor vs Alanyaspor [67']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/ezk96ijnjjmh1kn_88183e64cd66b216c9ae01d2fb8cf1f0_autoChange.m3u8?auth_key=1796156978-0-0-67cd0a1037452f0564372b71eea92fe4
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dila Gori vs FC Samgurali Tskhaltubo" tvg-logo="https://media2.16m50.tv/media/club/1301.webp" group-title="truct-tiep live",LIVE Dila Gori vs FC Samgurali Tskhaltubo [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/8lk2dirxg5niz73_f42be7f37180f8f2ad3ee8ee250c6cda_autoChange.m3u8?auth_key=1796156978-0-0-7d61f22e72ef0965b9f7dade813201b8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Egypt U17 vs Colombia U17" tvg-logo="https://media2.16m50.tv/media/club/9128.webp" group-title="truct-tiep live",LIVE Egypt U17 vs Colombia U17 [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,6 +43,10 @@ https://live.hztx2020.com/live/34kgmigy25mueko_2ddbefb6f1624c185642b826acf26c56_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14607530_374a15c09cf6e0944ee41a04765916d0_autoChange.m3u8?auth_key=1796156998-0-0-74c20766938bfb26e7574e0cfa32148f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Busaiteen vs Al-Budaiya" tvg-logo="https://media2.16m50.tv/media/club/7144.webp" group-title="truct-tiep live",LIVE Busaiteen vs Al-Budaiya [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14720187_f95b1269b83417a4655b53d7e5e83d85_autoChange.m3u8?auth_key=1796156999-0-0-3af6fcf3970249c41e7bf8d12640a4b7
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Buri vs Isa Town" tvg-logo="https://media2.16m50.tv/media/club/7528.webp" group-title="truct-tiep live",LIVE Buri vs Isa Town [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -43,6 +55,10 @@ https://live2.hztx2020.com/live/14720186_db62862776faf6f95a5b7c6882ebc728_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/77369164_f9db2a5d920f70c0eadc88162a118bbd_autoChange.m3u8?auth_key=1796156998-0-0-b0f58543652852a723fd60faa4b85959
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Uzbekistan Women vs Ghana Women" tvg-logo="https://media2.16m50.tv/media/club/1003.webp" group-title="truct-tiep live",LIVE Uzbekistan Women vs Ghana Women [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/zrkn6i1m4myswql_781187b569c8fb2471523ff8b0fc1051_autoChange.m3u8?auth_key=1796157464-0-0-c0972a2acda53d388173932d599a64d6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Finland Women vs Italy Women" tvg-logo="https://media2.16m50.tv/media/club/3011.webp" group-title="truct-tiep live",LIVE Finland Women vs Italy Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
