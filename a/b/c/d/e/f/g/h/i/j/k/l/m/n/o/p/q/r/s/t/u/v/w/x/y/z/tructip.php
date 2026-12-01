@@ -7,10 +7,6 @@ https://live1.hztx2020.com/live/oj7x9imwrv2f47g_ab6fdd74b3e5f98f8896f538e4dfa0f9
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/34kgmigy25mueko_2ddbefb6f1624c185642b826acf26c56_autoChange.m3u8?auth_key=1796156978-0-0-03d1fd526988fb79128ce3a20eaf797f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Slovenia Women vs Netherlands Women" tvg-logo="https://media2.16m50.tv/media/club/4826.webp" group-title="truct-tiep live",LIVE Slovenia Women vs Netherlands Women [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14607530_374a15c09cf6e0944ee41a04765916d0_autoChange.m3u8?auth_key=1796156998-0-0-74c20766938bfb26e7574e0cfa32148f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Busaiteen vs Al-Budaiya" tvg-logo="https://media2.16m50.tv/media/club/7144.webp" group-title="truct-tiep live",LIVE Busaiteen vs Al-Budaiya [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -51,7 +47,3 @@ https://live.hztx2020.com/live/14645763_013e8e6285471a29b08acb7268993095_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14246336_5acd187557e36262eade0ab44c3cde30_autoChange.m3u8?auth_key=1796159489-0-0-3cbf6cce0bc1dfcc6d4327b58f8ea643
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Poland Women vs Ireland Women" tvg-logo="https://media2.16m50.tv/media/club/5109.webp" group-title="truct-tiep live",LIVE Poland Women vs Ireland Women [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14607524_4516a8d187125caa83598ae959034354_autoChange.m3u8?auth_key=1796159489-0-0-849ccb6b329f4e4df627ce772000a8db
