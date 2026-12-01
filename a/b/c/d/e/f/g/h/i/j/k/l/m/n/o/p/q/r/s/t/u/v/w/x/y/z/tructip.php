@@ -35,10 +35,6 @@ https://live.hztx2020.com/live/14592748_03387dd6ecd1985f1fc36c03977dfef9_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14246340_eccce0e24e51510f20c56d2c6bae5946_autoChange.m3u8?auth_key=1796138462-0-0-332815e1bf7a1253c587bb4b023d5a79
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Thai Nguyen vs Xuan Thien Phu Tho" tvg-logo="https://media2.16m50.tv/media/club/24865.webp" group-title="truct-tiep live",LIVE Thai Nguyen vs Xuan Thien Phu Tho [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14360454_73a670bbdb64474d15fd088b90969300_autoChange.m3u8?auth_key=1796138462-0-0-f2063a4806a953a61b74097ee669aeb2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hung Yen vs Van Hien University" tvg-logo="https://media2.16m50.tv/media/club/23711.webp" group-title="truct-tiep live",LIVE Hung Yen vs Van Hien University [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
