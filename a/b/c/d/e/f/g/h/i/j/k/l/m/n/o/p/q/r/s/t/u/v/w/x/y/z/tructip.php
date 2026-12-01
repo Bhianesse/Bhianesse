@@ -11,11 +11,15 @@ https://live.hztx2020.com/live/14360453_d6c82bd1c08a9cc96d446d909273345c_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14246333_ca7b373ce138cb2613e5a2e5bd3ac257_autoChange.m3u8?auth_key=1796142584-0-0-ad6bc8213672cfe2ee2e417aa0c800d6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Maritimo U23 vs Farense U23" tvg-logo="https://media2.16m50.tv/media/club/779.webp" group-title="truct-tiep live",LIVE Maritimo U23 vs Farense U23 [67']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Jiang Su Yonglian Women vs Wuhan Nữ" tvg-logo="https://media2.16m50.tv/media/club/28278.webp" group-title="truct-tiep live",LIVE Jiang Su Yonglian Women vs Wuhan Nữ [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14246338_d2beb7e3af9682b14534596cef7f8950_autoChange.m3u8?auth_key=1796142584-0-0-d96b4d2c79c9681cb240feaf5a074104
-#EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Albania Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Albania Women [Đang đá]
+https://live2.hztx2020.com/live/14683569_2a86f4395e38ce140259fa72fa86c6b3_autoChange.m3u8?auth_key=1796143306-0-0-d4457566afb3d011c5cf5588b5d5bbaa
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Shandong Nữ vs Shanghai Nữ" tvg-logo="https://media2.16m50.tv/media/club/27897.webp" group-title="truct-tiep live",LIVE Shandong Nữ vs Shanghai Nữ [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14683570_076783f1b694f643bcf0347cf0d6bfea_autoChange.m3u8?auth_key=1796143306-0-0-fbf8e12b6474adee3a5da6a200135081
+#EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Albania Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Albania Women [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14693030_e66d575a365120299f15abcb93ed325f_autoChange.m3u8?auth_key=1796142583-0-0-6dd5c1a79e82c62261fe4ce68189cbab
@@ -63,7 +67,7 @@ https://live2.hztx2020.com/live/77147214_7a7fd803e691689d87818c3c4bc1e6d8_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14654896_a82b4a797cac628475b5c261e7116254_autoChange.m3u8?auth_key=1796142584-0-0-e3b45459bc1dd85684632362d48a52e1
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Mali U17 vs Dominican Republic U17" tvg-logo="https://media2.16m50.tv/media/club/15898.webp" group-title="truct-tiep live",LIVE Mali U17 vs Dominican Republic U17 [-2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Mali U17 vs Dominican Republic U17" tvg-logo="https://media2.16m50.tv/media/club/15898.webp" group-title="truct-tiep live",LIVE Mali U17 vs Dominican Republic U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77147206_a7b349918daf34d7c767ddd616293183_autoChange.m3u8?auth_key=1796142584-0-0-10424281e54649205f8c1a86ab8b996f
