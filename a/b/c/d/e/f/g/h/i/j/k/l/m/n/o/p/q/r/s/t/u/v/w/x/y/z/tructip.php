@@ -11,10 +11,6 @@ https://live1.hztx2020.com/live/14629798_c9eb8a0e94b57010d506002051889fb0_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14603004_28db79e4fac0ab882ada8098e0c926e9_autoChange.m3u8?auth_key=1796142583-0-0-e4698dc188635542caac3efce674a696
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Isenmulang Kalteng vs Rans Nusantara FC" tvg-logo="https://media2.16m50.tv/media/club/22516.webp" group-title="truct-tiep live",LIVE Isenmulang Kalteng vs Rans Nusantara FC [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14603007_78e8d5e63f969bb202c5e499744983af_autoChange.m3u8?auth_key=1796142583-0-0-f2f8118a187d49b70e27f1f4ffce4674
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Johor Darul Ta'zim FC vs Daejeon Hana Citizen" tvg-logo="https://media2.16m50.tv/media/club/7705.webp" group-title="truct-tiep live",LIVE Johor Darul Ta'zim FC vs Daejeon Hana Citizen [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -27,7 +23,7 @@ https://live.hztx2020.com/live/14338904_7f50e53dc7bb5be492496fca0d788a90_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14338903_ede03bf05e0681e9558a5b5e22a0cf6a_autoChange.m3u8?auth_key=1796142584-0-0-40ff31085434e374dc16c2bd9483054b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Tai vs Al-Jabalain" tvg-logo="https://media2.16m50.tv/media/club/7175.webp" group-title="truct-tiep live",LIVE Al-Tai vs Al-Jabalain [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Tai vs Al-Jabalain" tvg-logo="https://media2.16m50.tv/media/club/7175.webp" group-title="truct-tiep live",LIVE Al-Tai vs Al-Jabalain [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14237769_0fb43f502345fe3cb2ce5d5c3e989fb3_autoChange.m3u8?auth_key=1796142539-0-0-ffdfce000e87a16ab70adda1724641e4
@@ -43,19 +39,11 @@ https://live4.hztx2020.com/live/14237773_6660127f4cc1b3618b450fcca9615c33_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/77147214_7a7fd803e691689d87818c3c4bc1e6d8_autoChange.m3u8?auth_key=1796142584-0-0-75c49acb961d70e8d656a6bba07d10d8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Gaziantep Futbol Kulübü vs Aliaga Futbol" tvg-logo="https://media2.16m50.tv/media/club/22236.webp" group-title="truct-tiep live",LIVE Gaziantep Futbol Kulübü vs Aliaga Futbol [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654896_a82b4a797cac628475b5c261e7116254_autoChange.m3u8?auth_key=1796142584-0-0-e3b45459bc1dd85684632362d48a52e1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mali U17 vs Dominican Republic U17" tvg-logo="https://media2.16m50.tv/media/club/15898.webp" group-title="truct-tiep live",LIVE Mali U17 vs Dominican Republic U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/77147206_a7b349918daf34d7c767ddd616293183_autoChange.m3u8?auth_key=1796142584-0-0-10424281e54649205f8c1a86ab8b996f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Turkiye Women vs Cameroon Women" tvg-logo="https://media2.16m50.tv/media/club/4974.webp" group-title="truct-tiep live",LIVE Turkiye Women vs Cameroon Women [2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE South Korea U17 vs Japan U17" tvg-logo="https://media2.16m50.tv/media/club/11324.webp" group-title="truct-tiep live",LIVE South Korea U17 vs Japan U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/34kgmigyv2pieko_66eb4f72f3e080e2e61ade491bfc95a0_autoChange.m3u8?auth_key=1796145229-0-0-521d994e783c07480d3dfb3a176aa02c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE South Korea U17 vs Japan U17" tvg-logo="https://media2.16m50.tv/media/club/11324.webp" group-title="truct-tiep live",LIVE South Korea U17 vs Japan U17 [-1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/77147200_7bf499a25ce2925b3ca71016ddb9fd33_autoChange.m3u8?auth_key=1796145228-0-0-e5cc61f13f8cbc79632228bee14335d3
+https://live.hztx2020.com/live/77147200_7bf499a25ce2925b3ca71016ddb9fd33_autoChange.m3u8?auth_key=1796145463-0-0-b34a59881d501b7e12b060d8c4b4cda4
