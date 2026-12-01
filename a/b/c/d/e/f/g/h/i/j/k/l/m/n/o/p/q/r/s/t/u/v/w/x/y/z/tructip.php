@@ -74,8 +74,8 @@ https://live1.hztx2020.com/live/77147206_a7b349918daf34d7c767ddd616293183_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Chanmari FC vs Mohammedan SC" tvg-logo="https://media2.16m50.tv/media/club/3389.webp" group-title="truct-tiep live",Chanmari FC vs Mohammedan SC [20:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14592749_78495edd99ebb762641941a0fdbb9ee0_autoChange.m3u8?auth_key=1796144128-0-0-9cfc619455989072f30bd0b75fb6fad6
+https://live1.hztx2020.com/live/14592749_78495edd99ebb762641941a0fdbb9ee0_autoChange.m3u8?auth_key=1796144263-0-0-7772c46339be62b193f7c2d9d574da93
 #EXTINF:-1 tvg-id="" tvg-name="South Korea U17 vs Japan U17" tvg-logo="https://media2.16m50.tv/media/club/11324.webp" group-title="truct-tiep live",South Korea U17 vs Japan U17 [20:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/77147200_7bf499a25ce2925b3ca71016ddb9fd33_autoChange.m3u8?auth_key=1796144128-0-0-afbb901ee6a6f895a46e3792375f1cb3
+https://live.hztx2020.com/live/77147200_7bf499a25ce2925b3ca71016ddb9fd33_autoChange.m3u8?auth_key=1796144263-0-0-68fb68fac49f5b32f237621b5ff0cb35
