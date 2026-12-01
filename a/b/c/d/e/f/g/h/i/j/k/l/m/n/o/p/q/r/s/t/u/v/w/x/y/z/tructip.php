@@ -3,22 +3,14 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14246340_eccce0e24e51510f20c56d2c6bae5946_autoChange.m3u8?auth_key=1796142584-0-0-09a0604491fe1d5a501453abba3543a6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Thai Nguyen vs Xuan Thien Phu Tho" tvg-logo="https://media2.16m50.tv/media/club/24865.webp" group-title="truct-tiep live",LIVE Thai Nguyen vs Xuan Thien Phu Tho [63']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Jiang Su Yonglian Women vs Wuhan Nữ" tvg-logo="https://media2.16m50.tv/media/club/28278.webp" group-title="truct-tiep live",LIVE Jiang Su Yonglian Women vs Wuhan Nữ [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14360454_73a670bbdb64474d15fd088b90969300_autoChange.m3u8?auth_key=1796143887-0-0-02d70df41e801fffb852df717962f0d2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hung Yen vs Van Hien University" tvg-logo="https://media2.16m50.tv/media/club/23711.webp" group-title="truct-tiep live",LIVE Hung Yen vs Van Hien University [67']
+https://live2.hztx2020.com/live/14683569_2a86f4395e38ce140259fa72fa86c6b3_autoChange.m3u8?auth_key=1796144263-0-0-5d694ee4e615f76bf9b3b1842de5778a
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Shandong Nữ vs Shanghai Nữ" tvg-logo="https://media2.16m50.tv/media/club/27897.webp" group-title="truct-tiep live",LIVE Shandong Nữ vs Shanghai Nữ [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360453_d6c82bd1c08a9cc96d446d909273345c_autoChange.m3u8?auth_key=1796142584-0-0-7d5c63c3f6a4802f7c500457b1f8eeee
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Academico Viseu U23 vs Santa Clara U23" tvg-logo="https://media2.16m50.tv/media/club/7652.webp" group-title="truct-tiep live",LIVE Academico Viseu U23 vs Santa Clara U23 [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14246333_ca7b373ce138cb2613e5a2e5bd3ac257_autoChange.m3u8?auth_key=1796142584-0-0-ad6bc8213672cfe2ee2e417aa0c800d6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Maritimo U23 vs Farense U23" tvg-logo="https://media2.16m50.tv/media/club/779.webp" group-title="truct-tiep live",LIVE Maritimo U23 vs Farense U23 [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14246338_d2beb7e3af9682b14534596cef7f8950_autoChange.m3u8?auth_key=1796142584-0-0-d96b4d2c79c9681cb240feaf5a074104
+https://live3.hztx2020.com/live/14683570_076783f1b694f643bcf0347cf0d6bfea_autoChange.m3u8?auth_key=1796144263-0-0-50825d763dd6b66e09ff1fbb91239636
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Albania Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Albania Women [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -47,7 +39,7 @@ https://live.hztx2020.com/live/14338904_7f50e53dc7bb5be492496fca0d788a90_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14338903_ede03bf05e0681e9558a5b5e22a0cf6a_autoChange.m3u8?auth_key=1796142584-0-0-40ff31085434e374dc16c2bd9483054b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Tai vs Al-Jabalain" tvg-logo="https://media2.16m50.tv/media/club/7175.webp" group-title="truct-tiep live",LIVE Al-Tai vs Al-Jabalain [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Tai vs Al-Jabalain" tvg-logo="https://media2.16m50.tv/media/club/7175.webp" group-title="truct-tiep live",LIVE Al-Tai vs Al-Jabalain [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14237769_0fb43f502345fe3cb2ce5d5c3e989fb3_autoChange.m3u8?auth_key=1796142539-0-0-ffdfce000e87a16ab70adda1724641e4
