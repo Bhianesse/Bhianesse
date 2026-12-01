@@ -3,6 +3,10 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14592748_03387dd6ecd1985f1fc36c03977dfef9_autoChange.m3u8?auth_key=1796138461-0-0-33127f28abdc3014588bcb5f20065132
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Myanmar Women vs China Hong Kong Women" tvg-logo="https://media2.16m50.tv/media/club/17285.webp" group-title="truct-tiep live",LIVE Myanmar Women vs China Hong Kong Women [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14693035_4028942d943bd819cb0e209601dbe1f2_autoChange.m3u8?auth_key=1796138461-0-0-aa935391f127e8971e61b3684ad4d056
 #EXTINF:-1 tvg-id="" tvg-name="LIVE MEG vs Bangalore Dream United FC" tvg-logo="https://media2.16m50.tv/media/club/23689.webp" group-title="truct-tiep live",LIVE MEG vs Bangalore Dream United FC [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,7 +27,11 @@ https://live.hztx2020.com/live/14360453_d6c82bd1c08a9cc96d446d909273345c_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14246333_ca7b373ce138cb2613e5a2e5bd3ac257_autoChange.m3u8?auth_key=1796138462-0-0-ff031499cb55404680850305708c4148
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Maritimo U23 vs Farense U23" tvg-logo="https://media2.16m50.tv/media/club/779.webp" group-title="truct-tiep live",LIVE Maritimo U23 vs Farense U23 [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14246338_d2beb7e3af9682b14534596cef7f8950_autoChange.m3u8?auth_key=1796138462-0-0-3bbc46e12a48ae752415cbce056b39ff
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Albania Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Albania Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14693030_e66d575a365120299f15abcb93ed325f_autoChange.m3u8?auth_key=1796140895-0-0-c1372e5db3f3af30e6744ed5f2b7a742
+https://live.hztx2020.com/live/14693030_e66d575a365120299f15abcb93ed325f_autoChange.m3u8?auth_key=1796141033-0-0-1d1c79f9d567042344f0c2dfbf10ffb6
