@@ -7,6 +7,10 @@ https://live.hztx2020.com/live/ezk96ij0pxoa1kn_2a254afdc3a4a5f841ef43ecfb69f669_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14338901_a01032e57a60347fdcc9562ac95d900a_autoChange.m3u8?auth_key=1796135266-0-0-43479ca1a2d2f878d18c781df34eb080
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Vissel Kobe vs Newcastle Jets" tvg-logo="https://media2.16m50.tv/media/club/7703.webp" group-title="truct-tiep live",LIVE Vissel Kobe vs Newcastle Jets [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14576771_09f567f53b1395a143716131d9292445_autoChange.m3u8?auth_key=1796135266-0-0-ab84ebace5e29320651e9a36d7cb926d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Karvan Evlakh vs Zira FK" tvg-logo="https://media2.16m50.tv/media/club/2566.webp" group-title="truct-tiep live",LIVE Karvan Evlakh vs Zira FK [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
