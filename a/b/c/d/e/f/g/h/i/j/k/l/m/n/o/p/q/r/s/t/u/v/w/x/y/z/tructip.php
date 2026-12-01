@@ -11,14 +11,10 @@ https://live.hztx2020.com/live/14360453_d6c82bd1c08a9cc96d446d909273345c_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14246333_ca7b373ce138cb2613e5a2e5bd3ac257_autoChange.m3u8?auth_key=1796142584-0-0-ad6bc8213672cfe2ee2e417aa0c800d6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jiang Su Yonglian Women vs Wuhan Nữ" tvg-logo="https://media2.16m50.tv/media/club/28278.webp" group-title="truct-tiep live",LIVE Jiang Su Yonglian Women vs Wuhan Nữ [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Maritimo U23 vs Farense U23" tvg-logo="https://media2.16m50.tv/media/club/779.webp" group-title="truct-tiep live",LIVE Maritimo U23 vs Farense U23 [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14683569_2a86f4395e38ce140259fa72fa86c6b3_autoChange.m3u8?auth_key=1796143306-0-0-d4457566afb3d011c5cf5588b5d5bbaa
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Shandong Nữ vs Shanghai Nữ" tvg-logo="https://media2.16m50.tv/media/club/27897.webp" group-title="truct-tiep live",LIVE Shandong Nữ vs Shanghai Nữ [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14683570_076783f1b694f643bcf0347cf0d6bfea_autoChange.m3u8?auth_key=1796143306-0-0-fbf8e12b6474adee3a5da6a200135081
+https://live3.hztx2020.com/live/14246338_d2beb7e3af9682b14534596cef7f8950_autoChange.m3u8?auth_key=1796142584-0-0-d96b4d2c79c9681cb240feaf5a074104
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Albania Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Albania Women [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
