@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14629798_c9eb8a0e94b57010d506002051889fb0_autoChange.m3u8?auth_key=1796146184-0-0-17aba3c5300dcea8f6a1e5ba47904cee
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Isenmulang Kalteng vs Rans Nusantara FC" tvg-logo="https://media2.16m50.tv/media/club/22516.webp" group-title="truct-tiep live",LIVE Isenmulang Kalteng vs Rans Nusantara FC [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14603007_78e8d5e63f969bb202c5e499744983af_autoChange.m3u8?auth_key=1796146184-0-0-a998c67d0a4a6f61982e6f12439704c9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Johor Darul Ta'zim FC vs Daejeon Hana Citizen" tvg-logo="https://media2.16m50.tv/media/club/7705.webp" group-title="truct-tiep live",LIVE Johor Darul Ta'zim FC vs Daejeon Hana Citizen [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,14 +11,6 @@ https://live2.hztx2020.com/live/14338905_875ae728d3e312a08e83c2e94027a111_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14338904_7f50e53dc7bb5be492496fca0d788a90_autoChange.m3u8?auth_key=1796146185-0-0-5bae0fd10ce5ba01a3812025a6fd4f96
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Beijing Guoan vs Ratchaburi FC" tvg-logo="https://media2.16m50.tv/media/club/5741.webp" group-title="truct-tiep live",LIVE Beijing Guoan vs Ratchaburi FC [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14338903_ede03bf05e0681e9558a5b5e22a0cf6a_autoChange.m3u8?auth_key=1796146185-0-0-afb8d9c7b19aee145e54f94e524c42cd
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Tai vs Al-Jabalain" tvg-logo="https://media2.16m50.tv/media/club/7175.webp" group-title="truct-tiep live",LIVE Al-Tai vs Al-Jabalain [71']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14237769_0fb43f502345fe3cb2ce5d5c3e989fb3_autoChange.m3u8?auth_key=1796147862-0-0-5306f2d73477fb35b8d498d14f16e753
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Bukayriyah vs Al Ula FC" tvg-logo="https://media2.16m50.tv/media/club/4918.webp" group-title="truct-tiep live",LIVE Al Bukayriyah vs Al Ula FC [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -58,4 +46,4 @@ https://live.hztx2020.com/live/118308417792_116b4246559f64182a7ed6b7a73a8831_aut
 #EXTINF:-1 tvg-id="" tvg-name="Papua New Guinea Women vs Chinese Taipei Women" tvg-logo="https://media2.16m50.tv/media/club/1204.webp" group-title="truct-tiep live",Papua New Guinea Women vs Chinese Taipei Women [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/m2q15i82z2lie76_83820e5d1dfba916e4a1ad41231fc7b0_autoChange.m3u8?auth_key=1796147862-0-0-c3aa5c3b609110a5f3c7c25506d95799
+https://live.hztx2020.com/live/m2q15i82z2lie76_83820e5d1dfba916e4a1ad41231fc7b0_autoChange.m3u8?auth_key=1796147981-0-0-c06a9c57f4f2d27cc36cd60a0a0b20e0
