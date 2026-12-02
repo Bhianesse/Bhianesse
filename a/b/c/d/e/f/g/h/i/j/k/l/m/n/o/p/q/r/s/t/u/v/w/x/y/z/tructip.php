@@ -42,4 +42,8 @@ https://live.hztx2020.com/live/14629802_fb457f9473da612d78c76a3afb0fbdaa_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Karmiotissa Polemidion vs APOEL Nicosia" tvg-logo="https://media2.16m50.tv/media/club/3476.webp" group-title="truct-tiep live",LIVE Karmiotissa Polemidion vs APOEL Nicosia [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14216006_80c70b11f42de59fe3058e970b6eff03_autoChange.m3u8?auth_key=1796243971-0-0-4ea9bf5075b04cbbbf5b63408042f9e4
+https://live.hztx2020.com/live/14216006_80c70b11f42de59fe3058e970b6eff03_autoChange.m3u8?auth_key=1796244339-0-0-febf4cb29ce10044ec03edfadc2066b0
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Portugal U19 Women vs Turkiye U19 Women" tvg-logo="https://media2.16m50.tv/media/club/1270.webp" group-title="truct-tiep live",LIVE Portugal U19 Women vs Turkiye U19 Women [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14443667_7c6a678c9923ea70488ad2498448c579_autoChange.m3u8?auth_key=1796243304-0-0-d174055b1eccf9644fa74fabf061763c
