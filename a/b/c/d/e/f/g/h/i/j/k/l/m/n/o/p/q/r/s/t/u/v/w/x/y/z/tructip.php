@@ -15,15 +15,15 @@ https://live.hztx2020.com/live/14756761_fa66596bdcf7cc893289a724da1b1261_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14756762_48706773138e018e49de6c78224b19d6_autoChange.m3u8?auth_key=1796218188-0-0-9bfc1a3b278d6897858184ff298dbcc0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE PSIM Yogyakarta vs Persikad Depok" tvg-logo="https://media2.16m50.tv/media/club/8.webp" group-title="truct-tiep live",LIVE PSIM Yogyakarta vs Persikad Depok [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE PSIM Yogyakarta vs Persikad Depok" tvg-logo="https://media2.16m50.tv/media/club/8.webp" group-title="truct-tiep live",LIVE PSIM Yogyakarta vs Persikad Depok [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14603000_33bf233b3f3c9a3b5a84a32d3df8eafd_autoChange.m3u8?auth_key=1796218188-0-0-31092d5e899bcc9a872a0dd006098482
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Indonesia Women vs Bhutan Women" tvg-logo="https://media2.16m50.tv/media/club/14076.webp" group-title="truct-tiep live",LIVE Indonesia Women vs Bhutan Women [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Indonesia Women vs Bhutan Women" tvg-logo="https://media2.16m50.tv/media/club/14076.webp" group-title="truct-tiep live",LIVE Indonesia Women vs Bhutan Women [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/63kv9i6jm9lbx7e_951bf9d1f512fef67ea6fcad98be3ff8_autoChange.m3u8?auth_key=1796218188-0-0-43da44a93f967f81e01df2eadc29045d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Australia Women vs Colombia Women" tvg-logo="https://media2.16m50.tv/media/club/692.webp" group-title="truct-tiep live",LIVE Australia Women vs Colombia Women [3']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Australia Women vs Colombia Women" tvg-logo="https://media2.16m50.tv/media/club/692.webp" group-title="truct-tiep live",LIVE Australia Women vs Colombia Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14554675_fe25acb532fd3cb7873cab9dfb214813_autoChange.m3u8?auth_key=1796218188-0-0-5d5de228128d26de56ff0da271b5c672
