@@ -34,28 +34,28 @@ https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FK Gilan Gabala vs Shahdagh Qusar" tvg-logo="https://media2.16m50.tv/media/club/775.webp" group-title="truct-tiep live",LIVE FK Gilan Gabala vs Shahdagh Qusar [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14629797_f85cf1b503a0348607349a44a9662a50_autoChange.m3u8?auth_key=1796228606-0-0-de0273c2e1ce2179dde81a0f6819bf64
+https://live1.hztx2020.com/live/14629797_f85cf1b503a0348607349a44a9662a50_autoChange.m3u8?auth_key=1796228869-0-0-bdf8bc787b36179f778bb7a675e072bd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Slavonija Pozega vs Hajduk Split" tvg-logo="https://media2.16m50.tv/media/club/20974.webp" group-title="truct-tiep live",LIVE Slavonija Pozega vs Hajduk Split [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14520343_93a2311fa16b50003fc77e9e296a40ac_autoChange.m3u8?auth_key=1796228606-0-0-f57e1670604bfaf4b4e8d606956d5413
+https://live.hztx2020.com/live/14520343_93a2311fa16b50003fc77e9e296a40ac_autoChange.m3u8?auth_key=1796228744-0-0-7e7816fee8e40261b3ebfeb702e15800
 #EXTINF:-1 tvg-id="" tvg-name="LIVE BSK Banja Luka vs NK Siroki Brijeg" tvg-logo="https://media2.16m50.tv/media/club/2890.webp" group-title="truct-tiep live",LIVE BSK Banja Luka vs NK Siroki Brijeg [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14367976_e417157902bf29146789202c7f276fe3_autoChange.m3u8?auth_key=1796228606-0-0-75eb830fc11b04ef59c4a1728c7cd3a6
+https://live.hztx2020.com/live/14367976_e417157902bf29146789202c7f276fe3_autoChange.m3u8?auth_key=1796228744-0-0-9135551956ba9ee6822564047ef886ff
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Neftci Baku vs Safa Baku" tvg-logo="https://media2.16m50.tv/media/club/7506.webp" group-title="truct-tiep live",LIVE FC Neftci Baku vs Safa Baku [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14629796_db03fd609a27c0ebdba4509c80be0af4_autoChange.m3u8?auth_key=1796228606-0-0-abfd8f1d7bc65f2ee9cee0efff66276f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sloven Ruma vs Crvena Zvezda" tvg-logo="https://media2.16m50.tv/media/club/22440.webp" group-title="truct-tiep live",LIVE Sloven Ruma vs Crvena Zvezda [3']
+https://live.hztx2020.com/live/14629796_db03fd609a27c0ebdba4509c80be0af4_autoChange.m3u8?auth_key=1796228869-0-0-2589ab90a71be0b5c833009584e46b54
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sloven Ruma vs Crvena Zvezda" tvg-logo="https://media2.16m50.tv/media/club/22440.webp" group-title="truct-tiep live",LIVE Sloven Ruma vs Crvena Zvezda [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14733080_f77ee0c16584ab710238baefc5b56017_autoChange.m3u8?auth_key=1796228607-0-0-7d9dda81b6970f1ef860124f06d321a6
+https://live.hztx2020.com/live/14733080_f77ee0c16584ab710238baefc5b56017_autoChange.m3u8?auth_key=1796228869-0-0-f0b3d6958f0666b7a609458f387c6974
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Port FC vs Kashima Antlers" tvg-logo="https://media2.16m50.tv/media/club/1119.webp" group-title="truct-tiep live",LIVE Port FC vs Kashima Antlers [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14338907_a616cbebd90178de910a5372f6996362_autoChange.m3u8?auth_key=1796228607-0-0-be15ad001080c1c20c47bab93f7933e9
+https://live.hztx2020.com/live/14338907_a616cbebd90178de910a5372f6996362_autoChange.m3u8?auth_key=1796228870-0-0-7c7b87cf16808f3b405ac9f6bdb5e81a
 #EXTINF:-1 tvg-id="" tvg-name="KF Laci vs FC Dinamo City" tvg-logo="https://media2.16m50.tv/media/club/3387.webp" group-title="truct-tiep live",KF Laci vs FC Dinamo City [19:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14163068_323253f7f7af55dfcc773389fea4b27e_autoChange.m3u8?auth_key=1796228608-0-0-7408000f17dceda96bddcf353f3db8c5
+https://live2.hztx2020.com/live/14163068_323253f7f7af55dfcc773389fea4b27e_autoChange.m3u8?auth_key=1796228745-0-0-1900cd9c07f2af95a797b0570eb43d8d
