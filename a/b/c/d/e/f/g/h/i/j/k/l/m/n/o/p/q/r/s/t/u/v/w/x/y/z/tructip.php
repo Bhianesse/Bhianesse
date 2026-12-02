@@ -50,4 +50,4 @@ https://live.hztx2020.com/live/14627053_f467e83964f0e71246ed964fdddfbcc4_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Batman Petrolspor vs Yesilyurt Belediyespor" tvg-logo="https://media2.16m50.tv/media/club/7706.webp" group-title="truct-tiep live",LIVE Batman Petrolspor vs Yesilyurt Belediyespor [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654891_d82a0e333cfba5640684e821425758f1_autoChange.m3u8?auth_key=1796222508-0-0-d92b866e554198ddc94e571a1640da2c
+https://live.hztx2020.com/live/14654891_d82a0e333cfba5640684e821425758f1_autoChange.m3u8?auth_key=1796222615-0-0-b5b613b52308914752b09f562c88e972
