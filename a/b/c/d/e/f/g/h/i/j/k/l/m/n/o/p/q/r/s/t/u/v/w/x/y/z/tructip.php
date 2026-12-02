@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Kandal United vs Preah Sihanouk" tvg-logo="https://media2.16m50.tv/media/club/28358.webp" group-title="truct-tiep live",LIVE Kandal United vs Preah Sihanouk [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14756761_fa66596bdcf7cc893289a724da1b1261_autoChange.m3u8?auth_key=1796218188-0-0-e94e268c1210c2352ede9c6c98e2ba51
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Lion King FC vs Koh Kong" tvg-logo="https://media2.16m50.tv/media/club/28359.webp" group-title="truct-tiep live",LIVE Lion King FC vs Koh Kong [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14756762_48706773138e018e49de6c78224b19d6_autoChange.m3u8?auth_key=1796218188-0-0-9bfc1a3b278d6897858184ff298dbcc0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSIM Yogyakarta vs Persikad Depok" tvg-logo="https://media2.16m50.tv/media/club/8.webp" group-title="truct-tiep live",LIVE PSIM Yogyakarta vs Persikad Depok [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -26,36 +18,36 @@ https://live.hztx2020.com/live/14603001_760ffb585e047a2ba56c6874ec751fd5_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Daegu Football Club vs Hwaseong FC" tvg-logo="https://media2.16m50.tv/media/club/2158.webp" group-title="truct-tiep live",LIVE Daegu Football Club vs Hwaseong FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14756307_664702736479614e526a552ad4b52666_autoChange.m3u8?auth_key=1796220827-0-0-9280411e26f98a958244dbe24019e02a
+https://live2.hztx2020.com/live/14756307_664702736479614e526a552ad4b52666_autoChange.m3u8?auth_key=1796220940-0-0-7e96a6f9b0d46af2926a4d5b372100b9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Seoul E-Land FC vs Busan I Park" tvg-logo="https://media2.16m50.tv/media/club/1990.webp" group-title="truct-tiep live",LIVE Seoul E-Land FC vs Busan I Park [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14756308_ac0c5759d912b0e83bded80e7881ce41_autoChange.m3u8?auth_key=1796220827-0-0-79fef3173acc3146aebae83afba0a1d4
+https://live1.hztx2020.com/live/14756308_ac0c5759d912b0e83bded80e7881ce41_autoChange.m3u8?auth_key=1796220940-0-0-e0b795dbf36fe2a6b792e3209ba55657
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Seoul vs Melbourne Victory" tvg-logo="https://media2.16m50.tv/media/club/21857.webp" group-title="truct-tiep live",LIVE FC Seoul vs Melbourne Victory [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14346285_f7f2e35ad60d36a11c20d729d3835b6f_autoChange.m3u8?auth_key=1796220827-0-0-587a0f4d479b38c92e3b00e0306bcdb2
+https://live5.hztx2020.com/live/14346285_f7f2e35ad60d36a11c20d729d3835b6f_autoChange.m3u8?auth_key=1796220940-0-0-014edbb6bbd553614a34b4b726c447c3
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Jeonbuk Hyundai Motors vs Gamba Osaka" tvg-logo="https://media2.16m50.tv/media/club/5405.webp" group-title="truct-tiep live",LIVE Jeonbuk Hyundai Motors vs Gamba Osaka [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14338906_8a5ed286c3d94bc763911c9ad78a21d2_autoChange.m3u8?auth_key=1796220827-0-0-ed66e50c01d23cfcce075ebb8f4854cf
+https://live3.hztx2020.com/live/14338906_8a5ed286c3d94bc763911c9ad78a21d2_autoChange.m3u8?auth_key=1796220940-0-0-1ec10cc1c79b00bf95051d129853ad51
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kahramanmaraş İstiklal Spor vs Erzurumspor FK" tvg-logo="https://media2.16m50.tv/media/club/22958.webp" group-title="truct-tiep live",LIVE Kahramanmaraş İstiklal Spor vs Erzurumspor FK [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654902_14f620dc60a641a8f63d8b78bb7d3724_autoChange.m3u8?auth_key=1796220827-0-0-ff00e8fd03483e8881cdd74dc13c435a
+https://live.hztx2020.com/live/14654902_14f620dc60a641a8f63d8b78bb7d3724_autoChange.m3u8?auth_key=1796220940-0-0-ed76be836358c0259c18fcba5b4f0248
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dong Thap vs Quang Ninh" tvg-logo="https://media2.16m50.tv/media/club/5541.webp" group-title="truct-tiep live",LIVE Dong Thap vs Quang Ninh [-2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/j374oi0p6wzcgqo_67e4f050320a46cb55277bc0b4b38e3c_autoChange.m3u8?auth_key=1796220826-0-0-6451265d7142fd54e48985b199f97146
+https://live.hztx2020.com/live/j374oi0p6wzcgqo_67e4f050320a46cb55277bc0b4b38e3c_autoChange.m3u8?auth_key=1796220941-0-0-d750b03989e89d2ca21fbc115a21f957
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Khatoco Khanh Hoa vs Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/5616.webp" group-title="truct-tiep live",LIVE Khatoco Khanh Hoa vs Ho Chi Minh City [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360456_64bb878bb93deca9309f9d01cce8dcbd_autoChange.m3u8?auth_key=1796220827-0-0-9996031eb504216aed6bb26d392041cf
+https://live.hztx2020.com/live/14360456_64bb878bb93deca9309f9d01cce8dcbd_autoChange.m3u8?auth_key=1796220940-0-0-f61317e42175c8d8c80ac7e41bf21a56
 #EXTINF:-1 tvg-id="" tvg-name="LIVE The Cong-Viettel vs Persib Bandung" tvg-logo="https://media2.16m50.tv/media/club/22564.webp" group-title="truct-tiep live",LIVE The Cong-Viettel vs Persib Bandung [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14400814_092b427480b78c4361f5ba7da44c8611_autoChange.m3u8?auth_key=1796220827-0-0-d580b6ac13045d62a8e841a2d5e37036
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Kyiv U19 vs Obolon Brovar Kiev U19" tvg-logo="https://media2.16m50.tv/media/club/15917.webp" group-title="truct-tiep live",LIVE Dinamo Kyiv U19 vs Obolon Brovar Kiev U19 [3']
+https://live4.hztx2020.com/live/14400814_092b427480b78c4361f5ba7da44c8611_autoChange.m3u8?auth_key=1796220940-0-0-5b6475dd65fc14485661bc892886c47d
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Kyiv U19 vs Obolon Brovar Kiev U19" tvg-logo="https://media2.16m50.tv/media/club/15917.webp" group-title="truct-tiep live",LIVE Dinamo Kyiv U19 vs Obolon Brovar Kiev U19 [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/73623510_21aec3c4c14bd08f9fa2d91dfbd361ab_autoChange.m3u8?auth_key=1796220828-0-0-4adb4394868d3c3034013482c2d75dc0
+https://live.hztx2020.com/live/73623510_21aec3c4c14bd08f9fa2d91dfbd361ab_autoChange.m3u8?auth_key=1796220917-0-0-3c1cd479ff7fde52c95bb7b89efd6520
