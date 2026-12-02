@@ -7,10 +7,22 @@ https://live2.hztx2020.com/live/14756307_664702736479614e526a552ad4b52666_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14756308_ac0c5759d912b0e83bded80e7881ce41_autoChange.m3u8?auth_key=1796225381-0-0-3d79a10e361e748c6578729ccc32ba6f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Seoul vs Melbourne Victory" tvg-logo="https://media2.16m50.tv/media/club/21857.webp" group-title="truct-tiep live",LIVE FC Seoul vs Melbourne Victory [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/14346285_f7f2e35ad60d36a11c20d729d3835b6f_autoChange.m3u8?auth_key=1796225382-0-0-59b1036ec1974d67c3dac5a4fd304f33
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Jeonbuk Hyundai Motors vs Gamba Osaka" tvg-logo="https://media2.16m50.tv/media/club/5405.webp" group-title="truct-tiep live",LIVE Jeonbuk Hyundai Motors vs Gamba Osaka [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14338906_8a5ed286c3d94bc763911c9ad78a21d2_autoChange.m3u8?auth_key=1796225382-0-0-7ed69762f167bc9751c756ffe1f71d43
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kahramanmaraş İstiklal Spor vs Erzurumspor FK" tvg-logo="https://media2.16m50.tv/media/club/22958.webp" group-title="truct-tiep live",LIVE Kahramanmaraş İstiklal Spor vs Erzurumspor FK [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14654902_14f620dc60a641a8f63d8b78bb7d3724_autoChange.m3u8?auth_key=1796225381-0-0-0e2f754474a4b2b29834a5985cab1dfe
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Khatoco Khanh Hoa vs Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/5616.webp" group-title="truct-tiep live",LIVE Khatoco Khanh Hoa vs Ho Chi Minh City [62']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14360456_64bb878bb93deca9309f9d01cce8dcbd_autoChange.m3u8?auth_key=1796225381-0-0-909caebc25594b5e637e154bd14a99e4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE The Cong-Viettel vs Persib Bandung" tvg-logo="https://media2.16m50.tv/media/club/22564.webp" group-title="truct-tiep live",LIVE The Cong-Viettel vs Persib Bandung [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
