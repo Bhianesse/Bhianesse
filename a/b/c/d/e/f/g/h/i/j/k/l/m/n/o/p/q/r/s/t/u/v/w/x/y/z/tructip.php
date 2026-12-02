@@ -22,16 +22,16 @@ https://live.hztx2020.com/live/9gklzi5yoydum7x_92007708644274e57793ef8ac719377d_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSIM Yogyakarta vs Persikad Depok" tvg-logo="https://media2.16m50.tv/media/club/8.webp" group-title="truct-tiep live",LIVE PSIM Yogyakarta vs Persikad Depok [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14603000_33bf233b3f3c9a3b5a84a32d3df8eafd_autoChange.m3u8?auth_key=1796217441-0-0-a0d4919a24da9410fb0dfe2259020c3f
+https://live.hztx2020.com/live/14603000_33bf233b3f3c9a3b5a84a32d3df8eafd_autoChange.m3u8?auth_key=1796217831-0-0-e42de16216d77b79e6a01423a9aed3ed
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Indonesia Women vs Bhutan Women" tvg-logo="https://media2.16m50.tv/media/club/14076.webp" group-title="truct-tiep live",LIVE Indonesia Women vs Bhutan Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/63kv9i6jm9lbx7e_951bf9d1f512fef67ea6fcad98be3ff8_autoChange.m3u8?auth_key=1796217441-0-0-925819d737eb2a3908a2f1eed41cfe03
+https://live3.hztx2020.com/live/63kv9i6jm9lbx7e_951bf9d1f512fef67ea6fcad98be3ff8_autoChange.m3u8?auth_key=1796217831-0-0-02082e1a106f6ab1c28a3356515eec55
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Australia Women vs Colombia Women" tvg-logo="https://media2.16m50.tv/media/club/692.webp" group-title="truct-tiep live",LIVE Australia Women vs Colombia Women [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14554675_fe25acb532fd3cb7873cab9dfb214813_autoChange.m3u8?auth_key=1796217441-0-0-d3a318b30ab2b12db046a393d72f2dea
+https://live.hztx2020.com/live/14554675_fe25acb532fd3cb7873cab9dfb214813_autoChange.m3u8?auth_key=1796217831-0-0-001bd4bd703f9c91e2a5644f25611a27
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSGC Ciamis vs Garudayaksa FC" tvg-logo="https://media2.16m50.tv/media/club/23719.webp" group-title="truct-tiep live",LIVE PSGC Ciamis vs Garudayaksa FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14603001_760ffb585e047a2ba56c6874ec751fd5_autoChange.m3u8?auth_key=1796217441-0-0-728b455b403d3fd73cf139b292b169bc
+https://live.hztx2020.com/live/14603001_760ffb585e047a2ba56c6874ec751fd5_autoChange.m3u8?auth_key=1796217830-0-0-5bddaf371ba5baaa38e18467383bc6b9
