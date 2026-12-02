@@ -51,3 +51,7 @@ https://live5.hztx2020.com/live/14443665_0df3a2a9af2c27744a84dd9de5dc09a4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14654903_6bb77623257055f34bf3cc6ebcefb83f_autoChange.m3u8?auth_key=1796239774-0-0-01fc52332d94a3d264d11c5c1c23b285
+#EXTINF:-1 tvg-id="" tvg-name="Portugal U19 Women vs Turkiye U19 Women" tvg-logo="https://media2.16m50.tv/media/club/1270.webp" group-title="truct-tiep live",Portugal U19 Women vs Turkiye U19 Women [23:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14443667_7c6a678c9923ea70488ad2498448c579_autoChange.m3u8?auth_key=1796241344-0-0-a86c12f7c8e3d3eb0a2980ccf6691cb7
