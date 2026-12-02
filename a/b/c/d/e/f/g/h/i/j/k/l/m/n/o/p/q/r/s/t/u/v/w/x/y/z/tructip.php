@@ -23,3 +23,7 @@ https://live.hztx2020.com/live/14756762_48706773138e018e49de6c78224b19d6_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/9gklzi5yoydum7x_92007708644274e57793ef8ac719377d_autoChange.m3u8?auth_key=1796214586-0-0-1534c85af257a5b23ec8c031cdaca36f
+#EXTINF:-1 tvg-id="" tvg-name="Australia Women vs Colombia Women" tvg-logo="https://media2.16m50.tv/media/club/692.webp" group-title="truct-tiep live",Australia Women vs Colombia Women [15:35 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14554675_fe25acb532fd3cb7873cab9dfb214813_autoChange.m3u8?auth_key=1796214703-0-0-d8dec95187674d0fb53267e5eea713a6
