@@ -31,3 +31,7 @@ https://live2.hztx2020.com/live/14163068_323253f7f7af55dfcc773389fea4b27e_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14635794_3675412498bc05efce28619ff7715230_autoChange.m3u8?auth_key=1796232591-0-0-845e9c41fc64ce182a043cc587b0a73e
+#EXTINF:-1 tvg-id="" tvg-name="Uniao Leiria U23 vs Felgueiras U23" tvg-logo="https://media2.16m50.tv/media/club/7492.webp" group-title="truct-tiep live",Uniao Leiria U23 vs Felgueiras U23 [21:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14246337_2e919588d820f3c75311506166aba8e7_autoChange.m3u8?auth_key=1796233899-0-0-94641c09d7c5c43fafc818be3e8c4ad7
