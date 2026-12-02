@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14629797_f85cf1b503a0348607349a44a9662a50_autoChange.m3u8?auth_key=1796232581-0-0-2ed156dadd266ebcadc3cef26519fa9d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Slavonija Pozega vs Hajduk Split" tvg-logo="https://media2.16m50.tv/media/club/20974.webp" group-title="truct-tiep live",LIVE Slavonija Pozega vs Hajduk Split [60']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14520343_93a2311fa16b50003fc77e9e296a40ac_autoChange.m3u8?auth_key=1796232580-0-0-1415e45b324de2315b65c3edcbfbabb7
 #EXTINF:-1 tvg-id="" tvg-name="LIVE BSK Banja Luka vs NK Siroki Brijeg" tvg-logo="https://media2.16m50.tv/media/club/2890.webp" group-title="truct-tiep live",LIVE BSK Banja Luka vs NK Siroki Brijeg [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
