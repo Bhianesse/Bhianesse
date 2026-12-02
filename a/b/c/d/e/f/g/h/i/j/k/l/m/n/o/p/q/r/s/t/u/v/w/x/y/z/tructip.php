@@ -7,7 +7,7 @@ https://live.hztx2020.com/live/14636536_8810bf15805467f62ec2d25a24f3dbb1_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14246337_2e919588d820f3c75311506166aba8e7_autoChange.m3u8?auth_key=1796239776-0-0-9b30f450ed24a6e4239926298da4f6d6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cebrayil vs Shamakhi FK" tvg-logo="https://media2.16m50.tv/media/club/1087.webp" group-title="truct-tiep live",LIVE Cebrayil vs Shamakhi FK [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cebrayil vs Shamakhi FK" tvg-logo="https://media2.16m50.tv/media/club/1087.webp" group-title="truct-tiep live",LIVE Cebrayil vs Shamakhi FK [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14650799_33e1917fe6f5a5bf6f37e0da2fcdf5b9_autoChange.m3u8?auth_key=1796239774-0-0-9c0c2d80f5b9fb4f25beee749a1e0849
@@ -19,7 +19,7 @@ https://live3.hztx2020.com/live/14627052_c11265a22a955ea0e9c118060954fdeb_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14246335_df3b500b99568090ae7e268617e67b91_autoChange.m3u8?auth_key=1796239774-0-0-3e5479bcacdc37cf44f41c515f7ffaf2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Skenderbeu Korca vs FK Vora" tvg-logo="https://media2.16m50.tv/media/club/3081.webp" group-title="truct-tiep live",LIVE Skenderbeu Korca vs FK Vora [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Skenderbeu Korca vs FK Vora" tvg-logo="https://media2.16m50.tv/media/club/3081.webp" group-title="truct-tiep live",LIVE Skenderbeu Korca vs FK Vora [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14163070_2225d4fdbb31cc96b43980bdf2fc599a_autoChange.m3u8?auth_key=1796239774-0-0-8b6b0407a8e43ac3a0a71b4e2d0f6d4d
@@ -43,11 +43,11 @@ https://live.hztx2020.com/live/14618879_1cad68e8f10c2bd8625b9b68079482ac_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14733081_5aedb7b11a03d85e6fee4edc547eabc5_autoChange.m3u8?auth_key=1796239774-0-0-0de0ee7502fcccf254988c403385aa8f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hungary U19 Women vs Luxembourg U19 Women" tvg-logo="https://media2.16m50.tv/media/club/28264.webp" group-title="truct-tiep live",LIVE Hungary U19 Women vs Luxembourg U19 Women [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Hungary U19 Women vs Luxembourg U19 Women" tvg-logo="https://media2.16m50.tv/media/club/28264.webp" group-title="truct-tiep live",LIVE Hungary U19 Women vs Luxembourg U19 Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14443665_0df3a2a9af2c27744a84dd9de5dc09a4_autoChange.m3u8?auth_key=1796239774-0-0-a67dd962d514a140a4741b12154dbad6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Kocaelispor vs Serik Belediyespor" tvg-logo="https://media2.16m50.tv/media/club/148.webp" group-title="truct-tiep live",LIVE Kocaelispor vs Serik Belediyespor [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Kocaelispor vs Serik Belediyespor" tvg-logo="https://media2.16m50.tv/media/club/148.webp" group-title="truct-tiep live",LIVE Kocaelispor vs Serik Belediyespor [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14654903_6bb77623257055f34bf3cc6ebcefb83f_autoChange.m3u8?auth_key=1796239774-0-0-01fc52332d94a3d264d11c5c1c23b285
