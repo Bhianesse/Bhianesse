@@ -7,10 +7,6 @@ https://live4.hztx2020.com/live/vrqwni081m6b4qn_9aee6f6eb0e73689193b1df6d35a495b
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/o07dnin6y81hmkn_91aa51cf50ea1646088260f1d6857458_autoChange.m3u8?auth_key=1796243303-0-0-087f4793077bf8b540fb99c5da9c112c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Estrela FC U23 vs Rio Ave U23" tvg-logo="https://media2.16m50.tv/media/club/7491.webp" group-title="truct-tiep live",LIVE Estrela FC U23 vs Rio Ave U23 [70']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/ndkz6i3wjvxixq3_07063fbdb2bfb20f412b73485fa4270e_autoChange.m3u8?auth_key=1796243303-0-0-9597422526e373b2fb6624f8d8f15759
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Skenderbeu Korca vs FK Vora" tvg-logo="https://media2.16m50.tv/media/club/3081.webp" group-title="truct-tiep live",LIVE Skenderbeu Korca vs FK Vora [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
