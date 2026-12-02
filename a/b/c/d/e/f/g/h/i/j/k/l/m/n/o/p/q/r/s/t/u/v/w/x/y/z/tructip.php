@@ -50,8 +50,8 @@ https://live.hztx2020.com/live/14682329_20f3c49a71f0f2be3c2353c19af3956c_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Quy Nhon United vs Becamex Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/5768.webp" group-title="truct-tiep live",Quy Nhon United vs Becamex Ho Chi Minh City [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796223108-0-0-050530b4ef8a3589591061da583f86b9
+https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796223230-0-0-9500f2bba793e290deb07d9a557e5793
 #EXTINF:-1 tvg-id="" tvg-name="Azerbaijan Women vs Saudi Arabia Women" tvg-logo="https://media2.16m50.tv/media/club/3449.webp" group-title="truct-tiep live",Azerbaijan Women vs Saudi Arabia Women [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796223109-0-0-743912a2c61ab0de8eb2c956709c4b91
+https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796223230-0-0-b61bf1a698d17ca887d5b64681e7614e
