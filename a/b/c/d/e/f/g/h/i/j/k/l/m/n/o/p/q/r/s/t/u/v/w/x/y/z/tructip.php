@@ -7,6 +7,10 @@ https://live4.hztx2020.com/live/vrqwni081m6b4qn_9aee6f6eb0e73689193b1df6d35a495b
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/o07dnin6y81hmkn_91aa51cf50ea1646088260f1d6857458_autoChange.m3u8?auth_key=1796243303-0-0-087f4793077bf8b540fb99c5da9c112c
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Estrela FC U23 vs Rio Ave U23" tvg-logo="https://media2.16m50.tv/media/club/7491.webp" group-title="truct-tiep live",LIVE Estrela FC U23 vs Rio Ave U23 [70']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/ndkz6i3wjvxixq3_07063fbdb2bfb20f412b73485fa4270e_autoChange.m3u8?auth_key=1796243303-0-0-9597422526e373b2fb6624f8d8f15759
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Skenderbeu Korca vs FK Vora" tvg-logo="https://media2.16m50.tv/media/club/3081.webp" group-title="truct-tiep live",LIVE Skenderbeu Korca vs FK Vora [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,6 +23,10 @@ https://live2.hztx2020.com/live/j374oi4dd66fgqo_f4ad840fcb068d8bf124e803bc47c024
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/ndqmli9453jfrkv_c2df4afa08cafe37cb882f0a7077e7e5_autoChange.m3u8?auth_key=1796243303-0-0-54811df00949fc1e3336644de4f63616
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ceramica Cleopatra FC vs Ghazl El Mahallah" tvg-logo="https://media2.16m50.tv/media/club/885.webp" group-title="truct-tiep live",LIVE Ceramica Cleopatra FC vs Ghazl El Mahallah [68']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/jr7owiyxn39ugq0_7aa95bae9c5a389f46bfd5b9ba0c3057_autoChange.m3u8?auth_key=1796244340-0-0-91604b4a6fe18e423a9cba73ac3cece6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Teleoptik vs Partizan Belgrade" tvg-logo="https://media2.16m50.tv/media/club/19618.webp" group-title="truct-tiep live",LIVE Teleoptik vs Partizan Belgrade [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
