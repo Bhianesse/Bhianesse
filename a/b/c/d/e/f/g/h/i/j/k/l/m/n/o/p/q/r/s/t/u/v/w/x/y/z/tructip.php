@@ -47,7 +47,3 @@ https://live.hztx2020.com/live/14360456_64bb878bb93deca9309f9d01cce8dcbd_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14400814_092b427480b78c4361f5ba7da44c8611_autoChange.m3u8?auth_key=1796220940-0-0-5b6475dd65fc14485661bc892886c47d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Kyiv U19 vs Obolon Brovar Kiev U19" tvg-logo="https://media2.16m50.tv/media/club/15917.webp" group-title="truct-tiep live",LIVE Dinamo Kyiv U19 vs Obolon Brovar Kiev U19 [4']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/73623510_21aec3c4c14bd08f9fa2d91dfbd361ab_autoChange.m3u8?auth_key=1796220940-0-0-cd17c7c8875edb2fe34aeef089ccdca7
