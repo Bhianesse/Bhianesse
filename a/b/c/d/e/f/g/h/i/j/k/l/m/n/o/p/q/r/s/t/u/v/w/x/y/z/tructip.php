@@ -35,27 +35,23 @@ https://live.hztx2020.com/live/14654894_d54c760193e929a8b86e3f1dee78a415_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796225390-0-0-fc6cf63ca66c8fb1478da3850c61f369
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dalian Women vs SiChuan JinQiang Women" tvg-logo="https://media2.16m50.tv/media/club/28301.webp" group-title="truct-tiep live",LIVE Dalian Women vs SiChuan JinQiang Women [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/76692196_0adfd94375365390373d10ebb3c60d43_autoChange.m3u8?auth_key=1796227222-0-0-5bca91e44e723c17b66f6d4b57afe920
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FK Gilan Gabala vs Shahdagh Qusar" tvg-logo="https://media2.16m50.tv/media/club/775.webp" group-title="truct-tiep live",LIVE FK Gilan Gabala vs Shahdagh Qusar [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14629797_f85cf1b503a0348607349a44a9662a50_autoChange.m3u8?auth_key=1796227223-0-0-c6b19f356dead7d1f8f53e3174701c32
+https://live1.hztx2020.com/live/14629797_f85cf1b503a0348607349a44a9662a50_autoChange.m3u8?auth_key=1796227545-0-0-7ee6f2893e734176136d5c37868bb611
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Slavonija Pozega vs Hajduk Split" tvg-logo="https://media2.16m50.tv/media/club/20974.webp" group-title="truct-tiep live",LIVE Slavonija Pozega vs Hajduk Split [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14520343_93a2311fa16b50003fc77e9e296a40ac_autoChange.m3u8?auth_key=1796227223-0-0-33c9cfd5925e70087939c57913d519ea
+https://live.hztx2020.com/live/14520343_93a2311fa16b50003fc77e9e296a40ac_autoChange.m3u8?auth_key=1796227545-0-0-5a9b9d80cc4e87846d28108f32dae5c8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE BSK Banja Luka vs NK Siroki Brijeg" tvg-logo="https://media2.16m50.tv/media/club/2890.webp" group-title="truct-tiep live",LIVE BSK Banja Luka vs NK Siroki Brijeg [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14367976_e417157902bf29146789202c7f276fe3_autoChange.m3u8?auth_key=1796227223-0-0-6351f6437dd7d9ea44b4997a7c0ee44c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Xinjiang Nữ vs Shanxi Xing Rui Nữ" tvg-logo="https://media2.16m50.tv/media/club/28305.webp" group-title="truct-tiep live",LIVE Xinjiang Nữ vs Shanxi Xing Rui Nữ [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14683574_3ca34ab8445e320e033ac6330f739aca_autoChange.m3u8?auth_key=1796227223-0-0-637e05cea9f377818d9cfc7170f5c63c
+https://live.hztx2020.com/live/14367976_e417157902bf29146789202c7f276fe3_autoChange.m3u8?auth_key=1796227545-0-0-a2e80c453ad0eff7ad3d714fe4ee9625
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Neftci Baku vs Safa Baku" tvg-logo="https://media2.16m50.tv/media/club/7506.webp" group-title="truct-tiep live",LIVE FC Neftci Baku vs Safa Baku [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14629796_db03fd609a27c0ebdba4509c80be0af4_autoChange.m3u8?auth_key=1796227223-0-0-a20eeb199afbe2eeb0a1477be7bbf9ce
+https://live.hztx2020.com/live/14629796_db03fd609a27c0ebdba4509c80be0af4_autoChange.m3u8?auth_key=1796227545-0-0-540f612791748834344b7a8d10f6a32c
+#EXTINF:-1 tvg-id="" tvg-name="Port FC vs Kashima Antlers" tvg-logo="https://media2.16m50.tv/media/club/1119.webp" group-title="truct-tiep live",Port FC vs Kashima Antlers [19:15 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14338907_a616cbebd90178de910a5372f6996362_autoChange.m3u8?auth_key=1796227546-0-0-23b774941f87815785ae87892c7f2cae
