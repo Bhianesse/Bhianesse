@@ -10,8 +10,8 @@ https://live.hztx2020.com/live/g6763ipdwm1bo7r_1f3ccd23ace3337639e2d5cacf92f50d_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hal FC vs Real Bengaluru" tvg-logo="https://media2.16m50.tv/media/club/23690.webp" group-title="truct-tiep live",LIVE Hal FC vs Real Bengaluru [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14717280_de6e5e792db16af7a5ca64f36847aabb_autoChange.m3u8?auth_key=1796213503-0-0-0e405c17652423a16ebd811addd2160c
+https://live.hztx2020.com/live/14717280_de6e5e792db16af7a5ca64f36847aabb_autoChange.m3u8?auth_key=1796213619-0-0-d6a2c03d759a1c8d8dc8b3600c4f7289
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Manila Digger FC vs Valenzuela PB-Mendiola" tvg-logo="https://media2.16m50.tv/media/club/741.webp" group-title="truct-tiep live",LIVE Manila Digger FC vs Valenzuela PB-Mendiola [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14682332_83ba7dea88c6d323125be96aeaf19bb7_autoChange.m3u8?auth_key=1796213502-0-0-f927f45e133396471e72fa06d1c0858d
+https://live.hztx2020.com/live/14682332_83ba7dea88c6d323125be96aeaf19bb7_autoChange.m3u8?auth_key=1796213619-0-0-9eadea5bb9e2c85a708b9794b8f4b6a2
