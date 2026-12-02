@@ -27,7 +27,7 @@ https://live3.hztx2020.com/live/14338906_8a5ed286c3d94bc763911c9ad78a21d2_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14654902_14f620dc60a641a8f63d8b78bb7d3724_autoChange.m3u8?auth_key=1796221783-0-0-fffecfbf2f4aee3326e291f2adafd117
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Khatoco Khanh Hoa vs Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/5616.webp" group-title="truct-tiep live",LIVE Khatoco Khanh Hoa vs Ho Chi Minh City [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Khatoco Khanh Hoa vs Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/5616.webp" group-title="truct-tiep live",LIVE Khatoco Khanh Hoa vs Ho Chi Minh City [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360456_64bb878bb93deca9309f9d01cce8dcbd_autoChange.m3u8?auth_key=1796221773-0-0-f8d0fd18f0dea96d7e0ff7a622bcf6a2
@@ -35,11 +35,11 @@ https://live.hztx2020.com/live/14360456_64bb878bb93deca9309f9d01cce8dcbd_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14400814_092b427480b78c4361f5ba7da44c8611_autoChange.m3u8?auth_key=1796221783-0-0-8968c8870e3482ed08c0e05a5fc3d547
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Kyiv U19 vs Obolon Brovar Kiev U19" tvg-logo="https://media2.16m50.tv/media/club/15917.webp" group-title="truct-tiep live",LIVE Dinamo Kyiv U19 vs Obolon Brovar Kiev U19 [4']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Kyiv U19 vs Obolon Brovar Kiev U19" tvg-logo="https://media2.16m50.tv/media/club/15917.webp" group-title="truct-tiep live",LIVE Dinamo Kyiv U19 vs Obolon Brovar Kiev U19 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/73623510_21aec3c4c14bd08f9fa2d91dfbd361ab_autoChange.m3u8?auth_key=1796221771-0-0-9ebf71436cd1fde849648d092f43c379
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Araz Nakhchivan vs Marafon" tvg-logo="https://media2.16m50.tv/media/club/6864.webp" group-title="truct-tiep live",LIVE Araz Nakhchivan vs Marafon [15']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Araz Nakhchivan vs Marafon" tvg-logo="https://media2.16m50.tv/media/club/6864.webp" group-title="truct-tiep live",LIVE Araz Nakhchivan vs Marafon [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14627053_f467e83964f0e71246ed964fdddfbcc4_autoChange.m3u8?auth_key=1796221783-0-0-fabea4d7dd0180c4fa49b0dbf3b864c0
@@ -50,8 +50,8 @@ https://live.hztx2020.com/live/14682329_20f3c49a71f0f2be3c2353c19af3956c_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Quy Nhon United vs Becamex Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/5768.webp" group-title="truct-tiep live",Quy Nhon United vs Becamex Ho Chi Minh City [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796223230-0-0-9500f2bba793e290deb07d9a557e5793
+https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796223344-0-0-1624a998f44386c322fe94b35f4ed011
 #EXTINF:-1 tvg-id="" tvg-name="Azerbaijan Women vs Saudi Arabia Women" tvg-logo="https://media2.16m50.tv/media/club/3449.webp" group-title="truct-tiep live",Azerbaijan Women vs Saudi Arabia Women [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796223230-0-0-b61bf1a698d17ca887d5b64681e7614e
+https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796223345-0-0-747e37783f3d493559ac6f103ce5e89e
