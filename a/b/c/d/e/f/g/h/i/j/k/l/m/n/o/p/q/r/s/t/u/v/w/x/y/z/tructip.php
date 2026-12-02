@@ -35,10 +35,18 @@ https://live.hztx2020.com/live/14618875_0ede8feead7a5f04e50a8721233df3fc_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/2440018_9496f34a55a23463354cd46abc7d1e99_autoChange.m3u8?auth_key=1796239775-0-0-87e24f5125d4cec91f44dc30068b44ef
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ceramica Cleopatra FC vs Ghazl El Mahallah" tvg-logo="https://media2.16m50.tv/media/club/885.webp" group-title="truct-tiep live",LIVE Ceramica Cleopatra FC vs Ghazl El Mahallah [-1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14618879_1cad68e8f10c2bd8625b9b68079482ac_autoChange.m3u8?auth_key=1796239774-0-0-39af0ffc3593241205122fe891eda800
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Teleoptik vs Partizan Belgrade" tvg-logo="https://media2.16m50.tv/media/club/19618.webp" group-title="truct-tiep live",LIVE Teleoptik vs Partizan Belgrade [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14733081_5aedb7b11a03d85e6fee4edc547eabc5_autoChange.m3u8?auth_key=1796239774-0-0-0de0ee7502fcccf254988c403385aa8f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Hungary U19 Women vs Luxembourg U19 Women" tvg-logo="https://media2.16m50.tv/media/club/28264.webp" group-title="truct-tiep live",LIVE Hungary U19 Women vs Luxembourg U19 Women [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/14443665_0df3a2a9af2c27744a84dd9de5dc09a4_autoChange.m3u8?auth_key=1796239774-0-0-a67dd962d514a140a4741b12154dbad6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kocaelispor vs Serik Belediyespor" tvg-logo="https://media2.16m50.tv/media/club/148.webp" group-title="truct-tiep live",LIVE Kocaelispor vs Serik Belediyespor [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
