@@ -34,24 +34,24 @@ https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FK Gilan Gabala vs Shahdagh Qusar" tvg-logo="https://media2.16m50.tv/media/club/775.webp" group-title="truct-tiep live",LIVE FK Gilan Gabala vs Shahdagh Qusar [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14629797_f85cf1b503a0348607349a44a9662a50_autoChange.m3u8?auth_key=1796228007-0-0-0467e98b7b7df0303c85d5215aee7e16
+https://live1.hztx2020.com/live/14629797_f85cf1b503a0348607349a44a9662a50_autoChange.m3u8?auth_key=1796228149-0-0-a2aadec342e6f3e26e6c7c4490f8823e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Slavonija Pozega vs Hajduk Split" tvg-logo="https://media2.16m50.tv/media/club/20974.webp" group-title="truct-tiep live",LIVE Slavonija Pozega vs Hajduk Split [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14520343_93a2311fa16b50003fc77e9e296a40ac_autoChange.m3u8?auth_key=1796228007-0-0-111c7f55952c94436dbb1a538b0d61c4
+https://live.hztx2020.com/live/14520343_93a2311fa16b50003fc77e9e296a40ac_autoChange.m3u8?auth_key=1796228149-0-0-fe346c2e86b6038234ace205ef9f988f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE BSK Banja Luka vs NK Siroki Brijeg" tvg-logo="https://media2.16m50.tv/media/club/2890.webp" group-title="truct-tiep live",LIVE BSK Banja Luka vs NK Siroki Brijeg [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14367976_e417157902bf29146789202c7f276fe3_autoChange.m3u8?auth_key=1796228007-0-0-b3fd652a406380fd125553feb44d4803
+https://live.hztx2020.com/live/14367976_e417157902bf29146789202c7f276fe3_autoChange.m3u8?auth_key=1796228149-0-0-18a0dd45a95b152e55cceb70f73715fe
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Neftci Baku vs Safa Baku" tvg-logo="https://media2.16m50.tv/media/club/7506.webp" group-title="truct-tiep live",LIVE FC Neftci Baku vs Safa Baku [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14629796_db03fd609a27c0ebdba4509c80be0af4_autoChange.m3u8?auth_key=1796228007-0-0-0d3ac00ea9728a356b3fbfb39ef0ce2d
+https://live.hztx2020.com/live/14629796_db03fd609a27c0ebdba4509c80be0af4_autoChange.m3u8?auth_key=1796228149-0-0-82bfa023fc3879cf4c09ae0542dd7e62
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sloven Ruma vs Crvena Zvezda" tvg-logo="https://media2.16m50.tv/media/club/22440.webp" group-title="truct-tiep live",LIVE Sloven Ruma vs Crvena Zvezda [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14733080_f77ee0c16584ab710238baefc5b56017_autoChange.m3u8?auth_key=1796228008-0-0-58144d4b0c9e33ec28625ee2dc87599c
+https://live.hztx2020.com/live/14733080_f77ee0c16584ab710238baefc5b56017_autoChange.m3u8?auth_key=1796228149-0-0-6c816500505954f6d9163156cc40d9ff
 #EXTINF:-1 tvg-id="" tvg-name="Port FC vs Kashima Antlers" tvg-logo="https://media2.16m50.tv/media/club/1119.webp" group-title="truct-tiep live",Port FC vs Kashima Antlers [19:15 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14338907_a616cbebd90178de910a5372f6996362_autoChange.m3u8?auth_key=1796228008-0-0-383274556eb909e8903ed5d46d9fab18
+https://live.hztx2020.com/live/14338907_a616cbebd90178de910a5372f6996362_autoChange.m3u8?auth_key=1796228150-0-0-a200b566bf394c76b732698fd5a76e85
