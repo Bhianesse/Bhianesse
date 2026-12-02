@@ -6,7 +6,7 @@ https://live.hztx2020.com/live/14629802_fb457f9473da612d78c76a3afb0fbdaa_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Karmiotissa Polemidion vs APOEL Nicosia" tvg-logo="https://media2.16m50.tv/media/club/3476.webp" group-title="truct-tiep live",LIVE Karmiotissa Polemidion vs APOEL Nicosia [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14216006_80c70b11f42de59fe3058e970b6eff03_autoChange.m3u8?auth_key=1796246031-0-0-90daf1404cab4b0a03893c3f52706e42
+https://live.hztx2020.com/live/14216006_80c70b11f42de59fe3058e970b6eff03_autoChange.m3u8?auth_key=1796246360-0-0-ad7b57a9ec894ee7ee2b47d1fae50f4a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Portugal U19 Women vs Turkiye U19 Women" tvg-logo="https://media2.16m50.tv/media/club/1270.webp" group-title="truct-tiep live",LIVE Portugal U19 Women vs Turkiye U19 Women [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -18,15 +18,15 @@ https://live2.hztx2020.com/live/14372511_8c115ce0f6be4bc310c509c45088f698_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bayer 04 Leverkusen vs RB Leipzig" tvg-logo="https://media2.16m50.tv/media/club/388.webp" group-title="truct-tiep live",LIVE Bayer 04 Leverkusen vs RB Leipzig [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14645758_27542b93730a185c9dddb8808dbbeac0_autoChange.m3u8?auth_key=1796246033-0-0-e4099e2f8143bf25fda3c8975b1a0251
+https://live.hztx2020.com/live/14645758_27542b93730a185c9dddb8808dbbeac0_autoChange.m3u8?auth_key=1796246361-0-0-c92012d85b79d76870f5363ba66a3ef4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE AEK Athens vs Asteras Aktor" tvg-logo="https://media2.16m50.tv/media/club/4533.webp" group-title="truct-tiep live",LIVE AEK Athens vs Asteras Aktor [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14416700_d9f82c2189824641d52a640c7176e10b_autoChange.m3u8?auth_key=1796246033-0-0-11f14cf5dd54b17eecdce7ac4c9577a4
+https://live1.hztx2020.com/live/14416700_d9f82c2189824641d52a640c7176e10b_autoChange.m3u8?auth_key=1796246362-0-0-fad43ccf1f445c16f8b9fbbf6ee7f11b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE AE Kifisias vs AEL Larisa" tvg-logo="https://media2.16m50.tv/media/club/197.webp" group-title="truct-tiep live",LIVE AE Kifisias vs AEL Larisa [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14372509_b899da8f92cf45931ca0d823eac4b72c_autoChange.m3u8?auth_key=1796246029-0-0-d003ae1e11a085a67b55f8abea4dcc30
+https://live.hztx2020.com/live/14372509_b899da8f92cf45931ca0d823eac4b72c_autoChange.m3u8?auth_key=1796246361-0-0-b5781b3c6a3427804d7c3606e9fd4026
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Atromitos Athens vs Nestos Chrysoupoli F.C." tvg-logo="https://media2.16m50.tv/media/club/3900.webp" group-title="truct-tiep live",LIVE Atromitos Athens vs Nestos Chrysoupoli F.C. [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -50,4 +50,4 @@ https://live2.hztx2020.com/live/14372510_89a7aa37c0dceae158795972a37c685f_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Slovan Liberec vs FC Baník Ostrava" tvg-logo="https://media2.16m50.tv/media/club/19397.webp" group-title="truct-tiep live",LIVE FC Slovan Liberec vs FC Baník Ostrava [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14635999_b7386081521ea7f276d9582d1d60b0b7_autoChange.m3u8?auth_key=1796246028-0-0-087f65640b9fa8fc2bf8eb0f5364be23
+https://live1.hztx2020.com/live/14635999_b7386081521ea7f276d9582d1d60b0b7_autoChange.m3u8?auth_key=1796246361-0-0-1ee18ecec43d1c84d7afc7e743cb5443
