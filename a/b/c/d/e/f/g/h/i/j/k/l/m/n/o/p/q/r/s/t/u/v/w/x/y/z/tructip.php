@@ -31,3 +31,11 @@ https://live.hztx2020.com/live/14554675_fe25acb532fd3cb7873cab9dfb214813_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14603001_760ffb585e047a2ba56c6874ec751fd5_autoChange.m3u8?auth_key=1796218188-0-0-6ea118f47c4bdf533eb1e6dc20b20576
+#EXTINF:-1 tvg-id="" tvg-name="Daegu Football Club vs Hwaseong FC" tvg-logo="https://media2.16m50.tv/media/club/2158.webp" group-title="truct-tiep live",Daegu Football Club vs Hwaseong FC [17:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14756307_664702736479614e526a552ad4b52666_autoChange.m3u8?auth_key=1796219511-0-0-5323021f27aeb1833fdf49c6dd8b4797
+#EXTINF:-1 tvg-id="" tvg-name="The Cong-Viettel vs Persib Bandung" tvg-logo="https://media2.16m50.tv/media/club/22564.webp" group-title="truct-tiep live",The Cong-Viettel vs Persib Bandung [17:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14400814_092b427480b78c4361f5ba7da44c8611_autoChange.m3u8?auth_key=1796219511-0-0-5001d0c908e86c8fe2a79767eb5cccf3
