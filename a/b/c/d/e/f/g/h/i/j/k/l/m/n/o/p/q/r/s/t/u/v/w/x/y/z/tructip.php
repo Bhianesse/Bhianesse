@@ -46,7 +46,7 @@ https://live.hztx2020.com/live/14338907_a616cbebd90178de910a5372f6996362_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Karacabey Belediyespor vs Corum FK" tvg-logo="https://media2.16m50.tv/media/club/3046.webp" group-title="truct-tiep live",LIVE Karacabey Belediyespor vs Corum FK [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654900_d674239768cb3e7152522dc731c1c951_autoChange.m3u8?auth_key=1796230542-0-0-acca790951a7a802cb0f4f1f31be9a82
+https://live.hztx2020.com/live/14654900_d674239768cb3e7152522dc731c1c951_autoChange.m3u8?auth_key=1796230665-0-0-44a98edd76c2e0ca5c96c556a03f82c2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE KF Laci vs FC Dinamo City" tvg-logo="https://media2.16m50.tv/media/club/3387.webp" group-title="truct-tiep live",LIVE KF Laci vs FC Dinamo City [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
