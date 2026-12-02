@@ -26,8 +26,8 @@ https://live.hztx2020.com/live/9gklzi5yoydum7x_92007708644274e57793ef8ac719377d_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSIM Yogyakarta vs Persikad Depok" tvg-logo="https://media2.16m50.tv/media/club/8.webp" group-title="truct-tiep live",LIVE PSIM Yogyakarta vs Persikad Depok [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14603000_33bf233b3f3c9a3b5a84a32d3df8eafd_autoChange.m3u8?auth_key=1796215067-0-0-cc1dd2860b1198c3d171ea584d40a9a6
+https://live.hztx2020.com/live/14603000_33bf233b3f3c9a3b5a84a32d3df8eafd_autoChange.m3u8?auth_key=1796215175-0-0-e8c184a2e20393b7b16e095e941cb2e7
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Indonesia Women vs Bhutan Women" tvg-logo="https://media2.16m50.tv/media/club/14076.webp" group-title="truct-tiep live",LIVE Indonesia Women vs Bhutan Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/63kv9i6jm9lbx7e_951bf9d1f512fef67ea6fcad98be3ff8_autoChange.m3u8?auth_key=1796215067-0-0-474020cad02b564fbe4042142e65ab0c
+https://live3.hztx2020.com/live/63kv9i6jm9lbx7e_951bf9d1f512fef67ea6fcad98be3ff8_autoChange.m3u8?auth_key=1796215175-0-0-a7e68917a0d780be9c3175d331af3805
