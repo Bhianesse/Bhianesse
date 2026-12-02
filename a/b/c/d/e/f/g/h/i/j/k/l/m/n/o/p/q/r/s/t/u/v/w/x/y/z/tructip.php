@@ -38,24 +38,24 @@ https://live.hztx2020.com/live/14627053_f467e83964f0e71246ed964fdddfbcc4_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Aguilas-UMak FC vs Kaya FC-Iloilo" tvg-logo="https://media2.16m50.tv/media/club/5536.webp" group-title="truct-tiep live",LIVE Aguilas-UMak FC vs Kaya FC-Iloilo [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14682329_20f3c49a71f0f2be3c2353c19af3956c_autoChange.m3u8?auth_key=1796224907-0-0-c0d9907b25989a0e2d74f856c768e342
+https://live.hztx2020.com/live/14682329_20f3c49a71f0f2be3c2353c19af3956c_autoChange.m3u8?auth_key=1796225031-0-0-666f4f067ed2fcc1610879c0aae8a6cf
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rukh Vynnyky Youth vs FC Kharkiv U19" tvg-logo="https://media2.16m50.tv/media/club/27985.webp" group-title="truct-tiep live",LIVE Rukh Vynnyky Youth vs FC Kharkiv U19 [8']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/j374oi4d1lpsgqo_3e065c26d1a718594cf67ac606a02e46_autoChange.m3u8?auth_key=1796224909-0-0-816088d7270e0660b912c02ee6d1261d
+https://live.hztx2020.com/live/j374oi4d1lpsgqo_3e065c26d1a718594cf67ac606a02e46_autoChange.m3u8?auth_key=1796225029-0-0-3081a833ad5f9a147cb13bdc26bccb7a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Quy Nhon United vs Becamex Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/5768.webp" group-title="truct-tiep live",LIVE Quy Nhon United vs Becamex Ho Chi Minh City [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796224908-0-0-388ab9970a2b2ff5622f0aab1e4a0267
+https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796225032-0-0-4c23067b76bc36f91c14e3db11c929b9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mashal Muborak vs Neftchi Fergana" tvg-logo="https://media2.16m50.tv/media/club/785.webp" group-title="truct-tiep live",LIVE Mashal Muborak vs Neftchi Fergana [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13534465_1166fc200f91d9513be4ee40fc3c1b5c_autoChange.m3u8?auth_key=1796224907-0-0-d319fb6b4d5d93a9280ad1f5d23190c0
+https://live.hztx2020.com/live/13534465_1166fc200f91d9513be4ee40fc3c1b5c_autoChange.m3u8?auth_key=1796225031-0-0-fba6f92b5461d1aeb8a9792c05d60512
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Eskisehir Anadolu vs Samsunspor" tvg-logo="https://media2.16m50.tv/media/club/25010.webp" group-title="truct-tiep live",LIVE Eskisehir Anadolu vs Samsunspor [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654894_d54c760193e929a8b86e3f1dee78a415_autoChange.m3u8?auth_key=1796224907-0-0-508e2c7333ba38a24eb480fd250b798c
+https://live.hztx2020.com/live/14654894_d54c760193e929a8b86e3f1dee78a415_autoChange.m3u8?auth_key=1796225031-0-0-b087f07e2990aeb1526abb910f1de08d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Azerbaijan Women vs Saudi Arabia Women" tvg-logo="https://media2.16m50.tv/media/club/3449.webp" group-title="truct-tiep live",LIVE Azerbaijan Women vs Saudi Arabia Women [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796224909-0-0-b63c76f8840da2d22a44bf23c19284b9
+https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796225030-0-0-cc41166acabc2675f67e5bb19a1e20e3
