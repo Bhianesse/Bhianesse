@@ -19,10 +19,6 @@ https://live.hztx2020.com/live/j374oi4d1lpsgqo_3e065c26d1a718594cf67ac606a02e46_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796225391-0-0-96360dbf0806271f29c2ad80f9d7e05a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Mashal Muborak vs Neftchi Fergana" tvg-logo="https://media2.16m50.tv/media/club/785.webp" group-title="truct-tiep live",LIVE Mashal Muborak vs Neftchi Fergana [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13534465_1166fc200f91d9513be4ee40fc3c1b5c_autoChange.m3u8?auth_key=1796225391-0-0-d578f4fc8283271dcca0b8e68b6b8c41
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Eskisehir Anadolu vs Samsunspor" tvg-logo="https://media2.16m50.tv/media/club/25010.webp" group-title="truct-tiep live",LIVE Eskisehir Anadolu vs Samsunspor [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -38,11 +34,11 @@ https://live1.hztx2020.com/live/14629797_f85cf1b503a0348607349a44a9662a50_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Slavonija Pozega vs Hajduk Split" tvg-logo="https://media2.16m50.tv/media/club/20974.webp" group-title="truct-tiep live",LIVE Slavonija Pozega vs Hajduk Split [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14520343_93a2311fa16b50003fc77e9e296a40ac_autoChange.m3u8?auth_key=1796228744-0-0-7e7816fee8e40261b3ebfeb702e15800
+https://live.hztx2020.com/live/14520343_93a2311fa16b50003fc77e9e296a40ac_autoChange.m3u8?auth_key=1796228868-0-0-932e92b974baf342b88d90c684187d1e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE BSK Banja Luka vs NK Siroki Brijeg" tvg-logo="https://media2.16m50.tv/media/club/2890.webp" group-title="truct-tiep live",LIVE BSK Banja Luka vs NK Siroki Brijeg [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14367976_e417157902bf29146789202c7f276fe3_autoChange.m3u8?auth_key=1796228744-0-0-9135551956ba9ee6822564047ef886ff
+https://live.hztx2020.com/live/14367976_e417157902bf29146789202c7f276fe3_autoChange.m3u8?auth_key=1796228868-0-0-d8c252493c474f488f8c6c2de2ea2095
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Neftci Baku vs Safa Baku" tvg-logo="https://media2.16m50.tv/media/club/7506.webp" group-title="truct-tiep live",LIVE FC Neftci Baku vs Safa Baku [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -58,4 +54,4 @@ https://live.hztx2020.com/live/14338907_a616cbebd90178de910a5372f6996362_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="KF Laci vs FC Dinamo City" tvg-logo="https://media2.16m50.tv/media/club/3387.webp" group-title="truct-tiep live",KF Laci vs FC Dinamo City [19:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14163068_323253f7f7af55dfcc773389fea4b27e_autoChange.m3u8?auth_key=1796228745-0-0-1900cd9c07f2af95a797b0570eb43d8d
+https://live2.hztx2020.com/live/14163068_323253f7f7af55dfcc773389fea4b27e_autoChange.m3u8?auth_key=1796228870-0-0-94d245db53c572ccaa7f39b2680e98ac
