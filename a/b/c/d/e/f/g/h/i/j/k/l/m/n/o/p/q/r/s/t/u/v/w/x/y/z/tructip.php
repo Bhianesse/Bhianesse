@@ -10,8 +10,20 @@ https://live.hztx2020.com/live/g6763ipdwm1bo7r_1f3ccd23ace3337639e2d5cacf92f50d_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hal FC vs Real Bengaluru" tvg-logo="https://media2.16m50.tv/media/club/23690.webp" group-title="truct-tiep live",LIVE Hal FC vs Real Bengaluru [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14717280_de6e5e792db16af7a5ca64f36847aabb_autoChange.m3u8?auth_key=1796213741-0-0-a5e329bc91fe523be1147c29e07a53d0
+https://live.hztx2020.com/live/14717280_de6e5e792db16af7a5ca64f36847aabb_autoChange.m3u8?auth_key=1796213875-0-0-7f750f62bf1192268d45271c3b0bea42
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Manila Digger FC vs Valenzuela PB-Mendiola" tvg-logo="https://media2.16m50.tv/media/club/741.webp" group-title="truct-tiep live",LIVE Manila Digger FC vs Valenzuela PB-Mendiola [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14682332_83ba7dea88c6d323125be96aeaf19bb7_autoChange.m3u8?auth_key=1796213741-0-0-fb1fb34592a31d0d0fdd9e59d4e8bb46
+https://live.hztx2020.com/live/14682332_83ba7dea88c6d323125be96aeaf19bb7_autoChange.m3u8?auth_key=1796213875-0-0-63362293341374cb30c4cafacae13581
+#EXTINF:-1 tvg-id="" tvg-name="Kandal United vs Preah Sihanouk" tvg-logo="https://media2.16m50.tv/media/club/28358.webp" group-title="truct-tiep live",Kandal United vs Preah Sihanouk [15:15 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14756761_fa66596bdcf7cc893289a724da1b1261_autoChange.m3u8?auth_key=1796213875-0-0-026038f283dd8da959ac6bb18a8b029d
+#EXTINF:-1 tvg-id="" tvg-name="Lion King FC vs Koh Kong" tvg-logo="https://media2.16m50.tv/media/club/28359.webp" group-title="truct-tiep live",Lion King FC vs Koh Kong [15:15 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14756762_48706773138e018e49de6c78224b19d6_autoChange.m3u8?auth_key=1796213875-0-0-1435fb7b30ef9970c36d71b1b16dd958
+#EXTINF:-1 tvg-id="" tvg-name="金边城FC vs Chheu Tom FC" tvg-logo="https://media2.16m50.tv/media/club/28361.webp" group-title="truct-tiep live",金边城FC vs Chheu Tom FC [15:15 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/9gklzi5yoydum7x_92007708644274e57793ef8ac719377d_autoChange.m3u8?auth_key=1796213875-0-0-286a83178dcb19148e9ceb5bb74cf396
