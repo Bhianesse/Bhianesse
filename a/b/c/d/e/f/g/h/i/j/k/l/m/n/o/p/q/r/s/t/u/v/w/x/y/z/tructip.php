@@ -67,7 +67,3 @@ https://live.hztx2020.com/live/14654894_d54c760193e929a8b86e3f1dee78a415_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796225390-0-0-fc6cf63ca66c8fb1478da3850c61f369
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dalian Women vs SiChuan JinQiang Women" tvg-logo="https://media2.16m50.tv/media/club/28301.webp" group-title="truct-tiep live",LIVE Dalian Women vs SiChuan JinQiang Women [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/76692196_0adfd94375365390373d10ebb3c60d43_autoChange.m3u8?auth_key=1796225739-0-0-b66f221e5f014fd14a8d819c8d4ddf3c
