@@ -10,40 +10,40 @@ https://live1.hztx2020.com/live/14246337_2e919588d820f3c75311506166aba8e7_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cebrayil vs Shamakhi FK" tvg-logo="https://media2.16m50.tv/media/club/1087.webp" group-title="truct-tiep live",LIVE Cebrayil vs Shamakhi FK [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14650799_33e1917fe6f5a5bf6f37e0da2fcdf5b9_autoChange.m3u8?auth_key=1796238457-0-0-938dfbee2a25e38e10d748d17970bbb0
+https://live.hztx2020.com/live/14650799_33e1917fe6f5a5bf6f37e0da2fcdf5b9_autoChange.m3u8?auth_key=1796238598-0-0-5f6f13f7e219153df718e38d9123a57d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sumgayit FK vs Qarabag" tvg-logo="https://media2.16m50.tv/media/club/2567.webp" group-title="truct-tiep live",LIVE Sumgayit FK vs Qarabag [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14627052_c11265a22a955ea0e9c118060954fdeb_autoChange.m3u8?auth_key=1796238457-0-0-1529f6f00da5c05f1c2951ce1b1b96b2
+https://live3.hztx2020.com/live/14627052_c11265a22a955ea0e9c118060954fdeb_autoChange.m3u8?auth_key=1796238598-0-0-bad14e579b64993ff08815d3ea710316
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Estrela FC U23 vs Rio Ave U23" tvg-logo="https://media2.16m50.tv/media/club/7491.webp" group-title="truct-tiep live",LIVE Estrela FC U23 vs Rio Ave U23 [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14246335_df3b500b99568090ae7e268617e67b91_autoChange.m3u8?auth_key=1796238455-0-0-3d3b4fb89aa3dd4f1a5ce40365aa13cb
+https://live1.hztx2020.com/live/14246335_df3b500b99568090ae7e268617e67b91_autoChange.m3u8?auth_key=1796238598-0-0-fe58543c8d7066fbf3cb941ca4a95d6a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Skenderbeu Korca vs FK Vora" tvg-logo="https://media2.16m50.tv/media/club/3081.webp" group-title="truct-tiep live",LIVE Skenderbeu Korca vs FK Vora [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14163070_2225d4fdbb31cc96b43980bdf2fc599a_autoChange.m3u8?auth_key=1796238456-0-0-a0c95ddef6eb1484477a347fce65f4d0
+https://live1.hztx2020.com/live/14163070_2225d4fdbb31cc96b43980bdf2fc599a_autoChange.m3u8?auth_key=1796238582-0-0-f46f22cdede375b300845af8db7b37a3
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dogra FC vs Al-Baqaa" tvg-logo="https://media2.16m50.tv/media/club/22496.webp" group-title="truct-tiep live",LIVE Dogra FC vs Al-Baqaa [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14671932_45a2b08d6b4326068588ca6eafaadfe4_autoChange.m3u8?auth_key=1796238456-0-0-ac9eb7b86674973fc88b4b82b46d1ebf
+https://live2.hztx2020.com/live/14671932_45a2b08d6b4326068588ca6eafaadfe4_autoChange.m3u8?auth_key=1796238598-0-0-c79813deff5f8e94c198fbe3d119bda6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE El Gounah vs Enppi" tvg-logo="https://media2.16m50.tv/media/club/1655.webp" group-title="truct-tiep live",LIVE El Gounah vs Enppi [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14618875_0ede8feead7a5f04e50a8721233df3fc_autoChange.m3u8?auth_key=1796238454-0-0-563afd2ce1780c9acd2354cd787d097a
+https://live.hztx2020.com/live/14618875_0ede8feead7a5f04e50a8721233df3fc_autoChange.m3u8?auth_key=1796238598-0-0-29e312b6e0ae60673a8a1475bf49a847
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Arsenal Dzerzhinsk vs Slutsksakhar Slutsk" tvg-logo="https://media2.16m50.tv/media/club/6243.webp" group-title="truct-tiep live",LIVE Arsenal Dzerzhinsk vs Slutsksakhar Slutsk [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/2440018_9496f34a55a23463354cd46abc7d1e99_autoChange.m3u8?auth_key=1796238455-0-0-a8dba14c24d24efd39b892b2e9db056d
+https://live5.hztx2020.com/live/2440018_9496f34a55a23463354cd46abc7d1e99_autoChange.m3u8?auth_key=1796238580-0-0-0b76a79c52f7d512a11a0b087dc2958e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Teleoptik vs Partizan Belgrade" tvg-logo="https://media2.16m50.tv/media/club/19618.webp" group-title="truct-tiep live",LIVE Teleoptik vs Partizan Belgrade [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14733081_5aedb7b11a03d85e6fee4edc547eabc5_autoChange.m3u8?auth_key=1796238457-0-0-50cd68599e03a5226490eb4c7b7a9674
+https://live4.hztx2020.com/live/14733081_5aedb7b11a03d85e6fee4edc547eabc5_autoChange.m3u8?auth_key=1796238582-0-0-7c1433148193df45ae532cfb5335dd71
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hungary U19 Women vs Luxembourg U19 Women" tvg-logo="https://media2.16m50.tv/media/club/28264.webp" group-title="truct-tiep live",LIVE Hungary U19 Women vs Luxembourg U19 Women [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14443665_0df3a2a9af2c27744a84dd9de5dc09a4_autoChange.m3u8?auth_key=1796238457-0-0-4aabe09e4ff0fb18e079921bca651f0c
+https://live5.hztx2020.com/live/14443665_0df3a2a9af2c27744a84dd9de5dc09a4_autoChange.m3u8?auth_key=1796238582-0-0-4b9daa85b651b25fdd91366637de5a02
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kocaelispor vs Serik Belediyespor" tvg-logo="https://media2.16m50.tv/media/club/148.webp" group-title="truct-tiep live",LIVE Kocaelispor vs Serik Belediyespor [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654903_6bb77623257055f34bf3cc6ebcefb83f_autoChange.m3u8?auth_key=1796238456-0-0-e27a3c333b064d84478f6b545b259c8d
+https://live.hztx2020.com/live/14654903_6bb77623257055f34bf3cc6ebcefb83f_autoChange.m3u8?auth_key=1796238598-0-0-b68612119c5413289cc3f1b8ad19a6f3
