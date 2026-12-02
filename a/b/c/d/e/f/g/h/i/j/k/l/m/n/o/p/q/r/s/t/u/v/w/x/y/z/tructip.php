@@ -19,10 +19,6 @@ https://live1.hztx2020.com/live/14756308_ac0c5759d912b0e83bded80e7881ce41_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14346285_f7f2e35ad60d36a11c20d729d3835b6f_autoChange.m3u8?auth_key=1796221783-0-0-f02d0782765a819eb8d5baf2758b804f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jeonbuk Hyundai Motors vs Gamba Osaka" tvg-logo="https://media2.16m50.tv/media/club/5405.webp" group-title="truct-tiep live",LIVE Jeonbuk Hyundai Motors vs Gamba Osaka [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14338906_8a5ed286c3d94bc763911c9ad78a21d2_autoChange.m3u8?auth_key=1796221783-0-0-86531e36815188c3196acff3601bf50b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kahramanmaraş İstiklal Spor vs Erzurumspor FK" tvg-logo="https://media2.16m50.tv/media/club/22958.webp" group-title="truct-tiep live",LIVE Kahramanmaraş İstiklal Spor vs Erzurumspor FK [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -46,15 +42,15 @@ https://live.hztx2020.com/live/14627053_f467e83964f0e71246ed964fdddfbcc4_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Aguilas-UMak FC vs Kaya FC-Iloilo" tvg-logo="https://media2.16m50.tv/media/club/5536.webp" group-title="truct-tiep live",Aguilas-UMak FC vs Kaya FC-Iloilo [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14682329_20f3c49a71f0f2be3c2353c19af3956c_autoChange.m3u8?auth_key=1796223708-0-0-fb4dba743ce16906c9b005a66f5cafdf
+https://live.hztx2020.com/live/14682329_20f3c49a71f0f2be3c2353c19af3956c_autoChange.m3u8?auth_key=1796223831-0-0-253c3c0decafc9faec2a3d24c73dacdc
 #EXTINF:-1 tvg-id="" tvg-name="Quy Nhon United vs Becamex Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/5768.webp" group-title="truct-tiep live",Quy Nhon United vs Becamex Ho Chi Minh City [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796223708-0-0-998f13b9f1318acf4bf5be720a0734bb
+https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796223831-0-0-33c58b8351454e5b60d3fe8f84735c48
 #EXTINF:-1 tvg-id="" tvg-name="Mashal Muborak vs Neftchi Fergana" tvg-logo="https://media2.16m50.tv/media/club/785.webp" group-title="truct-tiep live",Mashal Muborak vs Neftchi Fergana [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13534465_1166fc200f91d9513be4ee40fc3c1b5c_autoChange.m3u8?auth_key=1796223708-0-0-29683c9d27fb1e41781b4bf8914c3882
+https://live.hztx2020.com/live/13534465_1166fc200f91d9513be4ee40fc3c1b5c_autoChange.m3u8?auth_key=1796223831-0-0-1567ce60d95968a8a129cbc50233fadf
 #EXTINF:-1 tvg-id="" tvg-name="Dynamo Kyiv vs FC Livyi Bereh" tvg-logo="https://media2.16m50.tv/media/club/6935.webp" group-title="truct-tiep live",Dynamo Kyiv vs FC Livyi Bereh [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -62,7 +58,7 @@ https://live.hztx2020.com/live/14622203_fa15a99757cff86000c2adb8d5ece143_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Eskisehir Anadolu vs Samsunspor" tvg-logo="https://media2.16m50.tv/media/club/25010.webp" group-title="truct-tiep live",Eskisehir Anadolu vs Samsunspor [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654894_d54c760193e929a8b86e3f1dee78a415_autoChange.m3u8?auth_key=1796223708-0-0-bbfaf0121f622a9eb0cc0ed02c0bf3a6
+https://live.hztx2020.com/live/14654894_d54c760193e929a8b86e3f1dee78a415_autoChange.m3u8?auth_key=1796223831-0-0-8f06a54321caf8736a23249cbe66ad9f
 #EXTINF:-1 tvg-id="" tvg-name="Azerbaijan Women vs Saudi Arabia Women" tvg-logo="https://media2.16m50.tv/media/club/3449.webp" group-title="truct-tiep live",Azerbaijan Women vs Saudi Arabia Women [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
