@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cebrayil vs Shamakhi FK" tvg-logo="https://media2.16m50.tv/media/club/1087.webp" group-title="truct-tiep live",LIVE Cebrayil vs Shamakhi FK [45']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/vrqwni081m6b4qn_9aee6f6eb0e73689193b1df6d35a495b_autoChange.m3u8?auth_key=1796243303-0-0-5da3829540b9ee3e92e1578ae7df0f45
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sumgayit FK vs Qarabag" tvg-logo="https://media2.16m50.tv/media/club/2567.webp" group-title="truct-tiep live",LIVE Sumgayit FK vs Qarabag [45']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,10 +19,6 @@ https://live2.hztx2020.com/live/j374oi4dd66fgqo_f4ad840fcb068d8bf124e803bc47c024
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/ndqmli9453jfrkv_c2df4afa08cafe37cb882f0a7077e7e5_autoChange.m3u8?auth_key=1796243303-0-0-54811df00949fc1e3336644de4f63616
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ceramica Cleopatra FC vs Ghazl El Mahallah" tvg-logo="https://media2.16m50.tv/media/club/885.webp" group-title="truct-tiep live",LIVE Ceramica Cleopatra FC vs Ghazl El Mahallah [45']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/jr7owiyxn39ugq0_7aa95bae9c5a389f46bfd5b9ba0c3057_autoChange.m3u8?auth_key=1796243622-0-0-9f6329a718d427184a1db37da7a905a2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Teleoptik vs Partizan Belgrade" tvg-logo="https://media2.16m50.tv/media/club/19618.webp" group-title="truct-tiep live",LIVE Teleoptik vs Partizan Belgrade [45']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -46,7 +38,7 @@ https://live.hztx2020.com/live/14629802_fb457f9473da612d78c76a3afb0fbdaa_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Karmiotissa Polemidion vs APOEL Nicosia" tvg-logo="https://media2.16m50.tv/media/club/3476.webp" group-title="truct-tiep live",LIVE Karmiotissa Polemidion vs APOEL Nicosia [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14216006_80c70b11f42de59fe3058e970b6eff03_autoChange.m3u8?auth_key=1796243623-0-0-21cbdf149eecc9ad4fae798c2baaed5d
+https://live.hztx2020.com/live/14216006_80c70b11f42de59fe3058e970b6eff03_autoChange.m3u8?auth_key=1796243858-0-0-8222d21bda8d27bc09007198bc1b2811
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Portugal U19 Women vs Turkiye U19 Women" tvg-logo="https://media2.16m50.tv/media/club/1270.webp" group-title="truct-tiep live",LIVE Portugal U19 Women vs Turkiye U19 Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
