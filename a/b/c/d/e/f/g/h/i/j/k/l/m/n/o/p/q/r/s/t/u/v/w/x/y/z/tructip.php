@@ -46,12 +46,16 @@ https://live.hztx2020.com/live/14627053_f467e83964f0e71246ed964fdddfbcc4_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Aguilas-UMak FC vs Kaya FC-Iloilo" tvg-logo="https://media2.16m50.tv/media/club/5536.webp" group-title="truct-tiep live",Aguilas-UMak FC vs Kaya FC-Iloilo [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14682329_20f3c49a71f0f2be3c2353c19af3956c_autoChange.m3u8?auth_key=1796223028-0-0-d761911a3f024de43f4a4864253646bd
+https://live.hztx2020.com/live/14682329_20f3c49a71f0f2be3c2353c19af3956c_autoChange.m3u8?auth_key=1796223466-0-0-1c1090c061508a6a3a296eaf9b83532b
 #EXTINF:-1 tvg-id="" tvg-name="Quy Nhon United vs Becamex Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/5768.webp" group-title="truct-tiep live",Quy Nhon United vs Becamex Ho Chi Minh City [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796223344-0-0-1624a998f44386c322fe94b35f4ed011
+https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796223466-0-0-6b8dc06e2b93fb66f3ed14092fbeda69
+#EXTINF:-1 tvg-id="" tvg-name="Dynamo Kyiv vs FC Livyi Bereh" tvg-logo="https://media2.16m50.tv/media/club/6935.webp" group-title="truct-tiep live",Dynamo Kyiv vs FC Livyi Bereh [18:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14622203_fa15a99757cff86000c2adb8d5ece143_autoChange.m3u8?auth_key=1796223466-0-0-4ec653507907d44b6878f2d8f89aab13
 #EXTINF:-1 tvg-id="" tvg-name="Azerbaijan Women vs Saudi Arabia Women" tvg-logo="https://media2.16m50.tv/media/club/3449.webp" group-title="truct-tiep live",Azerbaijan Women vs Saudi Arabia Women [18:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796223345-0-0-747e37783f3d493559ac6f103ce5e89e
+https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796223467-0-0-a1f3187e6f39e7ed19ad63d5bb4bbec4
