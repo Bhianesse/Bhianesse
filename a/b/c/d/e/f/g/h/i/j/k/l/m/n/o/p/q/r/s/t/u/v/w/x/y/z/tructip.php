@@ -22,12 +22,12 @@ https://live.hztx2020.com/live/9gklzi5yoydum7x_92007708644274e57793ef8ac719377d_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSIM Yogyakarta vs Persikad Depok" tvg-logo="https://media2.16m50.tv/media/club/8.webp" group-title="truct-tiep live",LIVE PSIM Yogyakarta vs Persikad Depok [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14603000_33bf233b3f3c9a3b5a84a32d3df8eafd_autoChange.m3u8?auth_key=1796216030-0-0-d5d7e1bc21d7352eedde2d1ce1c7c491
+https://live.hztx2020.com/live/14603000_33bf233b3f3c9a3b5a84a32d3df8eafd_autoChange.m3u8?auth_key=1796216110-0-0-d1b4e459c4c93fe01eec3b3ab17fe112
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Indonesia Women vs Bhutan Women" tvg-logo="https://media2.16m50.tv/media/club/14076.webp" group-title="truct-tiep live",LIVE Indonesia Women vs Bhutan Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/63kv9i6jm9lbx7e_951bf9d1f512fef67ea6fcad98be3ff8_autoChange.m3u8?auth_key=1796216030-0-0-791c2cd3e99c19a41548845c37c0848b
+https://live3.hztx2020.com/live/63kv9i6jm9lbx7e_951bf9d1f512fef67ea6fcad98be3ff8_autoChange.m3u8?auth_key=1796216110-0-0-26bc65add2a2b566bdb58f78ee493160
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Australia Women vs Colombia Women" tvg-logo="https://media2.16m50.tv/media/club/692.webp" group-title="truct-tiep live",LIVE Australia Women vs Colombia Women [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14554675_fe25acb532fd3cb7873cab9dfb214813_autoChange.m3u8?auth_key=1796216030-0-0-e470f6fa3e1b8b206d7d515229739108
+https://live.hztx2020.com/live/14554675_fe25acb532fd3cb7873cab9dfb214813_autoChange.m3u8?auth_key=1796216110-0-0-1c37519ac434079b8a36dead077f437e
