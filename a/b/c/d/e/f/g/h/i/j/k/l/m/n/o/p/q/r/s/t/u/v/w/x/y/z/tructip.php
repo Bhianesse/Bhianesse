@@ -15,23 +15,23 @@ https://live.hztx2020.com/live/14367976_e417157902bf29146789202c7f276fe3_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14629796_db03fd609a27c0ebdba4509c80be0af4_autoChange.m3u8?auth_key=1796228984-0-0-2c12fcb8fa1fa781d936b4aaa5293099
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sloven Ruma vs Crvena Zvezda" tvg-logo="https://media2.16m50.tv/media/club/22440.webp" group-title="truct-tiep live",LIVE Sloven Ruma vs Crvena Zvezda [66']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sloven Ruma vs Crvena Zvezda" tvg-logo="https://media2.16m50.tv/media/club/22440.webp" group-title="truct-tiep live",LIVE Sloven Ruma vs Crvena Zvezda [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14733080_f77ee0c16584ab710238baefc5b56017_autoChange.m3u8?auth_key=1796228984-0-0-49c9ab921b6d32bc44db01c8fc15c8da
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Port FC vs Kashima Antlers" tvg-logo="https://media2.16m50.tv/media/club/1119.webp" group-title="truct-tiep live",LIVE Port FC vs Kashima Antlers [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Port FC vs Kashima Antlers" tvg-logo="https://media2.16m50.tv/media/club/1119.webp" group-title="truct-tiep live",LIVE Port FC vs Kashima Antlers [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14338907_a616cbebd90178de910a5372f6996362_autoChange.m3u8?auth_key=1796228985-0-0-7c398d79e4144704899ffca80cdbd02c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Karacabey Belediyespor vs Corum FK" tvg-logo="https://media2.16m50.tv/media/club/3046.webp" group-title="truct-tiep live",LIVE Karacabey Belediyespor vs Corum FK [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654900_d674239768cb3e7152522dc731c1c951_autoChange.m3u8?auth_key=1796232115-0-0-30cc92599e481b46f1eca9d76c87279e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE KF Laci vs FC Dinamo City" tvg-logo="https://media2.16m50.tv/media/club/3387.webp" group-title="truct-tiep live",LIVE KF Laci vs FC Dinamo City [1']
+https://live.hztx2020.com/live/14654900_d674239768cb3e7152522dc731c1c951_autoChange.m3u8?auth_key=1796232225-0-0-0f1cb2df3a211f8bcb7179da5d7bd985
+#EXTINF:-1 tvg-id="" tvg-name="LIVE KF Laci vs FC Dinamo City" tvg-logo="https://media2.16m50.tv/media/club/3387.webp" group-title="truct-tiep live",LIVE KF Laci vs FC Dinamo City [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14163068_323253f7f7af55dfcc773389fea4b27e_autoChange.m3u8?auth_key=1796228985-0-0-891f5ad8a00486f76cb76aebd2507a88
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Brabrand vs Aarhus AGF" tvg-logo="https://media2.16m50.tv/media/club/3398.webp" group-title="truct-tiep live",LIVE Brabrand vs Aarhus AGF [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Brabrand vs Aarhus AGF" tvg-logo="https://media2.16m50.tv/media/club/3398.webp" group-title="truct-tiep live",LIVE Brabrand vs Aarhus AGF [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14635794_3675412498bc05efce28619ff7715230_autoChange.m3u8?auth_key=1796228985-0-0-6753386ea36951d444541e7a3703cba4
