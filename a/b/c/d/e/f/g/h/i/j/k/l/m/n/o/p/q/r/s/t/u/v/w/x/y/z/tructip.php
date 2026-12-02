@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Foolad Khozestan vs Tractor S.C." tvg-logo="https://media2.16m50.tv/media/club/4404.webp" group-title="truct-tiep live",LIVE Foolad Khozestan vs Tractor S.C. [70']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14669799_0e3160735a44e7f14217884c45452817_autoChange.m3u8?auth_key=1796236908-0-0-591e14364c178428f2e84c3191ec4ab0
+https://live.hztx2020.com/live/14669799_0e3160735a44e7f14217884c45452817_autoChange.m3u8?auth_key=1796237257-0-0-d8b2155afe8afd6969af9db706551241
 #EXTINF:-1 tvg-id="" tvg-name="LIVE GKS Tychy vs Chrobry Glogow" tvg-logo="https://media2.16m50.tv/media/club/1666.webp" group-title="truct-tiep live",LIVE GKS Tychy vs Chrobry Glogow [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
