@@ -2,11 +2,11 @@
 #EXTINF:-1 tvg-id="" tvg-name="LIVE GKS Tychy vs Chrobry Glogow" tvg-logo="https://media2.16m50.tv/media/club/1666.webp" group-title="truct-tiep live",LIVE GKS Tychy vs Chrobry Glogow [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14636536_8810bf15805467f62ec2d25a24f3dbb1_autoChange.m3u8?auth_key=1796236298-0-0-6f20fab8457fa42b371b93c6ab7e13c1
+https://live.hztx2020.com/live/14636536_8810bf15805467f62ec2d25a24f3dbb1_autoChange.m3u8?auth_key=1796239776-0-0-d3c8f20142e9dc04c1b08872e9dad8cd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Uniao Leiria U23 vs Felgueiras U23" tvg-logo="https://media2.16m50.tv/media/club/7492.webp" group-title="truct-tiep live",LIVE Uniao Leiria U23 vs Felgueiras U23 [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14246337_2e919588d820f3c75311506166aba8e7_autoChange.m3u8?auth_key=1796236298-0-0-9540fc8d3d665b7d82fb22750e10d64d
+https://live1.hztx2020.com/live/14246337_2e919588d820f3c75311506166aba8e7_autoChange.m3u8?auth_key=1796239776-0-0-9b30f450ed24a6e4239926298da4f6d6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cebrayil vs Shamakhi FK" tvg-logo="https://media2.16m50.tv/media/club/1087.webp" group-title="truct-tiep live",LIVE Cebrayil vs Shamakhi FK [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,6 +35,10 @@ https://live.hztx2020.com/live/14618875_0ede8feead7a5f04e50a8721233df3fc_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/2440018_9496f34a55a23463354cd46abc7d1e99_autoChange.m3u8?auth_key=1796239672-0-0-9b963baaecff15301ccfe93310ccdd0b
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ceramica Cleopatra FC vs Ghazl El Mahallah" tvg-logo="https://media2.16m50.tv/media/club/885.webp" group-title="truct-tiep live",LIVE Ceramica Cleopatra FC vs Ghazl El Mahallah [-1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14618879_1cad68e8f10c2bd8625b9b68079482ac_autoChange.m3u8?auth_key=1796239674-0-0-517250fe3f165f771c0ffaa1d52537cb
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Teleoptik vs Partizan Belgrade" tvg-logo="https://media2.16m50.tv/media/club/19618.webp" group-title="truct-tiep live",LIVE Teleoptik vs Partizan Belgrade [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
