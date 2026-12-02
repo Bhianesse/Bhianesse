@@ -11,11 +11,15 @@ https://live.hztx2020.com/live/14520343_93a2311fa16b50003fc77e9e296a40ac_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14367976_e417157902bf29146789202c7f276fe3_autoChange.m3u8?auth_key=1796228984-0-0-ea546b307a604d6b52d5c1a62994e70e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Neftci Baku vs Safa Baku" tvg-logo="https://media2.16m50.tv/media/club/7506.webp" group-title="truct-tiep live",LIVE FC Neftci Baku vs Safa Baku [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Neftci Baku vs Safa Baku" tvg-logo="https://media2.16m50.tv/media/club/7506.webp" group-title="truct-tiep live",LIVE FC Neftci Baku vs Safa Baku [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14629796_db03fd609a27c0ebdba4509c80be0af4_autoChange.m3u8?auth_key=1796228984-0-0-2c12fcb8fa1fa781d936b4aaa5293099
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sloven Ruma vs Crvena Zvezda" tvg-logo="https://media2.16m50.tv/media/club/22440.webp" group-title="truct-tiep live",LIVE Sloven Ruma vs Crvena Zvezda [65']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Xinjiang Nữ vs Shanxi Xing Rui Nữ" tvg-logo="https://media2.16m50.tv/media/club/28305.webp" group-title="truct-tiep live",LIVE Xinjiang Nữ vs Shanxi Xing Rui Nữ [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14683574_3ca34ab8445e320e033ac6330f739aca_autoChange.m3u8?auth_key=1796231626-0-0-1e97f7e5f9aac40a7f689b29a3e7945b
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sloven Ruma vs Crvena Zvezda" tvg-logo="https://media2.16m50.tv/media/club/22440.webp" group-title="truct-tiep live",LIVE Sloven Ruma vs Crvena Zvezda [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14733080_f77ee0c16584ab710238baefc5b56017_autoChange.m3u8?auth_key=1796228984-0-0-49c9ab921b6d32bc44db01c8fc15c8da
