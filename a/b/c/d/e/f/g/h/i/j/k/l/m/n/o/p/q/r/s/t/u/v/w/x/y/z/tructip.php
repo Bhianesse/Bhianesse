@@ -1,21 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Aguilas-UMak FC vs Kaya FC-Iloilo" tvg-logo="https://media2.16m50.tv/media/club/5536.webp" group-title="truct-tiep live",LIVE Aguilas-UMak FC vs Kaya FC-Iloilo [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14682329_20f3c49a71f0f2be3c2353c19af3956c_autoChange.m3u8?auth_key=1796228987-0-0-a7f031106b5ad190cdfe3ad86ef49e0c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Rukh Vynnyky Youth vs FC Kharkiv U19" tvg-logo="https://media2.16m50.tv/media/club/27985.webp" group-title="truct-tiep live",LIVE Rukh Vynnyky Youth vs FC Kharkiv U19 [71']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Rukh Vynnyky Youth vs FC Kharkiv U19" tvg-logo="https://media2.16m50.tv/media/club/27985.webp" group-title="truct-tiep live",LIVE Rukh Vynnyky Youth vs FC Kharkiv U19 [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/j374oi4d1lpsgqo_3e065c26d1a718594cf67ac606a02e46_autoChange.m3u8?auth_key=1796228986-0-0-4e4b375a5614e82236380ffcf2c062b6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Quy Nhon United vs Becamex Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/5768.webp" group-title="truct-tiep live",LIVE Quy Nhon United vs Becamex Ho Chi Minh City [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14404160_bfaa54772faac5799327cafd20b14905_autoChange.m3u8?auth_key=1796228987-0-0-d03c5a8a9e65ef8b3ffa960471a95f29
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mashal Muborak vs Neftchi Fergana" tvg-logo="https://media2.16m50.tv/media/club/785.webp" group-title="truct-tiep live",LIVE Mashal Muborak vs Neftchi Fergana [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13534465_1166fc200f91d9513be4ee40fc3c1b5c_autoChange.m3u8?auth_key=1796228986-0-0-29070565618658c340fe49d2d73a6750
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Azerbaijan Women vs Saudi Arabia Women" tvg-logo="https://media2.16m50.tv/media/club/3449.webp" group-title="truct-tiep live",LIVE Azerbaijan Women vs Saudi Arabia Women [66']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Azerbaijan Women vs Saudi Arabia Women" tvg-logo="https://media2.16m50.tv/media/club/3449.webp" group-title="truct-tiep live",LIVE Azerbaijan Women vs Saudi Arabia Women [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796228986-0-0-e80317205f3fda1651acd2f08889c06c
@@ -46,7 +38,7 @@ https://live.hztx2020.com/live/14338907_a616cbebd90178de910a5372f6996362_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Karacabey Belediyespor vs Corum FK" tvg-logo="https://media2.16m50.tv/media/club/3046.webp" group-title="truct-tiep live",LIVE Karacabey Belediyespor vs Corum FK [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14654900_d674239768cb3e7152522dc731c1c951_autoChange.m3u8?auth_key=1796230665-0-0-44a98edd76c2e0ca5c96c556a03f82c2
+https://live.hztx2020.com/live/14654900_d674239768cb3e7152522dc731c1c951_autoChange.m3u8?auth_key=1796230766-0-0-8fc18ed473462b34045dad9c29cbc624
 #EXTINF:-1 tvg-id="" tvg-name="LIVE KF Laci vs FC Dinamo City" tvg-logo="https://media2.16m50.tv/media/club/3387.webp" group-title="truct-tiep live",LIVE KF Laci vs FC Dinamo City [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
