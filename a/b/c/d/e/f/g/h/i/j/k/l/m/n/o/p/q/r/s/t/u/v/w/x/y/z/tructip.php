@@ -11,6 +11,10 @@ https://live.hztx2020.com/live/14682332_83ba7dea88c6d323125be96aeaf19bb7_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14756761_fa66596bdcf7cc893289a724da1b1261_autoChange.m3u8?auth_key=1796214587-0-0-eeefd1ceb420db0b1d2ff6810059b8fb
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Lion King FC vs Koh Kong" tvg-logo="https://media2.16m50.tv/media/club/28359.webp" group-title="truct-tiep live",LIVE Lion King FC vs Koh Kong [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14756762_48706773138e018e49de6c78224b19d6_autoChange.m3u8?auth_key=1796214587-0-0-f21dc92aa7d5ddd4f1367bda987be97c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE 金边城FC vs Chheu Tom FC" tvg-logo="https://media2.16m50.tv/media/club/28361.webp" group-title="truct-tiep live",LIVE 金边城FC vs Chheu Tom FC [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -18,16 +22,16 @@ https://live.hztx2020.com/live/9gklzi5yoydum7x_92007708644274e57793ef8ac719377d_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSIM Yogyakarta vs Persikad Depok" tvg-logo="https://media2.16m50.tv/media/club/8.webp" group-title="truct-tiep live",LIVE PSIM Yogyakarta vs Persikad Depok [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14603000_33bf233b3f3c9a3b5a84a32d3df8eafd_autoChange.m3u8?auth_key=1796217948-0-0-362648d245a4368c3a1e84acd86fbc60
+https://live.hztx2020.com/live/14603000_33bf233b3f3c9a3b5a84a32d3df8eafd_autoChange.m3u8?auth_key=1796218069-0-0-5bf22228f93891a30dc4ce63c9f6ba62
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Indonesia Women vs Bhutan Women" tvg-logo="https://media2.16m50.tv/media/club/14076.webp" group-title="truct-tiep live",LIVE Indonesia Women vs Bhutan Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/63kv9i6jm9lbx7e_951bf9d1f512fef67ea6fcad98be3ff8_autoChange.m3u8?auth_key=1796217948-0-0-bd34a881b832963717544102e3b8244d
+https://live3.hztx2020.com/live/63kv9i6jm9lbx7e_951bf9d1f512fef67ea6fcad98be3ff8_autoChange.m3u8?auth_key=1796218070-0-0-58982fd0499f09bb2c8b6c9701d671c0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Australia Women vs Colombia Women" tvg-logo="https://media2.16m50.tv/media/club/692.webp" group-title="truct-tiep live",LIVE Australia Women vs Colombia Women [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14554675_fe25acb532fd3cb7873cab9dfb214813_autoChange.m3u8?auth_key=1796217948-0-0-dda69acb3fa4d9fbbec1b89de077009b
+https://live.hztx2020.com/live/14554675_fe25acb532fd3cb7873cab9dfb214813_autoChange.m3u8?auth_key=1796218070-0-0-b8ac11f45ef6faa0b90fd06789f697f5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSGC Ciamis vs Garudayaksa FC" tvg-logo="https://media2.16m50.tv/media/club/23719.webp" group-title="truct-tiep live",LIVE PSGC Ciamis vs Garudayaksa FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14603001_760ffb585e047a2ba56c6874ec751fd5_autoChange.m3u8?auth_key=1796217947-0-0-342d339889114c31c254845336a16da2
+https://live.hztx2020.com/live/14603001_760ffb585e047a2ba56c6874ec751fd5_autoChange.m3u8?auth_key=1796218070-0-0-ed49541b5d7c6c4cdc6fcf0016a3a2a1
