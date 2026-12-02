@@ -43,11 +43,11 @@ https://live.hztx2020.com/live/13534465_1166fc200f91d9513be4ee40fc3c1b5c_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14654894_d54c760193e929a8b86e3f1dee78a415_autoChange.m3u8?auth_key=1796225391-0-0-f8905f74a015ee8c30212508f7be6bc2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dalian Women vs SiChuan JinQiang Women" tvg-logo="https://media2.16m50.tv/media/club/28301.webp" group-title="truct-tiep live",LIVE Dalian Women vs SiChuan JinQiang Women [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Azerbaijan Women vs Saudi Arabia Women" tvg-logo="https://media2.16m50.tv/media/club/3449.webp" group-title="truct-tiep live",LIVE Azerbaijan Women vs Saudi Arabia Women [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/76692196_0adfd94375365390373d10ebb3c60d43_autoChange.m3u8?auth_key=1796226834-0-0-f23060f66aed1f10dc555713c9ab8813
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Xinjiang Nữ vs Shanxi Xing Rui Nữ" tvg-logo="https://media2.16m50.tv/media/club/28305.webp" group-title="truct-tiep live",LIVE Xinjiang Nữ vs Shanxi Xing Rui Nữ [Đang đá]
+https://live1.hztx2020.com/live/14730765_cd13fccd2105fc51de1ba9f11dbca405_autoChange.m3u8?auth_key=1796225390-0-0-fc6cf63ca66c8fb1478da3850c61f369
+#EXTINF:-1 tvg-id="" tvg-name="FC Neftci Baku vs Safa Baku" tvg-logo="https://media2.16m50.tv/media/club/7506.webp" group-title="truct-tiep live",FC Neftci Baku vs Safa Baku [19:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14683574_3ca34ab8445e320e033ac6330f739aca_autoChange.m3u8?auth_key=1796226832-0-0-3da2a9a07d973be0add1b9de90f9484c
+https://live.hztx2020.com/live/14629796_db03fd609a27c0ebdba4509c80be0af4_autoChange.m3u8?auth_key=1796226946-0-0-7d21a26c8629fbf9d650af49f60f278c
