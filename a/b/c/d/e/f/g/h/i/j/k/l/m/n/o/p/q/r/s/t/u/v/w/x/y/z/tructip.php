@@ -34,20 +34,20 @@ https://live.hztx2020.com/live/14603001_760ffb585e047a2ba56c6874ec751fd5_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Daegu Football Club vs Hwaseong FC" tvg-logo="https://media2.16m50.tv/media/club/2158.webp" group-title="truct-tiep live",Daegu Football Club vs Hwaseong FC [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14756307_664702736479614e526a552ad4b52666_autoChange.m3u8?auth_key=1796219511-0-0-5323021f27aeb1833fdf49c6dd8b4797
+https://live2.hztx2020.com/live/14756307_664702736479614e526a552ad4b52666_autoChange.m3u8?auth_key=1796219757-0-0-283b965895bbb9804e24c2c112d1a853
 #EXTINF:-1 tvg-id="" tvg-name="Seoul E-Land FC vs Busan I Park" tvg-logo="https://media2.16m50.tv/media/club/1990.webp" group-title="truct-tiep live",Seoul E-Land FC vs Busan I Park [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14756308_ac0c5759d912b0e83bded80e7881ce41_autoChange.m3u8?auth_key=1796219511-0-0-42f2a4b8996ead88797c91562b0c0dcf
+https://live1.hztx2020.com/live/14756308_ac0c5759d912b0e83bded80e7881ce41_autoChange.m3u8?auth_key=1796219757-0-0-887dc828813d2454b0e4e97f4b610749
 #EXTINF:-1 tvg-id="" tvg-name="FC Seoul vs Melbourne Victory" tvg-logo="https://media2.16m50.tv/media/club/21857.webp" group-title="truct-tiep live",FC Seoul vs Melbourne Victory [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14346285_f7f2e35ad60d36a11c20d729d3835b6f_autoChange.m3u8?auth_key=1796219512-0-0-1e5d8bad1e39f211f78a931750607d77
+https://live5.hztx2020.com/live/14346285_f7f2e35ad60d36a11c20d729d3835b6f_autoChange.m3u8?auth_key=1796219757-0-0-586b284f3d6552991f8476f538429992
 #EXTINF:-1 tvg-id="" tvg-name="Jeonbuk Hyundai Motors vs Gamba Osaka" tvg-logo="https://media2.16m50.tv/media/club/5405.webp" group-title="truct-tiep live",Jeonbuk Hyundai Motors vs Gamba Osaka [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14338906_8a5ed286c3d94bc763911c9ad78a21d2_autoChange.m3u8?auth_key=1796219511-0-0-7fd7718bc46ce00c3fcf8490a71c40c0
+https://live3.hztx2020.com/live/14338906_8a5ed286c3d94bc763911c9ad78a21d2_autoChange.m3u8?auth_key=1796219757-0-0-2e99986a40f92de96b078d36dce72ef5
 #EXTINF:-1 tvg-id="" tvg-name="The Cong-Viettel vs Persib Bandung" tvg-logo="https://media2.16m50.tv/media/club/22564.webp" group-title="truct-tiep live",The Cong-Viettel vs Persib Bandung [17:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14400814_092b427480b78c4361f5ba7da44c8611_autoChange.m3u8?auth_key=1796219511-0-0-5001d0c908e86c8fe2a79767eb5cccf3
+https://live4.hztx2020.com/live/14400814_092b427480b78c4361f5ba7da44c8611_autoChange.m3u8?auth_key=1796219757-0-0-b21af97f009d323d8706fbd52d8eb14f
