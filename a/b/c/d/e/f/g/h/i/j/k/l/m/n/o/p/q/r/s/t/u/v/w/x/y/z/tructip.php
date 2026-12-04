@@ -1,20 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Rayong FC vs Sukhothai FC" tvg-logo="https://media2.16m50.tv/media/club/2623.webp" group-title="truct-tiep live",LIVE Rayong FC vs Sukhothai FC [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14176655_566d679688c2bff69b76251e63780871_autoChange.m3u8?auth_key=1796405392-0-0-def8ff2efb0d680da06e2b5c3f66da5f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dewa United FC vs Madura United" tvg-logo="https://media2.16m50.tv/media/club/742.webp" group-title="truct-tiep live",LIVE Dewa United FC vs Madura United [63']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dewa United FC vs Madura United" tvg-logo="https://media2.16m50.tv/media/club/742.webp" group-title="truct-tiep live",LIVE Dewa United FC vs Madura United [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14302258_dd3bedd2db3fc93c0cd31c7c333f1c7b_autoChange.m3u8?auth_key=1796405392-0-0-49f5f533842c0dedc2635d127ed30d22
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Nakhon Pathom FC vs Songkhla FC" tvg-logo="https://media2.16m50.tv/media/club/5930.webp" group-title="truct-tiep live",LIVE Nakhon Pathom FC vs Songkhla FC [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14241046_170f5dfba6e5f7abed9868cbad477ece_autoChange.m3u8?auth_key=1796405392-0-0-1f5f71eafba5614460c5818a0739118c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta" tvg-logo="https://media2.16m50.tv/media/club/7645.webp" group-title="truct-tiep live",LIVE Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14302257_e311f8717b2c172c3bc6d188f8ebc8fe_autoChange.m3u8?auth_key=1796405392-0-0-12ba37016ef051e0fe6d93a65c24d03e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Samail vs Sur SC" tvg-logo="https://media2.16m50.tv/media/club/21860.webp" group-title="truct-tiep live",LIVE Samail vs Sur SC [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,7 +11,7 @@ https://live2.hztx2020.com/live/14505959_78be623ead9f120eca207d2954f4c603_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14705543_6fc44b330516072fe0d1a11cf04d88b9_autoChange.m3u8?auth_key=1796405392-0-0-68c68453fa4a1200cd253eab1f21b1b0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ajman vs Dubai United" tvg-logo="https://media2.16m50.tv/media/club/7662.webp" group-title="truct-tiep live",LIVE Ajman vs Dubai United [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ajman vs Dubai United" tvg-logo="https://media2.16m50.tv/media/club/7662.webp" group-title="truct-tiep live",LIVE Ajman vs Dubai United [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14517094_a4ef1e4d225bd4e137b13b92dc88aa1f_autoChange.m3u8?auth_key=1796405392-0-0-36f2c753d16f81fab1141d8b04394bcd
@@ -59,7 +47,7 @@ https://live.hztx2020.com/live/14338641_97646c8dff606ddf8b327144a9a83d1e_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14067617_75e32fe815cf59178e3227417133f307_autoChange.m3u8?auth_key=1796405393-0-0-8ab925c1dcd949af48eacf248b3ba08c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Shahaniya Sports Club vs Al-Gharafa Sports Club" tvg-logo="https://media2.16m50.tv/media/club/22226.webp" group-title="truct-tiep live",LIVE Al-Shahaniya Sports Club vs Al-Gharafa Sports Club [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Shahaniya Sports Club vs Al-Gharafa Sports Club" tvg-logo="https://media2.16m50.tv/media/club/22226.webp" group-title="truct-tiep live",LIVE Al-Shahaniya Sports Club vs Al-Gharafa Sports Club [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14698678_37b62acec568c775dbe7fbf41b6800c5_autoChange.m3u8?auth_key=1796405393-0-0-31649d556fef189ccd853e7512518904
@@ -86,8 +74,8 @@ https://live.hztx2020.com/live/14126137_eb62d946faafbd0a65a72ce78556ea76_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Al Ahed SC vs Al Safa SC" tvg-logo="https://media2.16m50.tv/media/club/1151.webp" group-title="truct-tiep live",Al Ahed SC vs Al Safa SC [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14508330_882cbdc66ba9b29bdb94c6e9b2eb9167_autoChange.m3u8?auth_key=1796406937-0-0-1123e9f1dac07e26ba3033bb67cdd48b
+https://live4.hztx2020.com/live/14508330_882cbdc66ba9b29bdb94c6e9b2eb9167_autoChange.m3u8?auth_key=1796407049-0-0-5d9bd996af06ed31ca631d7e0834718a
 #EXTINF:-1 tvg-id="" tvg-name="East Bengal FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/723.webp" group-title="truct-tiep live",East Bengal FC vs Minerva Punjab [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14512660_0d9ed19bda08a93ffc01eb35d77f5b65_autoChange.m3u8?auth_key=1796406937-0-0-6c7e9b15bd4e19d7addd437ed228cd67
+https://live3.hztx2020.com/live/14512660_0d9ed19bda08a93ffc01eb35d77f5b65_autoChange.m3u8?auth_key=1796407049-0-0-5c65c2aece19134b480b2b0a2df0319e
