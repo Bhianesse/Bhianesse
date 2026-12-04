@@ -23,6 +23,14 @@ https://live1.hztx2020.com/live/14338639_8f6ca61af6014b7022f10fb340d3d0af_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14338641_97646c8dff606ddf8b327144a9a83d1e_autoChange.m3u8?auth_key=1796408983-0-0-8e49f76479230005f86a4d0c852e1cdc
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ashdod MS vs Maccabi Ahi Nazareth" tvg-logo="https://media2.16m50.tv/media/club/4850.webp" group-title="truct-tiep live",LIVE Ashdod MS vs Maccabi Ahi Nazareth [61']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14067617_75e32fe815cf59178e3227417133f307_autoChange.m3u8?auth_key=1796408983-0-0-5c2b3c78f38166c9add1be3cb1cecf63
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Shahaniya Sports Club vs Al-Gharafa Sports Club" tvg-logo="https://media2.16m50.tv/media/club/22226.webp" group-title="truct-tiep live",LIVE Al-Shahaniya Sports Club vs Al-Gharafa Sports Club [70']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14698678_37b62acec568c775dbe7fbf41b6800c5_autoChange.m3u8?auth_key=1796408983-0-0-e3eee34f7afd63745d689188089c77cf
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ironi Modiin vs Hapoel Raanana" tvg-logo="https://media2.16m50.tv/media/club/7509.webp" group-title="truct-tiep live",LIVE Ironi Modiin vs Hapoel Raanana [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -31,10 +39,6 @@ https://live.hztx2020.com/live/14338640_1d11dece11b063406447c9473a773c06_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/jek33im6wydh9ko_7aec67399a919d490f77f36a8c388c01_autoChange.m3u8?auth_key=1796408985-0-0-81d64f361e26c5bf2ae2f0e49ae0971f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE France U23 Women vs Germany U23 Women" tvg-logo="https://media2.16m50.tv/media/club/28289.webp" group-title="truct-tiep live",LIVE France U23 Women vs Germany U23 Women [60']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14712296_caeeefc06497c76644aab8732db897de_autoChange.m3u8?auth_key=1796408983-0-0-b30f8396165ae453efb3baae75f7b4b8
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Erbil SC vs Al Zawraa SC" tvg-logo="https://media2.16m50.tv/media/club/5113.webp" group-title="truct-tiep live",LIVE Erbil SC vs Al Zawraa SC [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
