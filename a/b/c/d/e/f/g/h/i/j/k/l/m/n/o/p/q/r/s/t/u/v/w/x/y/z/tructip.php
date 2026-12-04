@@ -15,11 +15,11 @@ https://live4.hztx2020.com/live/527r3i3eoz3f47e_bce0340292898bc909781ca5e9b55be1
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/wv78xiv0y1xcokr_0b713037ba5cdfc4c37607c85a3d0f16_autoChange.m3u8?auth_key=1796416004-0-0-a727d4a7c74d118a896be8ebfbdf84c1
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FK Pardubice vs SK Slavia Praha" tvg-logo="https://media2.16m50.tv/media/club/19592.webp" group-title="truct-tiep live",LIVE FK Pardubice vs SK Slavia Praha [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FK Pardubice vs SK Slavia Praha" tvg-logo="https://media2.16m50.tv/media/club/19592.webp" group-title="truct-tiep live",LIVE FK Pardubice vs SK Slavia Praha [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14072498_7a1b14238976dc4ae4fac0859eb07cf2_autoChange.m3u8?auth_key=1796416003-0-0-92fc1d240902c893a9a89f761d4604fa
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk vs Kryvbas" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk vs Kryvbas [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk vs Kryvbas" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk vs Kryvbas [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14126559_abb0027100964b9cf4d1181751d81363_autoChange.m3u8?auth_key=1796416003-0-0-b14db9ecb9fbed2874d24effc81d02b6
