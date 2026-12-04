@@ -7,10 +7,22 @@ https://live2.hztx2020.com/live/14512661_18579cb2e9c456f998302b6c08e12d7f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/jr7owiyllrgugq0_e98ca6c301e5a5809072fec7f260cb70_autoChange.m3u8?auth_key=1796401783-0-0-7e6c4e3ffd48ff3e3cc1705104ec47d3
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Zhejiang East Sunshine Medicine vs Shandong Hi-Speed" tvg-logo="https://media2.16m50.tv/media/club/10854.webp" group-title="truct-tiep live",LIVE Zhejiang East Sunshine Medicine vs Shandong Hi-Speed [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14472852_60f65915ac1f62bcac751c7c6a9d7e96_autoChange.m3u8?auth_key=1796404539-0-0-a7b46fbb4aa10f692614482493875179
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Jiangsu Kendiya vs Sichuan" tvg-logo="https://media2.16m50.tv/media/club/25884.webp" group-title="truct-tiep live",LIVE Jiangsu Kendiya vs Sichuan [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14472849_92f28d91b792a1a189c25d84db7c6ad0_autoChange.m3u8?auth_key=1796404539-0-0-935de3e5417e804f6fcc021e19c5d9bc
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Malawi Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Malawi Women [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14693032_9fe867c7c819b98c5ca8b1c7dfbbed48_autoChange.m3u8?auth_key=1796401783-0-0-0bb396de205dda44c93c1eb4518dced2
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Xinjiang Yilite vs Shanghai" tvg-logo="https://media2.16m50.tv/media/club/11231.webp" group-title="truct-tiep live",LIVE Xinjiang Yilite vs Shanghai [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14472854_57e3a1c9e442fd0245ee3d469ccd1493_autoChange.m3u8?auth_key=1796404540-0-0-bfb414ec19b9529189bf2c4c481726ad
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rayong FC vs Sukhothai FC" tvg-logo="https://media2.16m50.tv/media/club/2623.webp" group-title="truct-tiep live",LIVE Rayong FC vs Sukhothai FC [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,7 +35,7 @@ https://live.hztx2020.com/live/14302258_dd3bedd2db3fc93c0cd31c7c333f1c7b_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14241046_170f5dfba6e5f7abed9868cbad477ece_autoChange.m3u8?auth_key=1796401784-0-0-a64b824dba394074039c19bb3564f01b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta" tvg-logo="https://media2.16m50.tv/media/club/7645.webp" group-title="truct-tiep live",LIVE Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta [63']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta" tvg-logo="https://media2.16m50.tv/media/club/7645.webp" group-title="truct-tiep live",LIVE Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14302257_e311f8717b2c172c3bc6d188f8ebc8fe_autoChange.m3u8?auth_key=1796401784-0-0-2a5a97ab80d061a20c6451e1c8517f84
@@ -51,7 +63,7 @@ https://live5.hztx2020.com/live/77465506_9467c44a3f8305c5a2c8af68624cd118_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/77400880_81d18466d9286a5a522f90194ba659f6_autoChange.m3u8?auth_key=1796402909-0-0-eed46f809f4a6dcce1c7afb299c5877c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Young Star vs Vitalo" tvg-logo="https://media2.16m50.tv/media/club/22145.webp" group-title="truct-tiep live",LIVE Young Star vs Vitalo [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Young Star vs Vitalo" tvg-logo="https://media2.16m50.tv/media/club/22145.webp" group-title="truct-tiep live",LIVE Young Star vs Vitalo [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/73530518_36f1217059607189099255a9271067e9_autoChange.m3u8?auth_key=1796404540-0-0-0968cfa58f47857a74a04496733143a3
@@ -63,7 +75,7 @@ https://live.hztx2020.com/live/14671935_b00b624552a12eadf2bc107495e98c51_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14338639_8f6ca61af6014b7022f10fb340d3d0af_autoChange.m3u8?auth_key=1796404540-0-0-34b372ef1a9dc1367d9700aceef48245
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Kiryat Yam SC vs Hapoel Afula" tvg-logo="https://media2.16m50.tv/media/club/1179.webp" group-title="truct-tiep live",LIVE Kiryat Yam SC vs Hapoel Afula [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Kiryat Yam SC vs Hapoel Afula" tvg-logo="https://media2.16m50.tv/media/club/1179.webp" group-title="truct-tiep live",LIVE Kiryat Yam SC vs Hapoel Afula [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14338641_97646c8dff606ddf8b327144a9a83d1e_autoChange.m3u8?auth_key=1796404540-0-0-583829c1ad8f3567b04b8f42cc142adb
@@ -87,7 +99,3 @@ https://live1.hztx2020.com/live/14712296_caeeefc06497c76644aab8732db897de_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14207967_a5f95db62dddc3f8bfb950bad3269298_autoChange.m3u8?auth_key=1796404540-0-0-f5b27e55b7edafd8370125b96daf6a72
-#EXTINF:-1 tvg-id="" tvg-name="Erbil SC vs Al Zawraa SC" tvg-logo="https://media2.16m50.tv/media/club/5113.webp" group-title="truct-tiep live",Erbil SC vs Al Zawraa SC [20:15 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/75949168_cfdbf87bf02a695a0a01407682052213_autoChange.m3u8?auth_key=1796404431-0-0-0c4c9cf1f76d9e463e253db9b9cfe976
