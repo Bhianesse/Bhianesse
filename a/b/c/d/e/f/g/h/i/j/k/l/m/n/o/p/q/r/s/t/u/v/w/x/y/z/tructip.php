@@ -46,7 +46,7 @@ https://live2.hztx2020.com/live/14512661_18579cb2e9c456f998302b6c08e12d7f_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dingnan Team vs Xingguo Team" tvg-logo="https://media2.16m50.tv/media/club/25938.webp" group-title="truct-tiep live",LIVE Dingnan Team vs Xingguo Team [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/jr7owiyllrgugq0_e98ca6c301e5a5809072fec7f260cb70_autoChange.m3u8?auth_key=1796399971-0-0-9f982e09e6952afce9821edc7c80052b
+https://live.hztx2020.com/live/jr7owiyllrgugq0_e98ca6c301e5a5809072fec7f260cb70_autoChange.m3u8?auth_key=1796400098-0-0-9a5a555a24eaea3e4ba2cab467b54211
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Malawi Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Malawi Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -54,8 +54,8 @@ https://live.hztx2020.com/live/14693032_9fe867c7c819b98c5ca8b1c7dfbbed48_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Dewa United FC vs Madura United" tvg-logo="https://media2.16m50.tv/media/club/742.webp" group-title="truct-tiep live",Dewa United FC vs Madura United [19:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14302258_dd3bedd2db3fc93c0cd31c7c333f1c7b_autoChange.m3u8?auth_key=1796399971-0-0-65a0bea4b972d3f27e27c6d687c946c3
+https://live.hztx2020.com/live/14302258_dd3bedd2db3fc93c0cd31c7c333f1c7b_autoChange.m3u8?auth_key=1796400096-0-0-8074c90f6c251e1207699f70d39b10f2
 #EXTINF:-1 tvg-id="" tvg-name="Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta" tvg-logo="https://media2.16m50.tv/media/club/7645.webp" group-title="truct-tiep live",Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta [19:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14302257_e311f8717b2c172c3bc6d188f8ebc8fe_autoChange.m3u8?auth_key=1796399971-0-0-1cfc4f47d24890d93b2a2c7aa3754e45
+https://live5.hztx2020.com/live/14302257_e311f8717b2c172c3bc6d188f8ebc8fe_autoChange.m3u8?auth_key=1796400099-0-0-90ddae0e75d5fe7eed220783d31786cc
