@@ -19,14 +19,6 @@ https://live2.hztx2020.com/live/14360825_73845c0eaac094bb0e79e4df0e522d04_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/l6kegirx9z4sv75_5934a780656dd055d77e010c9d93a0b5_autoChange.m3u8?auth_key=1796401786-0-0-1b8c2571fffc4bebe1d467905b9fdf12
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Odisha FC vs Bengaluru FC" tvg-logo="https://media2.16m50.tv/media/club/1103.webp" group-title="truct-tiep live",LIVE Odisha FC vs Bengaluru FC [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14512661_18579cb2e9c456f998302b6c08e12d7f_autoChange.m3u8?auth_key=1796401787-0-0-c41cb541ccfdeeabb3383978d2b3ed53
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dingnan Team vs Xingguo Team" tvg-logo="https://media2.16m50.tv/media/club/25938.webp" group-title="truct-tiep live",LIVE Dingnan Team vs Xingguo Team [61']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/jr7owiyllrgugq0_e98ca6c301e5a5809072fec7f260cb70_autoChange.m3u8?auth_key=1796401783-0-0-7e6c4e3ffd48ff3e3cc1705104ec47d3
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Malawi Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Malawi Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -47,15 +39,11 @@ https://live4.hztx2020.com/live/14241046_170f5dfba6e5f7abed9868cbad477ece_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14302257_e311f8717b2c172c3bc6d188f8ebc8fe_autoChange.m3u8?auth_key=1796401784-0-0-2a5a97ab80d061a20c6451e1c8517f84
-#EXTINF:-1 tvg-id="" tvg-name="Samail vs Sur SC" tvg-logo="https://media2.16m50.tv/media/club/21860.webp" group-title="truct-tiep live",Samail vs Sur SC [19:40 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14505959_78be623ead9f120eca207d2954f4c603_autoChange.m3u8?auth_key=1796402382-0-0-567beae5b27997a30ca446ac8eac046d
 #EXTINF:-1 tvg-id="" tvg-name="Neom SC vs Al Kholood" tvg-logo="https://media2.16m50.tv/media/club/21178.webp" group-title="truct-tiep live",Neom SC vs Al Kholood [19:40 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14705543_6fc44b330516072fe0d1a11cf04d88b9_autoChange.m3u8?auth_key=1796402382-0-0-4e83c700500dbb0fe442a09adcbab832
+https://live.hztx2020.com/live/14705543_6fc44b330516072fe0d1a11cf04d88b9_autoChange.m3u8?auth_key=1796402507-0-0-a6addcb8408fbda9aad3a7add357921b
 #EXTINF:-1 tvg-id="" tvg-name="Ajman vs Dubai United" tvg-logo="https://media2.16m50.tv/media/club/7662.webp" group-title="truct-tiep live",Ajman vs Dubai United [19:45 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14517094_a4ef1e4d225bd4e137b13b92dc88aa1f_autoChange.m3u8?auth_key=1796402383-0-0-3091241c07f4cb82cf95b4bc31fb9f01
+https://live.hztx2020.com/live/14517094_a4ef1e4d225bd4e137b13b92dc88aa1f_autoChange.m3u8?auth_key=1796402508-0-0-8c33a113513ee10b858e545f28b9c5b4
