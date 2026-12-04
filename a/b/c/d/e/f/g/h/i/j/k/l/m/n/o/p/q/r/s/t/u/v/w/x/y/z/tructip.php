@@ -42,24 +42,24 @@ https://live.hztx2020.com/live/14025542_07785f3bc4cf8fcd02f2bf99601aa602_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Pisa vs Sampdoria" tvg-logo="https://media2.16m50.tv/media/club/5056.webp" group-title="truct-tiep live",LIVE Pisa vs Sampdoria [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14208388_27f17bdc4818b1c3c45c512f94bebff9_autoChange.m3u8?auth_key=1796429511-0-0-c3b2523cf874ea2935e3d6b3a6ccabe9
+https://live1.hztx2020.com/live/14208388_27f17bdc4818b1c3c45c512f94bebff9_autoChange.m3u8?auth_key=1796429755-0-0-518deb7394747f1a86a2a72a8f715bec
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Livingston F.C. vs Raith Rovers" tvg-logo="https://media2.16m50.tv/media/club/22156.webp" group-title="truct-tiep live",LIVE Livingston F.C. vs Raith Rovers [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14037561_eacfbbcc71e8488d4e2ae599bd5954c9_autoChange.m3u8?auth_key=1796429512-0-0-8c079aa2ffa82d680d37610d90be329c
+https://live2.hztx2020.com/live/14037561_eacfbbcc71e8488d4e2ae599bd5954c9_autoChange.m3u8?auth_key=1796429755-0-0-6b65403b43ad0b27f17e5089f11ceb36
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Zaglebie Lubin vs Wisla Krakow" tvg-logo="https://media2.16m50.tv/media/club/4582.webp" group-title="truct-tiep live",LIVE Zaglebie Lubin vs Wisla Krakow [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14058553_9da790f606f20dee3328b41789262bfa_autoChange.m3u8?auth_key=1796429511-0-0-1d5bd4d135498c18f4d46aed4235cf21
+https://live.hztx2020.com/live/14058553_9da790f606f20dee3328b41789262bfa_autoChange.m3u8?auth_key=1796429755-0-0-bb74da8b4105209945e78ee4fc10ab2b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Union Saint-Gilloise vs KVC Westerlo" tvg-logo="https://media2.16m50.tv/media/club/5049.webp" group-title="truct-tiep live",LIVE Union Saint-Gilloise vs KVC Westerlo [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoChange.m3u8?auth_key=1796429510-0-0-b3b5bfebb844b9d5467afa194c02c1f4
+https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoChange.m3u8?auth_key=1796429757-0-0-c5a523e7259946f5b2980f2cb020d503
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Spain Women vs Venezuela Women" tvg-logo="https://media2.16m50.tv/media/club/4655.webp" group-title="truct-tiep live",LIVE Spain Women vs Venezuela Women [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14645726_e5315fcd3239d9ddc8a4056bda698c8a_autoChange.m3u8?auth_key=1796429510-0-0-b9b0645bfab14cb5f61add1f73b99f2d
+https://live.hztx2020.com/live/14645726_e5315fcd3239d9ddc8a4056bda698c8a_autoChange.m3u8?auth_key=1796429754-0-0-b8ee886fbee7caabe3abe406610d9c51
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sheffield United vs West Ham United" tvg-logo="https://media2.16m50.tv/media/club/4117.webp" group-title="truct-tiep live",LIVE Sheffield United vs West Ham United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14069186_3b5433447f2890993211c0899e44ffc9_autoChange.m3u8?auth_key=1796429510-0-0-7c040425ea85d955796e9f11999cabd0
+https://live.hztx2020.com/live/14069186_3b5433447f2890993211c0899e44ffc9_autoChange.m3u8?auth_key=1796429754-0-0-ccd9ac2b0d60269f34d6e2838f416304
