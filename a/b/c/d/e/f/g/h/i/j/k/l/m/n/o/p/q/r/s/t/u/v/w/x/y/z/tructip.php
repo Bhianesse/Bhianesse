@@ -47,6 +47,10 @@ https://live1.hztx2020.com/live/75949168_cfdbf87bf02a695a0a01407682052213_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14126137_eb62d946faafbd0a65a72ce78556ea76_autoChange.m3u8?auth_key=1796408985-0-0-3aaad581886e86caff99e41080027591
+#EXTINF:-1 tvg-id="" tvg-name="LIVE NK Aluminij vs NS Mura" tvg-logo="https://media2.16m50.tv/media/club/88.webp" group-title="truct-tiep live",LIVE NK Aluminij vs NS Mura [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14041232_9693d9f8652b61923cb075b58a469049_autoChange.m3u8?auth_key=1796408982-0-0-b6d9b49ef583807499c6411cfec1a012
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Ahed SC vs Al Safa SC" tvg-logo="https://media2.16m50.tv/media/club/1151.webp" group-title="truct-tiep live",LIVE Al Ahed SC vs Al Safa SC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
