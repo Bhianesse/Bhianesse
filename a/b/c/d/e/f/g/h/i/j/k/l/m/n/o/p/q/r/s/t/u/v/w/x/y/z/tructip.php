@@ -15,10 +15,6 @@ https://live.hztx2020.com/live/14752545_892d8e41274fa56791d9bfdca4ded5b0_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/xvkjoi2mr8ga879_232a2a1a2500767a8b2e9911f1545c99_autoChange.m3u8?auth_key=1796369395-0-0-2fc184c8bc22100f1c304f57ae6b758f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Portland Trail Blazers vs Utah Jazz" tvg-logo="https://media2.16m50.tv/media/club/11742.webp" group-title="truct-tiep live",LIVE Portland Trail Blazers vs Utah Jazz [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14330358_cfd29e6737fa82ecd4da2818574f6332_autoChange.m3u8?auth_key=1796369861-0-0-6952f2ebeae1129efedca217e080bb1d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rayados de Monterrey vs Club Deportivo Guadalajara" tvg-logo="https://media2.16m50.tv/media/club/21884.webp" group-title="truct-tiep live",LIVE Rayados de Monterrey vs Club Deportivo Guadalajara [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
