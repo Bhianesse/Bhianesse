@@ -47,10 +47,6 @@ https://live4.hztx2020.com/live/73530518_36f1217059607189099255a9271067e9_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14671935_b00b624552a12eadf2bc107495e98c51_autoChange.m3u8?auth_key=1796405393-0-0-35092ef07476729bfb77fb5e864b4dbd
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hapoel Kfar Saba vs Hapoel Akko" tvg-logo="https://media2.16m50.tv/media/club/7510.webp" group-title="truct-tiep live",LIVE Hapoel Kfar Saba vs Hapoel Akko [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14338639_8f6ca61af6014b7022f10fb340d3d0af_autoChange.m3u8?auth_key=1796405393-0-0-b9a46faa95539e3847e146dc02f50ef6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kiryat Yam SC vs Hapoel Afula" tvg-logo="https://media2.16m50.tv/media/club/1179.webp" group-title="truct-tiep live",LIVE Kiryat Yam SC vs Hapoel Afula [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
