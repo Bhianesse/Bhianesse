@@ -10,4 +10,4 @@ https://live.hztx2020.com/live/14752545_892d8e41274fa56791d9bfdca4ded5b0_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Rayados de Monterrey vs Club Deportivo Guadalajara" tvg-logo="https://media2.16m50.tv/media/club/21884.webp" group-title="truct-tiep live",Rayados de Monterrey vs Club Deportivo Guadalajara [10:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14753288_65663697dbcf8d57454765819db4bb71_autoChange.m3u8?auth_key=1796367205-0-0-0887148e4f387511eea34bec49077d18
+https://live1.hztx2020.com/live/14753288_65663697dbcf8d57454765819db4bb71_autoChange.m3u8?auth_key=1796367340-0-0-21fa584c548bcd189da19a989cdc6bd3
