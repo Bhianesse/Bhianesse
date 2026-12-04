@@ -3,6 +3,10 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/77067632_405c9f472ca662dbbc112664eedc45b9_autoChange.m3u8?auth_key=1796390994-0-0-5af60193c03ce847b4e0cb2c17d94dc9
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Mohammedan Dhaka vs Bangladesh Police Club" tvg-logo="https://media2.16m50.tv/media/club/2244.webp" group-title="truct-tiep live",LIVE Mohammedan Dhaka vs Bangladesh Police Club [76']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14470607_406ee7ba79126f27a83d1745e5b75e48_autoChange.m3u8?auth_key=1796390994-0-0-194acb3fa5d8f6b376e5cff703b7ca1e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bali United vs Persatuan Sepakbola Makassar" tvg-logo="https://media2.16m50.tv/media/club/1236.webp" group-title="truct-tiep live",LIVE Bali United vs Persatuan Sepakbola Makassar [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -11,6 +15,10 @@ https://live1.hztx2020.com/live/14302260_4c5fbe1765ddf6db469f66ff4f890be9_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14748996_8b96dfd7c273fab22e5c4c07c4b15609_autoChange.m3u8?auth_key=1796390994-0-0-19775df4c69c2c2741fcf169e5a2ef3d
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng" tvg-logo="https://media2.16m50.tv/media/club/769.webp" group-title="truct-tiep live",LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng [66']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14307163_6235f94e041d6ffe065b2142bbe46b6c_autoChange.m3u8?auth_key=1796390994-0-0-f8552ffb3cb0d4e1c7f4e5803a704bce
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persibo Bojonegoro vs Persiba Bantul" tvg-logo="https://media2.16m50.tv/media/club/27237.webp" group-title="truct-tiep live",LIVE Persibo Bojonegoro vs Persiba Bantul [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -43,7 +51,15 @@ https://live2.hztx2020.com/live/13490466_234887ebec51ff40b71004ddf235e79b_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13490465_19bf1d97a361e59e86b23100fd1ec868_autoChange.m3u8?auth_key=1796392909-0-0-b973175e08f6e41c1db9c6358ad3a56e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Tokyo vs Kawasaki Frontale" tvg-logo="https://media2.16m50.tv/media/club/1992.webp" group-title="truct-tiep live",LIVE FC Tokyo vs Kawasaki Frontale [4']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14062077_61d8031e3ecd7cb8ca643ba87001a458_autoChange.m3u8?auth_key=1796390994-0-0-7276d96380eb80a2495855614ddf3a76
 #EXTINF:-1 tvg-id="" tvg-name="LIVE KCC Egis vs Seoul Samsung Thunders" tvg-logo="https://media2.16m50.tv/media/club/12588.webp" group-title="truct-tiep live",LIVE KCC Egis vs Seoul Samsung Thunders [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14301021_2ba55882bf02abde25f36b4bf5c207ad_autoChange.m3u8?auth_key=1796392886-0-0-e18893cd88c5c155c557a57c1d0d7a03
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Busan KTF Sonicboom vs Mobis Phoebus" tvg-logo="https://media2.16m50.tv/media/club/12020.webp" group-title="truct-tiep live",LIVE Busan KTF Sonicboom vs Mobis Phoebus [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14301022_de7b34897e6f73c26cf715606d1d41b9_autoChange.m3u8?auth_key=1796392886-0-0-bbcb32232335d7da8fd87a30fc839021
