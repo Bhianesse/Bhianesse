@@ -11,6 +11,10 @@ https://live3.hztx2020.com/live/77400876_af9a96d7d6e4f63dc27be69eeaf8afa3_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14717314_0a2b7712ec5823fe1c81f3792eec70a1_autoChange.m3u8?auth_key=1796397678-0-0-d1de9554f98fd421674d3b955df96310
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Syunik vs Sadarakpat" tvg-logo="https://media2.16m50.tv/media/club/5680.webp" group-title="truct-tiep live",LIVE FC Syunik vs Sadarakpat [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14115406_553fdfd5df5f320adf2949c832ce6874_autoChange.m3u8?auth_key=1796397678-0-0-eef385b56c3e3af18d7462bd1e13cae2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Myanmar Women vs China Hong Kong Women" tvg-logo="https://media2.16m50.tv/media/club/17285.webp" group-title="truct-tiep live",LIVE Myanmar Women vs China Hong Kong Women [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,10 +39,18 @@ https://live1.hztx2020.com/live/jr7owiylj4nhgq0_1a9a22c33c5a1599920c9e412645e367
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14360825_73845c0eaac094bb0e79e4df0e522d04_autoChange.m3u8?auth_key=1796397679-0-0-009ef6c84e1098957888cf75efc150cd
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Turkiye Women vs Cameroon Women" tvg-logo="https://media2.16m50.tv/media/club/4974.webp" group-title="truct-tiep live",LIVE Turkiye Women vs Cameroon Women [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/l6kegirx9z4sv75_5934a780656dd055d77e010c9d93a0b5_autoChange.m3u8?auth_key=1796397679-0-0-6834acb0d4cbb25b33d97cd5cd30c2e0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Odisha FC vs Bengaluru FC" tvg-logo="https://media2.16m50.tv/media/club/1103.webp" group-title="truct-tiep live",LIVE Odisha FC vs Bengaluru FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14512661_18579cb2e9c456f998302b6c08e12d7f_autoChange.m3u8?auth_key=1796397679-0-0-5a81e9371c099f7f069df3b215a7cec2
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dingnan Team vs Xingguo Team" tvg-logo="https://media2.16m50.tv/media/club/25938.webp" group-title="truct-tiep live",LIVE Dingnan Team vs Xingguo Team [-1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/jr7owiyllrgugq0_e98ca6c301e5a5809072fec7f260cb70_autoChange.m3u8?auth_key=1796399045-0-0-875a4e8a021610178d0ac921bfbb8817
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Malawi Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Malawi Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
