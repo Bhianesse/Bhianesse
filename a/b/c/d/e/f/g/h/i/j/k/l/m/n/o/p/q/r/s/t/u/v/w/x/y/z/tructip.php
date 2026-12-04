@@ -50,4 +50,4 @@ https://live2.hztx2020.com/live/14037561_eacfbbcc71e8488d4e2ae599bd5954c9_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Zaglebie Lubin vs Wisla Krakow" tvg-logo="https://media2.16m50.tv/media/club/4582.webp" group-title="truct-tiep live",LIVE Zaglebie Lubin vs Wisla Krakow [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14058553_9da790f606f20dee3328b41789262bfa_autoChange.m3u8?auth_key=1796427708-0-0-56ffcc9e0c02518ea4fa2c6918693049
+https://live.hztx2020.com/live/14058553_9da790f606f20dee3328b41789262bfa_autoChange.m3u8?auth_key=1796427819-0-0-90c01bb226e03600aca0ffa7d75fc14a
