@@ -11,6 +11,10 @@ https://live.hztx2020.com/live/77067632_405c9f472ca662dbbc112664eedc45b9_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14470607_406ee7ba79126f27a83d1745e5b75e48_autoChange.m3u8?auth_key=1796390994-0-0-194acb3fa5d8f6b376e5cff703b7ca1e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bali United vs Persatuan Sepakbola Makassar" tvg-logo="https://media2.16m50.tv/media/club/1236.webp" group-title="truct-tiep live",LIVE Bali United vs Persatuan Sepakbola Makassar [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14302260_4c5fbe1765ddf6db469f66ff4f890be9_autoChange.m3u8?auth_key=1796390994-0-0-349496fb2c3875d7434d91430c1c13c1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Preston Lions vs Sydney United 58 FC" tvg-logo="https://media2.16m50.tv/media/club/5364.webp" group-title="truct-tiep live",LIVE Preston Lions vs Sydney United 58 FC [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -38,7 +42,11 @@ https://live.hztx2020.com/live/75811898_9189d80e223c0d66632122393c754663_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dila Gori vs Spaeri FC" tvg-logo="https://media2.16m50.tv/media/club/1301.webp" group-title="truct-tiep live",LIVE Dila Gori vs Spaeri FC [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13490466_234887ebec51ff40b71004ddf235e79b_autoChange.m3u8?auth_key=1796392073-0-0-252e8fde0bc2031ca67007ec89d3f045
+https://live2.hztx2020.com/live/13490466_234887ebec51ff40b71004ddf235e79b_autoChange.m3u8?auth_key=1796392170-0-0-f118295a30d76fc59b18426cc7d7bb60
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Meshakhte Tkibuli vs Gagra FC" tvg-logo="https://media2.16m50.tv/media/club/5790.webp" group-title="truct-tiep live",LIVE FC Meshakhte Tkibuli vs Gagra FC [4']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/13490465_19bf1d97a361e59e86b23100fd1ec868_autoChange.m3u8?auth_key=1796392180-0-0-ef39c0d388992fda5c6ee9d19d84b48b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Tokyo vs Kawasaki Frontale" tvg-logo="https://media2.16m50.tv/media/club/1992.webp" group-title="truct-tiep live",LIVE FC Tokyo vs Kawasaki Frontale [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
