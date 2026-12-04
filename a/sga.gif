@@ -167,7 +167,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=09e0710c8528363caaefc44afdd8e854:c48f3b617d4b057a8e1fac8172a982d2
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ofvoydrnlq/out/v1/83a5078f19c84a9cb97d86257215f856/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bologna vs AS Roma [HD] | Video 1 | 05-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bologna vs AS Roma [HD] | Video 1 | 05-12-2026 02:45 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bologna vs AS Roma [HD] | 05-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bologna vs AS Roma [HD] | 05-12-2026 02:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -175,14 +175,6 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ofvoydrnlq/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bologna vs AS Roma [HD] | Video 2 | 05-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bologna vs AS Roma [HD] | Video 2 | 05-12-2026 02:45 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=09e0710c8528363caaefc44afdd8e854:c48f3b617d4b057a8e1fac8172a982d2
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ofvoydrnlq/out/v1/83a5078f19c84a9cb97d86257215f856/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bologna vs AS Roma [Italiano] [HD] | 05-12-2026 02:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bologna vs AS Roma [Italiano] [HD] | 05-12-2026 02:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
