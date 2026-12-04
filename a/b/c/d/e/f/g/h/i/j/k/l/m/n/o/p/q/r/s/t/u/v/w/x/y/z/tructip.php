@@ -74,8 +74,8 @@ https://live.hztx2020.com/live/14126137_eb62d946faafbd0a65a72ce78556ea76_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Al Ahed SC vs Al Safa SC" tvg-logo="https://media2.16m50.tv/media/club/1151.webp" group-title="truct-tiep live",Al Ahed SC vs Al Safa SC [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14508330_882cbdc66ba9b29bdb94c6e9b2eb9167_autoChange.m3u8?auth_key=1796407049-0-0-5d9bd996af06ed31ca631d7e0834718a
+https://live4.hztx2020.com/live/14508330_882cbdc66ba9b29bdb94c6e9b2eb9167_autoChange.m3u8?auth_key=1796407187-0-0-3f4edb6a66fba44a0647824909beed4a
 #EXTINF:-1 tvg-id="" tvg-name="East Bengal FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/723.webp" group-title="truct-tiep live",East Bengal FC vs Minerva Punjab [21:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14512660_0d9ed19bda08a93ffc01eb35d77f5b65_autoChange.m3u8?auth_key=1796407049-0-0-5c65c2aece19134b480b2b0a2df0319e
+https://live3.hztx2020.com/live/14512660_0d9ed19bda08a93ffc01eb35d77f5b65_autoChange.m3u8?auth_key=1796407187-0-0-73ce8569fed5f3b5240e317a17d78219
