@@ -50,4 +50,8 @@ https://live.hztx2020.com/live/14069186_3b5433447f2890993211c0899e44ffc9_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Olimpia Asuncion vs Sportivo San Lorenzo" tvg-logo="https://media2.16m50.tv/media/club/646.webp" group-title="truct-tiep live",LIVE Olimpia Asuncion vs Sportivo San Lorenzo [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14752470_66393041232178174788909c560965f9_autoChange.m3u8?auth_key=1796432207-0-0-bccf0e817230405a835547d195211ad1
+https://live.hztx2020.com/live/14752470_66393041232178174788909c560965f9_autoChange.m3u8?auth_key=1796432573-0-0-adfa5b5b88cd6e61b1045349442c3b98
+#EXTINF:-1 tvg-id="" tvg-name="Envigado FC vs Real Cartagena" tvg-logo="https://media2.16m50.tv/media/club/921.webp" group-title="truct-tiep live",Envigado FC vs Real Cartagena [04:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14751938_e7fd7ccdc1ad2cbdc9d5b4ce7a14587b_autoChange.m3u8?auth_key=1796432572-0-0-1985b97866762b57b4354554f43ad451
