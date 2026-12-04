@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Union Saint-Gilloise vs KVC Westerlo" tvg-logo="https://media2.16m50.tv/media/club/5049.webp" group-title="truct-tiep live",LIVE Union Saint-Gilloise vs KVC Westerlo [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoChange.m3u8?auth_key=1796434184-0-0-c95ed7869f2c1486b771dfadf3e5cbfa
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sheffield United vs West Ham United" tvg-logo="https://media2.16m50.tv/media/club/4117.webp" group-title="truct-tiep live",LIVE Sheffield United vs West Ham United [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14069186_3b5433447f2890993211c0899e44ffc9_autoChange.m3u8?auth_key=1796434184-0-0-541751bd2f3dcf122715c6d87b9747dc
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Olimpia Asuncion vs Sportivo San Lorenzo" tvg-logo="https://media2.16m50.tv/media/club/646.webp" group-title="truct-tiep live",LIVE Olimpia Asuncion vs Sportivo San Lorenzo [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
