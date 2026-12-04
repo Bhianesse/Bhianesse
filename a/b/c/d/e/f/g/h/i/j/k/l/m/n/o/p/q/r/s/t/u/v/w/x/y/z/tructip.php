@@ -11,10 +11,6 @@ https://live.hztx2020.com/live/14645726_e5315fcd3239d9ddc8a4056bda698c8a_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14069186_3b5433447f2890993211c0899e44ffc9_autoChange.m3u8?auth_key=1796434184-0-0-541751bd2f3dcf122715c6d87b9747dc
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Olimpia Asuncion vs Sportivo San Lorenzo" tvg-logo="https://media2.16m50.tv/media/club/646.webp" group-title="truct-tiep live",LIVE Olimpia Asuncion vs Sportivo San Lorenzo [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14752470_66393041232178174788909c560965f9_autoChange.m3u8?auth_key=1796434185-0-0-91e83b24544ecbae07bb7d664fac297c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Envigado FC vs Real Cartagena" tvg-logo="https://media2.16m50.tv/media/club/921.webp" group-title="truct-tiep live",LIVE Envigado FC vs Real Cartagena [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
