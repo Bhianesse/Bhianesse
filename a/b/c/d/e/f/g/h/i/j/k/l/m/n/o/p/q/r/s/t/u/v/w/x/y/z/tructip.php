@@ -38,20 +38,20 @@ https://live.hztx2020.com/live/14025542_07785f3bc4cf8fcd02f2bf99601aa602_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Pisa vs Sampdoria" tvg-logo="https://media2.16m50.tv/media/club/5056.webp" group-title="truct-tiep live",LIVE Pisa vs Sampdoria [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14208388_27f17bdc4818b1c3c45c512f94bebff9_autoChange.m3u8?auth_key=1796430352-0-0-27d5d11c6d87f7a34a32901369a1e52a
+https://live1.hztx2020.com/live/14208388_27f17bdc4818b1c3c45c512f94bebff9_autoChange.m3u8?auth_key=1796430467-0-0-e052a9494c7b3fd815eff7347991d4fa
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Livingston F.C. vs Raith Rovers" tvg-logo="https://media2.16m50.tv/media/club/22156.webp" group-title="truct-tiep live",LIVE Livingston F.C. vs Raith Rovers [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14037561_eacfbbcc71e8488d4e2ae599bd5954c9_autoChange.m3u8?auth_key=1796430353-0-0-d85a8d86ce541cc163908aa48838afdd
+https://live2.hztx2020.com/live/14037561_eacfbbcc71e8488d4e2ae599bd5954c9_autoChange.m3u8?auth_key=1796430467-0-0-f45e52dd4fa80d28783f9542dcc554ff
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Zaglebie Lubin vs Wisla Krakow" tvg-logo="https://media2.16m50.tv/media/club/4582.webp" group-title="truct-tiep live",LIVE Zaglebie Lubin vs Wisla Krakow [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14058553_9da790f606f20dee3328b41789262bfa_autoChange.m3u8?auth_key=1796430352-0-0-1a720d67ead8b32faa2028ad08351c13
+https://live.hztx2020.com/live/14058553_9da790f606f20dee3328b41789262bfa_autoChange.m3u8?auth_key=1796430467-0-0-3fb6b3072ea7801f2535e50c5c767079
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Union Saint-Gilloise vs KVC Westerlo" tvg-logo="https://media2.16m50.tv/media/club/5049.webp" group-title="truct-tiep live",LIVE Union Saint-Gilloise vs KVC Westerlo [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoChange.m3u8?auth_key=1796430351-0-0-49290e456f8ac4585368f7d2c9e059e5
+https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoChange.m3u8?auth_key=1796430466-0-0-4b6c8743c85bf1d472e8cf23053e90e5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Spain Women vs Venezuela Women" tvg-logo="https://media2.16m50.tv/media/club/4655.webp" group-title="truct-tiep live",LIVE Spain Women vs Venezuela Women [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14645726_e5315fcd3239d9ddc8a4056bda698c8a_autoChange.m3u8?auth_key=1796430351-0-0-afd22438782d447cea92068ccd3becb1
+https://live.hztx2020.com/live/14645726_e5315fcd3239d9ddc8a4056bda698c8a_autoChange.m3u8?auth_key=1796430466-0-0-79a08b582c7b145b484e4b862abeb688
