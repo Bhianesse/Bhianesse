@@ -39,11 +39,11 @@ https://live.hztx2020.com/live/14025542_07785f3bc4cf8fcd02f2bf99601aa602_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14208388_27f17bdc4818b1c3c45c512f94bebff9_autoChange.m3u8?auth_key=1796430576-0-0-b563c73dab7d2a5e738676590297c1ed
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Livingston F.C. vs Raith Rovers" tvg-logo="https://media2.16m50.tv/media/club/22156.webp" group-title="truct-tiep live",LIVE Livingston F.C. vs Raith Rovers [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Livingston F.C. vs Raith Rovers" tvg-logo="https://media2.16m50.tv/media/club/22156.webp" group-title="truct-tiep live",LIVE Livingston F.C. vs Raith Rovers [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14037561_eacfbbcc71e8488d4e2ae599bd5954c9_autoChange.m3u8?auth_key=1796430576-0-0-369788a6b4ed1207e8caad26362c6f07
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Zaglebie Lubin vs Wisla Krakow" tvg-logo="https://media2.16m50.tv/media/club/4582.webp" group-title="truct-tiep live",LIVE Zaglebie Lubin vs Wisla Krakow [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Zaglebie Lubin vs Wisla Krakow" tvg-logo="https://media2.16m50.tv/media/club/4582.webp" group-title="truct-tiep live",LIVE Zaglebie Lubin vs Wisla Krakow [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14058553_9da790f606f20dee3328b41789262bfa_autoChange.m3u8?auth_key=1796430576-0-0-d5d841ac76b5abbcd35a68e686e8c721
@@ -51,7 +51,7 @@ https://live.hztx2020.com/live/14058553_9da790f606f20dee3328b41789262bfa_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoChange.m3u8?auth_key=1796430575-0-0-f51e749aa9f26c0841e6f23cd43e7eee
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Spain Women vs Venezuela Women" tvg-logo="https://media2.16m50.tv/media/club/4655.webp" group-title="truct-tiep live",LIVE Spain Women vs Venezuela Women [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Spain Women vs Venezuela Women" tvg-logo="https://media2.16m50.tv/media/club/4655.webp" group-title="truct-tiep live",LIVE Spain Women vs Venezuela Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14645726_e5315fcd3239d9ddc8a4056bda698c8a_autoChange.m3u8?auth_key=1796430575-0-0-c994b400042a621a905c352133ab97dd
@@ -62,4 +62,4 @@ https://live.hztx2020.com/live/14069186_3b5433447f2890993211c0899e44ffc9_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Olimpia Asuncion vs Sportivo San Lorenzo" tvg-logo="https://media2.16m50.tv/media/club/646.webp" group-title="truct-tiep live",LIVE Olimpia Asuncion vs Sportivo San Lorenzo [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14752470_66393041232178174788909c560965f9_autoChange.m3u8?auth_key=1796431553-0-0-9f73407aa5d08d3014e1fcf0dff3a9fd
+https://live.hztx2020.com/live/14752470_66393041232178174788909c560965f9_autoChange.m3u8?auth_key=1796431667-0-0-e36fd9ff0407263215427a4f4cba986e
