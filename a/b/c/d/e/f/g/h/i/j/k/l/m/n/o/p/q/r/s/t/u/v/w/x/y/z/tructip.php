@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14517094_a4ef1e4d225bd4e137b13b92dc88aa1f_autoChange.m3u8?auth_key=1796408976-0-0-e026ba459ffb5fa825c5394a8cec9caa
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Khaleej vs Al Ittihad" tvg-logo="https://media2.16m50.tv/media/club/12802.webp" group-title="truct-tiep live",LIVE Al Khaleej vs Al Ittihad [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14705542_c999753e8d9c756c5252a0b9622e9d4f_autoChange.m3u8?auth_key=1796408974-0-0-fd19cbd10616dc5a73fa6ad7265c3ef7
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Downtown FC vs Watanga FC" tvg-logo="https://media2.16m50.tv/media/club/9856.webp" group-title="truct-tiep live",LIVE Downtown FC vs Watanga FC [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
