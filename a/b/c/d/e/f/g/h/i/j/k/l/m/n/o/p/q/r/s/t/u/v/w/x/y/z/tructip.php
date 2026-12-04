@@ -38,24 +38,24 @@ https://live3.hztx2020.com/live/14512660_0d9ed19bda08a93ffc01eb35d77f5b65_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="Al-Riffa vs Al Hidd" tvg-logo="https://media2.16m50.tv/media/club/840.webp" group-title="truct-tiep live",Al-Riffa vs Al Hidd [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14713978_803f9a404725b07a913b7a474150f624_autoChange.m3u8?auth_key=1796410542-0-0-36b376562faf537857e9d6b875a2e412
+https://live4.hztx2020.com/live/14713978_803f9a404725b07a913b7a474150f624_autoChange.m3u8?auth_key=1796410669-0-0-358257b38ec92cecc16242b452f3b0d8
 #EXTINF:-1 tvg-id="" tvg-name="Dinamo Minsk vs Maxline Vitebsk" tvg-logo="https://media2.16m50.tv/media/club/4366.webp" group-title="truct-tiep live",Dinamo Minsk vs Maxline Vitebsk [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/2439281_306820e4c1094c3c6c0816ecf66eb5bb_autoChange.m3u8?auth_key=1796410542-0-0-5edc34b2fdd9b1e5f75ce8cef7714736
+https://live5.hztx2020.com/live/2439281_306820e4c1094c3c6c0816ecf66eb5bb_autoChange.m3u8?auth_key=1796410669-0-0-135e1a655fdff26b8f4741271092d07c
 #EXTINF:-1 tvg-id="" tvg-name="Al Talaba vs Al Gharraf" tvg-logo="https://media2.16m50.tv/media/club/1421.webp" group-title="truct-tiep live",Al Talaba vs Al Gharraf [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/75949170_fd7b7fae282666681297e41c15d946cf_autoChange.m3u8?auth_key=1796410542-0-0-5bd235a900be1573ec13e52521f3c29a
+https://live.hztx2020.com/live/75949170_fd7b7fae282666681297e41c15d946cf_autoChange.m3u8?auth_key=1796410669-0-0-72de904a77a81e8642cc869cc3570209
 #EXTINF:-1 tvg-id="" tvg-name="BKMA vs Gandzasar Kapan" tvg-logo="https://media2.16m50.tv/media/club/6120.webp" group-title="truct-tiep live",BKMA vs Gandzasar Kapan [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14115404_2d10cb11d0579c1b6e9bc2cab570ec49_autoChange.m3u8?auth_key=1796410542-0-0-3a48bf8f40196a7eeae5c3605d6f869c
+https://live1.hztx2020.com/live/14115404_2d10cb11d0579c1b6e9bc2cab570ec49_autoChange.m3u8?auth_key=1796410669-0-0-99f44b44aa87196754db2c0ed9e17abf
 #EXTINF:-1 tvg-id="" tvg-name="Zira FK vs Sabah Baku" tvg-logo="https://media2.16m50.tv/media/club/7484.webp" group-title="truct-tiep live",Zira FK vs Sabah Baku [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14215784_8585bbf02760ef025ba86788d65ae89d_autoChange.m3u8?auth_key=1796410542-0-0-a4a272bef2c2f684b5b91aa76ef186dc
+https://live3.hztx2020.com/live/14215784_8585bbf02760ef025ba86788d65ae89d_autoChange.m3u8?auth_key=1796410669-0-0-c30c9e543865827f40e30bdb2553f4af
 #EXTINF:-1 tvg-id="" tvg-name="Portugal U23 Women vs England U23 Women" tvg-logo="https://media2.16m50.tv/media/club/789.webp" group-title="truct-tiep live",Portugal U23 Women vs England U23 Women [22:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14708209_4ddd2d3c2e608285fc9e9f6d4d67b8f9_autoChange.m3u8?auth_key=1796410542-0-0-d09bb1d919ef2e6245e36531418e0032
+https://live.hztx2020.com/live/14708209_4ddd2d3c2e608285fc9e9f6d4d67b8f9_autoChange.m3u8?auth_key=1796410669-0-0-a802b8cb41d2551a2195ede4bc8b3f0c
