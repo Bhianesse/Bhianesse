@@ -1,24 +1,24 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Nasr Dubai vs Shabab Al Ahli" tvg-logo="https://media2.16m50.tv/media/club/7752.webp" group-title="truct-tiep live",LIVE Al-Nasr Dubai vs Shabab Al Ahli [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/g6763ipnz1lbo7r_aa38754ad255f94b8730c49fcd96f8ad_autoChange.m3u8?auth_key=1796416004-0-0-231c053f136cc6ac3a8b5d22b2ffffb1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Karma vs Al Jolan SC" tvg-logo="https://media2.16m50.tv/media/club/5112.webp" group-title="truct-tiep live",LIVE Al Karma vs Al Jolan SC [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/wv78xiv0y1xcokr_0b713037ba5cdfc4c37607c85a3d0f16_autoChange.m3u8?auth_key=1796416004-0-0-a727d4a7c74d118a896be8ebfbdf84c1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FK Pardubice vs SK Slavia Praha" tvg-logo="https://media2.16m50.tv/media/club/19592.webp" group-title="truct-tiep live",LIVE FK Pardubice vs SK Slavia Praha [67']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14072498_7a1b14238976dc4ae4fac0859eb07cf2_autoChange.m3u8?auth_key=1796416003-0-0-92fc1d240902c893a9a89f761d4604fa
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk vs Kryvbas" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk vs Kryvbas [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14126559_abb0027100964b9cf4d1181751d81363_autoChange.m3u8?auth_key=1796416003-0-0-b14db9ecb9fbed2874d24effc81d02b6
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Palestine U20 Women vs Lebanon U20 Women" tvg-logo="https://media2.16m50.tv/media/club/28081.webp" group-title="truct-tiep live",LIVE Palestine U20 Women vs Lebanon U20 Women [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/oj7x9imw9erb47g_fbd34e073c48c8f2d6737f8046cfc42a_autoChange.m3u8?auth_key=1796419258-0-0-4f671b56a6820b0f985e3d9d001a49a1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Pogon Siedlce vs Miedz Legnica" tvg-logo="https://media2.16m50.tv/media/club/1323.webp" group-title="truct-tiep live",LIVE Pogon Siedlce vs Miedz Legnica [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14048167_44a954ab0002acb62c78e485b98e2338_autoChange.m3u8?auth_key=1796419259-0-0-6aeffc93f109b57ba15c2d325c925544
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Galatasaray vs Caykur Rizespor" tvg-logo="https://media2.16m50.tv/media/club/4729.webp" group-title="truct-tiep live",LIVE Galatasaray vs Caykur Rizespor [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14143381_7d86167862317aae25c88c7c4f82811f_autoChange.m3u8?auth_key=1796419259-0-0-57f04f9cbabf127b8a365a9d9c142909
 #EXTINF:-1 tvg-id="" tvg-name="LIVE KS Wieczysta Krakow vs Korona Kielce" tvg-logo="https://media2.16m50.tv/media/club/4884.webp" group-title="truct-tiep live",LIVE KS Wieczysta Krakow vs Korona Kielce [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
