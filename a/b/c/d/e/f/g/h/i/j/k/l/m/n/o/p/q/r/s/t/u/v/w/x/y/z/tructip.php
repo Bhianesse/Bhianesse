@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Palestine U20 Women vs Lebanon U20 Women" tvg-logo="https://media2.16m50.tv/media/club/28081.webp" group-title="truct-tiep live",LIVE Palestine U20 Women vs Lebanon U20 Women [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/oj7x9imw9erb47g_fbd34e073c48c8f2d6737f8046cfc42a_autoChange.m3u8?auth_key=1796422906-0-0-bb30bca49ef52d0b7c5885db6048c8aa
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Galatasaray vs Caykur Rizespor" tvg-logo="https://media2.16m50.tv/media/club/4729.webp" group-title="truct-tiep live",LIVE Galatasaray vs Caykur Rizespor [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,15 +15,15 @@ https://live4.hztx2020.com/live/14088700_303e1c8534973fb846610afb579720c6_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14088697_7e5b09f654db795af040b50b42bc6e43_autoChange.m3u8?auth_key=1796422904-0-0-4f3b02314280133d0e7c36232a6162e8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Farul Constanta vs Fotbal Club FCSB" tvg-logo="https://media2.16m50.tv/media/club/1369.webp" group-title="truct-tiep live",LIVE Farul Constanta vs Fotbal Club FCSB [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Farul Constanta vs Fotbal Club FCSB" tvg-logo="https://media2.16m50.tv/media/club/1369.webp" group-title="truct-tiep live",LIVE Farul Constanta vs Fotbal Club FCSB [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14075851_c82554b7a71745e9b6b1125587ef68c0_autoChange.m3u8?auth_key=1796422904-0-0-13b05a78c7a577a07528ee5978f55542
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Aarhus Fremad vs AB Akademisk" tvg-logo="https://media2.16m50.tv/media/club/1391.webp" group-title="truct-tiep live",LIVE Aarhus Fremad vs AB Akademisk [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Aarhus Fremad vs AB Akademisk" tvg-logo="https://media2.16m50.tv/media/club/1391.webp" group-title="truct-tiep live",LIVE Aarhus Fremad vs AB Akademisk [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13995287_94cfce93c11939eeba54e6d834a317e1_autoChange.m3u8?auth_key=1796422903-0-0-b02238388a5ccaf163cf77b948e0754c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Kolding FC vs Esbjerg" tvg-logo="https://media2.16m50.tv/media/club/1447.webp" group-title="truct-tiep live",LIVE Kolding FC vs Esbjerg [2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Kolding FC vs Esbjerg" tvg-logo="https://media2.16m50.tv/media/club/1447.webp" group-title="truct-tiep live",LIVE Kolding FC vs Esbjerg [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13995290_9029145ed93e4c1db3d21d865953b8f2_autoChange.m3u8?auth_key=1796422903-0-0-07068d8faf5b5fc6dca8e7d85dd35513
@@ -38,4 +34,4 @@ https://live2.hztx2020.com/live/13897488_dea1d9f59e9ecdab7da2d27174651ef1_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rheindorf Altach vs Red Bull Salzburg" tvg-logo="https://media2.16m50.tv/media/club/112.webp" group-title="truct-tiep live",LIVE Rheindorf Altach vs Red Bull Salzburg [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14071008_e34c6c05ec02d807f02b944f0186c289_autoChange.m3u8?auth_key=1796424196-0-0-0c10b6ec49d75675ccec442a2659c96f
+https://live1.hztx2020.com/live/14071008_e34c6c05ec02d807f02b944f0186c289_autoChange.m3u8?auth_key=1796424821-0-0-47dcad9cf768473cc9bb0996927a9173
