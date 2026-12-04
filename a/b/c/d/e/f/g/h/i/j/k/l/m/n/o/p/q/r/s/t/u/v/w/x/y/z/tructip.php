@@ -22,12 +22,12 @@ https://live3.hztx2020.com/live/14126559_abb0027100964b9cf4d1181751d81363_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Pogon Siedlce vs Miedz Legnica" tvg-logo="https://media2.16m50.tv/media/club/1323.webp" group-title="truct-tiep live",LIVE Pogon Siedlce vs Miedz Legnica [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14048167_44a954ab0002acb62c78e485b98e2338_autoChange.m3u8?auth_key=1796418635-0-0-6a44cb45a26c95100992a405873e37f9
+https://live.hztx2020.com/live/14048167_44a954ab0002acb62c78e485b98e2338_autoChange.m3u8?auth_key=1796419259-0-0-6aeffc93f109b57ba15c2d325c925544
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Galatasaray vs Caykur Rizespor" tvg-logo="https://media2.16m50.tv/media/club/4729.webp" group-title="truct-tiep live",LIVE Galatasaray vs Caykur Rizespor [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14143381_7d86167862317aae25c88c7c4f82811f_autoChange.m3u8?auth_key=1796418635-0-0-4c2a4dc6f5ee6b247896d382d0055d4e
+https://live2.hztx2020.com/live/14143381_7d86167862317aae25c88c7c4f82811f_autoChange.m3u8?auth_key=1796419259-0-0-57f04f9cbabf127b8a365a9d9c142909
 #EXTINF:-1 tvg-id="" tvg-name="LIVE KS Wieczysta Krakow vs Korona Kielce" tvg-logo="https://media2.16m50.tv/media/club/4884.webp" group-title="truct-tiep live",LIVE KS Wieczysta Krakow vs Korona Kielce [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14058559_471077cca573f552efc5f9b8ce8a45d9_autoChange.m3u8?auth_key=1796418635-0-0-f41ee97b4ad6dc53da27bb5642c3dbdc
+https://live.hztx2020.com/live/14058559_471077cca573f552efc5f9b8ce8a45d9_autoChange.m3u8?auth_key=1796419259-0-0-2dc1632321d927dc4b7f626d73d925bf
