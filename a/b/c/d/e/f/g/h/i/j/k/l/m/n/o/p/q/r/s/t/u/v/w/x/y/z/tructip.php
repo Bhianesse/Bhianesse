@@ -7,22 +7,10 @@ https://live2.hztx2020.com/live/14512661_18579cb2e9c456f998302b6c08e12d7f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/jr7owiyllrgugq0_e98ca6c301e5a5809072fec7f260cb70_autoChange.m3u8?auth_key=1796401783-0-0-7e6c4e3ffd48ff3e3cc1705104ec47d3
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Zhejiang East Sunshine Medicine vs Shandong Hi-Speed" tvg-logo="https://media2.16m50.tv/media/club/10854.webp" group-title="truct-tiep live",LIVE Zhejiang East Sunshine Medicine vs Shandong Hi-Speed [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14472852_60f65915ac1f62bcac751c7c6a9d7e96_autoChange.m3u8?auth_key=1796404539-0-0-a7b46fbb4aa10f692614482493875179
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jiangsu Kendiya vs Sichuan" tvg-logo="https://media2.16m50.tv/media/club/25884.webp" group-title="truct-tiep live",LIVE Jiangsu Kendiya vs Sichuan [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14472849_92f28d91b792a1a189c25d84db7c6ad0_autoChange.m3u8?auth_key=1796404539-0-0-935de3e5417e804f6fcc021e19c5d9bc
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Malawi Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Malawi Women [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14693032_9fe867c7c819b98c5ca8b1c7dfbbed48_autoChange.m3u8?auth_key=1796401783-0-0-0bb396de205dda44c93c1eb4518dced2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Xinjiang Yilite vs Shanghai" tvg-logo="https://media2.16m50.tv/media/club/11231.webp" group-title="truct-tiep live",LIVE Xinjiang Yilite vs Shanghai [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14472854_57e3a1c9e442fd0245ee3d469ccd1493_autoChange.m3u8?auth_key=1796404540-0-0-bfb414ec19b9529189bf2c4c481726ad
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rayong FC vs Sukhothai FC" tvg-logo="https://media2.16m50.tv/media/club/2623.webp" group-title="truct-tiep live",LIVE Rayong FC vs Sukhothai FC [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -42,23 +30,23 @@ https://live5.hztx2020.com/live/14302257_e311f8717b2c172c3bc6d188f8ebc8fe_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Samail vs Sur SC" tvg-logo="https://media2.16m50.tv/media/club/21860.webp" group-title="truct-tiep live",LIVE Samail vs Sur SC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14505959_78be623ead9f120eca207d2954f4c603_autoChange.m3u8?auth_key=1796404539-0-0-e7fa851ad82d23dd5c3c50ff60a823f8
+https://live2.hztx2020.com/live/14505959_78be623ead9f120eca207d2954f4c603_autoChange.m3u8?auth_key=1796404789-0-0-8a385b6f1daf6f9dc9bb8e594c294e20
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Neom SC vs Al Kholood" tvg-logo="https://media2.16m50.tv/media/club/21178.webp" group-title="truct-tiep live",LIVE Neom SC vs Al Kholood [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14705543_6fc44b330516072fe0d1a11cf04d88b9_autoChange.m3u8?auth_key=1796404539-0-0-33a35b6f9c4c09edc9dc506e4d4036ac
+https://live.hztx2020.com/live/14705543_6fc44b330516072fe0d1a11cf04d88b9_autoChange.m3u8?auth_key=1796404788-0-0-aa613071c86e7fb2065b51b313fc99ac
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ajman vs Dubai United" tvg-logo="https://media2.16m50.tv/media/club/7662.webp" group-title="truct-tiep live",LIVE Ajman vs Dubai United [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14517094_a4ef1e4d225bd4e137b13b92dc88aa1f_autoChange.m3u8?auth_key=1796404539-0-0-c6377bb296b8ba4f0e200ce945a4c23f
+https://live.hztx2020.com/live/14517094_a4ef1e4d225bd4e137b13b92dc88aa1f_autoChange.m3u8?auth_key=1796404789-0-0-55d500c8deaf1f4b0d54b2d555ce9a4b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Khaleej vs Al Ittihad" tvg-logo="https://media2.16m50.tv/media/club/12802.webp" group-title="truct-tiep live",LIVE Al Khaleej vs Al Ittihad [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14705542_c999753e8d9c756c5252a0b9622e9d4f_autoChange.m3u8?auth_key=1796404540-0-0-6c4e4f9b23ba38ba229a07698f3ba14a
+https://live.hztx2020.com/live/14705542_c999753e8d9c756c5252a0b9622e9d4f_autoChange.m3u8?auth_key=1796404789-0-0-7b87f1bf69634e8820b4639cdfaf8f25
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Downtown FC vs Watanga FC" tvg-logo="https://media2.16m50.tv/media/club/9856.webp" group-title="truct-tiep live",LIVE Downtown FC vs Watanga FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/77465506_9467c44a3f8305c5a2c8af68624cd118_autoChange.m3u8?auth_key=1796404540-0-0-9c2677cf1c92fbcd06a17f1af4274e80
+https://live5.hztx2020.com/live/77465506_9467c44a3f8305c5a2c8af68624cd118_autoChange.m3u8?auth_key=1796404790-0-0-afff60f2f9be27a7cf94733f2a15d4e1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Yirga Chefe Bunna vs Nib FC" tvg-logo="https://media2.16m50.tv/media/club/27771.webp" group-title="truct-tiep live",LIVE Yirga Chefe Bunna vs Nib FC [-22']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -66,36 +54,36 @@ https://live.hztx2020.com/live/77400880_81d18466d9286a5a522f90194ba659f6_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Young Star vs Vitalo" tvg-logo="https://media2.16m50.tv/media/club/22145.webp" group-title="truct-tiep live",LIVE Young Star vs Vitalo [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/73530518_36f1217059607189099255a9271067e9_autoChange.m3u8?auth_key=1796404540-0-0-0968cfa58f47857a74a04496733143a3
+https://live4.hztx2020.com/live/73530518_36f1217059607189099255a9271067e9_autoChange.m3u8?auth_key=1796404790-0-0-cee7a086549d1fb8e2fd0b6a447ccff3
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Ramtha SC vs Shabab Al Ordon" tvg-logo="https://media2.16m50.tv/media/club/7202.webp" group-title="truct-tiep live",LIVE Al-Ramtha SC vs Shabab Al Ordon [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14671935_b00b624552a12eadf2bc107495e98c51_autoChange.m3u8?auth_key=1796404540-0-0-86f253a5e6862ac768e9104d5db78830
+https://live.hztx2020.com/live/14671935_b00b624552a12eadf2bc107495e98c51_autoChange.m3u8?auth_key=1796404789-0-0-06ceef02936115a47401a54409f9e165
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hapoel Kfar Saba vs Hapoel Akko" tvg-logo="https://media2.16m50.tv/media/club/7510.webp" group-title="truct-tiep live",LIVE Hapoel Kfar Saba vs Hapoel Akko [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14338639_8f6ca61af6014b7022f10fb340d3d0af_autoChange.m3u8?auth_key=1796404540-0-0-34b372ef1a9dc1367d9700aceef48245
+https://live1.hztx2020.com/live/14338639_8f6ca61af6014b7022f10fb340d3d0af_autoChange.m3u8?auth_key=1796404790-0-0-93f22063aee7ee47ce496ac52718442a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kiryat Yam SC vs Hapoel Afula" tvg-logo="https://media2.16m50.tv/media/club/1179.webp" group-title="truct-tiep live",LIVE Kiryat Yam SC vs Hapoel Afula [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14338641_97646c8dff606ddf8b327144a9a83d1e_autoChange.m3u8?auth_key=1796404540-0-0-583829c1ad8f3567b04b8f42cc142adb
+https://live.hztx2020.com/live/14338641_97646c8dff606ddf8b327144a9a83d1e_autoChange.m3u8?auth_key=1796404789-0-0-1edffe38e8236fd34561977072d922b5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ashdod MS vs Maccabi Ahi Nazareth" tvg-logo="https://media2.16m50.tv/media/club/4850.webp" group-title="truct-tiep live",LIVE Ashdod MS vs Maccabi Ahi Nazareth [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14067617_75e32fe815cf59178e3227417133f307_autoChange.m3u8?auth_key=1796404540-0-0-224e677c02c4103ba50095f3fec8c266
+https://live.hztx2020.com/live/14067617_75e32fe815cf59178e3227417133f307_autoChange.m3u8?auth_key=1796404789-0-0-b6eb4f6432c1535ab941b786fd3a40e1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Shahaniya Sports Club vs Al-Gharafa Sports Club" tvg-logo="https://media2.16m50.tv/media/club/22226.webp" group-title="truct-tiep live",LIVE Al-Shahaniya Sports Club vs Al-Gharafa Sports Club [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14698678_37b62acec568c775dbe7fbf41b6800c5_autoChange.m3u8?auth_key=1796404540-0-0-f69f0585cdfc2b8ecb0e076fab48f6e6
+https://live2.hztx2020.com/live/14698678_37b62acec568c775dbe7fbf41b6800c5_autoChange.m3u8?auth_key=1796404790-0-0-f13bd855dbf1b7ce5b53a7f1f92de1de
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ironi Modiin vs Hapoel Raanana" tvg-logo="https://media2.16m50.tv/media/club/7509.webp" group-title="truct-tiep live",LIVE Ironi Modiin vs Hapoel Raanana [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14338640_1d11dece11b063406447c9473a773c06_autoChange.m3u8?auth_key=1796404540-0-0-0533acea9988ea973942c83b37ce5ac5
+https://live.hztx2020.com/live/14338640_1d11dece11b063406447c9473a773c06_autoChange.m3u8?auth_key=1796404789-0-0-23e0234474cdaf4aea70b5c143926fc9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE France U23 Women vs Germany U23 Women" tvg-logo="https://media2.16m50.tv/media/club/28289.webp" group-title="truct-tiep live",LIVE France U23 Women vs Germany U23 Women [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14712296_caeeefc06497c76644aab8732db897de_autoChange.m3u8?auth_key=1796404540-0-0-ca9249ada1835d8751e7a3391b28db30
+https://live1.hztx2020.com/live/14712296_caeeefc06497c76644aab8732db897de_autoChange.m3u8?auth_key=1796404789-0-0-b4763484e74e6e49570817b2293ec762
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kelantan Red Warrior vs Negeri Sembilan" tvg-logo="https://media2.16m50.tv/media/club/12521.webp" group-title="truct-tiep live",LIVE Kelantan Red Warrior vs Negeri Sembilan [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14207967_a5f95db62dddc3f8bfb950bad3269298_autoChange.m3u8?auth_key=1796404540-0-0-f5b27e55b7edafd8370125b96daf6a72
+https://live.hztx2020.com/live/14207967_a5f95db62dddc3f8bfb950bad3269298_autoChange.m3u8?auth_key=1796404789-0-0-86818df8becead6019e73eede4aa5c27
