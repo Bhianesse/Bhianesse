@@ -10,15 +10,15 @@ https://live.hztx2020.com/live/14693032_9fe867c7c819b98c5ca8b1c7dfbbed48_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rayong FC vs Sukhothai FC" tvg-logo="https://media2.16m50.tv/media/club/2623.webp" group-title="truct-tiep live",LIVE Rayong FC vs Sukhothai FC [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14176655_566d679688c2bff69b76251e63780871_autoChange.m3u8?auth_key=1796401784-0-0-89dccf1a6d28a45cea8b3baa89a01e97
+https://live.hztx2020.com/live/14176655_566d679688c2bff69b76251e63780871_autoChange.m3u8?auth_key=1796405392-0-0-def8ff2efb0d680da06e2b5c3f66da5f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dewa United FC vs Madura United" tvg-logo="https://media2.16m50.tv/media/club/742.webp" group-title="truct-tiep live",LIVE Dewa United FC vs Madura United [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14302258_dd3bedd2db3fc93c0cd31c7c333f1c7b_autoChange.m3u8?auth_key=1796401784-0-0-eb66a34fc2cee059e3ebc4f7a39f5f8f
+https://live.hztx2020.com/live/14302258_dd3bedd2db3fc93c0cd31c7c333f1c7b_autoChange.m3u8?auth_key=1796405392-0-0-49f5f533842c0dedc2635d127ed30d22
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nakhon Pathom FC vs Songkhla FC" tvg-logo="https://media2.16m50.tv/media/club/5930.webp" group-title="truct-tiep live",LIVE Nakhon Pathom FC vs Songkhla FC [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14241046_170f5dfba6e5f7abed9868cbad477ece_autoChange.m3u8?auth_key=1796401784-0-0-a64b824dba394074039c19bb3564f01b
+https://live4.hztx2020.com/live/14241046_170f5dfba6e5f7abed9868cbad477ece_autoChange.m3u8?auth_key=1796405392-0-0-1f5f71eafba5614460c5818a0739118c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta" tvg-logo="https://media2.16m50.tv/media/club/7645.webp" group-title="truct-tiep live",LIVE Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
