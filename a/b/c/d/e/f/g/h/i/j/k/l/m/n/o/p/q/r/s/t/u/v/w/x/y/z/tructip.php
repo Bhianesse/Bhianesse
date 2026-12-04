@@ -10,7 +10,7 @@ https://live.hztx2020.com/live/14643685_f831f963d700ced4824ad3c1cdf82fb3_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persikota Tangerang vs Batavia FC" tvg-logo="https://media2.16m50.tv/media/club/27270.webp" group-title="truct-tiep live",LIVE Persikota Tangerang vs Batavia FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/77067632_405c9f472ca662dbbc112664eedc45b9_autoChange.m3u8?auth_key=1796390756-0-0-76914b0b67b46f9942a22bac44ba8f62
+https://live.hztx2020.com/live/77067632_405c9f472ca662dbbc112664eedc45b9_autoChange.m3u8?auth_key=1796390866-0-0-778a6ff8fea0926860bf8ded4bab0a92
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mohammedan Dhaka vs Bangladesh Police Club" tvg-logo="https://media2.16m50.tv/media/club/2244.webp" group-title="truct-tiep live",LIVE Mohammedan Dhaka vs Bangladesh Police Club [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -18,7 +18,7 @@ https://live.hztx2020.com/live/14470607_406ee7ba79126f27a83d1745e5b75e48_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bali United vs Persatuan Sepakbola Makassar" tvg-logo="https://media2.16m50.tv/media/club/1236.webp" group-title="truct-tiep live",LIVE Bali United vs Persatuan Sepakbola Makassar [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14302260_4c5fbe1765ddf6db469f66ff4f890be9_autoChange.m3u8?auth_key=1796390756-0-0-dd95f0b90eb598fda83cfb097942533a
+https://live1.hztx2020.com/live/14302260_4c5fbe1765ddf6db469f66ff4f890be9_autoChange.m3u8?auth_key=1796390852-0-0-cccef03b27abf79f47557272d0c0c68a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Preston Lions vs Sydney United 58 FC" tvg-logo="https://media2.16m50.tv/media/club/5364.webp" group-title="truct-tiep live",LIVE Preston Lions vs Sydney United 58 FC [6']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -26,20 +26,20 @@ https://live.hztx2020.com/live/14748996_8b96dfd7c273fab22e5c4c07c4b15609_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng" tvg-logo="https://media2.16m50.tv/media/club/769.webp" group-title="truct-tiep live",LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14307163_6235f94e041d6ffe065b2142bbe46b6c_autoChange.m3u8?auth_key=1796390756-0-0-c5688e078694c48f681774e5c1cf18d5
+https://live.hztx2020.com/live/14307163_6235f94e041d6ffe065b2142bbe46b6c_autoChange.m3u8?auth_key=1796390868-0-0-93f9beee11b102f3e21ccff06460027c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persibo Bojonegoro vs Persiba Bantul" tvg-logo="https://media2.16m50.tv/media/club/27237.webp" group-title="truct-tiep live",LIVE Persibo Bojonegoro vs Persiba Bantul [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/77285608_f903b36f384f3fe111d134833c9182de_autoChange.m3u8?auth_key=1796390756-0-0-6d8fc4cd9685de5f79892b710e0aee90
+https://live1.hztx2020.com/live/77285608_f903b36f384f3fe111d134833c9182de_autoChange.m3u8?auth_key=1796390866-0-0-80062aba3e9759f2da419ba082231e86
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persipa Pati vs Persinga Ngawi" tvg-logo="https://media2.16m50.tv/media/club/27238.webp" group-title="truct-tiep live",LIVE Persipa Pati vs Persinga Ngawi [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14714881_cc92173def0851496a89e0440fa7acac_autoChange.m3u8?auth_key=1796390756-0-0-b5213dbcbcaa5aa30dc551ca472a48ac
+https://live.hztx2020.com/live/14714881_cc92173def0851496a89e0440fa7acac_autoChange.m3u8?auth_key=1796390868-0-0-00f34db42e6708f54f61d9b9223fa7c2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Asia Lion FC vs Enjoy Brother FC" tvg-logo="https://media2.16m50.tv/media/club/26493.webp" group-title="truct-tiep live",LIVE Asia Lion FC vs Enjoy Brother FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14569409_5908e5668773885a5592518e28440dc6_autoChange.m3u8?auth_key=1796390755-0-0-4b497a66a13c7e0d180e30643ddff1cc
+https://live1.hztx2020.com/live/14569409_5908e5668773885a5592518e28440dc6_autoChange.m3u8?auth_key=1796390867-0-0-4969973e864a976626af4f3b85dffc1f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Junior Lions vs Royal Dagon FC" tvg-logo="https://media2.16m50.tv/media/club/26531.webp" group-title="truct-tiep live",LIVE Junior Lions vs Royal Dagon FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/75811898_9189d80e223c0d66632122393c754663_autoChange.m3u8?auth_key=1796390755-0-0-e4da104c8e58a814bf627100df769d5e
+https://live.hztx2020.com/live/75811898_9189d80e223c0d66632122393c754663_autoChange.m3u8?auth_key=1796390867-0-0-9dc0d5f8f30adc25ab01dd9e05eccd8f
