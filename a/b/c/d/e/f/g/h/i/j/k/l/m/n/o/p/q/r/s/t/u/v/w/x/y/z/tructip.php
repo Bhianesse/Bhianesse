@@ -51,10 +51,6 @@ https://live.hztx2020.com/live/14671935_b00b624552a12eadf2bc107495e98c51_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14338639_8f6ca61af6014b7022f10fb340d3d0af_autoChange.m3u8?auth_key=1796405393-0-0-b9a46faa95539e3847e146dc02f50ef6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Kiryat Yam SC vs Hapoel Afula" tvg-logo="https://media2.16m50.tv/media/club/1179.webp" group-title="truct-tiep live",LIVE Kiryat Yam SC vs Hapoel Afula [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14338641_97646c8dff606ddf8b327144a9a83d1e_autoChange.m3u8?auth_key=1796405393-0-0-80294194fff3ecc659dd2ee5fa47b55f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ashdod MS vs Maccabi Ahi Nazareth" tvg-logo="https://media2.16m50.tv/media/club/4850.webp" group-title="truct-tiep live",LIVE Ashdod MS vs Maccabi Ahi Nazareth [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
