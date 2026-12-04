@@ -1,5 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persikota Tangerang vs Batavia FC" tvg-logo="https://media2.16m50.tv/media/club/27270.webp" group-title="truct-tiep live",LIVE Persikota Tangerang vs Batavia FC [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Illawarra Hawks vs Sydney" tvg-logo="https://media2.16m50.tv/media/club/24358.webp" group-title="truct-tiep live",LIVE Illawarra Hawks vs Sydney [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/13988120_87926ed1380c8abd043f56b15a39cb1d_autoChange.m3u8?auth_key=1796393200-0-0-ec42a91c01cf41ae8c50a7df54400917
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Persikota Tangerang vs Batavia FC" tvg-logo="https://media2.16m50.tv/media/club/27270.webp" group-title="truct-tiep live",LIVE Persikota Tangerang vs Batavia FC [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/77067632_405c9f472ca662dbbc112664eedc45b9_autoChange.m3u8?auth_key=1796390994-0-0-5af60193c03ce847b4e0cb2c17d94dc9
@@ -23,7 +27,7 @@ https://live1.hztx2020.com/live/77285608_f903b36f384f3fe111d134833c9182de_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14714881_cc92173def0851496a89e0440fa7acac_autoChange.m3u8?auth_key=1796390994-0-0-fe779ef18ee6ec8a871cb342aee687f5
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Asia Lion FC vs Enjoy Brother FC" tvg-logo="https://media2.16m50.tv/media/club/26493.webp" group-title="truct-tiep live",LIVE Asia Lion FC vs Enjoy Brother FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Asia Lion FC vs Enjoy Brother FC" tvg-logo="https://media2.16m50.tv/media/club/26493.webp" group-title="truct-tiep live",LIVE Asia Lion FC vs Enjoy Brother FC [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14569409_5908e5668773885a5592518e28440dc6_autoChange.m3u8?auth_key=1796390994-0-0-c9cbd9fad247847a6cf25ffe74e91f1a
@@ -43,3 +47,11 @@ https://live1.hztx2020.com/live/13490465_19bf1d97a361e59e86b23100fd1ec868_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14062077_61d8031e3ecd7cb8ca643ba87001a458_autoChange.m3u8?auth_key=1796390994-0-0-7276d96380eb80a2495855614ddf3a76
+#EXTINF:-1 tvg-id="" tvg-name="LIVE KCC Egis vs Seoul Samsung Thunders" tvg-logo="https://media2.16m50.tv/media/club/12588.webp" group-title="truct-tiep live",LIVE KCC Egis vs Seoul Samsung Thunders [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14301021_2ba55882bf02abde25f36b4bf5c207ad_autoChange.m3u8?auth_key=1796393201-0-0-c8dfc8f02381c1adb4a4a49e151cb7c2
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Busan KTF Sonicboom vs Mobis Phoebus" tvg-logo="https://media2.16m50.tv/media/club/12020.webp" group-title="truct-tiep live",LIVE Busan KTF Sonicboom vs Mobis Phoebus [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14301022_de7b34897e6f73c26cf715606d1d41b9_autoChange.m3u8?auth_key=1796393201-0-0-b2f33d9133437952b1b9dbfcb0adefa8
