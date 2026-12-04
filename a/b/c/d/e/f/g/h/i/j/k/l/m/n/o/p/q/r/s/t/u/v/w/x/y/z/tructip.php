@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Toyo University vs Tsukuba University" tvg-logo="https://media2.16m50.tv/media/club/28409.webp" group-title="truct-tiep live",LIVE Toyo University vs Tsukuba University [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14752557_ddc10fde4549f2cd480b81b709483e78_autoChange.m3u8?auth_key=1796368315-0-0-d5795dcc93bebd5ea47d5c784206438a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kwansei Gakuin University vs Meiji University" tvg-logo="https://media2.16m50.tv/media/club/28410.webp" group-title="truct-tiep live",LIVE Kwansei Gakuin University vs Meiji University [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
