@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Samail vs Sur SC" tvg-logo="https://media2.16m50.tv/media/club/21860.webp" group-title="truct-tiep live",LIVE Samail vs Sur SC [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14505959_78be623ead9f120eca207d2954f4c603_autoChange.m3u8?auth_key=1796408976-0-0-a47a159a9cbd0507218eb11d1d31eb5c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Neom SC vs Al Kholood" tvg-logo="https://media2.16m50.tv/media/club/21178.webp" group-title="truct-tiep live",LIVE Neom SC vs Al Kholood [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14705543_6fc44b330516072fe0d1a11cf04d88b9_autoChange.m3u8?auth_key=1796408976-0-0-7855febd570511958d537666facdffc2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ajman vs Dubai United" tvg-logo="https://media2.16m50.tv/media/club/7662.webp" group-title="truct-tiep live",LIVE Ajman vs Dubai United [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,11 +11,7 @@ https://live.hztx2020.com/live/14705542_c999753e8d9c756c5252a0b9622e9d4f_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/77465506_9467c44a3f8305c5a2c8af68624cd118_autoChange.m3u8?auth_key=1796408984-0-0-bea51be01ab89210ea470ba237fe97cf
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Yirga Chefe Bunna vs Nib FC" tvg-logo="https://media2.16m50.tv/media/club/27771.webp" group-title="truct-tiep live",LIVE Yirga Chefe Bunna vs Nib FC [40']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/77400880_81d18466d9286a5a522f90194ba659f6_autoChange.m3u8?auth_key=1796402909-0-0-eed46f809f4a6dcce1c7afb299c5877c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Young Star vs Vitalo" tvg-logo="https://media2.16m50.tv/media/club/22145.webp" group-title="truct-tiep live",LIVE Young Star vs Vitalo [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Young Star vs Vitalo" tvg-logo="https://media2.16m50.tv/media/club/22145.webp" group-title="truct-tiep live",LIVE Young Star vs Vitalo [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/73530518_36f1217059607189099255a9271067e9_autoChange.m3u8?auth_key=1796408984-0-0-153dd9d92da704027cad9dbeb5d60413
