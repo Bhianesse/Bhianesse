@@ -31,38 +31,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/jyknevqamv/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=3ed3ac728ff6fa7d02d1ce7c32ea0da1:ce12084ff4a463a1b288a58f3e336c8e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/jyknevqamv/out/v1/8f4f52bff7194473a4cf42209d3259f4/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Philadelphia Flyers vs New York Islanders [HD] | 04-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Philadelphia Flyers vs New York Islanders [HD] | 04-12-2026 07:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/2bppvwdzf6/2bppvwdzf6/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Philadelphia Flyers vs New York Islanders [HD] | 04-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Philadelphia Flyers vs New York Islanders [HD] | 04-12-2026 07:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/2bppvwdzf6/2bppvwdzf6/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Philadelphia Flyers vs New York Islanders [HD] | 04-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Philadelphia Flyers vs New York Islanders [HD] | 04-12-2026 07:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/2bppvwdzf6/2bppvwdzf6/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Philadelphia Flyers vs New York Islanders | 04-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Philadelphia Flyers vs New York Islanders | 04-12-2026 07:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/2bppvwdzf6/2bppvwdzf6/cenc.mpd
 #EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Calgary Flames vs Buffalo Sabres [HD] | 04-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Calgary Flames vs Buffalo Sabres [HD] | 04-12-2026 08:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
