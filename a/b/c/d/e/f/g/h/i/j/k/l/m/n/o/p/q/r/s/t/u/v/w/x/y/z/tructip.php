@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE NK Aluminij vs NS Mura" tvg-logo="https://media2.16m50.tv/media/club/88.webp" group-title="truct-tiep live",LIVE NK Aluminij vs NS Mura [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14041232_9693d9f8652b61923cb075b58a469049_autoChange.m3u8?auth_key=1796412569-0-0-6d31212d11a394ebc0b22e6366e451fa
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Ahed SC vs Al Safa SC" tvg-logo="https://media2.16m50.tv/media/club/1151.webp" group-title="truct-tiep live",LIVE Al Ahed SC vs Al Safa SC [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -11,11 +7,11 @@ https://live4.hztx2020.com/live/14508330_882cbdc66ba9b29bdb94c6e9b2eb9167_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14512660_0d9ed19bda08a93ffc01eb35d77f5b65_autoChange.m3u8?auth_key=1796412569-0-0-af5d287acc8187ecd23f530d9501c0f7
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Talaba vs Al Gharraf" tvg-logo="https://media2.16m50.tv/media/club/1421.webp" group-title="truct-tiep live",LIVE Al Talaba vs Al Gharraf [3']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Talaba vs Al Gharraf" tvg-logo="https://media2.16m50.tv/media/club/1421.webp" group-title="truct-tiep live",LIVE Al Talaba vs Al Gharraf [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/75949170_fd7b7fae282666681297e41c15d946cf_autoChange.m3u8?auth_key=1796412588-0-0-929014e399fb3f214adbf027d6a1e306
-#EXTINF:-1 tvg-id="" tvg-name="LIVE AS Roma U20 vs Bologna U20" tvg-logo="https://media2.16m50.tv/media/club/5608.webp" group-title="truct-tiep live",LIVE AS Roma U20 vs Bologna U20 [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE AS Roma U20 vs Bologna U20" tvg-logo="https://media2.16m50.tv/media/club/5608.webp" group-title="truct-tiep live",LIVE AS Roma U20 vs Bologna U20 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/72440040_5ec5671a46cd5566e12b7108b9ce5655_autoChange.m3u8?auth_key=1796412589-0-0-e5eb7845971f582908816b09ec8fb06c
@@ -23,15 +19,15 @@ https://live.hztx2020.com/live/72440040_5ec5671a46cd5566e12b7108b9ce5655_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14713978_803f9a404725b07a913b7a474150f624_autoChange.m3u8?auth_key=1796412588-0-0-1c33b23bac7cc2b4e0243b9a378d5704
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Minsk vs Maxline Vitebsk" tvg-logo="https://media2.16m50.tv/media/club/4366.webp" group-title="truct-tiep live",LIVE Dinamo Minsk vs Maxline Vitebsk [2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Minsk vs Maxline Vitebsk" tvg-logo="https://media2.16m50.tv/media/club/4366.webp" group-title="truct-tiep live",LIVE Dinamo Minsk vs Maxline Vitebsk [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/2439281_306820e4c1094c3c6c0816ecf66eb5bb_autoChange.m3u8?auth_key=1796412588-0-0-d695aa05a2d0cb8170dba2a48dd55830
-#EXTINF:-1 tvg-id="" tvg-name="LIVE BKMA vs Gandzasar Kapan" tvg-logo="https://media2.16m50.tv/media/club/6120.webp" group-title="truct-tiep live",LIVE BKMA vs Gandzasar Kapan [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE BKMA vs Gandzasar Kapan" tvg-logo="https://media2.16m50.tv/media/club/6120.webp" group-title="truct-tiep live",LIVE BKMA vs Gandzasar Kapan [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14115404_2d10cb11d0579c1b6e9bc2cab570ec49_autoChange.m3u8?auth_key=1796412588-0-0-a242eec4cdf932090ce871919978720a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Zira FK vs Sabah Baku" tvg-logo="https://media2.16m50.tv/media/club/7484.webp" group-title="truct-tiep live",LIVE Zira FK vs Sabah Baku [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Zira FK vs Sabah Baku" tvg-logo="https://media2.16m50.tv/media/club/7484.webp" group-title="truct-tiep live",LIVE Zira FK vs Sabah Baku [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14215784_8585bbf02760ef025ba86788d65ae89d_autoChange.m3u8?auth_key=1796412588-0-0-7491704024590e8a275b5107326b0fdc
@@ -39,7 +35,7 @@ https://live3.hztx2020.com/live/14215784_8585bbf02760ef025ba86788d65ae89d_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14713977_8bd89ca8020a3c9d0fedeabfdc243127_autoChange.m3u8?auth_key=1796412588-0-0-413a65fa0d5a3768c45ca554c120d14c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Portugal U23 Women vs England U23 Women" tvg-logo="https://media2.16m50.tv/media/club/789.webp" group-title="truct-tiep live",LIVE Portugal U23 Women vs England U23 Women [2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Portugal U23 Women vs England U23 Women" tvg-logo="https://media2.16m50.tv/media/club/789.webp" group-title="truct-tiep live",LIVE Portugal U23 Women vs England U23 Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14708209_4ddd2d3c2e608285fc9e9f6d4d67b8f9_autoChange.m3u8?auth_key=1796412588-0-0-307f97b2ac270345dcef19871a18f973
