@@ -263,27 +263,27 @@ https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_pl
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Serbia U17 vs France U17 [HD] | 04-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Serbia U17 vs France U17 [HD] | 04-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Serbia U17 vs France U17 [HD] | 04-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Serbia U17 vs France U17 [HD] | 04-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Serbia U17 vs France U17 [HD] | 04-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Serbia U17 vs France U17 [HD] | 04-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Serbia U17 vs France U17 [HD] | 04-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Serbia U17 vs France U17 [HD] | 04-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Serbia U17 vs France U17 | 04-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Serbia U17 vs France U17 | 04-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Serbia U17 vs France U17 | 04-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Serbia U17 vs France U17 | 04-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
