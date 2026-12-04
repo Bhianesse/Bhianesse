@@ -207,6 +207,38 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Seattle Kraken vs Dallas Stars [HD] | 04-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Seattle Kraken vs Dallas Stars [HD] | 04-12-2026 10:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/2bppvwdzf6/2bppvwdzf6/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Seattle Kraken vs Dallas Stars [HD] | 04-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Seattle Kraken vs Dallas Stars [HD] | 04-12-2026 10:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/2bppvwdzf6/2bppvwdzf6/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Seattle Kraken vs Dallas Stars [HD] | 04-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Seattle Kraken vs Dallas Stars [HD] | 04-12-2026 10:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/2bppvwdzf6/2bppvwdzf6/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Seattle Kraken vs Dallas Stars | 04-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Seattle Kraken vs Dallas Stars | 04-12-2026 10:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/2bppvwdzf6/2bppvwdzf6/cenc.mpd
 #EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Vegas Golden Knights vs Utah Mammoth [HD] | 04-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Vegas Golden Knights vs Utah Mammoth [HD] | 04-12-2026 10:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
