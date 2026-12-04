@@ -10,7 +10,7 @@ https://live.hztx2020.com/live/14643685_f831f963d700ced4824ad3c1cdf82fb3_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persikota Tangerang vs Batavia FC" tvg-logo="https://media2.16m50.tv/media/club/27270.webp" group-title="truct-tiep live",LIVE Persikota Tangerang vs Batavia FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/77067632_405c9f472ca662dbbc112664eedc45b9_autoChange.m3u8?auth_key=1796387633-0-0-d6d6380752323c1aba1475a6265a7a21
+https://live.hztx2020.com/live/77067632_405c9f472ca662dbbc112664eedc45b9_autoChange.m3u8?auth_key=1796387752-0-0-5c3d3025879452ae0c3cc3448ff17b46
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mohammedan Dhaka vs Bangladesh Police Club" tvg-logo="https://media2.16m50.tv/media/club/2244.webp" group-title="truct-tiep live",LIVE Mohammedan Dhaka vs Bangladesh Police Club [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -18,16 +18,16 @@ https://live.hztx2020.com/live/14470607_406ee7ba79126f27a83d1745e5b75e48_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bali United vs Persatuan Sepakbola Makassar" tvg-logo="https://media2.16m50.tv/media/club/1236.webp" group-title="truct-tiep live",LIVE Bali United vs Persatuan Sepakbola Makassar [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14302260_4c5fbe1765ddf6db469f66ff4f890be9_autoChange.m3u8?auth_key=1796387620-0-0-47f821f2b6c28d0d6d4889c105df027c
+https://live1.hztx2020.com/live/14302260_4c5fbe1765ddf6db469f66ff4f890be9_autoChange.m3u8?auth_key=1796387752-0-0-61d8b20a046cfea76a955fed6a28f67b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng" tvg-logo="https://media2.16m50.tv/media/club/769.webp" group-title="truct-tiep live",LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14307163_6235f94e041d6ffe065b2142bbe46b6c_autoChange.m3u8?auth_key=1796387620-0-0-96d7599b2e0ca52bf06dc1f33b7ced2d
+https://live.hztx2020.com/live/14307163_6235f94e041d6ffe065b2142bbe46b6c_autoChange.m3u8?auth_key=1796387752-0-0-531f387c6cd9a9bc99f76ec2366c9c50
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persibo Bojonegoro vs Persiba Bantul" tvg-logo="https://media2.16m50.tv/media/club/27237.webp" group-title="truct-tiep live",LIVE Persibo Bojonegoro vs Persiba Bantul [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/77285608_f903b36f384f3fe111d134833c9182de_autoChange.m3u8?auth_key=1796387633-0-0-ef927654d9598086a21a92f0d086db16
+https://live1.hztx2020.com/live/77285608_f903b36f384f3fe111d134833c9182de_autoChange.m3u8?auth_key=1796387752-0-0-154574292cef17ea27b0312af6e95be4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persipa Pati vs Persinga Ngawi" tvg-logo="https://media2.16m50.tv/media/club/27238.webp" group-title="truct-tiep live",LIVE Persipa Pati vs Persinga Ngawi [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14714881_cc92173def0851496a89e0440fa7acac_autoChange.m3u8?auth_key=1796387633-0-0-346ac5964529a32eefeaca8a43100f82
+https://live.hztx2020.com/live/14714881_cc92173def0851496a89e0440fa7acac_autoChange.m3u8?auth_key=1796387724-0-0-a55d640edc5a6d313fb5535eb597321b
