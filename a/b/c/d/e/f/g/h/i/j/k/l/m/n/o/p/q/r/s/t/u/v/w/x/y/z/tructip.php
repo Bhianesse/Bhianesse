@@ -23,7 +23,7 @@ https://live2.hztx2020.com/live/14505959_78be623ead9f120eca207d2954f4c603_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14705543_6fc44b330516072fe0d1a11cf04d88b9_autoChange.m3u8?auth_key=1796405392-0-0-68c68453fa4a1200cd253eab1f21b1b0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ajman vs Dubai United" tvg-logo="https://media2.16m50.tv/media/club/7662.webp" group-title="truct-tiep live",LIVE Ajman vs Dubai United [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ajman vs Dubai United" tvg-logo="https://media2.16m50.tv/media/club/7662.webp" group-title="truct-tiep live",LIVE Ajman vs Dubai United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14517094_a4ef1e4d225bd4e137b13b92dc88aa1f_autoChange.m3u8?auth_key=1796405392-0-0-36f2c753d16f81fab1141d8b04394bcd
