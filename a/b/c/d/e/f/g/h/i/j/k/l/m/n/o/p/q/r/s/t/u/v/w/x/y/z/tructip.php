@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Portland Trail Blazers vs Utah Jazz" tvg-logo="https://media2.16m50.tv/media/club/11742.webp" group-title="truct-tiep live",LIVE Portland Trail Blazers vs Utah Jazz [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14330358_cfd29e6737fa82ecd4da2818574f6332_autoChange.m3u8?auth_key=1796376552-0-0-e21fc97a8b6b60d35fcb72971e19aa51
 #EXTINF:-1 tvg-id="" tvg-name="LIVE New Zealand Women vs Philippines Women" tvg-logo="https://media2.16m50.tv/media/club/674.webp" group-title="truct-tiep live",LIVE New Zealand Women vs Philippines Women [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
