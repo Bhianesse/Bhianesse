@@ -23,3 +23,15 @@ https://live4.hztx2020.com/live/14072498_7a1b14238976dc4ae4fac0859eb07cf2_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14126559_abb0027100964b9cf4d1181751d81363_autoChange.m3u8?auth_key=1796416003-0-0-b14db9ecb9fbed2874d24effc81d02b6
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Pogon Siedlce vs Miedz Legnica" tvg-logo="https://media2.16m50.tv/media/club/1323.webp" group-title="truct-tiep live",LIVE Pogon Siedlce vs Miedz Legnica [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14048167_44a954ab0002acb62c78e485b98e2338_autoChange.m3u8?auth_key=1796418635-0-0-6a44cb45a26c95100992a405873e37f9
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Galatasaray vs Caykur Rizespor" tvg-logo="https://media2.16m50.tv/media/club/4729.webp" group-title="truct-tiep live",LIVE Galatasaray vs Caykur Rizespor [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14143381_7d86167862317aae25c88c7c4f82811f_autoChange.m3u8?auth_key=1796418635-0-0-4c2a4dc6f5ee6b247896d382d0055d4e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE KS Wieczysta Krakow vs Korona Kielce" tvg-logo="https://media2.16m50.tv/media/club/4884.webp" group-title="truct-tiep live",LIVE KS Wieczysta Krakow vs Korona Kielce [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14058559_471077cca573f552efc5f9b8ce8a45d9_autoChange.m3u8?auth_key=1796418635-0-0-f41ee97b4ad6dc53da27bb5642c3dbdc
