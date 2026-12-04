@@ -31,23 +31,11 @@ https://live.hztx2020.com/live/76111518_147f6934ded31911556e30a65958dc23_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/75949172_3a9afe3d4f9bdb178d0fe79aa72276a8_autoChange.m3u8?auth_key=1796397679-0-0-14e00483fe45bdf4dd0e84a74a2f9d42
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Zhongxian Fengyan vs Yuzhong" tvg-logo="https://media2.16m50.tv/media/club/24400.webp" group-title="truct-tiep live",LIVE Zhongxian Fengyan vs Yuzhong [-3']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/jr7owiylj4nhgq0_1a9a22c33c5a1599920c9e412645e367_autoChange.m3u8?auth_key=1796397679-0-0-c696114e16aea1bcb41b00a8e8bba2f5
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cong An Ho Chi Minh City vs Thep Xanh Nam Dinh FC" tvg-logo="https://media2.16m50.tv/media/club/2475.webp" group-title="truct-tiep live",LIVE Cong An Ho Chi Minh City vs Thep Xanh Nam Dinh FC [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14360825_73845c0eaac094bb0e79e4df0e522d04_autoChange.m3u8?auth_key=1796397679-0-0-009ef6c84e1098957888cf75efc150cd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Turkiye Women vs Cameroon Women" tvg-logo="https://media2.16m50.tv/media/club/4974.webp" group-title="truct-tiep live",LIVE Turkiye Women vs Cameroon Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/l6kegirx9z4sv75_5934a780656dd055d77e010c9d93a0b5_autoChange.m3u8?auth_key=1796397679-0-0-6834acb0d4cbb25b33d97cd5cd30c2e0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Odisha FC vs Bengaluru FC" tvg-logo="https://media2.16m50.tv/media/club/1103.webp" group-title="truct-tiep live",LIVE Odisha FC vs Bengaluru FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Malawi Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Malawi Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14512661_18579cb2e9c456f998302b6c08e12d7f_autoChange.m3u8?auth_key=1796397679-0-0-5a81e9371c099f7f069df3b215a7cec2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dingnan Team vs Xingguo Team" tvg-logo="https://media2.16m50.tv/media/club/25938.webp" group-title="truct-tiep live",LIVE Dingnan Team vs Xingguo Team [-1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/jr7owiyllrgugq0_e98ca6c301e5a5809072fec7f260cb70_autoChange.m3u8?auth_key=1796399614-0-0-ee00eb08c81a98b52e90862b13d020c4
+https://live.hztx2020.com/live/14693032_9fe867c7c819b98c5ca8b1c7dfbbed48_autoChange.m3u8?auth_key=1796397680-0-0-ffa44dff5a99a2f62439ca3091c3273e
