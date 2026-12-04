@@ -3,6 +3,10 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14058553_9da790f606f20dee3328b41789262bfa_autoChange.m3u8?auth_key=1796430576-0-0-d5d841ac76b5abbcd35a68e686e8c721
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Union Saint-Gilloise vs KVC Westerlo" tvg-logo="https://media2.16m50.tv/media/club/5049.webp" group-title="truct-tiep live",LIVE Union Saint-Gilloise vs KVC Westerlo [66']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoChange.m3u8?auth_key=1796434184-0-0-c95ed7869f2c1486b771dfadf3e5cbfa
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Spain Women vs Venezuela Women" tvg-logo="https://media2.16m50.tv/media/club/4655.webp" group-title="truct-tiep live",LIVE Spain Women vs Venezuela Women [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
