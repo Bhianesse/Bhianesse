@@ -26,8 +26,8 @@ https://live.hztx2020.com/live/14058559_471077cca573f552efc5f9b8ce8a45d9_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE SKN St.Polten vs SK Sturm Graz II" tvg-logo="https://media2.16m50.tv/media/club/1352.webp" group-title="truct-tiep live",LIVE SKN St.Polten vs SK Sturm Graz II [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14088700_303e1c8534973fb846610afb579720c6_autoChange.m3u8?auth_key=1796420629-0-0-71f56003c56e24664235ed211b8cdb3f
+https://live4.hztx2020.com/live/14088700_303e1c8534973fb846610afb579720c6_autoChange.m3u8?auth_key=1796420736-0-0-48ae12a8656e88e26781ec0561d79a10
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Liefering vs SKU Ertl Glas Amstetten" tvg-logo="https://media2.16m50.tv/media/club/1340.webp" group-title="truct-tiep live",LIVE FC Liefering vs SKU Ertl Glas Amstetten [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14088697_7e5b09f654db795af040b50b42bc6e43_autoChange.m3u8?auth_key=1796420629-0-0-198da61af954f20e3caaf449eab13384
+https://live3.hztx2020.com/live/14088697_7e5b09f654db795af040b50b42bc6e43_autoChange.m3u8?auth_key=1796420736-0-0-462952eab51eb23cf3084b62bbeefd54
