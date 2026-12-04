@@ -11,10 +11,6 @@ https://live4.hztx2020.com/live/14028863_3c7e0443fae256e6691b8fa885d18405_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14028860_a9b4f167f7a66875e2b9b6cf91897f8b_autoChange.m3u8?auth_key=1796430587-0-0-3d40db4316e74cb39137d5d5c1cc38b6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE MVV Maastricht vs Dordrecht" tvg-logo="https://media2.16m50.tv/media/club/1565.webp" group-title="truct-tiep live",LIVE MVV Maastricht vs Dordrecht [45']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13996397_9d4f06602201c90c5a423abd4b66397e_autoChange.m3u8?auth_key=1796430576-0-0-f74abd4ed9c1ef68b6d1b94d87bb0511
 #EXTINF:-1 tvg-id="" tvg-name="LIVE MC Alger vs Zamalek SC" tvg-logo="https://media2.16m50.tv/media/club/3792.webp" group-title="truct-tiep live",LIVE MC Alger vs Zamalek SC [45']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
