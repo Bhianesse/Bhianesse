@@ -42,11 +42,11 @@ https://live.hztx2020.com/live/75811898_9189d80e223c0d66632122393c754663_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dila Gori vs Spaeri FC" tvg-logo="https://media2.16m50.tv/media/club/1301.webp" group-title="truct-tiep live",LIVE Dila Gori vs Spaeri FC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13490466_234887ebec51ff40b71004ddf235e79b_autoChange.m3u8?auth_key=1796391709-0-0-954a179d5d87405f1ddc2d5a542347a1
+https://live2.hztx2020.com/live/13490466_234887ebec51ff40b71004ddf235e79b_autoChange.m3u8?auth_key=1796391831-0-0-ae86f52f004960d85a0f6e34b57a92dd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Meshakhte Tkibuli vs Gagra FC" tvg-logo="https://media2.16m50.tv/media/club/5790.webp" group-title="truct-tiep live",LIVE FC Meshakhte Tkibuli vs Gagra FC [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13490465_19bf1d97a361e59e86b23100fd1ec868_autoChange.m3u8?auth_key=1796391709-0-0-742077abd04cf6563cf994512b28a50e
+https://live1.hztx2020.com/live/13490465_19bf1d97a361e59e86b23100fd1ec868_autoChange.m3u8?auth_key=1796391831-0-0-8145043eb302f1ec70e3431b532aeb37
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Tokyo vs Kawasaki Frontale" tvg-logo="https://media2.16m50.tv/media/club/1992.webp" group-title="truct-tiep live",LIVE FC Tokyo vs Kawasaki Frontale [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
