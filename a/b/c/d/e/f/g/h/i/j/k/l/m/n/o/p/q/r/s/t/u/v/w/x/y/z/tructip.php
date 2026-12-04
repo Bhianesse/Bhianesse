@@ -23,6 +23,10 @@ https://live.hztx2020.com/live/14693034_da434e063350c9083762f690232bac60_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13989549_ef74ad220626d494bf650dd9a1305ff6_autoChange.m3u8?auth_key=1796397678-0-0-64cd5b241f5e9687034aa09cb11717fb
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cote d'Or vs Bel Air FC" tvg-logo="https://media2.16m50.tv/media/club/2167.webp" group-title="truct-tiep live",LIVE Cote d'Or vs Bel Air FC [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/76111518_147f6934ded31911556e30a65958dc23_autoChange.m3u8?auth_key=1796397679-0-0-ca7edca6b7e1d78235bd5a550faebedf
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Shorta vs Duhok SC" tvg-logo="https://media2.16m50.tv/media/club/5111.webp" group-title="truct-tiep live",LIVE Al Shorta vs Duhok SC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
