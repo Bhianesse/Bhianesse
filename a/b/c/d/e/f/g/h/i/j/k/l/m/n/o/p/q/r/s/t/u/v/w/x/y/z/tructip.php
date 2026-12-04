@@ -39,3 +39,7 @@ https://live1.hztx2020.com/live/13995290_9029145ed93e4c1db3d21d865953b8f2_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13897488_dea1d9f59e9ecdab7da2d27174651ef1_autoChange.m3u8?auth_key=1796422904-0-0-de729f46d958d6b38b01de7a1299b674
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Rheindorf Altach vs Red Bull Salzburg" tvg-logo="https://media2.16m50.tv/media/club/112.webp" group-title="truct-tiep live",LIVE Rheindorf Altach vs Red Bull Salzburg [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14071008_e34c6c05ec02d807f02b944f0186c289_autoChange.m3u8?auth_key=1796424196-0-0-0c10b6ec49d75675ccec442a2659c96f
