@@ -19,10 +19,6 @@ https://live1.hztx2020.com/live/14302260_4c5fbe1765ddf6db469f66ff4f890be9_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14748996_8b96dfd7c273fab22e5c4c07c4b15609_autoChange.m3u8?auth_key=1796390994-0-0-19775df4c69c2c2741fcf169e5a2ef3d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng" tvg-logo="https://media2.16m50.tv/media/club/769.webp" group-title="truct-tiep live",LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14307163_6235f94e041d6ffe065b2142bbe46b6c_autoChange.m3u8?auth_key=1796390994-0-0-f8552ffb3cb0d4e1c7f4e5803a704bce
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persibo Bojonegoro vs Persiba Bantul" tvg-logo="https://media2.16m50.tv/media/club/27237.webp" group-title="truct-tiep live",LIVE Persibo Bojonegoro vs Persiba Bantul [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
