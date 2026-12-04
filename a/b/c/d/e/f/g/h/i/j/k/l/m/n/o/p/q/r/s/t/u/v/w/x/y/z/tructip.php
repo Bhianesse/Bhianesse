@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Ahli SC vs Al Faisaly" tvg-logo="https://media2.16m50.tv/media/club/13514.webp" group-title="truct-tiep live",LIVE Al Ahli SC vs Al Faisaly [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/ezk96i32rx6f1kn_96e9a5a0c5e589d2df9b354903e475a0_autoChange.m3u8?auth_key=1796416004-0-0-b4bdf06f7f7f79d00054b5390afc142d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Nasr Dubai vs Shabab Al Ahli" tvg-logo="https://media2.16m50.tv/media/club/7752.webp" group-title="truct-tiep live",LIVE Al-Nasr Dubai vs Shabab Al Ahli [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
