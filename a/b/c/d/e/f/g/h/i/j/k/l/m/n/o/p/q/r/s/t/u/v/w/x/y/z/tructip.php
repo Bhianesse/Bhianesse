@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoChange.m3u8?auth_key=1796434184-0-0-c95ed7869f2c1486b771dfadf3e5cbfa
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Spain Women vs Venezuela Women" tvg-logo="https://media2.16m50.tv/media/club/4655.webp" group-title="truct-tiep live",LIVE Spain Women vs Venezuela Women [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14645726_e5315fcd3239d9ddc8a4056bda698c8a_autoChange.m3u8?auth_key=1796434184-0-0-fa61e78ee1a9a253b893ace1ae56a7e9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sheffield United vs West Ham United" tvg-logo="https://media2.16m50.tv/media/club/4117.webp" group-title="truct-tiep live",LIVE Sheffield United vs West Ham United [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
