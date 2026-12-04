@@ -18,4 +18,24 @@ https://live.hztx2020.com/live/14058559_471077cca573f552efc5f9b8ce8a45d9_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE SKN St.Polten vs SK Sturm Graz II" tvg-logo="https://media2.16m50.tv/media/club/1352.webp" group-title="truct-tiep live",LIVE SKN St.Polten vs SK Sturm Graz II [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14088700_303e1c8534973fb846610afb579720c6_autoChange.m3u8?auth_key=1796422429-0-0-0e34d80a37228ba06ea3ad1b031af045
+https://live4.hztx2020.com/live/14088700_303e1c8534973fb846610afb579720c6_autoChange.m3u8?auth_key=1796422465-0-0-5e2dd4e575443c00466a58972b2168bd
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Liefering vs SKU Ertl Glas Amstetten" tvg-logo="https://media2.16m50.tv/media/club/1340.webp" group-title="truct-tiep live",LIVE FC Liefering vs SKU Ertl Glas Amstetten [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14088697_7e5b09f654db795af040b50b42bc6e43_autoChange.m3u8?auth_key=1796422465-0-0-605346108b771e200805f21903e40fb8
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Farul Constanta vs Fotbal Club FCSB" tvg-logo="https://media2.16m50.tv/media/club/1369.webp" group-title="truct-tiep live",LIVE Farul Constanta vs Fotbal Club FCSB [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14075851_c82554b7a71745e9b6b1125587ef68c0_autoChange.m3u8?auth_key=1796422464-0-0-5aa2cd2dfcc70fc004cf0bd8922a9730
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Aarhus Fremad vs AB Akademisk" tvg-logo="https://media2.16m50.tv/media/club/1391.webp" group-title="truct-tiep live",LIVE Aarhus Fremad vs AB Akademisk [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/13995287_94cfce93c11939eeba54e6d834a317e1_autoChange.m3u8?auth_key=1796422466-0-0-c35cdfa5a17b345d3427362d222c5974
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Kolding FC vs Esbjerg" tvg-logo="https://media2.16m50.tv/media/club/1447.webp" group-title="truct-tiep live",LIVE Kolding FC vs Esbjerg [2']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/13995290_9029145ed93e4c1db3d21d865953b8f2_autoChange.m3u8?auth_key=1796422466-0-0-65a44c90ab26a2391e1ed32236b7b78e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Molde vs Viking" tvg-logo="https://media2.16m50.tv/media/club/842.webp" group-title="truct-tiep live",LIVE Molde vs Viking [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/13897488_dea1d9f59e9ecdab7da2d27174651ef1_autoChange.m3u8?auth_key=1796422464-0-0-d76b8a58fe981828f4505a1e174c35a2
