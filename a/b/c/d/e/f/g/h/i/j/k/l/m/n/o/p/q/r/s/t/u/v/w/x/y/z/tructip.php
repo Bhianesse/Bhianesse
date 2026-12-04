@@ -18,4 +18,4 @@ https://live.hztx2020.com/live/j374oi4d16whgqo_d013fa39bac131a4d63fcf06c64556f2_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dire Dawa City vs Mekelle 70 Enderta" tvg-logo="https://media2.16m50.tv/media/club/27573.webp" group-title="truct-tiep live",LIVE Dire Dawa City vs Mekelle 70 Enderta [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14759067_5da4ada8f8bf6883a912019cbd2e2ab1_autoChange.m3u8?auth_key=1796378749-0-0-c1749a913a114f64abe119db931c8bd8
+https://live.hztx2020.com/live/14759067_5da4ada8f8bf6883a912019cbd2e2ab1_autoChange.m3u8?auth_key=1796378871-0-0-99328ee9cec671ce89cfd07ee9510221
