@@ -3,6 +3,10 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14759067_5da4ada8f8bf6883a912019cbd2e2ab1_autoChange.m3u8?auth_key=1796383779-0-0-290ec93fce7bcf0c3afe877145b2f60b
+#EXTINF:-1 tvg-id="" tvg-name="LIVE New Zealand Breakers vs Melbourne Tigers" tvg-logo="https://media2.16m50.tv/media/club/24357.webp" group-title="truct-tiep live",LIVE New Zealand Breakers vs Melbourne Tigers [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/13988121_3107bb970acf96b529a080557a912351_autoChange.m3u8?auth_key=1796384872-0-0-2d43c207e5bd2a11a8602002d7f5fc0b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE South Africa U17 vs Botswana U17" tvg-logo="https://media2.16m50.tv/media/club/16096.webp" group-title="truct-tiep live",LIVE South Africa U17 vs Botswana U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
