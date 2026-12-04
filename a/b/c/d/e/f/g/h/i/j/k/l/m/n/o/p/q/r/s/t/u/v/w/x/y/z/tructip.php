@@ -23,3 +23,7 @@ https://live2.hztx2020.com/live/14143381_7d86167862317aae25c88c7c4f82811f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14058559_471077cca573f552efc5f9b8ce8a45d9_autoChange.m3u8?auth_key=1796419564-0-0-b14581bc60f3919eb2012a6413e28f07
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Liefering vs SKU Ertl Glas Amstetten" tvg-logo="https://media2.16m50.tv/media/club/1340.webp" group-title="truct-tiep live",LIVE FC Liefering vs SKU Ertl Glas Amstetten [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14088697_7e5b09f654db795af040b50b42bc6e43_autoChange.m3u8?auth_key=1796420214-0-0-86cd42b2497fd5c1839dc674e6808201
