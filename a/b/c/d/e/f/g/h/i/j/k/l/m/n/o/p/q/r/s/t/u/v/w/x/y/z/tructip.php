@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bench Maji Buna FC vs Menge Belashangul" tvg-logo="https://media2.16m50.tv/media/club/6615.webp" group-title="truct-tiep live",LIVE Bench Maji Buna FC vs Menge Belashangul [69']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/77400876_af9a96d7d6e4f63dc27be69eeaf8afa3_autoChange.m3u8?auth_key=1796397678-0-0-4d17b452c552516aa6cbeb525d3b5d5e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE ASC vs Rebels FC" tvg-logo="https://media2.16m50.tv/media/club/26386.webp" group-title="truct-tiep live",LIVE ASC vs Rebels FC [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14717314_0a2b7712ec5823fe1c81f3792eec70a1_autoChange.m3u8?auth_key=1796397678-0-0-d1de9554f98fd421674d3b955df96310
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cote d'Or vs Bel Air FC" tvg-logo="https://media2.16m50.tv/media/club/2167.webp" group-title="truct-tiep live",LIVE Cote d'Or vs Bel Air FC [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -27,11 +19,11 @@ https://live2.hztx2020.com/live/14360825_73845c0eaac094bb0e79e4df0e522d04_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/l6kegirx9z4sv75_5934a780656dd055d77e010c9d93a0b5_autoChange.m3u8?auth_key=1796401786-0-0-1b8c2571fffc4bebe1d467905b9fdf12
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Odisha FC vs Bengaluru FC" tvg-logo="https://media2.16m50.tv/media/club/1103.webp" group-title="truct-tiep live",LIVE Odisha FC vs Bengaluru FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Odisha FC vs Bengaluru FC" tvg-logo="https://media2.16m50.tv/media/club/1103.webp" group-title="truct-tiep live",LIVE Odisha FC vs Bengaluru FC [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14512661_18579cb2e9c456f998302b6c08e12d7f_autoChange.m3u8?auth_key=1796401787-0-0-c41cb541ccfdeeabb3383978d2b3ed53
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dingnan Team vs Xingguo Team" tvg-logo="https://media2.16m50.tv/media/club/25938.webp" group-title="truct-tiep live",LIVE Dingnan Team vs Xingguo Team [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dingnan Team vs Xingguo Team" tvg-logo="https://media2.16m50.tv/media/club/25938.webp" group-title="truct-tiep live",LIVE Dingnan Team vs Xingguo Team [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/jr7owiyllrgugq0_e98ca6c301e5a5809072fec7f260cb70_autoChange.m3u8?auth_key=1796401783-0-0-7e6c4e3ffd48ff3e3cc1705104ec47d3
@@ -43,6 +35,10 @@ https://live.hztx2020.com/live/14693032_9fe867c7c819b98c5ca8b1c7dfbbed48_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14176655_566d679688c2bff69b76251e63780871_autoChange.m3u8?auth_key=1796401784-0-0-89dccf1a6d28a45cea8b3baa89a01e97
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dewa United FC vs Madura United" tvg-logo="https://media2.16m50.tv/media/club/742.webp" group-title="truct-tiep live",LIVE Dewa United FC vs Madura United [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14302258_dd3bedd2db3fc93c0cd31c7c333f1c7b_autoChange.m3u8?auth_key=1796401784-0-0-eb66a34fc2cee059e3ebc4f7a39f5f8f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nakhon Pathom FC vs Songkhla FC" tvg-logo="https://media2.16m50.tv/media/club/5930.webp" group-title="truct-tiep live",LIVE Nakhon Pathom FC vs Songkhla FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -51,7 +47,15 @@ https://live4.hztx2020.com/live/14241046_170f5dfba6e5f7abed9868cbad477ece_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14302257_e311f8717b2c172c3bc6d188f8ebc8fe_autoChange.m3u8?auth_key=1796401784-0-0-2a5a97ab80d061a20c6451e1c8517f84
-#EXTINF:-1 tvg-id="" tvg-name="Kustosija vs NK Sesvete" tvg-logo="https://media2.16m50.tv/media/club/2278.webp" group-title="truct-tiep live",Kustosija vs NK Sesvete [19:30 WIB]
+#EXTINF:-1 tvg-id="" tvg-name="Samail vs Sur SC" tvg-logo="https://media2.16m50.tv/media/club/21860.webp" group-title="truct-tiep live",Samail vs Sur SC [19:40 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14167848_51cb92c70b01065a9942c58c9e95a101_autoChange.m3u8?auth_key=1796401786-0-0-e31090d60b7bed874031ca506f68dd2b
+https://live2.hztx2020.com/live/14505959_78be623ead9f120eca207d2954f4c603_autoChange.m3u8?auth_key=1796402267-0-0-7f7cf64d26e095428b606f88adb5ad46
+#EXTINF:-1 tvg-id="" tvg-name="Neom SC vs Al Kholood" tvg-logo="https://media2.16m50.tv/media/club/21178.webp" group-title="truct-tiep live",Neom SC vs Al Kholood [19:40 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14705543_6fc44b330516072fe0d1a11cf04d88b9_autoChange.m3u8?auth_key=1796402267-0-0-dd3ab728a15b39f36a576b69d7ac16a8
+#EXTINF:-1 tvg-id="" tvg-name="Ajman vs Dubai United" tvg-logo="https://media2.16m50.tv/media/club/7662.webp" group-title="truct-tiep live",Ajman vs Dubai United [19:45 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14517094_a4ef1e4d225bd4e137b13b92dc88aa1f_autoChange.m3u8?auth_key=1796402268-0-0-b931eb38f04ce9d8d2c676fb393dceea
