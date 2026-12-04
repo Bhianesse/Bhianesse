@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Gokulam Kerala FC Women vs Nita FA Women" tvg-logo="https://media2.16m50.tv/media/club/27304.webp" group-title="truct-tiep live",LIVE Gokulam Kerala FC Women vs Nita FA Women [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/76363416_0329051cd7e7fdbf9f314310cab01528_autoChange.m3u8?auth_key=1796394571-0-0-be07d58140154806db9772aa2c78a122
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dila Gori vs Spaeri FC" tvg-logo="https://media2.16m50.tv/media/club/1301.webp" group-title="truct-tiep live",LIVE Dila Gori vs Spaeri FC [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,6 +11,14 @@ https://live1.hztx2020.com/live/13490465_19bf1d97a361e59e86b23100fd1ec868_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14062077_61d8031e3ecd7cb8ca643ba87001a458_autoChange.m3u8?auth_key=1796394571-0-0-df3f507cd374bc7c262bca6c3d6f8be0
+#EXTINF:-1 tvg-id="" tvg-name="LIVE KCC Egis vs Seoul Samsung Thunders" tvg-logo="https://media2.16m50.tv/media/club/12588.webp" group-title="truct-tiep live",LIVE KCC Egis vs Seoul Samsung Thunders [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14301021_2ba55882bf02abde25f36b4bf5c207ad_autoChange.m3u8?auth_key=1796397679-0-0-c7b7538385af9cae4bda495e1025bafc
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Busan KTF Sonicboom vs Mobis Phoebus" tvg-logo="https://media2.16m50.tv/media/club/12020.webp" group-title="truct-tiep live",LIVE Busan KTF Sonicboom vs Mobis Phoebus [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14301022_de7b34897e6f73c26cf715606d1d41b9_autoChange.m3u8?auth_key=1796397679-0-0-a11457472c91287455c7689bcf7a2fde
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Metalist Kharkiv vs Kulykiv" tvg-logo="https://media2.16m50.tv/media/club/2708.webp" group-title="truct-tiep live",LIVE Metalist Kharkiv vs Kulykiv [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -31,11 +35,11 @@ https://live2.hztx2020.com/live/14115406_553fdfd5df5f320adf2949c832ce6874_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14693034_da434e063350c9083762f690232bac60_autoChange.m3u8?auth_key=1796394584-0-0-1debac333873858e4061bac01644756d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Slavia Sofia vs Botev Vratsa" tvg-logo="https://media2.16m50.tv/media/club/1298.webp" group-title="truct-tiep live",LIVE Slavia Sofia vs Botev Vratsa [2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Slavia Sofia vs Botev Vratsa" tvg-logo="https://media2.16m50.tv/media/club/1298.webp" group-title="truct-tiep live",LIVE Slavia Sofia vs Botev Vratsa [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13989549_ef74ad220626d494bf650dd9a1305ff6_autoChange.m3u8?auth_key=1796394584-0-0-92cdf9323e03b4309aa8dac7ea8a7f59
-#EXTINF:-1 tvg-id="" tvg-name="LIVE ASC vs Rebels FC" tvg-logo="https://media2.16m50.tv/media/club/26386.webp" group-title="truct-tiep live",LIVE ASC vs Rebels FC [4']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE ASC vs Rebels FC" tvg-logo="https://media2.16m50.tv/media/club/26386.webp" group-title="truct-tiep live",LIVE ASC vs Rebels FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14717314_0a2b7712ec5823fe1c81f3792eec70a1_autoChange.m3u8?auth_key=1796394584-0-0-07424b16db8668321cd4d9a26f5cdfad
