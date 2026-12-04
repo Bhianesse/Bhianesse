@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/oj7x9imw9erb47g_fbd34e073c48c8f2d6737f8046cfc42a_autoChange.m3u8?auth_key=1796422906-0-0-bb30bca49ef52d0b7c5885db6048c8aa
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Pogon Siedlce vs Miedz Legnica" tvg-logo="https://media2.16m50.tv/media/club/1323.webp" group-title="truct-tiep live",LIVE Pogon Siedlce vs Miedz Legnica [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14048167_44a954ab0002acb62c78e485b98e2338_autoChange.m3u8?auth_key=1796422904-0-0-de12cab2e9288f8ceb084ea1c4fe613b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Galatasaray vs Caykur Rizespor" tvg-logo="https://media2.16m50.tv/media/club/4729.webp" group-title="truct-tiep live",LIVE Galatasaray vs Caykur Rizespor [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
