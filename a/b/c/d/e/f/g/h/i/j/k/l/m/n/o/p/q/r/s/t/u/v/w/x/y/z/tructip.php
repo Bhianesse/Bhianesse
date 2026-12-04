@@ -26,28 +26,28 @@ https://live3.hztx2020.com/live/14512660_0d9ed19bda08a93ffc01eb35d77f5b65_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE AS Roma U20 vs Bologna U20" tvg-logo="https://media2.16m50.tv/media/club/5608.webp" group-title="truct-tiep live",LIVE AS Roma U20 vs Bologna U20 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/72440040_5ec5671a46cd5566e12b7108b9ce5655_autoChange.m3u8?auth_key=1796411252-0-0-00c42ff0dd6d54114e39263799cd3210
+https://live.hztx2020.com/live/72440040_5ec5671a46cd5566e12b7108b9ce5655_autoChange.m3u8?auth_key=1796411379-0-0-29aab662318b5b477b2ac542ca9dc9ae
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Riffa vs Al Hidd" tvg-logo="https://media2.16m50.tv/media/club/840.webp" group-title="truct-tiep live",LIVE Al-Riffa vs Al Hidd [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14713978_803f9a404725b07a913b7a474150f624_autoChange.m3u8?auth_key=1796411251-0-0-f8d44a1694a42d6e18d92ddd68c90b4f
+https://live4.hztx2020.com/live/14713978_803f9a404725b07a913b7a474150f624_autoChange.m3u8?auth_key=1796411378-0-0-c5aa1574115148790e9e9850f686153b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Minsk vs Maxline Vitebsk" tvg-logo="https://media2.16m50.tv/media/club/4366.webp" group-title="truct-tiep live",LIVE Dinamo Minsk vs Maxline Vitebsk [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/2439281_306820e4c1094c3c6c0816ecf66eb5bb_autoChange.m3u8?auth_key=1796411252-0-0-cc85233588563d8be4f06baca8e33f47
+https://live5.hztx2020.com/live/2439281_306820e4c1094c3c6c0816ecf66eb5bb_autoChange.m3u8?auth_key=1796411378-0-0-32963de4e51ea963113f5bbfe36f61e5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Talaba vs Al Gharraf" tvg-logo="https://media2.16m50.tv/media/club/1421.webp" group-title="truct-tiep live",LIVE Al Talaba vs Al Gharraf [-2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/75949170_fd7b7fae282666681297e41c15d946cf_autoChange.m3u8?auth_key=1796411252-0-0-0fbd1a970f8373967a5da2ba3bc98f0f
+https://live.hztx2020.com/live/75949170_fd7b7fae282666681297e41c15d946cf_autoChange.m3u8?auth_key=1796411378-0-0-fdaa500f957a49ca9d21aa1c506d430f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE BKMA vs Gandzasar Kapan" tvg-logo="https://media2.16m50.tv/media/club/6120.webp" group-title="truct-tiep live",LIVE BKMA vs Gandzasar Kapan [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14115404_2d10cb11d0579c1b6e9bc2cab570ec49_autoChange.m3u8?auth_key=1796411251-0-0-b0efbdf779a65ad90435e46ce94ad6be
+https://live1.hztx2020.com/live/14115404_2d10cb11d0579c1b6e9bc2cab570ec49_autoChange.m3u8?auth_key=1796411378-0-0-0e50b1ddd3bc8ddfe160e1e23529309d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Zira FK vs Sabah Baku" tvg-logo="https://media2.16m50.tv/media/club/7484.webp" group-title="truct-tiep live",LIVE Zira FK vs Sabah Baku [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14215784_8585bbf02760ef025ba86788d65ae89d_autoChange.m3u8?auth_key=1796411251-0-0-807383156d2648e9188a1f5062a33db3
+https://live3.hztx2020.com/live/14215784_8585bbf02760ef025ba86788d65ae89d_autoChange.m3u8?auth_key=1796411378-0-0-7ed08d344abe75d63c8208afa6d8b3cb
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Khaldiya vs Malkiya" tvg-logo="https://media2.16m50.tv/media/club/1410.webp" group-title="truct-tiep live",LIVE Al Khaldiya vs Malkiya [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14713977_8bd89ca8020a3c9d0fedeabfdc243127_autoChange.m3u8?auth_key=1796411252-0-0-622dd02b4d9f842886415e88e436a564
+https://live.hztx2020.com/live/14713977_8bd89ca8020a3c9d0fedeabfdc243127_autoChange.m3u8?auth_key=1796411378-0-0-730482e70abe82f711c796e95b269ed2
