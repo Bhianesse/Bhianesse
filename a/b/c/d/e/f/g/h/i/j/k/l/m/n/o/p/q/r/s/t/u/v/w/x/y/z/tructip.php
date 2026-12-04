@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/xvkjoi2mr8ga879_232a2a1a2500767a8b2e9911f1545c99_autoChange.m3u8?auth_key=1796372974-0-0-800914f62f17175d01157a314935add1
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Portland Trail Blazers vs Utah Jazz" tvg-logo="https://media2.16m50.tv/media/club/11742.webp" group-title="truct-tiep live",LIVE Portland Trail Blazers vs Utah Jazz [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14330358_cfd29e6737fa82ecd4da2818574f6332_autoChange.m3u8?auth_key=1796373343-0-0-1f830e1c1ada34b0c81656cc1e528f72
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rayados de Monterrey vs Club Deportivo Guadalajara" tvg-logo="https://media2.16m50.tv/media/club/21884.webp" group-title="truct-tiep live",LIVE Rayados de Monterrey vs Club Deportivo Guadalajara [74']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
