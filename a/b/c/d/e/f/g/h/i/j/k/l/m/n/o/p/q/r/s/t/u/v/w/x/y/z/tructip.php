@@ -10,4 +10,4 @@ https://live.hztx2020.com/live/14759067_5da4ada8f8bf6883a912019cbd2e2ab1_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE South Africa U17 vs Botswana U17" tvg-logo="https://media2.16m50.tv/media/club/16096.webp" group-title="truct-tiep live",LIVE South Africa U17 vs Botswana U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/ndkz6i289p2hxq3_33200168e76873876c95d9dcad17da6d_autoChange.m3u8?auth_key=1796383172-0-0-f8bc04b405cd0e7bf2889c335f96aa38
+https://live.hztx2020.com/live/ndkz6i289p2hxq3_33200168e76873876c95d9dcad17da6d_autoChange.m3u8?auth_key=1796383239-0-0-55c70dd2698eceaa59759b881a2b80f6
