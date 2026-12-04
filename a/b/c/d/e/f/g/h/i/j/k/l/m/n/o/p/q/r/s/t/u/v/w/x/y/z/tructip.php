@@ -22,4 +22,20 @@ https://live4.hztx2020.com/live/14088700_303e1c8534973fb846610afb579720c6_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Liefering vs SKU Ertl Glas Amstetten" tvg-logo="https://media2.16m50.tv/media/club/1340.webp" group-title="truct-tiep live",LIVE FC Liefering vs SKU Ertl Glas Amstetten [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14088697_7e5b09f654db795af040b50b42bc6e43_autoChange.m3u8?auth_key=1796421437-0-0-85397fa944cf4c90b13cd3d3099e2894
+https://live3.hztx2020.com/live/14088697_7e5b09f654db795af040b50b42bc6e43_autoChange.m3u8?auth_key=1796421773-0-0-4ce1e7e92cdafdc3b0833254a61387c4
+#EXTINF:-1 tvg-id="" tvg-name="Farul Constanta vs Fotbal Club FCSB" tvg-logo="https://media2.16m50.tv/media/club/1369.webp" group-title="truct-tiep live",Farul Constanta vs Fotbal Club FCSB [01:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14075851_c82554b7a71745e9b6b1125587ef68c0_autoChange.m3u8?auth_key=1796421773-0-0-b674a24bb6af3ad3ad2ef5e1d69dd9cd
+#EXTINF:-1 tvg-id="" tvg-name="Aarhus Fremad vs AB Akademisk" tvg-logo="https://media2.16m50.tv/media/club/1391.webp" group-title="truct-tiep live",Aarhus Fremad vs AB Akademisk [01:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/13995287_94cfce93c11939eeba54e6d834a317e1_autoChange.m3u8?auth_key=1796421775-0-0-724e221f146e3563808a4921c24b53e1
+#EXTINF:-1 tvg-id="" tvg-name="Kolding FC vs Esbjerg" tvg-logo="https://media2.16m50.tv/media/club/1447.webp" group-title="truct-tiep live",Kolding FC vs Esbjerg [01:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/13995290_9029145ed93e4c1db3d21d865953b8f2_autoChange.m3u8?auth_key=1796421775-0-0-4217d4eeec11652ea27a851d0357d093
+#EXTINF:-1 tvg-id="" tvg-name="Molde vs Viking" tvg-logo="https://media2.16m50.tv/media/club/842.webp" group-title="truct-tiep live",Molde vs Viking [01:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/13897488_dea1d9f59e9ecdab7da2d27174651ef1_autoChange.m3u8?auth_key=1796421773-0-0-1e5b05cda8019e665b3f9d47706c6948
