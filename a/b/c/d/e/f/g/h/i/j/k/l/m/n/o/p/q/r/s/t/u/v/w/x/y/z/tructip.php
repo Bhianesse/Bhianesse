@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/75949170_fd7b7fae282666681297e41c15d946cf_autoChange.m3u8?auth_key=1796412588-0-0-929014e399fb3f214adbf027d6a1e306
-#EXTINF:-1 tvg-id="" tvg-name="LIVE AS Roma U20 vs Bologna U20" tvg-logo="https://media2.16m50.tv/media/club/5608.webp" group-title="truct-tiep live",LIVE AS Roma U20 vs Bologna U20 [60']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/72440040_5ec5671a46cd5566e12b7108b9ce5655_autoChange.m3u8?auth_key=1796412589-0-0-e5eb7845971f582908816b09ec8fb06c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Riffa vs Al Hidd" tvg-logo="https://media2.16m50.tv/media/club/840.webp" group-title="truct-tiep live",LIVE Al-Riffa vs Al Hidd [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -50,8 +46,8 @@ https://live1.hztx2020.com/live/75949174_a75b083d3d6156bbf4843dd26b2cedb0_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FK Pardubice vs SK Slavia Praha" tvg-logo="https://media2.16m50.tv/media/club/19592.webp" group-title="truct-tiep live",LIVE FK Pardubice vs SK Slavia Praha [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14072498_7a1b14238976dc4ae4fac0859eb07cf2_autoChange.m3u8?auth_key=1796415827-0-0-96b866180bcad8156a44c83c9bbf9bc0
+https://live4.hztx2020.com/live/14072498_7a1b14238976dc4ae4fac0859eb07cf2_autoChange.m3u8?auth_key=1796415953-0-0-f9ab88694f081c98934850415de5adea
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk vs Kryvbas" tvg-logo="https://media2.16m50.tv/media/club/1078.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk vs Kryvbas [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14126559_abb0027100964b9cf4d1181751d81363_autoChange.m3u8?auth_key=1796415827-0-0-0c1398edad4282f695b211501b21a843
+https://live3.hztx2020.com/live/14126559_abb0027100964b9cf4d1181751d81363_autoChange.m3u8?auth_key=1796415953-0-0-f314685ec6c7f877531cbf53f18929c5
