@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kwansei Gakuin University vs Meiji University" tvg-logo="https://media2.16m50.tv/media/club/28410.webp" group-title="truct-tiep live",LIVE Kwansei Gakuin University vs Meiji University [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14752539_93e57f579b8a7218244c835542a99325_autoChange.m3u8?auth_key=1796365182-0-0-3c582570f08bd513228aae7fb185ed50
+https://live1.hztx2020.com/live/14752539_93e57f579b8a7218244c835542a99325_autoChange.m3u8?auth_key=1796365313-0-0-4250422adcffadcd76946a7a39b0c7e1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hosei University vs Nippon Bunri University" tvg-logo="https://media2.16m50.tv/media/club/18508.webp" group-title="truct-tiep live",LIVE Hosei University vs Nippon Bunri University [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
