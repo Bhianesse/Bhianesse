@@ -27,10 +27,6 @@ https://live5.hztx2020.com/live/ndqmliwe8wrfrkv_2d1e6b7d82bf1b084a6bf29f1dad4760
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/ndkz6i288v9uxq3_50d2fcc9639e0ad267ea81c017faab62_autoChange.m3u8?auth_key=1796416004-0-0-c9a3a275b4e4345aea3f36a08cc72d79
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Portugal U23 Women vs England U23 Women" tvg-logo="https://media2.16m50.tv/media/club/789.webp" group-title="truct-tiep live",LIVE Portugal U23 Women vs England U23 Women [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/m2q15i8e02xbe76_60ac4de9c07ab2746ca31b5c832d55ab_autoChange.m3u8?auth_key=1796416004-0-0-dfcfeaa9e39ea09809be8a25f7d205fc
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Ahli SC vs Al Faisaly" tvg-logo="https://media2.16m50.tv/media/club/13514.webp" group-title="truct-tiep live",LIVE Al Ahli SC vs Al Faisaly [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
