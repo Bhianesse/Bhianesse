@@ -62,4 +62,4 @@ https://live.hztx2020.com/live/14069186_3b5433447f2890993211c0899e44ffc9_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Olimpia Asuncion vs Sportivo San Lorenzo" tvg-logo="https://media2.16m50.tv/media/club/646.webp" group-title="truct-tiep live",LIVE Olimpia Asuncion vs Sportivo San Lorenzo [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14752470_66393041232178174788909c560965f9_autoChange.m3u8?auth_key=1796431785-0-0-a7ab37b4e705138a398b5d2c5e743253
+https://live.hztx2020.com/live/14752470_66393041232178174788909c560965f9_autoChange.m3u8?auth_key=1796431909-0-0-8ec3b366ccbc85c2d5e07a6e4b74a46c
