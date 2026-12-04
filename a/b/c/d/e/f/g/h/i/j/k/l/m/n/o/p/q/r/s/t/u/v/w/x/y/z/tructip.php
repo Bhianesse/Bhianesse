@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Toyo University vs Tsukuba University" tvg-logo="https://media2.16m50.tv/media/club/28409.webp" group-title="truct-tiep live",LIVE Toyo University vs Tsukuba University [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14752557_ddc10fde4549f2cd480b81b709483e78_autoChange.m3u8?auth_key=1796368066-0-0-1d4a006634e0d0eeda1b0a998a2b8d37
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kwansei Gakuin University vs Meiji University" tvg-logo="https://media2.16m50.tv/media/club/28410.webp" group-title="truct-tiep live",LIVE Kwansei Gakuin University vs Meiji University [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -14,4 +10,4 @@ https://live.hztx2020.com/live/14752545_892d8e41274fa56791d9bfdca4ded5b0_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bengaluru Roots FC vs Stride" tvg-logo="https://media2.16m50.tv/media/club/23483.webp" group-title="truct-tiep live",LIVE Bengaluru Roots FC vs Stride [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/xvkjoi2mr8ga879_232a2a1a2500767a8b2e9911f1545c99_autoChange.m3u8?auth_key=1796368064-0-0-09202bcacd307395fc1c6d0e42720ee0
+https://live.hztx2020.com/live/xvkjoi2mr8ga879_232a2a1a2500767a8b2e9911f1545c99_autoChange.m3u8?auth_key=1796368315-0-0-8ced3b8da910d2700bfac0fca3d347e2
