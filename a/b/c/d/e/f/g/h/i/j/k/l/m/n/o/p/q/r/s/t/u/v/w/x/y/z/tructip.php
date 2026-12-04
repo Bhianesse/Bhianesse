@@ -18,40 +18,36 @@ https://live2.hztx2020.com/live/13897488_dea1d9f59e9ecdab7da2d27174651ef1_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rheindorf Altach vs Red Bull Salzburg" tvg-logo="https://media2.16m50.tv/media/club/112.webp" group-title="truct-tiep live",LIVE Rheindorf Altach vs Red Bull Salzburg [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14071008_e34c6c05ec02d807f02b944f0186c289_autoChange.m3u8?auth_key=1796426755-0-0-ef7ed5ad79ffcfe076242dad5a7ffb36
+https://live1.hztx2020.com/live/14071008_e34c6c05ec02d807f02b944f0186c289_autoChange.m3u8?auth_key=1796426863-0-0-2f8bf4d2f25860586dd82a8eefdb4c5c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Grenoble vs Guingamp" tvg-logo="https://media2.16m50.tv/media/club/1563.webp" group-title="truct-tiep live",LIVE Grenoble vs Guingamp [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14028858_15a029b622a05309adb25c7c92c1c1e0_autoChange.m3u8?auth_key=1796426754-0-0-0b38b0abf97b61ef3d9cc38ae10dc32c
+https://live5.hztx2020.com/live/14028858_15a029b622a05309adb25c7c92c1c1e0_autoChange.m3u8?auth_key=1796426865-0-0-0bf70d9240a9322a0f3d08f2090944d6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Annecy vs Stade Lavallois MFC" tvg-logo="https://media2.16m50.tv/media/club/22099.webp" group-title="truct-tiep live",LIVE FC Annecy vs Stade Lavallois MFC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14028863_3c7e0443fae256e6691b8fa885d18405_autoChange.m3u8?auth_key=1796426754-0-0-a067e95ddf665759f67cfd66166c4362
+https://live4.hztx2020.com/live/14028863_3c7e0443fae256e6691b8fa885d18405_autoChange.m3u8?auth_key=1796426865-0-0-81322a8a332a9ce3f1e8b448d29f2a55
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dijon vs Sochaux" tvg-logo="https://media2.16m50.tv/media/club/1524.webp" group-title="truct-tiep live",LIVE Dijon vs Sochaux [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14028860_a9b4f167f7a66875e2b9b6cf91897f8b_autoChange.m3u8?auth_key=1796426754-0-0-8715d9af05ec0bbf4c9e31444013cddf
+https://live3.hztx2020.com/live/14028860_a9b4f167f7a66875e2b9b6cf91897f8b_autoChange.m3u8?auth_key=1796426865-0-0-556c4c7801e972955aba228841ae3ec0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE MVV Maastricht vs Dordrecht" tvg-logo="https://media2.16m50.tv/media/club/1565.webp" group-title="truct-tiep live",LIVE MVV Maastricht vs Dordrecht [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13996397_9d4f06602201c90c5a423abd4b66397e_autoChange.m3u8?auth_key=1796426754-0-0-6cbc3bbf53925633b68c5bd50cffa133
-#EXTINF:-1 tvg-id="" tvg-name="LIVE MC Alger vs Zamalek SC" tvg-logo="https://media2.16m50.tv/media/club/3792.webp" group-title="truct-tiep live",LIVE MC Alger vs Zamalek SC [-1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14632585_15e30d8a061a52f42353c67da8b7fedb_autoChange.m3u8?auth_key=1796426754-0-0-574d081fd1aacf1aa3f167ff2002648d
+https://live.hztx2020.com/live/13996397_9d4f06602201c90c5a423abd4b66397e_autoChange.m3u8?auth_key=1796426865-0-0-66bd00c5e54fdec04ba45164e1dfb499
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Montpellier Hérault SC vs FC Nantes" tvg-logo="https://media2.16m50.tv/media/club/1591.webp" group-title="truct-tiep live",LIVE Montpellier Hérault SC vs FC Nantes [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14028855_9b74c35503fb0029bf48f43124c5e000_autoChange.m3u8?auth_key=1796426754-0-0-04fe0b2c9e847dc556d705281289e681
+https://live3.hztx2020.com/live/14028855_9b74c35503fb0029bf48f43124c5e000_autoChange.m3u8?auth_key=1796426865-0-0-28587dc5df106d0f35ae3c80bc31bd94
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Clermont vs Metz" tvg-logo="https://media2.16m50.tv/media/club/3438.webp" group-title="truct-tiep live",LIVE Clermont vs Metz [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14028861_13d4f867782072f227b54da3f1c25ba2_autoChange.m3u8?auth_key=1796426754-0-0-1e0a05de2bb32cd79396e3c9b4956cd8
+https://live1.hztx2020.com/live/14028861_13d4f867782072f227b54da3f1c25ba2_autoChange.m3u8?auth_key=1796426865-0-0-b037f6a11555d1d0361fffe49b806a90
 #EXTINF:-1 tvg-id="" tvg-name="LIVE SC Telstar vs Groningen" tvg-logo="https://media2.16m50.tv/media/club/364.webp" group-title="truct-tiep live",LIVE SC Telstar vs Groningen [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13995658_072e846c553d50864b3763161a64bb34_autoChange.m3u8?auth_key=1796426754-0-0-fa904d5d4a71bf2ff4b99d48a784155f
+https://live.hztx2020.com/live/13995658_072e846c553d50864b3763161a64bb34_autoChange.m3u8?auth_key=1796426865-0-0-c1a2397d75eed729441b765b7da4d45f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Stade Nyonnais vs Kriens" tvg-logo="https://media2.16m50.tv/media/club/1525.webp" group-title="truct-tiep live",LIVE Stade Nyonnais vs Kriens [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14025542_07785f3bc4cf8fcd02f2bf99601aa602_autoChange.m3u8?auth_key=1796426755-0-0-6af06fe736e35b25a9a1ab10714327f6
+https://live.hztx2020.com/live/14025542_07785f3bc4cf8fcd02f2bf99601aa602_autoChange.m3u8?auth_key=1796426863-0-0-252df6751c3fe9501cc9b033ac71e040
