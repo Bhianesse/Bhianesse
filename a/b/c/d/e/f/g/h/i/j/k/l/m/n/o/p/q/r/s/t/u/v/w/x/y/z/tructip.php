@@ -1,12 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chicago Bulls vs Cleveland Cavaliers" tvg-logo="https://media2.16m50.tv/media/club/11845.webp" group-title="truct-tiep live",LIVE Chicago Bulls vs Cleveland Cavaliers [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14330356_803dddfebaf26cc1b87601dfc7060f86_autoChange.m3u8?auth_key=1796368904-0-0-55ceb2e34900c2b0c93da1f547bab44b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Toyo University vs Tsukuba University" tvg-logo="https://media2.16m50.tv/media/club/28409.webp" group-title="truct-tiep live",LIVE Toyo University vs Tsukuba University [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14752557_ddc10fde4549f2cd480b81b709483e78_autoChange.m3u8?auth_key=1796368903-0-0-21b5a8129f8a907149fb91f043e086d2
+https://live2.hztx2020.com/live/14752557_ddc10fde4549f2cd480b81b709483e78_autoChange.m3u8?auth_key=1796369029-0-0-39f18928dd46bd8353faebf0fe542483
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kwansei Gakuin University vs Meiji University" tvg-logo="https://media2.16m50.tv/media/club/28410.webp" group-title="truct-tiep live",LIVE Kwansei Gakuin University vs Meiji University [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -18,12 +14,8 @@ https://live.hztx2020.com/live/14752545_892d8e41274fa56791d9bfdca4ded5b0_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bengaluru Roots FC vs Stride" tvg-logo="https://media2.16m50.tv/media/club/23483.webp" group-title="truct-tiep live",LIVE Bengaluru Roots FC vs Stride [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/xvkjoi2mr8ga879_232a2a1a2500767a8b2e9911f1545c99_autoChange.m3u8?auth_key=1796368903-0-0-4519b6a1a5d44fb47543dfe376feda23
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Portland Trail Blazers vs Utah Jazz" tvg-logo="https://media2.16m50.tv/media/club/11742.webp" group-title="truct-tiep live",LIVE Portland Trail Blazers vs Utah Jazz [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14330358_cfd29e6737fa82ecd4da2818574f6332_autoChange.m3u8?auth_key=1796368904-0-0-d0004229a51f4d34103e7b8c0d6123de
+https://live.hztx2020.com/live/xvkjoi2mr8ga879_232a2a1a2500767a8b2e9911f1545c99_autoChange.m3u8?auth_key=1796369029-0-0-015f19314089a67da72d5706cf4f712a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rayados de Monterrey vs Club Deportivo Guadalajara" tvg-logo="https://media2.16m50.tv/media/club/21884.webp" group-title="truct-tiep live",LIVE Rayados de Monterrey vs Club Deportivo Guadalajara [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14753288_65663697dbcf8d57454765819db4bb71_autoChange.m3u8?auth_key=1796368904-0-0-32cead21b4a95066c1faa8f58954f94d
+https://live1.hztx2020.com/live/14753288_65663697dbcf8d57454765819db4bb71_autoChange.m3u8?auth_key=1796369019-0-0-a8c59b17565c55347fb9fae989dd2081
