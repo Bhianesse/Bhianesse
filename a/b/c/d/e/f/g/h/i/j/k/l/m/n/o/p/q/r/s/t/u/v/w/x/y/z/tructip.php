@@ -19,14 +19,6 @@ https://live2.hztx2020.com/live/13490466_234887ebec51ff40b71004ddf235e79b_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13490465_19bf1d97a361e59e86b23100fd1ec868_autoChange.m3u8?auth_key=1796394571-0-0-957222a106d56e049bcc3966350b6f71
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Tokyo vs Kawasaki Frontale" tvg-logo="https://media2.16m50.tv/media/club/1992.webp" group-title="truct-tiep live",LIVE FC Tokyo vs Kawasaki Frontale [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14062077_61d8031e3ecd7cb8ca643ba87001a458_autoChange.m3u8?auth_key=1796394571-0-0-df3f507cd374bc7c262bca6c3d6f8be0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Metalist Kharkiv vs Kulykiv" tvg-logo="https://media2.16m50.tv/media/club/2708.webp" group-title="truct-tiep live",LIVE Metalist Kharkiv vs Kulykiv [6']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14685930_6229121a26f5a3fff601ddefcc300153_autoChange.m3u8?auth_key=1796394584-0-0-00d92844e8a31c5dc2e9c704805da3a1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bench Maji Buna FC vs Menge Belashangul" tvg-logo="https://media2.16m50.tv/media/club/6615.webp" group-title="truct-tiep live",LIVE Bench Maji Buna FC vs Menge Belashangul [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -39,15 +31,3 @@ https://live2.hztx2020.com/live/14115406_553fdfd5df5f320adf2949c832ce6874_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14693034_da434e063350c9083762f690232bac60_autoChange.m3u8?auth_key=1796394584-0-0-1debac333873858e4061bac01644756d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Slavia Sofia vs Botev Vratsa" tvg-logo="https://media2.16m50.tv/media/club/1298.webp" group-title="truct-tiep live",LIVE Slavia Sofia vs Botev Vratsa [2']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13989549_ef74ad220626d494bf650dd9a1305ff6_autoChange.m3u8?auth_key=1796394584-0-0-92cdf9323e03b4309aa8dac7ea8a7f59
-#EXTINF:-1 tvg-id="" tvg-name="LIVE ASC vs Rebels FC" tvg-logo="https://media2.16m50.tv/media/club/26386.webp" group-title="truct-tiep live",LIVE ASC vs Rebels FC [4']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14717314_0a2b7712ec5823fe1c81f3792eec70a1_autoChange.m3u8?auth_key=1796394584-0-0-07424b16db8668321cd4d9a26f5cdfad
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cote d'Or vs Bel Air FC" tvg-logo="https://media2.16m50.tv/media/club/2167.webp" group-title="truct-tiep live",LIVE Cote d'Or vs Bel Air FC [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/76111518_147f6934ded31911556e30a65958dc23_autoChange.m3u8?auth_key=1796395898-0-0-c873954f01fe1f288f16fe84564904a0
