@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/b6095450-4712-4ff9-9215-930fbb45503e-profile_image-70x70.jpeg" group-title="Sports [vip tes twitch]",PrimeVideo
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=primevideo
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/8b758000-564b-483d-af15-2e4237512317-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",shmaniq — АПАЮ ТЫЩУ ЗВЕЗД В МЛББ
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=shmaniq
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/4e956816-4fec-4adb-ac0b-7bc7f4764d42-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",GosuGeneralTV — Gosu General's MLBB Live / Dec 3rd
@@ -9,136 +7,146 @@ https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=gosugeneraltv
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=ecs_tv
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/f4a3e399-d63d-4757-a939-c93d219f3230-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",lilcandymlbb — СДАЮ ЗОЛОТЫЕ ВЫШКИ В ЛОМБАРД И 452 СТРИМ ПОДРЯД MOBILE LEGENDS BANG BANG
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=lilcandymlbb
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a8e9349c-9284-41d8-8969-ae5c68595fad-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",CobraRRQ — SOLO CONTRA SERVER LATAM
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=cobrarrq
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a076d9ba-cb1b-4ac6-a0d8-28ff44a09915-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",daveygg_ — happy friyayyyyy! ♡ [CREATOR-CODE: DAVEYGG] !throne !paypal
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=daveygg_
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/dc148ee1-769c-4de4-941f-a933949c870a-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",masechkamlbb — ЗА БАРАНА БАН  !тг !донат !айди !герои !мемалертс !ник !пополнение !прайс
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=masechkamlbb
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/8cb8ca49-e572-4ad0-9f86-30a966307574-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",J_little — Осталось немного до возвращения домой, а пока продолжает покорять Тайвань :3
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=j_little
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/ce22863e-f681-426f-8a7c-06ff401fdade-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",castuuuuussss — 266/333 привет
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=castuuuuussss
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a076d9ba-cb1b-4ac6-a0d8-28ff44a09915-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",daveygg_ — happy friyayyyyy! ♡ [CREATOR-CODE: DAVEYGG] !throne !paypal
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=daveygg_
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6135c557-5e20-4f76-bb21-0e1214c96056-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",Skyline_Oficial — 🔥[414⭐] NÃO PROMETO VITÓRIA, PROMETO ESPETÁCULO. Feat  @Ornotera   Yu Lilith Yato e Kazan🔴03/12
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=skyline_oficial
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/ce22863e-f681-426f-8a7c-06ff401fdade-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",castuuuuussss — 266/333 привет
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=castuuuuussss
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/4d820747-ebc1-41ce-912a-b9460e48e8b8-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",GabeJunges — CORRIDAAAAA 311/365 !BONOXS !EXITLAG !PIX #MLBB #GAY
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=gabejunges
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a9cac048-3342-4a0c-b68d-781cd1ffee51-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",cech77 — mobitaaa
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=cech77
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/2131aedc-890a-4e45-bf86-6d7d0f49724a-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",senju04 — АПАЕМ СОТКУ ПОДПИСЧИКУ 27/100 | МСС 1 ПЛЕЕР
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=senju04
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/97735bf3-e3e9-4e76-bc30-ab2f795e8400-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",theusmlbb — TOP GLOBAL SUN !!!
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=theusmlbb
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/29ea90d1-568f-43f7-8f15-6e5e89efeedf-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",luizinho_duglau — JOGADOR PRO LANCELOT RUSH
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=luizinho_duglau
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/489720a3-3b8d-448c-9988-19cfc18e6edf-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",king_blacck — vamos a jugar
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=king_blacck
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/9de372b2-efff-43eb-b307-442cd083f6ef-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",OutlawPegasus01 — Day 2 of Just Streaming!! For Next 10Days!! || Road To 1.6k Followers || PufF PufF Pa$$!! ||
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=outlawpegasus01
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/40a7802c-ebbd-40a3-8c83-7fcb5c87a349-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",mdleo20 — pasate a charlar mientras jugamos MLBB //// camino a inmortal
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=mdleo20
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/535f360c-257b-4d56-bdad-3f59c6f255be-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",violencemary — 🖤Доброе утро🖤
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=violencemary
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/9de372b2-efff-43eb-b307-442cd083f6ef-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",OutlawPegasus01 — Day 2 of Just Streaming!! For Next 10Days!! || Road To 1.6k Followers || PufF PufF Pa$$!! ||
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=outlawpegasus01
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/5df60228-c894-4a80-afe5-37988060901a-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",atena2895 — 🌙buenas noches como van 🐥
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=atena2895
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/9ad636c8-09d2-46d6-9521-d36a43b208ad-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",Mint_Aether — ✨ Unos coliseos en MLBB antes de mimir ✨
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=mint_aether
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/10a86f7a-b042-4550-8481-cda7216bc7de-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",innowna — слив или ничего l !тг !дс
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=innowna
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/c2538cfd-7341-468a-a11b-a1be1517434a-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",ClooKGamer — JOGANDO COMO O CHAT
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=clookgamer
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/52a65788-e8da-45ad-8085-1ebb6de0561a-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",ArkhamAsylum666 — Paint stiches and game glitches !! mlbb rank time 100 stars
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=arkhamasylum666
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/32f83818-5d9c-475c-a10d-974192d2612b-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",TryAgainMlbb — Линия Генералист! В соло к 100* Mobile Legends
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=tryagainmlbb
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/489720a3-3b8d-448c-9988-19cfc18e6edf-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",king_blacck — vamos a jugar
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=king_blacck
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/40a7802c-ebbd-40a3-8c83-7fcb5c87a349-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",mdleo20 — pasate a charlar mientras jugamos MLBB //// camino a inmortal
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=mdleo20
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/4979c1b4-0b23-42d3-a5e9-2eeb9bd022ff-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",AMdvij — Мороз щиплет щёки, рейтинг щекочет нервы - Mobile Legends
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=amdvij
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/c5b0a6e9-4d2d-4538-8d1a-d91799778841-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",ChibiRoxs — Mirame Ma´ desperdicio mi vida en MLBB
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=chibiroxs
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/4f0dc818-2e0a-4e5f-82b6-527918ae1c67-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",archneilgaming — Main Live at Tiktok feel free to visit me there @archneil
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=archneilgaming
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/9ad636c8-09d2-46d6-9521-d36a43b208ad-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",Mint_Aether — ✨ Unos coliseos en MLBB antes de mimir ✨
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=mint_aether
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/e27301f9-08fb-4c7b-9e33-1e3d8ddf0f86-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",rinkimekuuuu — lalaro nalang para makalimot
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=rinkimekuuuu
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/64638896-0343-463d-800e-15c18cc91eac-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",ShaxMcGG — DIA 3(?) | EXTENSIBLEEE🎄 || !cofres !tip !kofi !discord !cartas | !sr !song !songqueue !skip
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=shaxmcgg
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/cd2f578c-454c-4d72-9144-b0fd864d7c35-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",barbieohanna — E O BANGAS !PIX !SORTEIO !JOGAR
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=barbieohanna
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6c958eb9-cf68-44fb-9208-716c1c5b1199-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",Phakkz32 — Mobile Legends - Classic Games (Re-run) Newbie Edition
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=phakkz32
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/52a65788-e8da-45ad-8085-1ebb6de0561a-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",ArkhamAsylum666 — Paint stiches and game glitches !! mlbb rank time 100 stars
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=arkhamasylum666
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/3b4de6ec-e82a-4560-b1b3-a3c7160ad169-profile_image-50x50.jpeg" group-title="Mobile Legends: Bang Bang [vip tes twitch]",svoL_1 — пивной похождение в ранг 100*
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=svol_1
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/2b2e0aaa-aeff-41b7-8c01-41b196656d83-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",x_myke23 — MLBB pindot gaming
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=x_myke23
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6c958eb9-cf68-44fb-9208-716c1c5b1199-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",Phakkz32 — Mobile Legends - Classic Games (Re-run) Newbie Edition
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=phakkz32
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/d990bc61-7341-43cd-8c08-df207b2c8bd1-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",nokiatijol4um — ✨ Gameplay de qualidade duvidosa? 🔥🔥 Bora bater meta?! 😊👌 ❗dc ❗pix ❗sr 🟢
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=nokiatijol4um
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/cd2f578c-454c-4d72-9144-b0fd864d7c35-profile_image-50x50.png" group-title="Mobile Legends: Bang Bang [vip tes twitch]",barbieohanna — E O BANGAS !PIX !SORTEIO !JOGAR
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=barbieohanna
 #EXTINF:-1 group-title="mobile legends: bang bang [vip tes twitch]",bhianesse
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=bhianesse
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/61ab79f2-f958-4bb2-a373-5ad887d44f8f-profile_image-50x50.png" group-title="Sports [vip tes twitch]",iixisii — 🟠rerun🟠 vibes and workout!
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=iixisii
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/39afb5cd-b3f9-4063-ad97-579df62db4e2-profile_image-50x50.png" group-title="Sports [vip tes twitch]",PrimeVision — Thursday Night Football: Kansas City Chiefs vs. Los Angeles Rams – December 3rd, 2026
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=primevision
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/1a1ec480-ecc9-4272-bea5-de95476b4dfa-profile_image-50x50.png" group-title="Sports [vip tes twitch]",mira — !MERCH 🍓 NULLIUS IN VERBA ❤️ STAY HYDRATED 🍁 INTJ UNITED 🍄rerun
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=mira
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/cb6f4cae-116b-4af3-8270-3eefcfdae9d3-profile_image-50x50.png" group-title="Sports [vip tes twitch]",dallasfancam — 105.3 The Fan's Fan Cam
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=dallasfancam
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/32e621e2-33ab-455c-be39-b0d8f4d916c0-profile_image-50x50.png" group-title="Sports [vip tes twitch]",BrienRea — Stars Stream: Dallas Stars @ Seattle Kraken, Live Watchalong
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=brienrea
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/08b83f4a-887c-4d0d-8075-a381985361b9-profile_image-50x50.png" group-title="Sports [vip tes twitch]",umairjavedjf17 — Watch Party | Kansas City Chiefs vs Los Angeles Rams [College Football]
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=umairjavedjf17
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/46a160f3-2f60-400f-a43d-f08181dbec10-profile_image-50x50.png" group-title="Sports [vip tes twitch]",alicia_tokyoo — 🔴 LIVE 🏈 Los Angeles Rams vs Kansas City Chiefs / NFL Watch Party / Live Scoreboard + Madden 27 Sim!
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=alicia_tokyoo
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/795b3bdb-1814-4ce6-8683-927b7025a6cf-profile_image-50x50.png" group-title="Sports [vip tes twitch]",joanpradells — MÁS DE 5 HORAS DE ENTRENAMIENTO DE ESPALDA | Joan Pradells
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=joanpradells
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/9285ec62-8d0c-461a-be50-9fb7ea5f172e-profile_image-50x50.png" group-title="Sports [vip tes twitch]",PrimeVideo_Espanol — Thursday Night Football: Kansas City Chiefs vs. Los Angeles Rams – December 3rd, 2026
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=primevideo_espanol
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/32e621e2-33ab-455c-be39-b0d8f4d916c0-profile_image-50x50.png" group-title="Sports [vip tes twitch]",BrienRea — Stars Stream: Dallas Stars @ Seattle Kraken, Live Watchalong
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=brienrea
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/e9fc9ad9-8f6e-4a38-9844-2e6d51b0fe69-profile_image-50x50.png" group-title="Sports [vip tes twitch]",LaytonSportsCards — THURSDAY NIGHT GROUP BREAKS W/ LSC!
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=laytonsportscards
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/e4dd1f06-29b1-4e24-a9e3-ba3d42964084-profile_image-50x50.png" group-title="Sports [vip tes twitch]",FailArmy — FailArmy Live | Celebrating Failure 24/7 | #FailArmy #FALive
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=failarmy
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/59014abb-7799-4630-a320-1622a0cad04a-profile_image-50x50.png" group-title="Sports [vip tes twitch]",layvtime — EN VIVO: MONTERREY vs CHIVAS | SEMIFINAL - IDA APERTURA 2026 LIGA MX
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=layvtime
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/795b3bdb-1814-4ce6-8683-927b7025a6cf-profile_image-50x50.png" group-title="Sports [vip tes twitch]",joanpradells — MÁS DE 5 HORAS DE ENTRENAMIENTO DE ESPALDA | Joan Pradells
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=joanpradells
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/2486dfdb-4a4e-4acd-8060-5fec98a52dda-profile_image-50x50.png" group-title="Sports [vip tes twitch]",ThePowerplayVault — Sports Talk and Breaks
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=thepowerplayvault
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/c208a74e-ac8d-4513-a4b9-567d1a2f5c8e-profile_image-50x50.png" group-title="Sports [vip tes twitch]",SorryitsAriane — volleyball - !merch !pobox !dono !wheel !wishlist !socials
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=sorryitsariane
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/63bd7ec6-6cda-4203-9fd9-27fe2b73b55e-profile_image-50x50.png" group-title="Sports [vip tes twitch]",HoneyHoleBreaks — Thursday Night PYTs w/ Jacob!! 12.3.26 !discord !socials
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=honeyholebreaks
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/eae1d907-dec4-455c-a8a3-27be95a9d721-profile_image-50x50.png" group-title="Sports [vip tes twitch]",STUGotMePaid — STU-VIE 🎥💰🍾
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=stugotmepaid
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/59014abb-7799-4630-a320-1622a0cad04a-profile_image-50x50.png" group-title="Sports [vip tes twitch]",layvtime — ¿QUIÉN LLEGA A LA FINAL DEL APERTURA 2026? | El Argüende Futbolero EP. 38
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=layvtime
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/f149eb36-1aae-4d39-bcc6-a81dab1da18f-profile_image-50x50.png" group-title="Sports [vip tes twitch]",LeoDickinsonSumo — [SUMO 相撲] Kyushu Basho 2026 top division Reruns!
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=leodickinsonsumo
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/390bef27-affa-4b32-bc8f-c3ec45a906d6-profile_image-50x50.png" group-title="Sports [vip tes twitch]",TeleRadioStereo — TELE RADIO STEREO LIVE !
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=teleradiostereo
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/5f264dbf-e466-435e-9cc5-a0a42593aa9b-profile_image-50x50.png" group-title="Sports [vip tes twitch]",CAMP_NOU_NOW — Obras del Camp Nou en directo! Levantando la colosal estructura y el Espai Barça!!!
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=camp_nou_now
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/531d486d-ce29-4887-b3c2-bbe4e0cda332-profile_image-50x50.png" group-title="Sports [vip tes twitch]",sumostats — Chill classic sumo stream
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=sumostats
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/40caf561-643f-44ee-a066-df55edd812f1-profile_image-50x50.png" group-title="Sports [vip tes twitch]",TSBpod — The Sports Brewery Podcast - 12/3/26
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=tsbpod
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/af8bd280-ea86-4850-bc6d-915ff0e97372-profile_image-50x50.png" group-title="Sports [vip tes twitch]",TitusTW — Ranking every NBA team ft. @wannabe_aaron88 and LGAC
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=titustw
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/8aa991bb-e1c0-4330-ac43-32faa1d59298-profile_image-50x50.png" group-title="Sports [vip tes twitch]",blazerade_ripcity — Utah Jazz vs Portland Trail Blazers
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=blazerade_ripcity
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/daedc3d7-3f74-45a7-81f4-df5dbbe8275a-profile_image-50x50.png" group-title="Sports [vip tes twitch]",LeoDSumo — [SUMO 相撲] Kyushu Basho 2026 FULL RERUNS! All Divisions, all 15 days!
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=leodsumo
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/97368ee3-ed61-41c2-9a09-143b4fda2da9-profile_image-50x50.png" group-title="Sports [vip tes twitch]",syyexxe — CHIVAS CHIVAS SUPER CHIVAS | !memide !dice | FOLLOW = ZING
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=syyexxe
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/user-default-pictures-uv/ebb84563-db81-4b9c-8940-64ed33ccfc7b-profile_image-50x50.png" group-title="Sports [vip tes twitch]",layovisionario — Rayados vs Chivas En Vivo | Semifinal Ida
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=layovisionario
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/af8bd280-ea86-4850-bc6d-915ff0e97372-profile_image-50x50.png" group-title="Sports [vip tes twitch]",TitusTW — Ranking every NBA team ft. @wannabe_aaron88 and LGAC
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=titustw
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-50x50.png" group-title="Sports [vip tes twitch]",quiquecombe — REACCION AL AMERICA MONTERREY
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=quiquecombe
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/dca9960d-2fc4-491b-839c-ba87bdbf04d6-profile_image-50x50.png" group-title="Sports [vip tes twitch]",razorgemx — ( 7-day free trial subs) 24 HOUR STREAM. If I hit 700 Followers on twitch, I will play RE4 remake
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=razorgemx
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/8aa991bb-e1c0-4330-ac43-32faa1d59298-profile_image-50x50.png" group-title="Sports [vip tes twitch]",blazerade_ripcity — Utah Jazz vs Portland Trail Blazers
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=blazerade_ripcity
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/9bdefa4f-624c-401d-96ae-b19e9480ece6-profile_image-50x50.png" group-title="Sports [vip tes twitch]",Boser_Salseo — 🔴 EN VIVO: MONTERREY vs CHIVAS | SEMIFINAL - IDA APERTURA 2026 LIGA MX 🔴
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=boser_salseo
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/095f1d8c-2cd6-4eed-bf1c-ad50d0a73fbd-profile_image-50x50.png" group-title="Sports [vip tes twitch]",IndyWrestlingUS — #WatchMoreWrestling -
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=indywrestlingus
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/d316069a-2458-4126-8842-e884e077d6e6-profile_image-50x50.png" group-title="Sports [vip tes twitch]",mmafutures — MMA Futures TV · Regional MMA 24/7 · Every event live at watch.mmafutures.com
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=mmafutures
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/838b0798-ed45-4c9f-84d3-38e59ed9d6a9-profile_image-50x50.png" group-title="Sports [vip tes twitch]",Laredonda1003 — La Redonda 100.3
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=laredonda1003
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6929afd1-54a4-488b-8a7c-cef640f988aa-profile_image-50x50.png" group-title="Sports [vip tes twitch]",e_Footvolley — ⛱️🏐 eFootvolley | 🇧🇷 Liga Nacional de Futevôlei
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=e_footvolley
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/2feaf530-ad88-4b97-b42a-c3dbc36ab6e2-profile_image-50x50.png" group-title="Sports [vip tes twitch]",norcalinline — Oakland CA Roller Hockey   -  Schedule here: https://apps.daysmartrecreation.com/dash/x/#/online/dryice/calendar
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=norcalinline
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/099eaea3-3164-4382-848b-2a5c4c41cd35-profile_image-50x50.png" group-title="Sports [vip tes twitch]",reyelectrosports — Liga MX-Apertura 2026:Semifinal De Ida: Rayados Del Monterrey VS Chivas Rayadas Del Guadalajara
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=reyelectrosports
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/bf11b17d-02d0-4368-800a-0bdc50280a4d-profile_image-50x50.png" group-title="Sports [vip tes twitch]",ReplaySportsCards — <LIVE BREAKS W/MIKEY! 12.3>
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=replaysportscards
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/2bb20958-ae41-486e-9df9-7311b39c5675-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",BarbarousKing
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=barbarousking
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/d689ea70-01d0-4277-b9a0-df01e56187d8-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Niftski
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=niftski
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/53a17e9f-b2d8-433d-ab64-a4b4c6bfd1c0-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",catsen
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=catsen
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/12dff549-033e-4571-92c3-043af0ccf4c3-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",wudijo
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=wudijo
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/48487d3b-e713-4a49-ad35-dec6ab7d690e-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Lacy
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=lacy
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/84651274-f413-46cf-b706-97ecbffc19b9-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",PGL_CS2
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=pgl_cs2
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/1ac703ee-57aa-4e68-86df-838d52a5193f-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Silky
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=silky
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/b532ac95-4050-42cb-9d5d-9666a243654c-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",ow_esports
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=ow_esports
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/76e05185-d15d-4818-9267-1806b05fa2d1-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",Emongg
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/user-default-pictures-uv/cdd517fe-def4-11e9-948e-784f43822e80-profile_image-50x50.png" group-title="Sports [vip tes twitch]",norths_fitness
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=norths_fitness
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/14891727-358e-4d99-9009-2179666fd958-profile_image-50x50.png" group-title="Sports [vip tes twitch]",TheRealTightSpot — CSN Presents: OVW Rise!!! & Thursday Night Football
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=therealtightspot
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/0ba6ae38-463f-4e4e-a3a6-dcff99aad9a1-profile_image-50x50.png" group-title="Sports [vip tes twitch]",FuelTV_ — Watch FUEL.TV on @FuelTV_ Official Channel
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=fueltv_
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/dc69ae74-e379-4e04-8dc7-767c81b4b1b5-profile_image-50x50.png" group-title="Sports [vip tes twitch]",pulsesportswatch — 🔴 Pulse Sports Watch 24/7 | Live Football Scores, Goal Alerts & Fan Votes
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=pulsesportswatch
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/058ee082-68f4-417b-8f8b-8c3ad42468ac-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",TheBurntPeanut
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=theburntpeanut
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/ef28ba12-c8ed-46d4-838b-a4c95ef5b469-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",caseoh_
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=caseoh_
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/802572df-0741-4154-bc69-adbc6884c0ac-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",TypicalGamer
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=typicalgamer
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/pikabooirl-profile_image-05cde7918d476f0b-50x50.jpeg" group-title="Twitch [vip tes twitch]",Pikabooirl
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=pikabooirl
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/ade7ef30-d54e-45cc-b234-794fb1ce1486-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Cory
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=cory
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/50a811fe-3a79-40b3-b5a3-00ede713670c-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",JohnSenn
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=johnsenn
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/4bfa8235-06e3-4129-972a-f0e6cfe6ac5d-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Redify
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=redify
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/3fd14b6b-5154-4a0c-b69f-e02928f5aef5-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",AmericanDad
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=americandad
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/f8055b1c-8d58-4034-871e-9df1bf89f462-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",PGL
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=pgl
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/bf8cfc66-4f23-49a4-b0ba-94c7379651cd-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",PlayOverwatch
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=playoverwatch
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/c659bf60-1939-4251-8fc6-527ee003810e-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Kyedae
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=kyedae
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/76e05185-d15d-4818-9267-1806b05fa2d1-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Emongg
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=emongg
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/b532ac95-4050-42cb-9d5d-9666a243654c-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",ow_esports
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=ow_esports
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/ef1a3d8c-db98-4b15-afa3-79e6620e78e5-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",Unter
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=unter
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/df75433e-e467-49d6-8e15-ccd5d938fcaf-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",mL7support
@@ -147,81 +155,73 @@ https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=ml7support
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=toniki
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/5f024669-3f01-4819-9fd7-a92eca42946b-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",sunshinebread
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=sunshinebread
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/8eca8e3c-00a9-417a-a61d-0cbbd71c2f63-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",CashNastyGaming
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=cashnastygaming
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/83ed1ba6-32d6-4961-a76b-7e6779f122e0-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Queenbee
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=queenbee
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/225449ce-13b6-44ce-8812-730dabd0d099-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",MissThickems
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=missthickems
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6982a310-4cab-4a0b-beaf-fb29358b4907-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",KappaSumo
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=kappasumo
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/80ea03bc-9704-4f71-939d-f36f6acab486-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",vanillamace
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=vanillamace
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/29532548-dedd-4898-84cb-62782f64ef30-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Yogscast
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=yogscast
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/71d8d7d3-62a4-4c8a-8b43-52a5346ce4dc-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",hyoon
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=hyoon
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/fc00a270-348e-4f77-973b-1c32261e1a26-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",carolinekwan
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=carolinekwan
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/802572df-0741-4154-bc69-adbc6884c0ac-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",TypicalGamer
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=typicalgamer
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/0eabc805-e8e0-4e6e-bd2d-876bdd99f12a-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",faxuty
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=faxuty
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/1f200762-c8ba-43d8-8767-6db460580d59-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",NickEh30_VODs
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=nickeh30_vods
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/5bae7558-a170-43c8-8a44-9f518f63220c-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",ClixOffline
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=clixoffline
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/ff453163-b5cf-477b-911e-60b0b73df1f6-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Alca
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=alca
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/83beec12-0f84-4764-ad27-cb354e3de31b-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",The_Whitechapel
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=the_whitechapel
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/465cd136-b191-4b65-942a-4131bd31fe4d-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",midnight_simon
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=midnight_simon
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/1bb769f7-ab7c-49e4-8fbb-c0ee97f9535f-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",dave_eddy
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=dave_eddy
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/aacf30b5-349f-4246-a5a3-3d844bc3430b-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",pge4
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=pge4
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6cb6471d-cad3-410f-a33b-17ef721441f0-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",average
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=average
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/cd1d31f91979872b-profile_image-50x50.jpeg" group-title="Twitch [vip tes twitch]",Surefour
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=surefour
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/5c2ed913-e17d-4beb-92fb-8c8d9cc8da2e-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",JoeKnowsYT
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=joeknowsyt
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/5e62e8a4-e290-4b74-948f-9d9b2f0e3b51-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Baugherrr
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=baugherrr
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/65b64751-28a9-4875-8584-f4ef312e8e84-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Bullet
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=bullet
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a31ff187-44c8-4b29-ae19-d42196abda72-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",ChadBenz
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=chadbenz
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/b01f25e5-2171-4045-ba54-d56be23d1c92-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Oilrats
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=oilrats
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/7cb7f936-d594-4d0a-881f-20d6633b37f1-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",SukiiMellow
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=sukiimellow
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/19f42405-6467-4ed6-9e38-58ef88613c40-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Smacko
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=smacko
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/691883ef-294e-47f9-b11e-8741e2228202-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",GoatR2
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=goatr2
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/f707f44f-e992-4e89-87c3-43f2d47fc0f7-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Maddynf
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=maddynf
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/41263278-9819-4b00-ba22-1a8e86ec656c-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Peterbot247
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=peterbot247
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/42ffbf6e-6467-4673-8d35-7870d40963a1-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",ezzmoandyoyo
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=ezzmoandyoyo
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/b8e938a3-fbee-4ff1-a9d4-4c7d1b09a828-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Vinesauce
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=vinesauce
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/0595cdd0-65a7-4fa3-996d-323cf3a54be1-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Cellbit
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=cellbit
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/4b2a8e19-7dd9-46bd-9a01-0bb40aae852c-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",aldo_geo
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=aldo_geo
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/7bd8e322-520a-4114-8c8b-28e0cba80e2f-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",QuarterJade
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=quarterjade
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/pikabooirl-profile_image-05cde7918d476f0b-50x50.jpeg" group-title="Twitch [vip tes twitch]",Pikabooirl
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=pikabooirl
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/99aa4739-21d6-40af-86ae-4b4d3457fce4-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",summit1g
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=summit1g
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/519d3141-adf3-48a5-acf2-848f0323b689-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",SONII
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=sonii
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/8c64f7a7-d65a-4a90-a6ac-cfde141ca28d-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",RavTheAvatar
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=ravtheavatar
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/ef28ba12-c8ed-46d4-838b-a4c95ef5b469-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",caseoh_
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=caseoh_
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/50e4e7b2-ae1c-43dd-ae3a-243de06a9034-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",k3soju
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=k3soju
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/54eaea84-ce19-485b-91bd-1601b5f439d4-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",MajinPhil
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=majinphil
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/58f82d32-db49-48ae-a914-cbcd61a9c27b-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Skermz
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=skermz
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/5df0dba1-6e4f-4f06-818c-68dec742ab27-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Yugi2x
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=yugi2x
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/71d8d7d3-62a4-4c8a-8b43-52a5346ce4dc-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",hyoon
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=hyoon
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/1ac703ee-57aa-4e68-86df-838d52a5193f-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Silky
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=silky
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/ab4caffa-4e0a-4871-bf51-a1493f032e32-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Kaise
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=kaise
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/621a58a8-a9c6-4b6a-8bf0-9fbb29b57a36-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",fobm4ster
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=fobm4ster
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/12dff549-033e-4571-92c3-043af0ccf4c3-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",wudijo
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=wudijo
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/7ab54f7d-ac62-479d-8d2e-a0ee48a6e2af-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",EliraMidnight
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=eliramidnight
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/fa4ee5e3-4531-44e8-98a8-d60e6143f6b8-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Graycen
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=graycen
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/82e1bd0e-41ae-4a23-91ba-d6305df1be37-profile_image-50x50.jpeg" group-title="Twitch [vip tes twitch]",Annielights
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=annielights
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/1852e9bd-a336-40f3-ba10-81ccf3015d1b-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Fandy
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=fandy
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/4ba0bc2e-a83b-4f7d-a8f4-13f343e30a89-profile_image-50x50.png" group-title="Twitch [vip tes twitch]",Weak3n
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=weak3n
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a9f656cb-b77b-4707-b8e6-8ced90ad33cf-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",Kenji
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=kenji
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/80ea03bc-9704-4f71-939d-f36f6acab486-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",vanillamace
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=vanillamace
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/aacf30b5-349f-4246-a5a3-3d844bc3430b-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",pge4
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=pge4
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/7e822e5c-9c73-4730-9b43-79e1f2b7525f-profile_image-70x70.jpeg" group-title="Twitch [vip tes twitch]",hadi_ow
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=hadi_ow
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/48487d3b-e713-4a49-ad35-dec6ab7d690e-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",Lacy
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=lacy
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/83557d1e-da7d-4e92-89ed-7bb76b0014ac-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",TylorTurner
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=tylorturner
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/c2d01580-2372-4150-8d44-1b52c8321983-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",Kingsman265_Twitch
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=kingsman265_twitch
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/058ee082-68f4-417b-8f8b-8c3ad42468ac-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",TheBurntPeanut
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=theburntpeanut
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a9f656cb-b77b-4707-b8e6-8ced90ad33cf-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",Kenji
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=kenji
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/29532548-dedd-4898-84cb-62782f64ef30-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",Yogscast
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=yogscast
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/99aa4739-21d6-40af-86ae-4b4d3457fce4-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",summit1g
+https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=summit1g
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/maximilian_dood-profile_image-c6e12e1798861491-70x70.png" group-title="Twitch [vip tes twitch]",Maximilian_DOOD
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=maximilian_dood
 #EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/xqc-profile_image-9298dca608632101-70x70.jpeg" group-title="Twitch [vip tes twitch]",xQc
 https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=xqc
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/f8055b1c-8d58-4034-871e-9df1bf89f462-profile_image-70x70.png" group-title="Twitch [vip tes twitch]",PGL
-https://pl-gratosv---al.bhns.workers.dev/play.m3u8?id=pgl
