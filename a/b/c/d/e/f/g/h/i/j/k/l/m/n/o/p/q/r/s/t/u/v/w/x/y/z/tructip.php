@@ -15,10 +15,6 @@ https://live2.hztx2020.com/live/14143381_7d86167862317aae25c88c7c4f82811f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14058559_471077cca573f552efc5f9b8ce8a45d9_autoChange.m3u8?auth_key=1796422904-0-0-a714a970728b52c833af0b2590bca34e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE SKN St.Polten vs SK Sturm Graz II" tvg-logo="https://media2.16m50.tv/media/club/1352.webp" group-title="truct-tiep live",LIVE SKN St.Polten vs SK Sturm Graz II [45']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14088700_303e1c8534973fb846610afb579720c6_autoChange.m3u8?auth_key=1796422904-0-0-77b26b66d9b3bb9d37eaebe17f783278
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Liefering vs SKU Ertl Glas Amstetten" tvg-logo="https://media2.16m50.tv/media/club/1340.webp" group-title="truct-tiep live",LIVE FC Liefering vs SKU Ertl Glas Amstetten [45']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
