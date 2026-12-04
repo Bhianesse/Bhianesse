@@ -7,14 +7,14 @@ https://live.hztx2020.com/live/77067632_405c9f472ca662dbbc112664eedc45b9_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14470607_406ee7ba79126f27a83d1745e5b75e48_autoChange.m3u8?auth_key=1796390994-0-0-194acb3fa5d8f6b376e5cff703b7ca1e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bali United vs Persatuan Sepakbola Makassar" tvg-logo="https://media2.16m50.tv/media/club/1236.webp" group-title="truct-tiep live",LIVE Bali United vs Persatuan Sepakbola Makassar [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14302260_4c5fbe1765ddf6db469f66ff4f890be9_autoChange.m3u8?auth_key=1796390994-0-0-349496fb2c3875d7434d91430c1c13c1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Preston Lions vs Sydney United 58 FC" tvg-logo="https://media2.16m50.tv/media/club/5364.webp" group-title="truct-tiep live",LIVE Preston Lions vs Sydney United 58 FC [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14748996_8b96dfd7c273fab22e5c4c07c4b15609_autoChange.m3u8?auth_key=1796390994-0-0-19775df4c69c2c2741fcf169e5a2ef3d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng" tvg-logo="https://media2.16m50.tv/media/club/769.webp" group-title="truct-tiep live",LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14307163_6235f94e041d6ffe065b2142bbe46b6c_autoChange.m3u8?auth_key=1796390994-0-0-f8552ffb3cb0d4e1c7f4e5803a704bce
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persibo Bojonegoro vs Persiba Bantul" tvg-logo="https://media2.16m50.tv/media/club/27237.webp" group-title="truct-tiep live",LIVE Persibo Bojonegoro vs Persiba Bantul [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -27,10 +27,6 @@ https://live.hztx2020.com/live/14714881_cc92173def0851496a89e0440fa7acac_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14569409_5908e5668773885a5592518e28440dc6_autoChange.m3u8?auth_key=1796390994-0-0-c9cbd9fad247847a6cf25ffe74e91f1a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Junior Lions vs Royal Dagon FC" tvg-logo="https://media2.16m50.tv/media/club/26531.webp" group-title="truct-tiep live",LIVE Junior Lions vs Royal Dagon FC [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/75811898_9189d80e223c0d66632122393c754663_autoChange.m3u8?auth_key=1796390994-0-0-3fe11349e8e46e2b76b2f6c943383aa4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Gokulam Kerala FC Women vs Nita FA Women" tvg-logo="https://media2.16m50.tv/media/club/27304.webp" group-title="truct-tiep live",LIVE Gokulam Kerala FC Women vs Nita FA Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
