@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14028858_15a029b622a05309adb25c7c92c1c1e0_autoChange.m3u8?auth_key=1796430576-0-0-a7dc800b22bf2dc1190c445be1d86577
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Annecy vs Stade Lavallois MFC" tvg-logo="https://media2.16m50.tv/media/club/22099.webp" group-title="truct-tiep live",LIVE FC Annecy vs Stade Lavallois MFC [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14028863_3c7e0443fae256e6691b8fa885d18405_autoChange.m3u8?auth_key=1796430576-0-0-47fe2304220d2c31ba48c88f8c68077a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE MVV Maastricht vs Dordrecht" tvg-logo="https://media2.16m50.tv/media/club/1565.webp" group-title="truct-tiep live",LIVE MVV Maastricht vs Dordrecht [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -43,7 +39,7 @@ https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14645726_e5315fcd3239d9ddc8a4056bda698c8a_autoChange.m3u8?auth_key=1796430575-0-0-c994b400042a621a905c352133ab97dd
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sheffield United vs West Ham United" tvg-logo="https://media2.16m50.tv/media/club/4117.webp" group-title="truct-tiep live",LIVE Sheffield United vs West Ham United [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Olimpia Asuncion vs Sportivo San Lorenzo" tvg-logo="https://media2.16m50.tv/media/club/646.webp" group-title="truct-tiep live",LIVE Olimpia Asuncion vs Sportivo San Lorenzo [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14069186_3b5433447f2890993211c0899e44ffc9_autoChange.m3u8?auth_key=1796430575-0-0-8e25ca5268c9b7acc5607f8332aa29e1
+https://live.hztx2020.com/live/14752470_66393041232178174788909c560965f9_autoChange.m3u8?auth_key=1796432207-0-0-bccf0e817230405a835547d195211ad1
