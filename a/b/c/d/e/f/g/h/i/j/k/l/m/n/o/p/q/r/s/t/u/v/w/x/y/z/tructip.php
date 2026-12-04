@@ -11,6 +11,10 @@ https://live1.hztx2020.com/live/14569409_5908e5668773885a5592518e28440dc6_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/75811898_9189d80e223c0d66632122393c754663_autoChange.m3u8?auth_key=1796394570-0-0-73c3741cb8588215215b986dd432c19d
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Gokulam Kerala FC Women vs Nita FA Women" tvg-logo="https://media2.16m50.tv/media/club/27304.webp" group-title="truct-tiep live",LIVE Gokulam Kerala FC Women vs Nita FA Women [62']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/76363416_0329051cd7e7fdbf9f314310cab01528_autoChange.m3u8?auth_key=1796394571-0-0-be07d58140154806db9772aa2c78a122
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dila Gori vs Spaeri FC" tvg-logo="https://media2.16m50.tv/media/club/1301.webp" group-title="truct-tiep live",LIVE Dila Gori vs Spaeri FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
