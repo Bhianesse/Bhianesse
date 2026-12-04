@@ -18,7 +18,7 @@ https://live.hztx2020.com/live/14752546_9870d9f94f7216993bf377cc1f342522_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC United Stars vs MEG" tvg-logo="https://media2.16m50.tv/media/club/23660.webp" group-title="truct-tiep live",LIVE FC United Stars vs MEG [-2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/j374oi4d16whgqo_d013fa39bac131a4d63fcf06c64556f2_autoChange.m3u8?auth_key=1796378383-0-0-6804a11f962097c052805d2cf23d758e
+https://live.hztx2020.com/live/j374oi4d16whgqo_d013fa39bac131a4d63fcf06c64556f2_autoChange.m3u8?auth_key=1796378511-0-0-d154505e77e182f6ed88d81f86c66533
 #EXTINF:-1 tvg-id="" tvg-name="Dire Dawa City vs Mekelle 70 Enderta" tvg-logo="https://media2.16m50.tv/media/club/27573.webp" group-title="truct-tiep live",Dire Dawa City vs Mekelle 70 Enderta [13:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
