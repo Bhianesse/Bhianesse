@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bengaluru Roots FC vs Stride" tvg-logo="https://media2.16m50.tv/media/club/23483.webp" group-title="truct-tiep live",LIVE Bengaluru Roots FC vs Stride [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bengaluru Roots FC vs Stride" tvg-logo="https://media2.16m50.tv/media/club/23483.webp" group-title="truct-tiep live",LIVE Bengaluru Roots FC vs Stride [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/xvkjoi2mr8ga879_232a2a1a2500767a8b2e9911f1545c99_autoChange.m3u8?auth_key=1796369395-0-0-2fc184c8bc22100f1c304f57ae6b758f
