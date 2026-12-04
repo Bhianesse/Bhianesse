@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Stade Nyonnais vs Kriens" tvg-logo="https://media2.16m50.tv/media/club/1525.webp" group-title="truct-tiep live",LIVE Stade Nyonnais vs Kriens [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14025542_07785f3bc4cf8fcd02f2bf99601aa602_autoChange.m3u8?auth_key=1796430576-0-0-86e1ed181fa6028b509d304a60daa0af
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Pisa vs Sampdoria" tvg-logo="https://media2.16m50.tv/media/club/5056.webp" group-title="truct-tiep live",LIVE Pisa vs Sampdoria [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,7 +11,7 @@ https://live2.hztx2020.com/live/14037561_eacfbbcc71e8488d4e2ae599bd5954c9_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14058553_9da790f606f20dee3328b41789262bfa_autoChange.m3u8?auth_key=1796430576-0-0-d5d841ac76b5abbcd35a68e686e8c721
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Union Saint-Gilloise vs KVC Westerlo" tvg-logo="https://media2.16m50.tv/media/club/5049.webp" group-title="truct-tiep live",LIVE Union Saint-Gilloise vs KVC Westerlo [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Union Saint-Gilloise vs KVC Westerlo" tvg-logo="https://media2.16m50.tv/media/club/5049.webp" group-title="truct-tiep live",LIVE Union Saint-Gilloise vs KVC Westerlo [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoChange.m3u8?auth_key=1796430575-0-0-f51e749aa9f26c0841e6f23cd43e7eee
@@ -23,7 +19,7 @@ https://live.hztx2020.com/live/14594358_031896f52145c31c62b21ce38bbeff7d_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14645726_e5315fcd3239d9ddc8a4056bda698c8a_autoChange.m3u8?auth_key=1796430575-0-0-c994b400042a621a905c352133ab97dd
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sheffield United vs West Ham United" tvg-logo="https://media2.16m50.tv/media/club/4117.webp" group-title="truct-tiep live",LIVE Sheffield United vs West Ham United [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sheffield United vs West Ham United" tvg-logo="https://media2.16m50.tv/media/club/4117.webp" group-title="truct-tiep live",LIVE Sheffield United vs West Ham United [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14069186_3b5433447f2890993211c0899e44ffc9_autoChange.m3u8?auth_key=1796430575-0-0-8e25ca5268c9b7acc5607f8332aa29e1
