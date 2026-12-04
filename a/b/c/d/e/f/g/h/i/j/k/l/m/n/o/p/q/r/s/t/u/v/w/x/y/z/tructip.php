@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE NK Aluminij vs NS Mura" tvg-logo="https://media2.16m50.tv/media/club/88.webp" group-title="truct-tiep live",LIVE NK Aluminij vs NS Mura [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14041232_9693d9f8652b61923cb075b58a469049_autoChange.m3u8?auth_key=1796412569-0-0-6d31212d11a394ebc0b22e6366e451fa
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Ahed SC vs Al Safa SC" tvg-logo="https://media2.16m50.tv/media/club/1151.webp" group-title="truct-tiep live",LIVE Al Ahed SC vs Al Safa SC [72']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,6 +19,10 @@ https://live4.hztx2020.com/live/14713978_803f9a404725b07a913b7a474150f624_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/2439281_306820e4c1094c3c6c0816ecf66eb5bb_autoChange.m3u8?auth_key=1796412588-0-0-d695aa05a2d0cb8170dba2a48dd55830
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Talaba vs Al Gharraf" tvg-logo="https://media2.16m50.tv/media/club/1421.webp" group-title="truct-tiep live",LIVE Al Talaba vs Al Gharraf [3']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/75949170_fd7b7fae282666681297e41c15d946cf_autoChange.m3u8?auth_key=1796412588-0-0-929014e399fb3f214adbf027d6a1e306
 #EXTINF:-1 tvg-id="" tvg-name="LIVE BKMA vs Gandzasar Kapan" tvg-logo="https://media2.16m50.tv/media/club/6120.webp" group-title="truct-tiep live",LIVE BKMA vs Gandzasar Kapan [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
