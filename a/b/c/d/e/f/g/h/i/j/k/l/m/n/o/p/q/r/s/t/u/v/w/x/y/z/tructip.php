@@ -23,6 +23,10 @@ https://live5.hztx2020.com/live/2439281_306820e4c1094c3c6c0816ecf66eb5bb_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14115404_2d10cb11d0579c1b6e9bc2cab570ec49_autoChange.m3u8?auth_key=1796412588-0-0-a242eec4cdf932090ce871919978720a
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Zira FK vs Sabah Baku" tvg-logo="https://media2.16m50.tv/media/club/7484.webp" group-title="truct-tiep live",LIVE Zira FK vs Sabah Baku [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14215784_8585bbf02760ef025ba86788d65ae89d_autoChange.m3u8?auth_key=1796412588-0-0-7491704024590e8a275b5107326b0fdc
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Khaldiya vs Malkiya" tvg-logo="https://media2.16m50.tv/media/club/1410.webp" group-title="truct-tiep live",LIVE Al Khaldiya vs Malkiya [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -39,10 +43,6 @@ https://live.hztx2020.com/live/14705429_193778cf8d75f5c2be0d4039db9d10b3_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14517095_74a3f7e6c96bd7584dd94466b4a7e431_autoChange.m3u8?auth_key=1796412590-0-0-e25fe5eed04468224324d897746a946f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Sailiya Sports Club vs Al Duhail Sports Club" tvg-logo="https://media2.16m50.tv/media/club/22227.webp" group-title="truct-tiep live",LIVE Al-Sailiya Sports Club vs Al Duhail Sports Club [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14698677_bbd7635e30be1470276bb0101c8cd4df_autoChange.m3u8?auth_key=1796412590-0-0-d9566a55ef30a0629d6f068971a33a15
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Karma vs Al Jolan SC" tvg-logo="https://media2.16m50.tv/media/club/5112.webp" group-title="truct-tiep live",LIVE Al Karma vs Al Jolan SC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
