@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Illawarra Hawks vs Sydney" tvg-logo="https://media2.16m50.tv/media/club/24358.webp" group-title="truct-tiep live",LIVE Illawarra Hawks vs Sydney [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13988120_87926ed1380c8abd043f56b15a39cb1d_autoChange.m3u8?auth_key=1796393200-0-0-ec42a91c01cf41ae8c50a7df54400917
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persikota Tangerang vs Batavia FC" tvg-logo="https://media2.16m50.tv/media/club/27270.webp" group-title="truct-tiep live",LIVE Persikota Tangerang vs Batavia FC [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,6 +15,10 @@ https://live1.hztx2020.com/live/14302260_4c5fbe1765ddf6db469f66ff4f890be9_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14748996_8b96dfd7c273fab22e5c4c07c4b15609_autoChange.m3u8?auth_key=1796390994-0-0-19775df4c69c2c2741fcf169e5a2ef3d
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng" tvg-logo="https://media2.16m50.tv/media/club/769.webp" group-title="truct-tiep live",LIVE Persatuan sepak bola Indonesia Kediri vs Isenmulang Kalteng [66']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14307163_6235f94e041d6ffe065b2142bbe46b6c_autoChange.m3u8?auth_key=1796390994-0-0-f8552ffb3cb0d4e1c7f4e5803a704bce
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persibo Bojonegoro vs Persiba Bantul" tvg-logo="https://media2.16m50.tv/media/club/27237.webp" group-title="truct-tiep live",LIVE Persibo Bojonegoro vs Persiba Bantul [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -31,27 +31,27 @@ https://live.hztx2020.com/live/14714881_cc92173def0851496a89e0440fa7acac_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14569409_5908e5668773885a5592518e28440dc6_autoChange.m3u8?auth_key=1796390994-0-0-c9cbd9fad247847a6cf25ffe74e91f1a
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Junior Lions vs Royal Dagon FC" tvg-logo="https://media2.16m50.tv/media/club/26531.webp" group-title="truct-tiep live",LIVE Junior Lions vs Royal Dagon FC [62']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/75811898_9189d80e223c0d66632122393c754663_autoChange.m3u8?auth_key=1796390994-0-0-3fe11349e8e46e2b76b2f6c943383aa4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Gokulam Kerala FC Women vs Nita FA Women" tvg-logo="https://media2.16m50.tv/media/club/27304.webp" group-title="truct-tiep live",LIVE Gokulam Kerala FC Women vs Nita FA Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/76363416_0329051cd7e7fdbf9f314310cab01528_autoChange.m3u8?auth_key=1796393201-0-0-5416efa5a44aede13a27f82f297f12f6
+https://live.hztx2020.com/live/76363416_0329051cd7e7fdbf9f314310cab01528_autoChange.m3u8?auth_key=1796393618-0-0-305f1dff11f60f10b0e7ec7f5b3b84f5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dila Gori vs Spaeri FC" tvg-logo="https://media2.16m50.tv/media/club/1301.webp" group-title="truct-tiep live",LIVE Dila Gori vs Spaeri FC [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13490466_234887ebec51ff40b71004ddf235e79b_autoChange.m3u8?auth_key=1796393201-0-0-05fe6a2c17f03cb8616276897b86b7e5
+https://live2.hztx2020.com/live/13490466_234887ebec51ff40b71004ddf235e79b_autoChange.m3u8?auth_key=1796393618-0-0-c0e56270a07dc37fb90765c9ff04f860
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Meshakhte Tkibuli vs Gagra FC" tvg-logo="https://media2.16m50.tv/media/club/5790.webp" group-title="truct-tiep live",LIVE FC Meshakhte Tkibuli vs Gagra FC [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13490465_19bf1d97a361e59e86b23100fd1ec868_autoChange.m3u8?auth_key=1796393201-0-0-db415086f11a862b109024fdfc72ef42
+https://live1.hztx2020.com/live/13490465_19bf1d97a361e59e86b23100fd1ec868_autoChange.m3u8?auth_key=1796393618-0-0-fea3b0fc211e28389e12fa3057f642b7
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Tokyo vs Kawasaki Frontale" tvg-logo="https://media2.16m50.tv/media/club/1992.webp" group-title="truct-tiep live",LIVE FC Tokyo vs Kawasaki Frontale [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14062077_61d8031e3ecd7cb8ca643ba87001a458_autoChange.m3u8?auth_key=1796390994-0-0-7276d96380eb80a2495855614ddf3a76
-#EXTINF:-1 tvg-id="" tvg-name="LIVE KCC Egis vs Seoul Samsung Thunders" tvg-logo="https://media2.16m50.tv/media/club/12588.webp" group-title="truct-tiep live",LIVE KCC Egis vs Seoul Samsung Thunders [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Metalist Kharkiv vs Kulykiv" tvg-logo="https://media2.16m50.tv/media/club/2708.webp" group-title="truct-tiep live",LIVE Metalist Kharkiv vs Kulykiv [6']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14301021_2ba55882bf02abde25f36b4bf5c207ad_autoChange.m3u8?auth_key=1796393201-0-0-c8dfc8f02381c1adb4a4a49e151cb7c2
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Busan KTF Sonicboom vs Mobis Phoebus" tvg-logo="https://media2.16m50.tv/media/club/12020.webp" group-title="truct-tiep live",LIVE Busan KTF Sonicboom vs Mobis Phoebus [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14301022_de7b34897e6f73c26cf715606d1d41b9_autoChange.m3u8?auth_key=1796393201-0-0-b2f33d9133437952b1b9dbfcb0adefa8
+https://live4.hztx2020.com/live/14685930_6229121a26f5a3fff601ddefcc300153_autoChange.m3u8?auth_key=1796393618-0-0-c8379da9427ee76c4a30c847875b9f79
