@@ -18,24 +18,24 @@ https://live.hztx2020.com/live/14058559_471077cca573f552efc5f9b8ce8a45d9_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE SKN St.Polten vs SK Sturm Graz II" tvg-logo="https://media2.16m50.tv/media/club/1352.webp" group-title="truct-tiep live",LIVE SKN St.Polten vs SK Sturm Graz II [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14088700_303e1c8534973fb846610afb579720c6_autoChange.m3u8?auth_key=1796421773-0-0-f1885ddb930af50e20be2174aff44c4d
+https://live4.hztx2020.com/live/14088700_303e1c8534973fb846610afb579720c6_autoChange.m3u8?auth_key=1796422180-0-0-c3385d6dca20ad2f32a2c5aa48ec6fac
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Liefering vs SKU Ertl Glas Amstetten" tvg-logo="https://media2.16m50.tv/media/club/1340.webp" group-title="truct-tiep live",LIVE FC Liefering vs SKU Ertl Glas Amstetten [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14088697_7e5b09f654db795af040b50b42bc6e43_autoChange.m3u8?auth_key=1796421773-0-0-4ce1e7e92cdafdc3b0833254a61387c4
+https://live3.hztx2020.com/live/14088697_7e5b09f654db795af040b50b42bc6e43_autoChange.m3u8?auth_key=1796422180-0-0-bc6662173c240ac56b900f68b779c693
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Farul Constanta vs Fotbal Club FCSB" tvg-logo="https://media2.16m50.tv/media/club/1369.webp" group-title="truct-tiep live",LIVE Farul Constanta vs Fotbal Club FCSB [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14075851_c82554b7a71745e9b6b1125587ef68c0_autoChange.m3u8?auth_key=1796421773-0-0-b674a24bb6af3ad3ad2ef5e1d69dd9cd
+https://live2.hztx2020.com/live/14075851_c82554b7a71745e9b6b1125587ef68c0_autoChange.m3u8?auth_key=1796422182-0-0-ae6570a9202a2f2375d54630071c9cd6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Aarhus Fremad vs AB Akademisk" tvg-logo="https://media2.16m50.tv/media/club/1391.webp" group-title="truct-tiep live",LIVE Aarhus Fremad vs AB Akademisk [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13995287_94cfce93c11939eeba54e6d834a317e1_autoChange.m3u8?auth_key=1796421775-0-0-724e221f146e3563808a4921c24b53e1
+https://live2.hztx2020.com/live/13995287_94cfce93c11939eeba54e6d834a317e1_autoChange.m3u8?auth_key=1796422181-0-0-80c4ddbbe31cebe692e98b6abe56c784
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kolding FC vs Esbjerg" tvg-logo="https://media2.16m50.tv/media/club/1447.webp" group-title="truct-tiep live",LIVE Kolding FC vs Esbjerg [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13995290_9029145ed93e4c1db3d21d865953b8f2_autoChange.m3u8?auth_key=1796421775-0-0-4217d4eeec11652ea27a851d0357d093
+https://live1.hztx2020.com/live/13995290_9029145ed93e4c1db3d21d865953b8f2_autoChange.m3u8?auth_key=1796422181-0-0-28701c905e372880ca5d617bc00430a9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Molde vs Viking" tvg-logo="https://media2.16m50.tv/media/club/842.webp" group-title="truct-tiep live",LIVE Molde vs Viking [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13897488_dea1d9f59e9ecdab7da2d27174651ef1_autoChange.m3u8?auth_key=1796421773-0-0-1e5b05cda8019e665b3f9d47706c6948
+https://live2.hztx2020.com/live/13897488_dea1d9f59e9ecdab7da2d27174651ef1_autoChange.m3u8?auth_key=1796422182-0-0-fb16d31619481140c3b7bc83752f4baf
