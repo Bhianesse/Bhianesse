@@ -11,6 +11,10 @@ https://live4.hztx2020.com/live/14717314_0a2b7712ec5823fe1c81f3792eec70a1_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14115406_553fdfd5df5f320adf2949c832ce6874_autoChange.m3u8?auth_key=1796397678-0-0-eef385b56c3e3af18d7462bd1e13cae2
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Myanmar Women vs China Hong Kong Women" tvg-logo="https://media2.16m50.tv/media/club/17285.webp" group-title="truct-tiep live",LIVE Myanmar Women vs China Hong Kong Women [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14693034_da434e063350c9083762f690232bac60_autoChange.m3u8?auth_key=1796397678-0-0-90fd02755802499feb36a0798c0cfd0a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Slavia Sofia vs Botev Vratsa" tvg-logo="https://media2.16m50.tv/media/club/1298.webp" group-title="truct-tiep live",LIVE Slavia Sofia vs Botev Vratsa [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -42,7 +46,7 @@ https://live2.hztx2020.com/live/14512661_18579cb2e9c456f998302b6c08e12d7f_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dingnan Team vs Xingguo Team" tvg-logo="https://media2.16m50.tv/media/club/25938.webp" group-title="truct-tiep live",LIVE Dingnan Team vs Xingguo Team [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/jr7owiyllrgugq0_e98ca6c301e5a5809072fec7f260cb70_autoChange.m3u8?auth_key=1796400345-0-0-2a9de51e8b0b43a60aaafbc4b8469d17
+https://live.hztx2020.com/live/jr7owiyllrgugq0_e98ca6c301e5a5809072fec7f260cb70_autoChange.m3u8?auth_key=1796400578-0-0-ad69bd0180777f092deafb502fcf4ddb
 #EXTINF:-1 tvg-id="" tvg-name="LIVE China Women vs Malawi Women" tvg-logo="https://media2.16m50.tv/media/club/1004.webp" group-title="truct-tiep live",LIVE China Women vs Malawi Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -50,12 +54,16 @@ https://live.hztx2020.com/live/14693032_9fe867c7c819b98c5ca8b1c7dfbbed48_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rayong FC vs Sukhothai FC" tvg-logo="https://media2.16m50.tv/media/club/2623.webp" group-title="truct-tiep live",LIVE Rayong FC vs Sukhothai FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14176655_566d679688c2bff69b76251e63780871_autoChange.m3u8?auth_key=1796400342-0-0-9e49232af214467d03c7ad1723c238f9
+https://live.hztx2020.com/live/14176655_566d679688c2bff69b76251e63780871_autoChange.m3u8?auth_key=1796400579-0-0-a644055be2e692a155898156722f7a8c
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dewa United FC vs Madura United" tvg-logo="https://media2.16m50.tv/media/club/742.webp" group-title="truct-tiep live",LIVE Dewa United FC vs Madura United [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14302258_dd3bedd2db3fc93c0cd31c7c333f1c7b_autoChange.m3u8?auth_key=1796400579-0-0-a86fb3a8ead368a3122faddc5692b98f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nakhon Pathom FC vs Songkhla FC" tvg-logo="https://media2.16m50.tv/media/club/5930.webp" group-title="truct-tiep live",LIVE Nakhon Pathom FC vs Songkhla FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14241046_170f5dfba6e5f7abed9868cbad477ece_autoChange.m3u8?auth_key=1796400342-0-0-579d71bd8b4ea8521ed9ed77e2d11211
+https://live4.hztx2020.com/live/14241046_170f5dfba6e5f7abed9868cbad477ece_autoChange.m3u8?auth_key=1796400579-0-0-1e49deaf73005246e000139fbe1ed78c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta" tvg-logo="https://media2.16m50.tv/media/club/7645.webp" group-title="truct-tiep live",LIVE Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/14302257_e311f8717b2c172c3bc6d188f8ebc8fe_autoChange.m3u8?auth_key=1796400342-0-0-2ae20e952524afe3c90289af29457903
+https://live5.hztx2020.com/live/14302257_e311f8717b2c172c3bc6d188f8ebc8fe_autoChange.m3u8?auth_key=1796400579-0-0-814a1512c1c7d72dd2c019c62893c343
