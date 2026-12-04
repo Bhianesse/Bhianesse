@@ -10,4 +10,4 @@ https://live1.hztx2020.com/live/14753288_65663697dbcf8d57454765819db4bb71_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE New Zealand Women vs Philippines Women" tvg-logo="https://media2.16m50.tv/media/club/674.webp" group-title="truct-tiep live",LIVE New Zealand Women vs Philippines Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14598959_fed67d99654777fbe8a8681263029481_autoChange.m3u8?auth_key=1796372500-0-0-edac3cb5b9c38c7175162ee88769c57b
+https://live.hztx2020.com/live/14598959_fed67d99654777fbe8a8681263029481_autoChange.m3u8?auth_key=1796372616-0-0-89dd7debc04cb8c0367db341252723cf
