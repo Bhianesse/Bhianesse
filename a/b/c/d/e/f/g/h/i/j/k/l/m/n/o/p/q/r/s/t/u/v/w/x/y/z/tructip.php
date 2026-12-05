@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Broadmeadow Magic vs South Melbourne" tvg-logo="https://media2.16m50.tv/media/club/2203.webp" group-title="truct-tiep live",LIVE Broadmeadow Magic vs South Melbourne [71']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14748995_dcb3f6dd48205f304b4ba3bcfff8355e_autoChange.m3u8?auth_key=1796462984-0-0-098a48c3cea8fc0aee66313169fa38a1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Gifu vs Reilac Shiga FC" tvg-logo="https://media2.16m50.tv/media/club/5426.webp" group-title="truct-tiep live",LIVE FC Gifu vs Reilac Shiga FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
