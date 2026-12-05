@@ -6,4 +6,4 @@ https://live.hztx2020.com/live/14342710_73a1bc07114a65ee4c2761faf82d784d_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Carolina Ascent Women vs Lexington SC Women" tvg-logo="https://media2.16m50.tv/media/club/8471.webp" group-title="truct-tiep live",LIVE Carolina Ascent Women vs Lexington SC Women [8']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14751833_b3d9a5df2232a0b7300533d2f4c4dc04_autoChange.m3u8?auth_key=1796443912-0-0-a05d1a620794e726a288b2e5475c9b2a
+https://live.hztx2020.com/live/14751833_b3d9a5df2232a0b7300533d2f4c4dc04_autoChange.m3u8?auth_key=1796444037-0-0-6660ffae568210508c6f0826e066f4aa
