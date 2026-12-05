@@ -3,6 +3,10 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14624254_873c8e6a8988f7fd8f8605d981f1b74b_autoChange.m3u8?auth_key=1796466582-0-0-a3112afed033b58ce58bef7360a5e80f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Tokushima Vortis vs Jubilo Iwata" tvg-logo="https://media2.16m50.tv/media/club/5397.webp" group-title="truct-tiep live",LIVE Tokushima Vortis vs Jubilo Iwata [68']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14067952_263983472b317132822ef4abc289039f_autoChange.m3u8?auth_key=1796466705-0-0-14929add23af3f904ece81627f1074c0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hokkaido Consadole Sapporo vs Albirex Niigata" tvg-logo="https://media2.16m50.tv/media/club/1987.webp" group-title="truct-tiep live",LIVE Hokkaido Consadole Sapporo vs Albirex Niigata [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -27,6 +31,10 @@ https://live.hztx2020.com/live/14067956_8bd5d4f2e92931a1a5f8a217a466de06_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14067951_9330116997cc769806a8909e154a6655_autoChange.m3u8?auth_key=1796466582-0-0-a560f35fb85f4b015827b89574205f61
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ventforet Kofu vs Sagan Tosu" tvg-logo="https://media2.16m50.tv/media/club/5427.webp" group-title="truct-tiep live",LIVE Ventforet Kofu vs Sagan Tosu [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14067955_dc3fcc060fb78ea9d9182919393ae0b9_autoChange.m3u8?auth_key=1796466705-0-0-18503053374c4c4a1d0a08bb456b0ada
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Japan Women vs Brazil Women" tvg-logo="https://media2.16m50.tv/media/club/2637.webp" group-title="truct-tiep live",LIVE Japan Women vs Brazil Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
