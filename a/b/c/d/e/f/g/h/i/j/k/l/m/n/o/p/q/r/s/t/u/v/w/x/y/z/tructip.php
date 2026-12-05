@@ -31,11 +31,35 @@ https://live1.hztx2020.com/live/14698676_0f0352607bf1c221e15653c83ab9fd64_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13999012_6fedd0b4fc25561cd19924005d53653b_autoChange.m3u8?auth_key=1796495487-0-0-0a2d916f1be68677ddc22b1330edbc17
+#EXTINF:-1 tvg-id="" tvg-name="Pogon Grodzisk Mazowiecki vs Odra Opole" tvg-logo="https://media2.16m50.tv/media/club/4882.webp" group-title="truct-tiep live",Pogon Grodzisk Mazowiecki vs Odra Opole [21:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14048168_468fe921b134844a6c9b2b943f5018fb_autoChange.m3u8?auth_key=1796495619-0-0-9b2182d8c3893fffb8e55110f7d445f1
 #EXTINF:-1 tvg-id="" tvg-name="SV Austria Salzburg vs SK Rapid II" tvg-logo="https://media2.16m50.tv/media/club/1363.webp" group-title="truct-tiep live",SV Austria Salzburg vs SK Rapid II [21:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14088694_95e4827c1412aea9b0975d4bfc80ca66_autoChange.m3u8?auth_key=1796495487-0-0-ce62216a905e34767c26b6c3f7a9d74e
+#EXTINF:-1 tvg-id="" tvg-name="FC Wacker Innsbruck vs FC HOGO Hertha Wels" tvg-logo="https://media2.16m50.tv/media/club/8867.webp" group-title="truct-tiep live",FC Wacker Innsbruck vs FC HOGO Hertha Wels [21:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14088701_ed18ac8ca1ef1eecf5844056026f9b2c_autoChange.m3u8?auth_key=1796495619-0-0-9c396e1714bc87a000fd1d5513b16cc4
 #EXTINF:-1 tvg-id="" tvg-name="Lechia Gdansk vs Chrobry Glogow" tvg-logo="https://media2.16m50.tv/media/club/1667.webp" group-title="truct-tiep live",Lechia Gdansk vs Chrobry Glogow [21:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14048169_b2adbde4da6f9fca4ee0ecfed2d9f8df_autoChange.m3u8?auth_key=1796495487-0-0-09bcf436e7262762eaa12226572971a2
+#EXTINF:-1 tvg-id="" tvg-name="Michalovce vs Slovan Bratislava" tvg-logo="https://media2.16m50.tv/media/club/3851.webp" group-title="truct-tiep live",Michalovce vs Slovan Bratislava [21:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/13999011_a0f4d54fc2924c0797005e364e025295_autoChange.m3u8?auth_key=1796495618-0-0-1e7b502bfbe2b971114a9e76497edf7e
+#EXTINF:-1 tvg-id="" tvg-name="Unia Skierniewice vs LKS Lodz" tvg-logo="https://media2.16m50.tv/media/club/7164.webp" group-title="truct-tiep live",Unia Skierniewice vs LKS Lodz [21:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14048161_503ec51fe04d965a00602e9d05ddcdac_autoChange.m3u8?auth_key=1796495618-0-0-e211e5ef0be7ef84d119993acb7f299c
+#EXTINF:-1 tvg-id="" tvg-name="KFC Komarno vs Dukla Banska Bystrica" tvg-logo="https://media2.16m50.tv/media/club/6607.webp" group-title="truct-tiep live",KFC Komarno vs Dukla Banska Bystrica [21:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/13999009_f7e35a92b372f90ec3cac3e5132b3c8e_autoChange.m3u8?auth_key=1796495618-0-0-13c257ea713d5e49a59544f5382e86a8
+#EXTINF:-1 tvg-id="" tvg-name="Zawisza Bydgoszcz SA vs Rekord Bielsko-Biala" tvg-logo="https://media2.16m50.tv/media/club/139.webp" group-title="truct-tiep live",Zawisza Bydgoszcz SA vs Rekord Bielsko-Biala [21:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14072723_9133fa51e93a73c283eabe8c0543ea78_autoChange.m3u8?auth_key=1796495619-0-0-5c3f0ad45f3146c2c8e0798ae05afc77
