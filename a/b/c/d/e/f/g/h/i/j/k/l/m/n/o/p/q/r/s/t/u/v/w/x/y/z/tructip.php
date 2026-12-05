@@ -70,7 +70,7 @@ https://live.hztx2020.com/live/14126553_aa11bfc73667735714131c91defbd7b1_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sisaket United vs Lamphun Warriors" tvg-logo="https://media2.16m50.tv/media/club/5761.webp" group-title="truct-tiep live",LIVE Sisaket United vs Lamphun Warriors [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14445236_0ba1e7fd61284385542cbcdf181c5e19_autoChange.m3u8?auth_key=1796486868-0-0-64ecdbe366b5dc6c4451b430ca15b435
+https://live.hztx2020.com/live/14445236_0ba1e7fd61284385542cbcdf181c5e19_autoChange.m3u8?auth_key=1796486988-0-0-5f0a5428be2d19e04835cb87c1262196
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Goa vs Mumbai City FC" tvg-logo="https://media2.16m50.tv/media/club/724.webp" group-title="truct-tiep live",LIVE FC Goa vs Mumbai City FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -78,15 +78,15 @@ https://live.hztx2020.com/live/14512659_63b1725668996650e0081b029502d66f_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mahasarakham SBT FC vs BEC Tero Sasana" tvg-logo="https://media2.16m50.tv/media/club/5808.webp" group-title="truct-tiep live",LIVE Mahasarakham SBT FC vs BEC Tero Sasana [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14241044_82bb862d85a47ae8bfaf26675074af0a_autoChange.m3u8?auth_key=1796486869-0-0-8f95368c4fa06b52a38858c50c028022
+https://live1.hztx2020.com/live/14241044_82bb862d85a47ae8bfaf26675074af0a_autoChange.m3u8?auth_key=1796486988-0-0-2ecbdc6050829606d42e159c2ca7b218
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Zigong Team vs Mianyang Team" tvg-logo="https://media2.16m50.tv/media/club/8754.webp" group-title="truct-tiep live",LIVE Zigong Team vs Mianyang Team [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/zrkn6i1my23bwql_06b01f7a75791d18daec718465c4d6a9_autoChange.m3u8?auth_key=1796486871-0-0-26414535f1f24a7a0cb1512694fcfc77
+https://live2.hztx2020.com/live/zrkn6i1my23bwql_06b01f7a75791d18daec718465c4d6a9_autoChange.m3u8?auth_key=1796486983-0-0-836e499eb0dfa61408e400f26a1e1118
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Luzhou Team vs Panzhihua Team" tvg-logo="https://media2.16m50.tv/media/club/28163.webp" group-title="truct-tiep live",LIVE Luzhou Team vs Panzhihua Team [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/vmqy9iyj1dncgk9_330a37e566b0905d6981ebb4152fb7e6_autoChange.m3u8?auth_key=1796486871-0-0-75a4379b9fd9c4a9bcd00822bc2a1104
+https://live.hztx2020.com/live/vmqy9iyj1dncgk9_330a37e566b0905d6981ebb4152fb7e6_autoChange.m3u8?auth_key=1796486983-0-0-e21b51d374b186a408df8833fc8a3be0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Chengdu Team vs Leshan Team" tvg-logo="https://media2.16m50.tv/media/club/8608.webp" group-title="truct-tiep live",LIVE Chengdu Team vs Leshan Team [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -94,15 +94,15 @@ https://live.hztx2020.com/live/o17pji40w3jiy7j_9422fe70fd6213eb24eb81331c9c4e44_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Haikou Team vs Ding an Team" tvg-logo="https://media2.16m50.tv/media/club/26179.webp" group-title="truct-tiep live",LIVE Haikou Team vs Ding an Team [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/ndkz6i2m53zaxq3_cdc4fd2abc942e45d4b594904c826bcc_autoChange.m3u8?auth_key=1796486871-0-0-ca551673bb267200261fcfbc3c10bf13
+https://live3.hztx2020.com/live/ndkz6i2m53zaxq3_cdc4fd2abc942e45d4b594904c826bcc_autoChange.m3u8?auth_key=1796486983-0-0-f17466f65c1c0e3abf10604ceaba47d5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Qiongzhong Team vs Wanning Team" tvg-logo="https://media2.16m50.tv/media/club/25849.webp" group-title="truct-tiep live",LIVE Qiongzhong Team vs Wanning Team [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/edq09i2x6l0ieqx_2ab43fe17074874fedaa9e81aa2b474f_autoChange.m3u8?auth_key=1796486871-0-0-44e708499814debc848eb25295ae71f5
+https://live2.hztx2020.com/live/edq09i2x6l0ieqx_2ab43fe17074874fedaa9e81aa2b474f_autoChange.m3u8?auth_key=1796486983-0-0-cc0ba0bf1d4e13e66b22af41ec5f4665
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Liangshan Team vs YIbin Team" tvg-logo="https://media2.16m50.tv/media/club/8184.webp" group-title="truct-tiep live",LIVE Liangshan Team vs YIbin Team [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/edq09i2mr8zteqx_f69015746045ae396f265e78ace0d2b4_autoChange.m3u8?auth_key=1796486870-0-0-8abd37c45b7ab0146a7a562e610e0485
+https://live1.hztx2020.com/live/edq09i2mr8zteqx_f69015746045ae396f265e78ace0d2b4_autoChange.m3u8?auth_key=1796486982-0-0-c57845b51f548a2aa44da179af5f04b2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Baisha Team vs Chengmai Team" tvg-logo="https://media2.16m50.tv/media/club/26182.webp" group-title="truct-tiep live",LIVE Baisha Team vs Chengmai Team [-4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -110,15 +110,15 @@ https://live.hztx2020.com/live/9gklzi5lg1lcm7x_737704d6fb5a57778e861fa9d01ff148_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Qionghai Team vs Danzhou Team" tvg-logo="https://media2.16m50.tv/media/club/26260.webp" group-title="truct-tiep live",LIVE Qionghai Team vs Danzhou Team [-3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/527r3i30849c47e_23936aa01cf3920e3b2fd311e1d0737b_autoChange.m3u8?auth_key=1796486871-0-0-e4c38da566f332796b3a62c706865c99
+https://live1.hztx2020.com/live/527r3i30849c47e_23936aa01cf3920e3b2fd311e1d0737b_autoChange.m3u8?auth_key=1796486983-0-0-d03c6ec9311d4d0feb3bd303a433c41b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sanya Team vs Ledong Team" tvg-logo="https://media2.16m50.tv/media/club/26269.webp" group-title="truct-tiep live",LIVE Sanya Team vs Ledong Team [-2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/34kgmigv9oxaeko_0e1bb3b9fd4ecb0a71387eccddb96af0_autoChange.m3u8?auth_key=1796486871-0-0-7565c40c6bae069817528fb3f074001e
+https://live.hztx2020.com/live/34kgmigv9oxaeko_0e1bb3b9fd4ecb0a71387eccddb96af0_autoChange.m3u8?auth_key=1796486983-0-0-4d647750902e2b6a49fce27f2b4717ec
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Suining Team vs Yaan Team" tvg-logo="https://media2.16m50.tv/media/club/13415.webp" group-title="truct-tiep live",LIVE Suining Team vs Yaan Team [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/34kgmig2l08feko_7f2244c4de119d234b9812c350cc1efd_autoChange.m3u8?auth_key=1796486870-0-0-0a099197be5c518813b53ba1e5eaa2f5
+https://live.hztx2020.com/live/34kgmig2l08feko_7f2244c4de119d234b9812c350cc1efd_autoChange.m3u8?auth_key=1796486982-0-0-0c626a9b3b6234f2d5160041ec2acae9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Changsha Team vs Xiangtan Team" tvg-logo="https://media2.16m50.tv/media/club/20128.webp" group-title="truct-tiep live",LIVE Changsha Team vs Xiangtan Team [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -126,4 +126,4 @@ https://live.hztx2020.com/live/wv78xi1ddv2bokr_74370693139c904165c37b4afe1b7273_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Jadran LP vs Karlovac" tvg-logo="https://media2.16m50.tv/media/club/4164.webp" group-title="truct-tiep live",LIVE Jadran LP vs Karlovac [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14167841_2488495580246ccd71fda683dae4bf6d_autoChange.m3u8?auth_key=1796486871-0-0-9f4fbe3fd5ff15bda96d9a9d0bbd62e5
+https://live.hztx2020.com/live/14167841_2488495580246ccd71fda683dae4bf6d_autoChange.m3u8?auth_key=1796486983-0-0-63dbd99a0a1d695cbdd0dcb65d99dac4
