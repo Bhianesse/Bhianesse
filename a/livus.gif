@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1093003.png" group-title="live sports us [tes vip]", Cricket - Australia. Queensland Premier. 1st Grade Gold Coast vs Ipswich (06:30 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn339.sportvideodata.com/3310492134864498479_AjNwkTOxEjM/p1.m3u8
+
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk999716.png" group-title="live sports us [tes vip]", Beach Volleyball - CBV 23. International Cup Daria Romaniuk/Yeva Serdiuk vs Marta Menegatti/Viktoria Orsi Toth (07:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
@@ -11,11 +17,11 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn328.sportvideodata.com/6196052
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn297.sportvideodata.com/12915944730147587656_AMkZ2YzUDZxYWMmFWL5QGO50SNzUGNtIWZxUWLyMDOkZWY5IzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk4020.png" group-title="live sports us [tes vip]", Volleyball - NCAA. Women Wisconsin Badgers (Women) vs Creighton Bluejays (Women) (08:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk60724.png" group-title="live sports us [tes vip]", Beach Volleyball - CBV 23. International Cup Leila Martinez Ortega/Lidiannis Echeverria Benitez vs Sanne Keizer/Madelein Meppelink (08:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn325.sportvideodata.com/10845972126740070443_5QDN3IzM3ETM/p8.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn327.sportvideodata.com/8507969662821268779_ATMzkTOxEjM/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk35828.png" group-title="live sports us [tes vip]", American Football - NCAA Boise State Broncos vs San Diego State Aztecs M1 (08:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -29,11 +35,17 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn341.sportvideodata.com/6360058
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn303.sportvideodata.com/3493537149478072674_gYkZTNmFjNmFGM4UTLiJDNi1CZxUDNtgDZkJTLxgDZkZWMhN2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk4387.png" group-title="live sports us [tes vip]", Baseball - Mexico. LMP Charros de Jalisco vs Tomateros de Culiacan (08:30 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk4387.png" group-title="live sports us [tes vip]", Baseball - Mexico. LMP Charros de Jalisco vs Tomateros de Culiacan M1 (08:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn326.sportvideodata.com/3104428133575412984_MzN2gTOxEjM/p1.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk4387.png" group-title="live sports us [tes vip]", Baseball - Mexico. LMP Charros de Jalisco vs Tomateros de Culiacan M2 (08:30 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn365.sportvideodata.com/3244855709334433278_4U3Mt5CdzlGb5FGbw9iM0ITbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1185670.png" group-title="live sports us [tes vip]", Football - Mexico. Division 4 Cordoba Veracruz vs Deportivo Aguila Azteca M1 (09:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -47,35 +59,17 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn341.sportvideodata.com/1065312
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn367.sportvideodata.com/10279152517849976572_4U3Mt5CdzlGb5FGbw9iNzITbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1391670.png" group-title="live sports us [tes vip]", Football - Mexico. Division 4 Deportivo Cafessa Tlajomulco vs Deportivo El Grullo M1 (09:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn298.sportvideodata.com/2926180771426708281_QTN4gTOxEjM/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1391670.png" group-title="live sports us [tes vip]", Football - Mexico. Division 4 Deportivo Cafessa Tlajomulco vs Deportivo El Grullo M2 (09:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn356.sportvideodata.com/482527367330515534_4U3Mt5CdzlGb5FGbw9CO2ITbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
-
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk32552.png" group-title="live sports us [tes vip]", Football - Mexico. Division 4 Tijuana II vs Obson Dynamo (09:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn352.sportvideodata.com/16584227616889284855_4U3Mt5CdzlGb5FGbw9iMwETbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk3417.png" group-title="live sports us [tes vip]", Ice Hockey - NHL Vancouver Canucks vs Buffalo Sabres M1 (09:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1012400.png" group-title="live sports us [tes vip]", Ice Hockey - NCAA Arizona State vs Colorado College (09:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn336.sportvideodata.com/5774831122066742994_gYzkjM0kDO4AzM3ATL2EjY50CNmFGNtQ2MzIWL3AjNzI2NwEzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk3417.png" group-title="live sports us [tes vip]", Ice Hockey - NHL Vancouver Canucks vs Buffalo Sabres M2 (09:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn360.sportvideodata.com/16625054003227494697_gTdz0mL0NXaslXYsB3LzQTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn365.sportvideodata.com/2270057890181563100_cTN3gTOxEjM/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1378416.png" group-title="live sports us [tes vip]", Tennis - UTR Pro Tennis Series. Melbourne Marcus Nield vs Jera Staley M1 (09:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -89,119 +83,17 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn345.sportvideodata.com/5323939
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn327.sportvideodata.com/16147883224321947437_1cDM2IzM3ETM/p8.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk78414.png" group-title="live sports us [tes vip]", Basketball - NCAA Women's Gonzaga Bulldogs (Women) vs Yale Bulldogs (Women) M1 (09:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1021085.png" group-title="live sports us [tes vip]", Volleyball - NCAA. Women Brigham Young Cougars (Women) vs Texas A&amp;M Aggies (Women) (09:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn325.sportvideodata.com/12653827553244771923_cDN4gTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn326.sportvideodata.com/9207281592883592039_0UDN3IzM3ETM/p8.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk78414.png" group-title="live sports us [tes vip]", Basketball - NCAA Women's Gonzaga Bulldogs (Women) vs Yale Bulldogs (Women) M2 (09:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk36223.png" group-title="live sports us [tes vip]", Baseball - Mexico. LMP Naranjeros de Hermosillo vs Caneros de Los Mochis (09:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn331.sportvideodata.com/7631889990155604951_AZzIDZiJjN3kTMhFWLwYGZ40iZ5YDNtMTZmFWL5UmMmNGMwQ2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk78414.png" group-title="live sports us [tes vip]", Basketball - NCAA Women's Gonzaga Bulldogs (Women) vs Yale Bulldogs (Women) M3 (09:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn365.sportvideodata.com/5760148883092868667_4U3Mt5CdzlGb5FGbw9COzITbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1342714.png" group-title="live sports us [tes vip]", Basketball - El Salvador. Liga Superior U21 Santa Tecla Juniors U21 vs Nejapa U21 (09:45 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn304.sportvideodata.com/12203647699793210254_2czN3EjM2kzNx8VMfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1341490.png" group-title="live sports us [tes vip]", Basketball - El Salvador. Liga Superior U21 APG Bulldogs U21 vs El Origen U21 (09:45 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn304.sportvideodata.com/14029372011303285838_zgzN3EjM2kzNx8VMfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk18505.png" group-title="live sports us [tes vip]", Ice Hockey - NHL Anaheim Ducks vs Seattle Kraken M1 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn356.sportvideodata.com/16951925624097563190_wMwI2MwUWYyQjYhFTL5YmZh1iYmRDNtEGN3UTL1QTO2ADZ1kzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk18505.png" group-title="live sports us [tes vip]", Ice Hockey - NHL Anaheim Ducks vs Seattle Kraken M2 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn355.sportvideodata.com/3687385873273102445_gTdz0mL0NXaslXYsB3L3UTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk5607.png" group-title="live sports us [tes vip]", Ice Hockey - AHL San Jose Barracuda vs Texas Stars M1 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn302.sportvideodata.com/15331962499974498888_1czN3EjM2kzNx8VMfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk5607.png" group-title="live sports us [tes vip]", Ice Hockey - AHL San Jose Barracuda vs Texas Stars M2 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn300.sportvideodata.com/484823877094613460_QTM4MzM3IzN6ATM6QTM4MzM3IzN/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk5607.png" group-title="live sports us [tes vip]", Ice Hockey - AHL San Jose Barracuda vs Texas Stars M3 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn346.sportvideodata.com/9379045131113647871_zUjM4AzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk5607.png" group-title="live sports us [tes vip]", Ice Hockey - AHL San Jose Barracuda vs Texas Stars M4 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn354.sportvideodata.com/206882269459938143_gTdz0mL0NXaslXYsB3L0ETbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk968126.png" group-title="live sports us [tes vip]", Ice Hockey - AHL San Diego Gulls vs Tucson Roadrunners M1 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn328.sportvideodata.com/9822487569439066964_zczN3EjM2kzNx8VMfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk968126.png" group-title="live sports us [tes vip]", Ice Hockey - AHL San Diego Gulls vs Tucson Roadrunners M2 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn329.sportvideodata.com/2260765186581669066_ITM4MzM3IzN6ATM6ITM4MzM3IzN/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk968126.png" group-title="live sports us [tes vip]", Ice Hockey - AHL San Diego Gulls vs Tucson Roadrunners M3 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn348.sportvideodata.com/8144720549217237845_5cTO1EzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk968126.png" group-title="live sports us [tes vip]", Ice Hockey - AHL San Diego Gulls vs Tucson Roadrunners M4 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn362.sportvideodata.com/3907880412091599701_gTdz0mL0NXaslXYsB3L1ETbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1101446.png" group-title="live sports us [tes vip]", Ice Hockey - AHL Coachella Valley Firebirds vs Calgary Wranglers M1 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn333.sportvideodata.com/1370954411044972207_0czN3EjM2kzNx8VMfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1101446.png" group-title="live sports us [tes vip]", Ice Hockey - AHL Coachella Valley Firebirds vs Calgary Wranglers M2 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn330.sportvideodata.com/9802151480578838967_YTM4MzM3IzN6ATM6YTM4MzM3IzN/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1101446.png" group-title="live sports us [tes vip]", Ice Hockey - AHL Coachella Valley Firebirds vs Calgary Wranglers M3 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn304.sportvideodata.com/7497391045327481299_xgTO1EzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1101446.png" group-title="live sports us [tes vip]", Ice Hockey - AHL Coachella Valley Firebirds vs Calgary Wranglers M4 (10:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn366.sportvideodata.com/18411800335347342308_4U3Mt5CdzlGb5FGbw9SO2ITbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn350.sportvideodata.com/8320297904358338972_AO1NTbuQ3cpxWehxGcvkTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk10002.png" group-title="live sports us [tes vip]", Basketball - NCAA Loyola Marymount Lions vs Hawaii Rainbow Warriors M1 (10:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -215,17 +107,17 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn317.sportvideodata.com/1164998
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn351.sportvideodata.com/16997620849459839426_4U3Mt5CdzlGb5FGbw9CM1MTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1137774.png" group-title="live sports us [tes vip]", Volleyball - Belarus. Liga Pro Imperiya-Pro vs Lions-Pro M1 (10:15 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk12925.png" group-title="live sports us [tes vip]", Cricket - World Cup. 2026. Qualification United Arab Emirates vs Jersey (10:15 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn369.sportvideodata.com/10209653829768460489_UTOxkTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn322.sportvideodata.com/3923874531680623863_4czN3EjM2kzNx8VMfJFR/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1137774.png" group-title="live sports us [tes vip]", Volleyball - Belarus. Liga Pro Imperiya-Pro vs Lions-Pro M2 (10:15 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk147712.png" group-title="live sports us [tes vip]", Cricket - World Cup. 2026. Qualification Kuwait vs Canada (10:15 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn306.sportvideodata.com/14571880481315270579_ADM3EDM1czN6QjO28GRPBzbU9UMrRlTxcGROZTREpFbWd0T6tGRPNzaU1kMnRVW6FERNRTWU5EbSdVTtpleNlXVtpVaSdVT/p7.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn352.sportvideodata.com/10785232328973840721_4U3Mt5CdzlGb5FGbw9CN1ITbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1308509.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Belarus Alexander Alekseychik vs Roman Kharitonenko (10:19 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -239,71 +131,41 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn332.sportvideodata.com/1814808
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn315.sportvideodata.com/11242870585802692703_EDMykTOxEjM/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1063072.png" group-title="live sports us [tes vip]", Cricket - Chennai daily cricket Night Avengers vs Catchers (10:30 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk994.png" group-title="live sports us [tes vip]", Table Tennis - CTT 21. World Championship Zhendong Fan vs Patrick Franziska (10:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn333.sportvideodata.com/655993845406170415_EDNxkTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn339.sportvideodata.com/18218607407554842068_YDOxkTOxEjM/p1.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1240866.png" group-title="live sports us [tes vip]", Cricket - India. Indoor Series Stunners Indoor vs Top Guns Indoor (10:30 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn300.sportvideodata.com/733916300897885574_kDNxkTOxEjM/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk147790.png" group-title="live sports us [tes vip]", Cricket - Bhutan. Gelephu Series Bahrain vs Bhutan (10:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn353.sportvideodata.com/7011282679446227516_gTdz0mL0NXaslXYsB3LwETbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn315.sportvideodata.com/17930767589298589896_gTdz0mL0NXaslXYsB3LwETbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk654389.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Tokyo Aleksandr Gomilko vs Dmitrii Derevinskii M1 (10:35 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1441313.png" group-title="live sports us [tes vip]", Cricket - India. Garware Super League CMR Royals vs Royal Kapri Strikers (10:37 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn324.sportvideodata.com/8473924697278409252_UzMykTOxEjM/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk654389.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Tokyo Aleksandr Gomilko vs Dmitrii Derevinskii M2 (10:35 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn369.sportvideodata.com/13674657584105295009_gZlJ2N3MjYhRWNxYTL4YjY40SNlFGNtY2NiBTLkBzNjRTNlJ2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk654389.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Tokyo Aleksandr Gomilko vs Dmitrii Derevinskii M3 (10:35 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn331.sportvideodata.com/8706884594984135729_ITOxATOyETN0ozMxoDO0IjN2ADMyQ1R/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk654389.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Tokyo Aleksandr Gomilko vs Dmitrii Derevinskii M4 (10:35 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn329.sportvideodata.com/2349185064637849987_4IzN4IzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk654389.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Tokyo Aleksandr Gomilko vs Dmitrii Derevinskii M5 (10:35 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn344.sportvideodata.com/6820655289101893238_QjM6IzM2kTO0AzN/p2.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk654389.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Tokyo Aleksandr Gomilko vs Dmitrii Derevinskii M6 (10:35 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn338.sportvideodata.com/15698197839300941132_QjM6IzM2kTO0AzN/p4.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1374850.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Belarus Ivan Baiko vs Victor Siroshik (10:40 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn342.sportvideodata.com/13004121116909581717_YjMykTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn347.sportvideodata.com/6683905814229335024_IjNykTOxEjM/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1171053.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Poland Mateusz Majszyk vs Dominik Maciag (10:45 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn368.sportvideodata.com/15547964562101191075_YDNykTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn306.sportvideodata.com/6937020431523682778_YDNykTOxEjM/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1312630.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. London Andrey Kotyash vs Denys Kantarevich M1 (10:45 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn360.sportvideodata.com/11272476362375748251_EzNykTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn368.sportvideodata.com/4019368137417752366_EzNykTOxEjM/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1312630.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. London Andrey Kotyash vs Denys Kantarevich M2 (10:45 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -321,11 +183,17 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn367.sportvideodata.com/9875586
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn302.sportvideodata.com/18417133955642785275_QjM6MDO2kTO0AzN/p2.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn330.sportvideodata.com/18063405157742418969_QjM6MDO2kTO0AzN/p2.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1312630.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. London Andrey Kotyash vs Denys Kantarevich M5 (10:45 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn306.sportvideodata.com/2081294935141948375_QjM6MDO2kTO0AzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn332.sportvideodata.com/2714196511780944936_QjM6MDO2kTO0AzN/p4.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1242377.png" group-title="live sports us [tes vip]", Ice Hockey - Tournament Magnitka Open Stalnye Topory vs Ledovye Spartantcy (10:52 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn317.sportvideodata.com/2613595211756853668_yATN1IzM3ETM/p8.m3u8
 
