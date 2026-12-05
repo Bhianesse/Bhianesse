@@ -1111,7 +1111,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Español] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Español] [HD] | 05-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Español] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Español] [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -1119,7 +1119,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Português] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Português] [HD] | 05-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Español] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Español] [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -1127,7 +1135,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City | 05-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -1135,7 +1151,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City | 05-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -1143,7 +1167,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Español] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Español] | 05-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Español] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Español] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -1151,7 +1183,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Português] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Português] | 05-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Español] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Español] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Português] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Português] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -1159,6 +1199,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Português] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Português] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Norwich City vs Wrexham [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Norwich City vs Wrexham [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1231,7 +1279,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | 05-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -1239,6 +1287,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
 #EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1607,43 +1663,115 @@ https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mp
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | C.D. Nacional vs Benfica [Português] [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | C.D. Nacional vs Benfica [Português] [HD] | 05-12-2026 22:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | C.D. Nacional vs Benfica [Português] [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | C.D. Nacional vs Benfica [Português] [HD] | 05-12-2026 22:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | C.D. Nacional vs Benfica [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | C.D. Nacional vs Benfica [HD] | 05-12-2026 22:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | C.D. Nacional vs Benfica [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | C.D. Nacional vs Benfica [HD] | 05-12-2026 22:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | C.D. Nacional vs Benfica [Português] [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | C.D. Nacional vs Benfica [Português] [HD] | 05-12-2026 22:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | C.D. Nacional vs Benfica [Português] [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | C.D. Nacional vs Benfica [Português] [HD] | 05-12-2026 22:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | C.D. Nacional vs Benfica | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | C.D. Nacional vs Benfica | 05-12-2026 22:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | C.D. Nacional vs Benfica | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | C.D. Nacional vs Benfica | 05-12-2026 22:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | C.D. Nacional vs Benfica [Português] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | C.D. Nacional vs Benfica [Português] | 05-12-2026 22:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | C.D. Nacional vs Benfica [Português] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | C.D. Nacional vs Benfica [Português] | 05-12-2026 22:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Willem II vs Feyenoord Rotterdam [Deutsch] [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Willem II vs Feyenoord Rotterdam [Deutsch] [HD] | 05-12-2026 22:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://dash2.antik.sk
+#EXTVLCOPT:http-referrer=https://dash2.antik.sk/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Willem II vs Feyenoord Rotterdam [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Willem II vs Feyenoord Rotterdam [HD] | 05-12-2026 22:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://dash2.antik.sk
+#EXTVLCOPT:http-referrer=https://dash2.antik.sk/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Willem II vs Feyenoord Rotterdam [Español] [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Willem II vs Feyenoord Rotterdam [Español] [HD] | 05-12-2026 22:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://dash2.antik.sk
+#EXTVLCOPT:http-referrer=https://dash2.antik.sk/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Willem II vs Feyenoord Rotterdam [Deutsch] [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Willem II vs Feyenoord Rotterdam [Deutsch] [HD] | 05-12-2026 22:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://dash2.antik.sk
+#EXTVLCOPT:http-referrer=https://dash2.antik.sk/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Willem II vs Feyenoord Rotterdam [Dutch] [HD] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Willem II vs Feyenoord Rotterdam [Dutch] [HD] | 05-12-2026 22:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://dash2.antik.sk
+#EXTVLCOPT:http-referrer=https://dash2.antik.sk/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Willem II vs Feyenoord Rotterdam | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Willem II vs Feyenoord Rotterdam | 05-12-2026 22:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://dash2.antik.sk
+#EXTVLCOPT:http-referrer=https://dash2.antik.sk/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Willem II vs Feyenoord Rotterdam [Español] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Willem II vs Feyenoord Rotterdam [Español] | 05-12-2026 22:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://dash2.antik.sk
+#EXTVLCOPT:http-referrer=https://dash2.antik.sk/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Willem II vs Feyenoord Rotterdam [Deutsch] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Willem II vs Feyenoord Rotterdam [Deutsch] | 05-12-2026 22:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://dash2.antik.sk
+#EXTVLCOPT:http-referrer=https://dash2.antik.sk/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Willem II vs Feyenoord Rotterdam [Dutch] | 05-12-2026 22:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Willem II vs Feyenoord Rotterdam [Dutch] | 05-12-2026 22:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://dash2.antik.sk
+#EXTVLCOPT:http-referrer=https://dash2.antik.sk/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
