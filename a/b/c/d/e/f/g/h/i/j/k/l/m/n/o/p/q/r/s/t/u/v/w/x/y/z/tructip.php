@@ -54,4 +54,12 @@ https://live.hztx2020.com/live/14207970_f52e93e468c5879c2426bddc630c774e_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Arsenal Tula vs FC Ufa" tvg-logo="https://media2.16m50.tv/media/club/795.webp" group-title="truct-tiep live",LIVE Arsenal Tula vs FC Ufa [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/72578486_4a356477bf3bd587e225a228d5a615e0_autoChange.m3u8?auth_key=1796493463-0-0-c69d5eadc0761fccd6a84b3c22924d9b
+https://live1.hztx2020.com/live/72578486_4a356477bf3bd587e225a228d5a615e0_autoChange.m3u8?auth_key=1796493684-0-0-cd4c5044c01f27a351bc432d6dcee378
+#EXTINF:-1 tvg-id="" tvg-name="SK Sigma Olomouc vs SK Artis Brno" tvg-logo="https://media2.16m50.tv/media/club/19359.webp" group-title="truct-tiep live",SK Sigma Olomouc vs SK Artis Brno [21:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14127767_58911e4f98591510f5c2f67dcdf4fee4_autoChange.m3u8?auth_key=1796493695-0-0-290e6baf8c8a6e4e1f8a456becea1f42
+#EXTINF:-1 tvg-id="" tvg-name="1.FC Slovácko vs FK Jablonec" tvg-logo="https://media2.16m50.tv/media/club/19572.webp" group-title="truct-tiep live",1.FC Slovácko vs FK Jablonec [21:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14072499_32a042d11235d31dd66aa9f2962be22d_autoChange.m3u8?auth_key=1796493695-0-0-54c4246d25b4447a7a3ad64a3d5e0134
