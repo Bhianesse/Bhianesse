@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14748995_dcb3f6dd48205f304b4ba3bcfff8355e_autoChange.m3u8?auth_key=1796462984-0-0-098a48c3cea8fc0aee66313169fa38a1
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Gifu vs Reilac Shiga FC" tvg-logo="https://media2.16m50.tv/media/club/5426.webp" group-title="truct-tiep live",LIVE FC Gifu vs Reilac Shiga FC [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14247086_277bf84983db23a1c7477ccb3d20a86a_autoChange.m3u8?auth_key=1796462982-0-0-3335106b3d7076ba3cbd5ec6555f69bf
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Jeju SK FC vs Bucheon FC 1995" tvg-logo="https://media2.16m50.tv/media/club/5483.webp" group-title="truct-tiep live",LIVE Jeju SK FC vs Bucheon FC 1995 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -55,7 +51,3 @@ https://live1.hztx2020.com/live/14067951_9330116997cc769806a8909e154a6655_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14067955_dc3fcc060fb78ea9d9182919393ae0b9_autoChange.m3u8?auth_key=1796462982-0-0-b20703c3ec613282b374cbf85fea5386
-#EXTINF:-1 tvg-id="" tvg-name="LIVE LG Sakers vs Incheon" tvg-logo="https://media2.16m50.tv/media/club/11347.webp" group-title="truct-tiep live",LIVE LG Sakers vs Incheon [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14301024_2d5c5a3929c1e46dbbeaa770090c2a2b_autoChange.m3u8?auth_key=1796464427-0-0-6bd352824c8535bdc5d48fac997096bd
