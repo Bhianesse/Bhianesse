@@ -47,6 +47,10 @@ https://live.hztx2020.com/live/o07dni5z43nbmkn_7b69002ac83952f67d0000c84ca8182c_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14036616_ee372b6868213d32d872cdccfbc40b08_autoChange.m3u8?auth_key=1796498980-0-0-bba3c5c042b6cb4175bd105d90449784
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Santa Clara U23 vs Benfica U23" tvg-logo="https://media2.16m50.tv/media/club/7602.webp" group-title="truct-tiep live",LIVE Santa Clara U23 vs Benfica U23 [62']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14776939_16fbe077038347854398fa6f0ed2a531_autoChange.m3u8?auth_key=1796498972-0-0-79cf11f11921e4753f04e8de13c9a5e1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Slovan Liberec vs FC Zbrojovka Brno" tvg-logo="https://media2.16m50.tv/media/club/19397.webp" group-title="truct-tiep live",LIVE FC Slovan Liberec vs FC Zbrojovka Brno [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
