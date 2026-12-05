@@ -1,37 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Selangor FC vs DPMM FC" tvg-logo="https://media2.16m50.tv/media/club/6413.webp" group-title="truct-tiep live",LIVE Selangor FC vs DPMM FC [66']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Selangor FC vs DPMM FC" tvg-logo="https://media2.16m50.tv/media/club/6413.webp" group-title="truct-tiep live",LIVE Selangor FC vs DPMM FC [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14207970_f52e93e468c5879c2426bddc630c774e_autoChange.m3u8?auth_key=1796495376-0-0-68536f3dc1a3af349d73c9e8f004c909
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Arsenal Tula vs FC Ufa" tvg-logo="https://media2.16m50.tv/media/club/795.webp" group-title="truct-tiep live",LIVE Arsenal Tula vs FC Ufa [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/72578486_4a356477bf3bd587e225a228d5a615e0_autoChange.m3u8?auth_key=1796495457-0-0-7bdf80303e45eb0033b5ef6172565fcd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Real Sociedad B vs CD Leganes" tvg-logo="https://media2.16m50.tv/media/club/4339.webp" group-title="truct-tiep live",LIVE Real Sociedad B vs CD Leganes [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14091330_d841f2a129e8ab06b6c9226bc8a9a511_autoChange.m3u8?auth_key=1796495440-0-0-f5892710230d503f8a9f79fe0904d873
-#EXTINF:-1 tvg-id="" tvg-name="LIVE USL Dunkerque vs Red Star FC 93" tvg-logo="https://media2.16m50.tv/media/club/7554.webp" group-title="truct-tiep live",LIVE USL Dunkerque vs Red Star FC 93 [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14028859_e59a90f89bc5891fc361126040b8a0dc_autoChange.m3u8?auth_key=1796495440-0-0-c2111eba06afcb0958fb54d6827c772b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE CSKA 1948 Sofia vs Lokomotiv Sofia" tvg-logo="https://media2.16m50.tv/media/club/772.webp" group-title="truct-tiep live",LIVE CSKA 1948 Sofia vs Lokomotiv Sofia [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13989553_8bf800aace308aeeba7591f62fb4fea0_autoChange.m3u8?auth_key=1796495374-0-0-0e233270196f88463b787f19bd2cabdd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Qatar Sports Club vs Al-Wakrah Sports Club" tvg-logo="https://media2.16m50.tv/media/club/21994.webp" group-title="truct-tiep live",LIVE Qatar Sports Club vs Al-Wakrah Sports Club [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14698676_0f0352607bf1c221e15653c83ab9fd64_autoChange.m3u8?auth_key=1796495354-0-0-2fd0babdb40f036280c79a224d2fef63
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Moscow vs FK Chelyabinsk" tvg-logo="https://media2.16m50.tv/media/club/6155.webp" group-title="truct-tiep live",LIVE Torpedo Moscow vs FK Chelyabinsk [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/2428447_d0967aa21742f48d9a4a46985cdf52b7_autoChange.m3u8?auth_key=1796495353-0-0-c915e37ff88f812ebc21a4d79d8777a6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Manisa Futbol Kulübü vs Bandirmaspor" tvg-logo="https://media2.16m50.tv/media/club/2515.webp" group-title="truct-tiep live",LIVE Manisa Futbol Kulübü vs Bandirmaspor [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14159211_5b86ee3c857523cc4118971cf8844c19_autoChange.m3u8?auth_key=1796495373-0-0-0d5ea09f99247934dec9d3121c1857f0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Amedspor vs Alanyaspor" tvg-logo="https://media2.16m50.tv/media/club/4650.webp" group-title="truct-tiep live",LIVE Amedspor vs Alanyaspor [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14143384_ce45ff5159afa8974e41d0ac6747bbe0_autoChange.m3u8?auth_key=1796495376-0-0-3a994f2a30ed3826af052a5be62e0cd1
