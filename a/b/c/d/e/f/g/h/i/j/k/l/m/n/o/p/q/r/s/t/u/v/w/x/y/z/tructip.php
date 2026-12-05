@@ -19,6 +19,10 @@ https://live.hztx2020.com/live/14208390_a38b2620bc4b426775be2f6b301bc6d0_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14512658_59687267e262ff288c81fb2eb71461f5_autoChange.m3u8?auth_key=1796498981-0-0-6132db9c91cc81f148ebef423a4ca329
+#EXTINF:-1 tvg-id="" tvg-name="LIVE SK Sigma Olomouc vs SK Artis Brno" tvg-logo="https://media2.16m50.tv/media/club/19359.webp" group-title="truct-tiep live",LIVE SK Sigma Olomouc vs SK Artis Brno [66']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14127767_58911e4f98591510f5c2f67dcdf4fee4_autoChange.m3u8?auth_key=1796498980-0-0-6039ca7d16b529a492b1764926dcfcb0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mantova vs Ascoli" tvg-logo="https://media2.16m50.tv/media/club/362.webp" group-title="truct-tiep live",LIVE Mantova vs Ascoli [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
