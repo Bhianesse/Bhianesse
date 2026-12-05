@@ -18,8 +18,12 @@ https://live.hztx2020.com/live/14470412_769c1ed417ba939a419c332155a334e8_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ganzi Team vs Neijiang Team" tvg-logo="https://media2.16m50.tv/media/club/28108.webp" group-title="truct-tiep live",LIVE Ganzi Team vs Neijiang Team [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/9gklzi50x95sm7x_058dbd9139fea392c9a477b22318c9c1_autoChange.m3u8?auth_key=1796468295-0-0-a60dc1405255349d9a90f47e2fa527fc
+https://live.hztx2020.com/live/9gklzi50x95sm7x_058dbd9139fea392c9a477b22318c9c1_autoChange.m3u8?auth_key=1796468627-0-0-aba4d25dd6f830a1d272fff4c08bbe0e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Chinese Taipei U15 Women vs China U15 Women" tvg-logo="https://media2.16m50.tv/media/club/28274.webp" group-title="truct-tiep live",LIVE Chinese Taipei U15 Women vs China U15 Women [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/edq09i2m4p6seqx_6b04ce1565a40531e262dd28eefe2f5d_autoChange.m3u8?auth_key=1796468295-0-0-0e0ec79e30f26fda50f7d474e2fa8b38
+https://live.hztx2020.com/live/edq09i2m4p6seqx_6b04ce1565a40531e262dd28eefe2f5d_autoChange.m3u8?auth_key=1796468630-0-0-449d64bfd700949270a4856c8a9bd336
+#EXTINF:-1 tvg-id="" tvg-name="Lee Man vs Eastern District" tvg-logo="https://media2.16m50.tv/media/club/5473.webp" group-title="truct-tiep live",Lee Man vs Eastern District [14:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14704819_1f9e71b60b99e2a36c33b18c25e03f49_autoChange.m3u8?auth_key=1796468627-0-0-ce17db7e5020fec6de59c8bc8e824aa6
