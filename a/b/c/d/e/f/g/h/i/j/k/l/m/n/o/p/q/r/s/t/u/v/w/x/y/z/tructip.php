@@ -15,6 +15,10 @@ https://live.hztx2020.com/live/edq09i2m4p6seqx_6b04ce1565a40531e262dd28eefe2f5d_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/ndkz6i28906uxq3_accaf193459dc81da9d8ea490f0a72f0_autoChange.m3u8?auth_key=1796469473-0-0-f88f8c657af64add9a45420a2e4add9e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Zhanggong Team vs Xinfeng Team" tvg-logo="https://media2.16m50.tv/media/club/25791.webp" group-title="truct-tiep live",LIVE Zhanggong Team vs Xinfeng Team [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/ndkz6i288leixq3_8fb5af9060fa24e80aea0b83eebd23aa_autoChange.m3u8?auth_key=1796469473-0-0-3662495eba56812acea7ca536ed36f70
 #EXTINF:-1 tvg-id="" tvg-name="LIVE South Africa U17 vs Botswana U17" tvg-logo="https://media2.16m50.tv/media/club/16096.webp" group-title="truct-tiep live",LIVE South Africa U17 vs Botswana U17 [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
