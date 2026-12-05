@@ -1,12 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ganzi Team vs Neijiang Team" tvg-logo="https://media2.16m50.tv/media/club/28108.webp" group-title="truct-tiep live",LIVE Ganzi Team vs Neijiang Team [74']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Fengjie Shicheng vs Fuling Yide" tvg-logo="https://media2.16m50.tv/media/club/24409.webp" group-title="truct-tiep live",LIVE Fengjie Shicheng vs Fuling Yide [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/9gklzi50x95sm7x_058dbd9139fea392c9a477b22318c9c1_autoChange.m3u8?auth_key=1796470174-0-0-39361adb64d2a3115cdae2a0014474a1
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cairns Taipans vs South East Melbourne" tvg-logo="https://media2.16m50.tv/media/club/24365.webp" group-title="truct-tiep live",LIVE Cairns Taipans vs South East Melbourne [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13988119_fe01a573b970dade401a1196d2626ad4_autoChange.m3u8?auth_key=1796472930-0-0-cdae2cb43304baa0a8ffa7c8909ed1b3
+https://live.hztx2020.com/live/ndkz6i28906uxq3_accaf193459dc81da9d8ea490f0a72f0_autoChange.m3u8?auth_key=1796470174-0-0-663b106c3960d116270145cc21119c50
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Zhanggong Team vs Xinfeng Team" tvg-logo="https://media2.16m50.tv/media/club/25791.webp" group-title="truct-tiep live",LIVE Zhanggong Team vs Xinfeng Team [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,19 +15,15 @@ https://live5.hztx2020.com/live/9gklzi5y3dmbm7x_6f204ad17a533dd979737981c7f78807
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14704819_1f9e71b60b99e2a36c33b18c25e03f49_autoChange.m3u8?auth_key=1796470174-0-0-33c59cb0910e3f65ae21f7af99d08fb8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Wonju Dongbu Promy vs Seoul Knights" tvg-logo="https://media2.16m50.tv/media/club/10850.webp" group-title="truct-tiep live",LIVE Wonju Dongbu Promy vs Seoul Knights [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14301025_f31d7c29cdaa00547494c885069cb836_autoChange.m3u8?auth_key=1796472930-0-0-833080d52054405093fc22e16d525ea6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Tonglianglong vs Nan'an" tvg-logo="https://media2.16m50.tv/media/club/10682.webp" group-title="truct-tiep live",LIVE Tonglianglong vs Nan'an [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/jr7owiylj4rigq0_e291b8fa5a59d5aad11756ae60b31c89_autoChange.m3u8?auth_key=1796472930-0-0-fb36c954ce4cb118524ac02d6076350d
+https://live4.hztx2020.com/live/jr7owiylj4rigq0_e291b8fa5a59d5aad11756ae60b31c89_autoChange.m3u8?auth_key=1796473296-0-0-06bb750b0bcf38f5cb767f550aa163b0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Seoul E-Land FC vs Daegu Football Club" tvg-logo="https://media2.16m50.tv/media/club/1990.webp" group-title="truct-tiep live",LIVE Seoul E-Land FC vs Daegu Football Club [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14765023_42d4786509482a7e70fb50781b0c2e4d_autoChange.m3u8?auth_key=1796472930-0-0-1b76215bfe34ceb43e9867079565a9cc
+https://live.hztx2020.com/live/14765023_42d4786509482a7e70fb50781b0c2e4d_autoChange.m3u8?auth_key=1796473296-0-0-2370d4fc4b193e32cbfc45bac330acac
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Aguilas-UMak FC vs Dynamic Herb Cebu" tvg-logo="https://media2.16m50.tv/media/club/5536.webp" group-title="truct-tiep live",LIVE Aguilas-UMak FC vs Dynamic Herb Cebu [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14441755_49a63580ecf0e2688b4e050cd667fbdd_autoChange.m3u8?auth_key=1796472930-0-0-4832596e3dac5482367792cd2cb78f72
+https://live.hztx2020.com/live/14441755_49a63580ecf0e2688b4e050cd667fbdd_autoChange.m3u8?auth_key=1796473296-0-0-194908fd5dbf29939013d3c6cb5f6b1b
