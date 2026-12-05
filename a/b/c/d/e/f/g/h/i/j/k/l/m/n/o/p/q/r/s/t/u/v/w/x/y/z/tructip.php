@@ -39,10 +39,6 @@ https://live.hztx2020.com/live/34kgmig2l08feko_7f2244c4de119d234b9812c350cc1efd_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/wv78xi1ddv2bokr_74370693139c904165c37b4afe1b7273_autoChange.m3u8?auth_key=1796491768-0-0-3b1a35a90a60dc50188eb40cbd562b41
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jadran LP vs Karlovac" tvg-logo="https://media2.16m50.tv/media/club/4164.webp" group-title="truct-tiep live",LIVE Jadran LP vs Karlovac [45']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14167841_2488495580246ccd71fda683dae4bf6d_autoChange.m3u8?auth_key=1796491768-0-0-26c3567e95e0e99867312502840e12df
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Proleter 023 vs Bor 1919" tvg-logo="https://media2.16m50.tv/media/club/22363.webp" group-title="truct-tiep live",LIVE Proleter 023 vs Bor 1919 [45']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -59,6 +55,10 @@ https://live.hztx2020.com/live/vrqwni4j2l2s4qn_e4a674e9554c26a6ae54831d6b46d118_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14176704_c32ff610182773bbeff10fb67c201364_autoChange.m3u8?auth_key=1796491785-0-0-1e569c653b53bf549a519706bb4c82f6
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Hillerod Fodbold vs Herfolge Boldklub Koge" tvg-logo="https://media2.16m50.tv/media/club/3152.webp" group-title="truct-tiep live",LIVE Hillerod Fodbold vs Herfolge Boldklub Koge [62']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/13995289_9665790288d25e92eb3562f444ea515f_autoChange.m3u8?auth_key=1796491785-0-0-f089f0c19bba9083e4b650d6f2a3f425
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Java United F.C. vs PSIM Yogyakarta" tvg-logo="https://media2.16m50.tv/media/club/24414.webp" group-title="truct-tiep live",LIVE Java United F.C. vs PSIM Yogyakarta [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
