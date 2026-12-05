@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Seoul E-Land FC vs Daegu Football Club" tvg-logo="https://media2.16m50.tv/media/club/1990.webp" group-title="truct-tiep live",LIVE Seoul E-Land FC vs Daegu Football Club [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14765023_42d4786509482a7e70fb50781b0c2e4d_autoChange.m3u8?auth_key=1796473791-0-0-6c0e4a2ca48fc0cf44fb517ccdd0f7fe
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Aguilas-UMak FC vs Dynamic Herb Cebu" tvg-logo="https://media2.16m50.tv/media/club/5536.webp" group-title="truct-tiep live",LIVE Aguilas-UMak FC vs Dynamic Herb Cebu [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14441755_49a63580ecf0e2688b4e050cd667fbdd_autoChange.m3u8?auth_key=1796477370-0-0-a77bc21de0874033d5fab637acffd44d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lam Dong vs Hung Yen" tvg-logo="https://media2.16m50.tv/media/club/11237.webp" group-title="truct-tiep live",LIVE Lam Dong vs Hung Yen [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,14 +7,18 @@ https://live.hztx2020.com/live/14360458_f40c40536142df7b8eb07c1067ae44ec_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14470612_8f87d495b900b206781af0dcc6134ccc_autoChange.m3u8?auth_key=1796477371-0-0-8071d2d15d701d7cad0bcfc27d2a43bd
+#EXTINF:-1 tvg-id="" tvg-name="LIVE PSN Ngada vs Perseden Denpasar" tvg-logo="https://media2.16m50.tv/media/club/17649.webp" group-title="truct-tiep live",LIVE PSN Ngada vs Perseden Denpasar [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/77321064_cc8d39f38cae2d1cfa97ac463814bb45_autoChange.m3u8?auth_key=1796477512-0-0-6f9bd2e2c0c3622b92551f5f57e10669
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Abahani Limited Dhaka vs Bashundhara Kings" tvg-logo="https://media2.16m50.tv/media/club/1017.webp" group-title="truct-tiep live",LIVE Abahani Limited Dhaka vs Bashundhara Kings [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/14470608_92058bf215c153fb221beed0d8ea9b42_autoChange.m3u8?auth_key=1796477371-0-0-fcd16d7cd5662e31d925d77d136b66b2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan Sepakbola Indonesia Jepara vs Arema FC" tvg-logo="https://media2.16m50.tv/media/club/763.webp" group-title="truct-tiep live",LIVE Persatuan Sepakbola Indonesia Jepara vs Arema FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14302256_b27b6752ee237a9508574d1ac3b4a9cd_autoChange.m3u8?auth_key=1796477370-0-0-ed06341a58bc1acc994312c41aee596a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Fortis FC vs Dhaka Wanderers" tvg-logo="https://media2.16m50.tv/media/club/2245.webp" group-title="truct-tiep live",LIVE Fortis FC vs Dhaka Wanderers [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14470610_52fa3080075fdf4429f1549f36ee426f_autoChange.m3u8?auth_key=1796477371-0-0-5d5df78de28dcf414e53689ca9a24284
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Brothers Union vs Arambagh KS" tvg-logo="https://media2.16m50.tv/media/club/1016.webp" group-title="truct-tiep live",LIVE Brothers Union vs Arambagh KS [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -51,3 +47,7 @@ https://live.hztx2020.com/live/o07dni5lv0jsmkn_af60026a9ee41ed3766db89f4d62580d_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360618_d6b9fdad918f7e16594a917508fa9f1b_autoChange.m3u8?auth_key=1796477380-0-0-675bf5800e6c159d64fcbbca0241bcae
+#EXTINF:-1 tvg-id="" tvg-name="Sagaing United vs Hantharwady United" tvg-logo="https://media2.16m50.tv/media/club/23055.webp" group-title="truct-tiep live",Sagaing United vs Hantharwady United [16:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14360619_95f5d8c83e2b36037b0d1e277087e9ec_autoChange.m3u8?auth_key=1796477511-0-0-f838194aa7a5203355d73e66af35913a
