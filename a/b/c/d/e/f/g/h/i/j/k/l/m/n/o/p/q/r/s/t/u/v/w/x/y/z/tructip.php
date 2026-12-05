@@ -1,12 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Polissya Zhytomyr vs FK Epitsentr Dunayivtsi" tvg-logo="https://media2.16m50.tv/media/club/6934.webp" group-title="truct-tiep live",LIVE Polissya Zhytomyr vs FK Epitsentr Dunayivtsi [119']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Beijing Konggu vs Beijing Shougang" tvg-logo="https://media2.16m50.tv/media/club/14911.webp" group-title="truct-tiep live",LIVE Beijing Konggu vs Beijing Shougang [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14126560_581678b381c8ef2747cf57b9923bbdbc_autoChange.m3u8?auth_key=1796488166-0-0-8025fabeea226d256475fe15b88c8039
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Changsha Team vs Xiangtan Team" tvg-logo="https://media2.16m50.tv/media/club/20128.webp" group-title="truct-tiep live",LIVE Changsha Team vs Xiangtan Team [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/wv78xi1ddv2bokr_74370693139c904165c37b4afe1b7273_autoChange.m3u8?auth_key=1796491768-0-0-3b1a35a90a60dc50188eb40cbd562b41
+https://live.hztx2020.com/live/14472855_62e52660e47e7a08bfa0487bfdf35c57_autoChange.m3u8?auth_key=1796493164-0-0-f95e5e9e92ec7acee620325ef775cc45
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Proleter 023 vs Bor 1919" tvg-logo="https://media2.16m50.tv/media/club/22363.webp" group-title="truct-tiep live",LIVE Proleter 023 vs Bor 1919 [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -15,7 +11,7 @@ https://live.hztx2020.com/live/14214321_faaa484bfadc51378c4636aa04256537_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14241043_1541140b6f89b6530d902959db12ef20_autoChange.m3u8?auth_key=1796491770-0-0-f767bb9f21d2185eab7018106b672b5c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Torino U20 vs Inter Milan U20" tvg-logo="https://media2.16m50.tv/media/club/7409.webp" group-title="truct-tiep live",LIVE Torino U20 vs Inter Milan U20 [65']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Torino U20 vs Inter Milan U20" tvg-logo="https://media2.16m50.tv/media/club/7409.webp" group-title="truct-tiep live",LIVE Torino U20 vs Inter Milan U20 [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/vrqwni4j2l2s4qn_e4a674e9554c26a6ae54831d6b46d118_autoChange.m3u8?auth_key=1796491784-0-0-1adfbe62e86f43954251fe49b0199faf
@@ -23,14 +19,6 @@ https://live.hztx2020.com/live/vrqwni4j2l2s4qn_e4a674e9554c26a6ae54831d6b46d118_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14176704_c32ff610182773bbeff10fb67c201364_autoChange.m3u8?auth_key=1796491785-0-0-1e569c653b53bf549a519706bb4c82f6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hillerod Fodbold vs Herfolge Boldklub Koge" tvg-logo="https://media2.16m50.tv/media/club/3152.webp" group-title="truct-tiep live",LIVE Hillerod Fodbold vs Herfolge Boldklub Koge [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13995289_9665790288d25e92eb3562f444ea515f_autoChange.m3u8?auth_key=1796491785-0-0-f089f0c19bba9083e4b650d6f2a3f425
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Java United F.C. vs PSIM Yogyakarta" tvg-logo="https://media2.16m50.tv/media/club/24414.webp" group-title="truct-tiep live",LIVE Java United F.C. vs PSIM Yogyakarta [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14302253_1e4a1cb2d3570fd376140fa043626e0c_autoChange.m3u8?auth_key=1796491786-0-0-930c2266b67aaf1277eeee49fb6a270e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Al Fayha vs Al Fateh" tvg-logo="https://media2.16m50.tv/media/club/4939.webp" group-title="truct-tiep live",LIVE Al Fayha vs Al Fateh [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -55,3 +43,15 @@ https://live1.hztx2020.com/live/14069189_576ed18dca047c359f3c0588b6621c06_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14069184_0b1c72a92d2b11b5c836914ba66a5ca3_autoChange.m3u8?auth_key=1796491843-0-0-c1ac07d8ea4b6debed6e4dd053f9f5e6
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Hatta vs Ittihad Kalba FC" tvg-logo="https://media2.16m50.tv/media/club/4785.webp" group-title="truct-tiep live",LIVE Hatta vs Ittihad Kalba FC [67']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14517096_ec64e5966e9af8a009dc2fcbb30fc132_autoChange.m3u8?auth_key=1796491862-0-0-f65648030e6a85ad0bb6ff27a3161630
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Selangor FC vs DPMM FC" tvg-logo="https://media2.16m50.tv/media/club/6413.webp" group-title="truct-tiep live",LIVE Selangor FC vs DPMM FC [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14207970_f52e93e468c5879c2426bddc630c774e_autoChange.m3u8?auth_key=1796491885-0-0-3c318a2beb51fd23065238590b4ed8a3
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Arsenal Tula vs FC Ufa" tvg-logo="https://media2.16m50.tv/media/club/795.webp" group-title="truct-tiep live",LIVE Arsenal Tula vs FC Ufa [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/72578486_4a356477bf3bd587e225a228d5a615e0_autoChange.m3u8?auth_key=1796493463-0-0-c69d5eadc0761fccd6a84b3c22924d9b
