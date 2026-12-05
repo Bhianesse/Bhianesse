@@ -46,7 +46,7 @@ https://live.hztx2020.com/live/14512659_63b1725668996650e0081b029502d66f_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mahasarakham SBT FC vs BEC Tero Sasana" tvg-logo="https://media2.16m50.tv/media/club/5808.webp" group-title="truct-tiep live",LIVE Mahasarakham SBT FC vs BEC Tero Sasana [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14241044_82bb862d85a47ae8bfaf26675074af0a_autoChange.m3u8?auth_key=1796489623-0-0-4711e93d5d80f118c3b0fe1045f0ea74
+https://live1.hztx2020.com/live/14241044_82bb862d85a47ae8bfaf26675074af0a_autoChange.m3u8?auth_key=1796489740-0-0-1f9c4597f9af951bf1dd26a9c98c3d2c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Zigong Team vs Mianyang Team" tvg-logo="https://media2.16m50.tv/media/club/8754.webp" group-title="truct-tiep live",LIVE Zigong Team vs Mianyang Team [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
