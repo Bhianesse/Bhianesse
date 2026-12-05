@@ -15,7 +15,7 @@ https://live.hztx2020.com/live/14360826_acc2a9c84407daef2064c99b337c1c3c_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13490463_50d32601e5c1cfa9560900f98741531a_autoChange.m3u8?auth_key=1796484586-0-0-6c0b7b8e4c01a785f5a23662b6ee6087
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Kutaisi vs Dinamo Batumi" tvg-logo="https://media2.16m50.tv/media/club/4085.webp" group-title="truct-tiep live",LIVE Torpedo Kutaisi vs Dinamo Batumi [65']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Kutaisi vs Dinamo Batumi" tvg-logo="https://media2.16m50.tv/media/club/4085.webp" group-title="truct-tiep live",LIVE Torpedo Kutaisi vs Dinamo Batumi [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13490464_06f0b87ec0527dfb41495249e45f884a_autoChange.m3u8?auth_key=1796484585-0-0-fd985b99488513ef7b60bb81427c32bc
@@ -39,7 +39,7 @@ https://live1.hztx2020.com/live/14115401_f2adc51ac962be364dc9f24503914939_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14215780_753abc565ce375fa4c6b5127cc92d4ee_autoChange.m3u8?auth_key=1796484586-0-0-46956cae6a4b198184cfb2c368cad97a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Xuan Thien Phu Tho vs Huda Hue" tvg-logo="https://media2.16m50.tv/media/club/1030.webp" group-title="truct-tiep live",LIVE Xuan Thien Phu Tho vs Huda Hue [-2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Xuan Thien Phu Tho vs Huda Hue" tvg-logo="https://media2.16m50.tv/media/club/1030.webp" group-title="truct-tiep live",LIVE Xuan Thien Phu Tho vs Huda Hue [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360461_9a2718b4a394a1a868b94f1074928ccd_autoChange.m3u8?auth_key=1796484582-0-0-b6475cb8f4d41ee28521c756685b5a1c
@@ -47,23 +47,23 @@ https://live.hztx2020.com/live/14360461_9a2718b4a394a1a868b94f1074928ccd_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/74515576_46d026c53946b3cf69373f70beb7066e_autoChange.m3u8?auth_key=1796484586-0-0-81f10a3ea93826f94903ebc9dd5e42fd
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jiangjin Yunchen New Energy vs Yongchuan" tvg-logo="https://media2.16m50.tv/media/club/24710.webp" group-title="truct-tiep live",LIVE Jiangjin Yunchen New Energy vs Yongchuan [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Jiangjin Yunchen New Energy vs Yongchuan" tvg-logo="https://media2.16m50.tv/media/club/24710.webp" group-title="truct-tiep live",LIVE Jiangjin Yunchen New Energy vs Yongchuan [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/9gklzi5y3d1fm7x_4b1ed64590c33cf33527b65ce5ad6c7c_autoChange.m3u8?auth_key=1796484585-0-0-a9460612159888098d4ff2e078afe34a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chanthaburi FC vs Muang Loei United" tvg-logo="https://media2.16m50.tv/media/club/2983.webp" group-title="truct-tiep live",LIVE Chanthaburi FC vs Muang Loei United [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Chanthaburi FC vs Muang Loei United" tvg-logo="https://media2.16m50.tv/media/club/2983.webp" group-title="truct-tiep live",LIVE Chanthaburi FC vs Muang Loei United [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14241045_42f21b3292e6fdb3df42301ee5439500_autoChange.m3u8?auth_key=1796484581-0-0-075cdcd8ddf06e18748f683e6c74fc4a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE CD Tondela vs Penafiel" tvg-logo="https://media2.16m50.tv/media/club/7560.webp" group-title="truct-tiep live",LIVE CD Tondela vs Penafiel [2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE CD Tondela vs Penafiel" tvg-logo="https://media2.16m50.tv/media/club/7560.webp" group-title="truct-tiep live",LIVE CD Tondela vs Penafiel [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14103243_3856624769653cc8c73f7f83c7dfc76e_autoChange.m3u8?auth_key=1796484587-0-0-eff1f0bc736e0b1c72b4ba28094f64aa
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Porto B vs Academica Coimbra" tvg-logo="https://media2.16m50.tv/media/club/6872.webp" group-title="truct-tiep live",LIVE Porto B vs Academica Coimbra [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Porto B vs Academica Coimbra" tvg-logo="https://media2.16m50.tv/media/club/6872.webp" group-title="truct-tiep live",LIVE Porto B vs Academica Coimbra [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14103245_7500bfab8cb14b564ae5b663fe2b40b1_autoChange.m3u8?auth_key=1796484587-0-0-79bcdf33367b867ba129fb7f6b0a2fd3
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Azerbaijan Women vs Saudi Arabia Women" tvg-logo="https://media2.16m50.tv/media/club/3449.webp" group-title="truct-tiep live",LIVE Azerbaijan Women vs Saudi Arabia Women [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Azerbaijan Women vs Saudi Arabia Women" tvg-logo="https://media2.16m50.tv/media/club/3449.webp" group-title="truct-tiep live",LIVE Azerbaijan Women vs Saudi Arabia Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14730764_2e0c54b5adca28685cd04c6a4f7722cd_autoChange.m3u8?auth_key=1796484587-0-0-1d85d90d65aee6e9f3386b7d5240fed5
@@ -75,7 +75,7 @@ https://live.hztx2020.com/live/14183853_3197df201d447f5e20da38d5ceb08682_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14360827_8931164bb0ac04b96917ccd1cb17b812_autoChange.m3u8?auth_key=1796484582-0-0-c3a91b16c5938c3d7fea6012f48174e4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE LNZ Cherkasy vs Kolos Kovalivka" tvg-logo="https://media2.16m50.tv/media/club/19.webp" group-title="truct-tiep live",LIVE LNZ Cherkasy vs Kolos Kovalivka [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE LNZ Cherkasy vs Kolos Kovalivka" tvg-logo="https://media2.16m50.tv/media/club/19.webp" group-title="truct-tiep live",LIVE LNZ Cherkasy vs Kolos Kovalivka [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14126553_aa11bfc73667735714131c91defbd7b1_autoChange.m3u8?auth_key=1796484587-0-0-82cbc38770fcb2bfc6dbf9453a0d1497
