@@ -15,6 +15,30 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ijswacg8py/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f95111eaa5993df8d06f9233c5cca713:044515d481867b0646504048288cc8f8
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ijswacg8py/out/v1/13abaf2de29e486eb0b5fd9bb70075fb/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | SVNS: Cape Town Day 1 [HD] | 05-12-2026 15:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | SVNS: Cape Town Day 1 [HD] | 05-12-2026 15:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f95111eaa5993df8d06f9233c5cca713:044515d481867b0646504048288cc8f8
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ijswacg8py/out/v1/13abaf2de29e486eb0b5fd9bb70075fb/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | SVNS: Cape Town Day 1 | 05-12-2026 15:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | SVNS: Cape Town Day 1 | 05-12-2026 15:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f95111eaa5993df8d06f9233c5cca713:044515d481867b0646504048288cc8f8
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ijswacg8py/out/v1/13abaf2de29e486eb0b5fd9bb70075fb/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | SVNS: Cape Town Day 1 | 05-12-2026 15:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | SVNS: Cape Town Day 1 | 05-12-2026 15:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f95111eaa5993df8d06f9233c5cca713:044515d481867b0646504048288cc8f8
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ijswacg8py/out/v1/13abaf2de29e486eb0b5fd9bb70075fb/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Western Sydney Wanderers FC vs Perth Glory FC [HD] | 05-12-2026 15:40 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Western Sydney Wanderers FC vs Perth Glory FC [HD] | 05-12-2026 15:40 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
