@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Fiorentina U20 vs Cagliari U20" tvg-logo="https://media2.16m50.tv/media/club/115.webp" group-title="truct-tiep live",LIVE Fiorentina U20 vs Cagliari U20 [70']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14235986_209a4ff3333906c37c29ee5ed7a24f49_autoChange.m3u8?auth_key=1796484586-0-0-5b46dfd18fb46d57e9d9f57f13dcc957
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Van Hien University vs Dong Tam Long An" tvg-logo="https://media2.16m50.tv/media/club/2297.webp" group-title="truct-tiep live",LIVE Van Hien University vs Dong Tam Long An [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -27,11 +23,11 @@ https://live1.hztx2020.com/live/13490464_06f0b87ec0527dfb41495249e45f884a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13490462_cee244378bcf0a9cd7338cfc1357653c_autoChange.m3u8?auth_key=1796484585-0-0-9e238d752bd1ce8b57bf2b2a87a85368
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Konyaspor vs Gaziantep Futbol Kulübü" tvg-logo="https://media2.16m50.tv/media/club/831.webp" group-title="truct-tiep live",LIVE Konyaspor vs Gaziantep Futbol Kulübü [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Konyaspor vs Gaziantep Futbol Kulübü" tvg-logo="https://media2.16m50.tv/media/club/831.webp" group-title="truct-tiep live",LIVE Konyaspor vs Gaziantep Futbol Kulübü [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14143382_52ff9fe0c60392b153e14aa6e2d35f23_autoChange.m3u8?auth_key=1796484585-0-0-06b1a46271030fdf3725a490a0847900
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Vihren Sandanski vs FC Hebar Pazardzhik" tvg-logo="https://media2.16m50.tv/media/club/2502.webp" group-title="truct-tiep live",LIVE Vihren Sandanski vs FC Hebar Pazardzhik [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Vihren Sandanski vs FC Hebar Pazardzhik" tvg-logo="https://media2.16m50.tv/media/club/2502.webp" group-title="truct-tiep live",LIVE Vihren Sandanski vs FC Hebar Pazardzhik [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14126136_c847d8470f323db643b81541abc29cbe_autoChange.m3u8?auth_key=1796484585-0-0-f47f24246262232ac0bce5dd3097d2c5
@@ -39,7 +35,7 @@ https://live.hztx2020.com/live/14126136_c847d8470f323db643b81541abc29cbe_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14115401_f2adc51ac962be364dc9f24503914939_autoChange.m3u8?auth_key=1796484585-0-0-53d36901f32dc065ffb8e6436bc7cdc1
-#EXTINF:-1 tvg-id="" tvg-name="LIVE İmişli FK vs FK Gilan Gabala" tvg-logo="https://media2.16m50.tv/media/club/5861.webp" group-title="truct-tiep live",LIVE İmişli FK vs FK Gilan Gabala [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE İmişli FK vs FK Gilan Gabala" tvg-logo="https://media2.16m50.tv/media/club/5861.webp" group-title="truct-tiep live",LIVE İmişli FK vs FK Gilan Gabala [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14215780_753abc565ce375fa4c6b5127cc92d4ee_autoChange.m3u8?auth_key=1796484586-0-0-46956cae6a4b198184cfb2c368cad97a
@@ -71,10 +67,6 @@ https://live1.hztx2020.com/live/14103245_7500bfab8cb14b564ae5b663fe2b40b1_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14730764_2e0c54b5adca28685cd04c6a4f7722cd_autoChange.m3u8?auth_key=1796484587-0-0-1d85d90d65aee6e9f3386b7d5240fed5
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Polissya Zhytomyr vs FK Epitsentr Dunayivtsi" tvg-logo="https://media2.16m50.tv/media/club/6934.webp" group-title="truct-tiep live",LIVE Polissya Zhytomyr vs FK Epitsentr Dunayivtsi [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14126560_581678b381c8ef2747cf57b9923bbdbc_autoChange.m3u8?auth_key=1796484587-0-0-1e13c540f2995baf5e7ae3b232429479
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Chonburi FC vs Rasisalai United" tvg-logo="https://media2.16m50.tv/media/club/5948.webp" group-title="truct-tiep live",LIVE Chonburi FC vs Rasisalai United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -87,7 +79,3 @@ https://live2.hztx2020.com/live/14360827_8931164bb0ac04b96917ccd1cb17b812_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14126553_aa11bfc73667735714131c91defbd7b1_autoChange.m3u8?auth_key=1796484587-0-0-82cbc38770fcb2bfc6dbf9453a0d1497
-#EXTINF:-1 tvg-id="" tvg-name="FC Goa vs Mumbai City FC" tvg-logo="https://media2.16m50.tv/media/club/724.webp" group-title="truct-tiep live",FC Goa vs Mumbai City FC [18:30 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14512659_63b1725668996650e0081b029502d66f_autoChange.m3u8?auth_key=1796484655-0-0-bc8acb48de19b4ca5d4a903b6f3e9477
