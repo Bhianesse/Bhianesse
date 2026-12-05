@@ -27,14 +27,18 @@ https://live2.hztx2020.com/live/14470610_52fa3080075fdf4429f1549f36ee426f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/oj7x9im16l8t47g_2566e4ffc6c0ae2d76739f0127f16012_autoChange.m3u8?auth_key=1796477371-0-0-d94a99d1f6f19c32171763aae19afb59
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FarDU vs Olympic MobiUz" tvg-logo="https://media2.16m50.tv/media/club/14092.webp" group-title="truct-tiep live",LIVE FarDU vs Olympic MobiUz [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/77363836_e858c92cc1248d10a88b3a89a3c75614_autoChange.m3u8?auth_key=1796477370-0-0-3d9a5b8dc8287c4fe2afb8f22684e426
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Western Sydney Wanderers FC vs Perth Glory" tvg-logo="https://media2.16m50.tv/media/club/24310.webp" group-title="truct-tiep live",LIVE Western Sydney Wanderers FC vs Perth Glory [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14170360_cfa0215182a25b7f468e6682771dcf53_autoChange.m3u8?auth_key=1796477382-0-0-cb3bfb88b349b517d7308ee6fe1189d6
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sabah FC vs Melaka FC" tvg-logo="https://media2.16m50.tv/media/club/6.webp" group-title="truct-tiep live",LIVE Sabah FC vs Melaka FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Penang FC vs Star City Football Club" tvg-logo="https://media2.16m50.tv/media/club/3671.webp" group-title="truct-tiep live",LIVE Penang FC vs Star City Football Club [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14207969_80e7cc7bd78e989cc0c24fc2db0cd313_autoChange.m3u8?auth_key=1796477382-0-0-26b6b7285fc2da3063e82fe055b7ceb0
+https://live.hztx2020.com/live/14207968_b6e3f39f359b17a60e5a3152951a1af5_autoChange.m3u8?auth_key=1796477382-0-0-042f8aeb0f86f5d549f56d7651a2fda1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk Youth vs Kryvbas U21" tvg-logo="https://media2.16m50.tv/media/club/22269.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk Youth vs Kryvbas U21 [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -46,4 +50,4 @@ https://live.hztx2020.com/live/14360618_d6b9fdad918f7e16594a917508fa9f1b_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sagaing United vs Hantharwady United" tvg-logo="https://media2.16m50.tv/media/club/23055.webp" group-title="truct-tiep live",LIVE Sagaing United vs Hantharwady United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360619_95f5d8c83e2b36037b0d1e277087e9ec_autoChange.m3u8?auth_key=1796477868-0-0-36aa77a5632841bcea4b2da71e4e0a57
+https://live.hztx2020.com/live/14360619_95f5d8c83e2b36037b0d1e277087e9ec_autoChange.m3u8?auth_key=1796477972-0-0-a4e50893e0ac80af76325195e31fbc7a
