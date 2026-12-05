@@ -11,6 +11,10 @@ https://live.hztx2020.com/live/14058558_902632ad0f79efcd4883b32a19cd47a4_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/72578478_45ade999b0f71006ee2f2ba38ee9ce43_autoChange.m3u8?auth_key=1796495498-0-0-17d3eab4ffbb40fc4e22cd0ed899e890
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FK Spartak Subotica vs Jedinstvo UB" tvg-logo="https://media2.16m50.tv/media/club/6625.webp" group-title="truct-tiep live",LIVE FK Spartak Subotica vs Jedinstvo UB [67']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14214316_d340249ef89f09cfa098fc78592c2dd4_autoChange.m3u8?auth_key=1796498489-0-0-1ce0bd1bfcf0adfaf4cfef199d12d0b6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Modena vs Arezzo" tvg-logo="https://media2.16m50.tv/media/club/4910.webp" group-title="truct-tiep live",LIVE Modena vs Arezzo [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
