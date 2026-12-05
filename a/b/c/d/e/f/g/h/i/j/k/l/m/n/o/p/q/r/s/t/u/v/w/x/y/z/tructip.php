@@ -51,3 +51,15 @@ https://live.hztx2020.com/live/2440020_64be36450b50a295feb7da53270f0132_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360826_acc2a9c84407daef2064c99b337c1c3c_autoChange.m3u8?auth_key=1796480993-0-0-c20941a6d577892b222589e66783295e
+#EXTINF:-1 tvg-id="" tvg-name="Konyaspor vs Gaziantep Futbol Kulübü" tvg-logo="https://media2.16m50.tv/media/club/831.webp" group-title="truct-tiep live",Konyaspor vs Gaziantep Futbol Kulübü [17:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14143382_52ff9fe0c60392b153e14aa6e2d35f23_autoChange.m3u8?auth_key=1796481102-0-0-9367a6d63936ab7ebce133db910ba891
+#EXTINF:-1 tvg-id="" tvg-name="Vihren Sandanski vs FC Hebar Pazardzhik" tvg-logo="https://media2.16m50.tv/media/club/2502.webp" group-title="truct-tiep live",Vihren Sandanski vs FC Hebar Pazardzhik [17:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14126136_c847d8470f323db643b81541abc29cbe_autoChange.m3u8?auth_key=1796481102-0-0-c885afefc1b573e381ba010fb18a4b01
+#EXTINF:-1 tvg-id="" tvg-name="İmişli FK vs FK Gilan Gabala" tvg-logo="https://media2.16m50.tv/media/club/5861.webp" group-title="truct-tiep live",İmişli FK vs FK Gilan Gabala [17:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14215780_753abc565ce375fa4c6b5127cc92d4ee_autoChange.m3u8?auth_key=1796481102-0-0-b565d3a038d3b34f0add5584b51ece52
