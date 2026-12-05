@@ -39,10 +39,18 @@ https://live.hztx2020.com/live/14360458_f40c40536142df7b8eb07c1067ae44ec_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14470612_8f87d495b900b206781af0dcc6134ccc_autoChange.m3u8?auth_key=1796474508-0-0-2a3f53ff9933544f6870fb9afcb004d3
+#EXTINF:-1 tvg-id="" tvg-name="LIVE PSN Ngada vs Perseden Denpasar" tvg-logo="https://media2.16m50.tv/media/club/17649.webp" group-title="truct-tiep live",LIVE PSN Ngada vs Perseden Denpasar [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/77321064_cc8d39f38cae2d1cfa97ac463814bb45_autoChange.m3u8?auth_key=1796474508-0-0-82b55b0f39e67de29c73932c5cd80349
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Abahani Limited Dhaka vs Bashundhara Kings" tvg-logo="https://media2.16m50.tv/media/club/1017.webp" group-title="truct-tiep live",LIVE Abahani Limited Dhaka vs Bashundhara Kings [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14470608_92058bf215c153fb221beed0d8ea9b42_autoChange.m3u8?auth_key=1796474379-0-0-fdd56c59cfb9467a69fe9714dc31baa7
+https://live3.hztx2020.com/live/14470608_92058bf215c153fb221beed0d8ea9b42_autoChange.m3u8?auth_key=1796474508-0-0-16b720f7f716c217ece60f145557a1cd
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan Sepakbola Indonesia Jepara vs Arema FC" tvg-logo="https://media2.16m50.tv/media/club/763.webp" group-title="truct-tiep live",LIVE Persatuan Sepakbola Indonesia Jepara vs Arema FC [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14302256_b27b6752ee237a9508574d1ac3b4a9cd_autoChange.m3u8?auth_key=1796474507-0-0-015ebfccac7451618fb55085bc7e043d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fortis FC vs Dhaka Wanderers" tvg-logo="https://media2.16m50.tv/media/club/2245.webp" group-title="truct-tiep live",LIVE Fortis FC vs Dhaka Wanderers [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
