@@ -223,6 +223,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Kaiserslautern vs SpVgg Greuther Furth [Deutsch] [HD] | 05-12-2026 19:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Kaiserslautern vs SpVgg Greuther Furth [Deutsch] [HD] | 05-12-2026 19:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Kaiserslautern vs SpVgg Greuther Furth [HD] | 05-12-2026 19:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Kaiserslautern vs SpVgg Greuther Furth [HD] | 05-12-2026 19:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
