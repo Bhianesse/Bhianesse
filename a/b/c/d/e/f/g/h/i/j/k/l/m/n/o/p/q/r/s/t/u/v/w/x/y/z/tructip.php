@@ -31,6 +31,10 @@ https://live.hztx2020.com/live/14517096_ec64e5966e9af8a009dc2fcbb30fc132_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14207970_f52e93e468c5879c2426bddc630c774e_autoChange.m3u8?auth_key=1796491885-0-0-3c318a2beb51fd23065238590b4ed8a3
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Arsenal Tula vs FC Ufa" tvg-logo="https://media2.16m50.tv/media/club/795.webp" group-title="truct-tiep live",LIVE Arsenal Tula vs FC Ufa [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/72578486_4a356477bf3bd587e225a228d5a615e0_autoChange.m3u8?auth_key=1796494059-0-0-af40bcf82ce28e7a0917e59a2f03a052
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Real Sociedad B vs CD Leganes" tvg-logo="https://media2.16m50.tv/media/club/4339.webp" group-title="truct-tiep live",LIVE Real Sociedad B vs CD Leganes [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
