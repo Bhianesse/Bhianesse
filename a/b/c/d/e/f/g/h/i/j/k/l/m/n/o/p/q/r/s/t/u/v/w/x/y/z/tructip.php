@@ -10,19 +10,19 @@ https://live.hztx2020.com/live/14748995_dcb3f6dd48205f304b4ba3bcfff8355e_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Iwate Grulla Morioka vs Briobecca Urayasu" tvg-logo="https://media2.16m50.tv/media/club/10626.webp" group-title="truct-tiep live",LIVE Iwate Grulla Morioka vs Briobecca Urayasu [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14239387_6584531f7d9f7bc33283d7fd35996282_autoChange.m3u8?auth_key=1796461783-0-0-03afa8adc76f354082ffe93571d1d7c2
+https://live.hztx2020.com/live/14239387_6584531f7d9f7bc33283d7fd35996282_autoChange.m3u8?auth_key=1796461905-0-0-9c92f87629cee66c205dd836b4ba0c80
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Gifu vs Reilac Shiga FC" tvg-logo="https://media2.16m50.tv/media/club/5426.webp" group-title="truct-tiep live",LIVE FC Gifu vs Reilac Shiga FC [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14247086_277bf84983db23a1c7477ccb3d20a86a_autoChange.m3u8?auth_key=1796461782-0-0-40a9301dadd8fe0ab05686a4bd1fe528
+https://live2.hztx2020.com/live/14247086_277bf84983db23a1c7477ccb3d20a86a_autoChange.m3u8?auth_key=1796461906-0-0-a04eef13ca40b228f837b909fe5c0c03
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Jeju SK FC vs Bucheon FC 1995" tvg-logo="https://media2.16m50.tv/media/club/5483.webp" group-title="truct-tiep live",LIVE Jeju SK FC vs Bucheon FC 1995 [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14624254_873c8e6a8988f7fd8f8605d981f1b74b_autoChange.m3u8?auth_key=1796461784-0-0-32243012d6a496169a982cc86ad21a92
+https://live.hztx2020.com/live/14624254_873c8e6a8988f7fd8f8605d981f1b74b_autoChange.m3u8?auth_key=1796461905-0-0-8f24f9080e18fcf5ae0d1714a1c685a1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hokkaido Consadole Sapporo vs Albirex Niigata" tvg-logo="https://media2.16m50.tv/media/club/1987.webp" group-title="truct-tiep live",LIVE Hokkaido Consadole Sapporo vs Albirex Niigata [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14067948_f3bbc866d498528f43140dd42b3386b4_autoChange.m3u8?auth_key=1796461781-0-0-9fde842966e1a3c4be4e90df33f29932
+https://live1.hztx2020.com/live/14067948_f3bbc866d498528f43140dd42b3386b4_autoChange.m3u8?auth_key=1796461906-0-0-b4a0ee2ff9a1613ed8500eb4dbcf9e7e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE SC Sagamihara vs Thespa Kusatsu Gunma" tvg-logo="https://media2.16m50.tv/media/club/5390.webp" group-title="truct-tiep live",LIVE SC Sagamihara vs Thespa Kusatsu Gunma [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
