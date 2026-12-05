@@ -3,7 +3,7 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360459_8f93aba94079c4f50a909d37e0326c26_autoChange.m3u8?auth_key=1796484587-0-0-0cc3b8888a4fa279d64d3bfa7b4b008f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Slutsksakhar Slutsk vs Arsenal Dzerzhinsk" tvg-logo="https://media2.16m50.tv/media/club/3269.webp" group-title="truct-tiep live",LIVE Slutsksakhar Slutsk vs Arsenal Dzerzhinsk [63']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Slutsksakhar Slutsk vs Arsenal Dzerzhinsk" tvg-logo="https://media2.16m50.tv/media/club/3269.webp" group-title="truct-tiep live",LIVE Slutsksakhar Slutsk vs Arsenal Dzerzhinsk [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/2440020_64be36450b50a295feb7da53270f0132_autoChange.m3u8?auth_key=1796484586-0-0-cb6b43a54fffe25415264742533a8a1c
@@ -11,15 +11,15 @@ https://live.hztx2020.com/live/2440020_64be36450b50a295feb7da53270f0132_autoChan
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360826_acc2a9c84407daef2064c99b337c1c3c_autoChange.m3u8?auth_key=1796484587-0-0-65ab7e8732d6187dd708ea1f795f5cd0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Iberia 1999 Tbilisi vs FC Metalurgi Rustavi" tvg-logo="https://media2.16m50.tv/media/club/1300.webp" group-title="truct-tiep live",LIVE FC Iberia 1999 Tbilisi vs FC Metalurgi Rustavi [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Iberia 1999 Tbilisi vs FC Metalurgi Rustavi" tvg-logo="https://media2.16m50.tv/media/club/1300.webp" group-title="truct-tiep live",LIVE FC Iberia 1999 Tbilisi vs FC Metalurgi Rustavi [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/13490463_50d32601e5c1cfa9560900f98741531a_autoChange.m3u8?auth_key=1796484586-0-0-6c0b7b8e4c01a785f5a23662b6ee6087
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Kutaisi vs Dinamo Batumi" tvg-logo="https://media2.16m50.tv/media/club/4085.webp" group-title="truct-tiep live",LIVE Torpedo Kutaisi vs Dinamo Batumi [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Kutaisi vs Dinamo Batumi" tvg-logo="https://media2.16m50.tv/media/club/4085.webp" group-title="truct-tiep live",LIVE Torpedo Kutaisi vs Dinamo Batumi [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13490464_06f0b87ec0527dfb41495249e45f884a_autoChange.m3u8?auth_key=1796484585-0-0-fd985b99488513ef7b60bb81427c32bc
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Tbilisi vs FC Samgurali Tskhaltubo" tvg-logo="https://media2.16m50.tv/media/club/3764.webp" group-title="truct-tiep live",LIVE Dinamo Tbilisi vs FC Samgurali Tskhaltubo [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Tbilisi vs FC Samgurali Tskhaltubo" tvg-logo="https://media2.16m50.tv/media/club/3764.webp" group-title="truct-tiep live",LIVE Dinamo Tbilisi vs FC Samgurali Tskhaltubo [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13490462_cee244378bcf0a9cd7338cfc1357653c_autoChange.m3u8?auth_key=1796484585-0-0-9e238d752bd1ce8b57bf2b2a87a85368
@@ -31,7 +31,7 @@ https://live.hztx2020.com/live/14143382_52ff9fe0c60392b153e14aa6e2d35f23_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14126136_c847d8470f323db643b81541abc29cbe_autoChange.m3u8?auth_key=1796484585-0-0-f47f24246262232ac0bce5dd3097d2c5
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Alashkert Yerevan vs Urartu" tvg-logo="https://media2.16m50.tv/media/club/21989.webp" group-title="truct-tiep live",LIVE Alashkert Yerevan vs Urartu [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Alashkert Yerevan vs Urartu" tvg-logo="https://media2.16m50.tv/media/club/21989.webp" group-title="truct-tiep live",LIVE Alashkert Yerevan vs Urartu [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14115401_f2adc51ac962be364dc9f24503914939_autoChange.m3u8?auth_key=1796484585-0-0-53d36901f32dc065ffb8e6436bc7cdc1
@@ -51,7 +51,7 @@ https://live.hztx2020.com/live/74515576_46d026c53946b3cf69373f70beb7066e_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/9gklzi5y3d1fm7x_4b1ed64590c33cf33527b65ce5ad6c7c_autoChange.m3u8?auth_key=1796484585-0-0-a9460612159888098d4ff2e078afe34a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chanthaburi FC vs Muang Loei United" tvg-logo="https://media2.16m50.tv/media/club/2983.webp" group-title="truct-tiep live",LIVE Chanthaburi FC vs Muang Loei United [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Chanthaburi FC vs Muang Loei United" tvg-logo="https://media2.16m50.tv/media/club/2983.webp" group-title="truct-tiep live",LIVE Chanthaburi FC vs Muang Loei United [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14241045_42f21b3292e6fdb3df42301ee5439500_autoChange.m3u8?auth_key=1796484581-0-0-075cdcd8ddf06e18748f683e6c74fc4a
