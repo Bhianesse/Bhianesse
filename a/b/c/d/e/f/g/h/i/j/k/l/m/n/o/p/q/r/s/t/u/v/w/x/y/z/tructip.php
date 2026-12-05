@@ -3,6 +3,10 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360459_8f93aba94079c4f50a909d37e0326c26_autoChange.m3u8?auth_key=1796484587-0-0-0cc3b8888a4fa279d64d3bfa7b4b008f
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Slutsksakhar Slutsk vs Arsenal Dzerzhinsk" tvg-logo="https://media2.16m50.tv/media/club/3269.webp" group-title="truct-tiep live",LIVE Slutsksakhar Slutsk vs Arsenal Dzerzhinsk [64']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/2440020_64be36450b50a295feb7da53270f0132_autoChange.m3u8?auth_key=1796484586-0-0-cb6b43a54fffe25415264742533a8a1c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hoang Anh Gia Lai vs Truong Tuoi Dong Nai" tvg-logo="https://media2.16m50.tv/media/club/2474.webp" group-title="truct-tiep live",LIVE Hoang Anh Gia Lai vs Truong Tuoi Dong Nai [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
