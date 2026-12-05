@@ -23,30 +23,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Saint Mary's vs Oklahoma State [HD] | 06-12-2026 03:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Saint Mary's vs Oklahoma State [HD] | 06-12-2026 03:15 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3c62a06bcc548d4d1112737533ff9517:ec2ca3ea0988284caedfefaac38ba8df
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zdhqhaaqlu/out/v1/dc0caa44ec5d4cccaf8a2a94c5bd4bbc/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Saint Mary's vs Oklahoma State [HD] | 06-12-2026 03:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Saint Mary's vs Oklahoma State [HD] | 06-12-2026 03:15 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3c62a06bcc548d4d1112737533ff9517:ec2ca3ea0988284caedfefaac38ba8df
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zdhqhaaqlu/out/v1/dc0caa44ec5d4cccaf8a2a94c5bd4bbc/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Saint Mary's vs Oklahoma State | 06-12-2026 03:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Saint Mary's vs Oklahoma State | 06-12-2026 03:15 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3c62a06bcc548d4d1112737533ff9517:ec2ca3ea0988284caedfefaac38ba8df
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zdhqhaaqlu/out/v1/dc0caa44ec5d4cccaf8a2a94c5bd4bbc/cenc.mpd
 #EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Calgary Flames vs Washington Capitals [HD] | 06-12-2026 03:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Calgary Flames vs Washington Capitals [HD] | 06-12-2026 03:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -135,30 +111,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tpdofmrr84/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tpdofmrr84/out/v1/ad58961bd8fd48d2944e461c034b8914/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Xelaju vs Guastatoya [Español] [HD] | 06-12-2026 04:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Xelaju vs Guastatoya [Español] [HD] | 06-12-2026 04:00 WIB
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | 22 USC vs Oregon [HD] | 06-12-2026 04:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | 22 USC vs Oregon [HD] | 06-12-2026 04:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Xelaju vs Guastatoya [Español] [HD] | 06-12-2026 04:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Xelaju vs Guastatoya [Español] [HD] | 06-12-2026 04:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Xelaju vs Guastatoya [Español] | 06-12-2026 04:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Xelaju vs Guastatoya [Español] | 06-12-2026 04:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=a118488d72535aeb6e37a5f8d8385aa1:106fb592d59527199e573788abaf0386
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/765t4yddzv/765t4yddzv/cenc.mpd
 #EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | 22 USC vs Oregon [HD] | 06-12-2026 04:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | 22 USC vs Oregon [HD] | 06-12-2026 04:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -239,7 +199,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/0oozagzk1i/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=2c1f14213135d74059884269b4362ca4:d8673536b8a43af164b1c5258d39d4d2
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/0oozagzk1i/out/v1/685dc32b480340f1a715fad099c18ad2/cenc.mpd
-#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | 06-12-2026 06:00 WIB
+#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | 06-12-2026 06:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -256,14 +216,6 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/0oozagzk1i/out/v1
 #KODIPROP:inputstream.adaptive.license_key=2c1f14213135d74059884269b4362ca4:d8673536b8a43af164b1c5258d39d4d2
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/0oozagzk1i/out/v1/685dc32b480340f1a715fad099c18ad2/cenc.mpd
 #EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak | 06-12-2026 06:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=2c1f14213135d74059884269b4362ca4:d8673536b8a43af164b1c5258d39d4d2
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/0oozagzk1i/out/v1/685dc32b480340f1a715fad099c18ad2/cenc.mpd
-#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [Español] | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [Español] | 06-12-2026 06:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
