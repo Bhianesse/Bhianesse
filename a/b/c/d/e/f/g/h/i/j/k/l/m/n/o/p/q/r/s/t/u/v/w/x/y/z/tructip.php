@@ -10,4 +10,4 @@ https://live.hztx2020.com/live/14748995_dcb3f6dd48205f304b4ba3bcfff8355e_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Iwate Grulla Morioka vs Briobecca Urayasu" tvg-logo="https://media2.16m50.tv/media/club/10626.webp" group-title="truct-tiep live",LIVE Iwate Grulla Morioka vs Briobecca Urayasu [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14239387_6584531f7d9f7bc33283d7fd35996282_autoChange.m3u8?auth_key=1796460699-0-0-1a372976ffba10bc383d715968ce2fdf
+https://live.hztx2020.com/live/14239387_6584531f7d9f7bc33283d7fd35996282_autoChange.m3u8?auth_key=1796460830-0-0-80ce185c079882d00582b7c0c1da0198
