@@ -19,6 +19,10 @@ https://live1.hztx2020.com/live/14512658_59687267e262ff288c81fb2eb71461f5_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14127767_58911e4f98591510f5c2f67dcdf4fee4_autoChange.m3u8?auth_key=1796498980-0-0-6039ca7d16b529a492b1764926dcfcb0
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Mantova vs Ascoli" tvg-logo="https://media2.16m50.tv/media/club/362.webp" group-title="truct-tiep live",LIVE Mantova vs Ascoli [65']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14208391_fbfd8967a3db3a25d42bebf9f4f26a28_autoChange.m3u8?auth_key=1796498979-0-0-0cde43b89d6f8a0c8deaa70214e9bc7b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE NK Olimpija Ljubljana vs FC Koper" tvg-logo="https://media2.16m50.tv/media/club/322.webp" group-title="truct-tiep live",LIVE NK Olimpija Ljubljana vs FC Koper [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
