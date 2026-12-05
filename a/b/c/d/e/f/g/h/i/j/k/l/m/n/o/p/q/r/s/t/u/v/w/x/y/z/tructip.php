@@ -54,8 +54,8 @@ https://live.hztx2020.com/live/14360618_d6b9fdad918f7e16594a917508fa9f1b_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sagaing United vs Hantharwady United" tvg-logo="https://media2.16m50.tv/media/club/23055.webp" group-title="truct-tiep live",LIVE Sagaing United vs Hantharwady United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360619_95f5d8c83e2b36037b0d1e277087e9ec_autoChange.m3u8?auth_key=1796478711-0-0-9bb54cd5e36beb9452ebb327308b6537
+https://live.hztx2020.com/live/14360619_95f5d8c83e2b36037b0d1e277087e9ec_autoChange.m3u8?auth_key=1796478835-0-0-7d5694814d40ce493ccd39e0f7f520b9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fiorentina U20 vs Cagliari U20" tvg-logo="https://media2.16m50.tv/media/club/115.webp" group-title="truct-tiep live",LIVE Fiorentina U20 vs Cagliari U20 [6']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14235986_209a4ff3333906c37c29ee5ed7a24f49_autoChange.m3u8?auth_key=1796478711-0-0-117a0909a71b2808b456cdcc0f623309
+https://live.hztx2020.com/live/14235986_209a4ff3333906c37c29ee5ed7a24f49_autoChange.m3u8?auth_key=1796478835-0-0-8d026e83ff76f712b0a395b554d8847f
