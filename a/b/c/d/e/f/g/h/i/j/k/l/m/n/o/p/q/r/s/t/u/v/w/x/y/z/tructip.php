@@ -39,15 +39,15 @@ https://live.hztx2020.com/live/14170360_cfa0215182a25b7f468e6682771dcf53_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14207968_b6e3f39f359b17a60e5a3152951a1af5_autoChange.m3u8?auth_key=1796477382-0-0-042f8aeb0f86f5d549f56d7651a2fda1
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sabah FC vs Melaka FC" tvg-logo="https://media2.16m50.tv/media/club/6.webp" group-title="truct-tiep live",LIVE Sabah FC vs Melaka FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sabah FC vs Melaka FC" tvg-logo="https://media2.16m50.tv/media/club/6.webp" group-title="truct-tiep live",LIVE Sabah FC vs Melaka FC [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14207969_80e7cc7bd78e989cc0c24fc2db0cd313_autoChange.m3u8?auth_key=1796477382-0-0-26b6b7285fc2da3063e82fe055b7ceb0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk Youth vs Kryvbas U21" tvg-logo="https://media2.16m50.tv/media/club/22269.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk Youth vs Kryvbas U21 [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk Youth vs Kryvbas U21" tvg-logo="https://media2.16m50.tv/media/club/22269.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk Youth vs Kryvbas U21 [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/o07dni5lv0jsmkn_af60026a9ee41ed3766db89f4d62580d_autoChange.m3u8?auth_key=1796477380-0-0-f5ce1c02ade8df5d3c55665e4fabdd78
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Yangon United vs Thitsar Arman FC" tvg-logo="https://media2.16m50.tv/media/club/7592.webp" group-title="truct-tiep live",LIVE Yangon United vs Thitsar Arman FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Yangon United vs Thitsar Arman FC" tvg-logo="https://media2.16m50.tv/media/club/7592.webp" group-title="truct-tiep live",LIVE Yangon United vs Thitsar Arman FC [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360618_d6b9fdad918f7e16594a917508fa9f1b_autoChange.m3u8?auth_key=1796477380-0-0-675bf5800e6c159d64fcbbca0241bcae
