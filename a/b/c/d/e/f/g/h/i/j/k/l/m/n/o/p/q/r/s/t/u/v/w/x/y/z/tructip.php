@@ -11,10 +11,6 @@ https://live3.hztx2020.com/live/14470608_92058bf215c153fb221beed0d8ea9b42_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/oj7x9im16l8t47g_2566e4ffc6c0ae2d76739f0127f16012_autoChange.m3u8?auth_key=1796480980-0-0-f68eb21b2ed9c40d00800254bef67cc5
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Western Sydney Wanderers FC vs Perth Glory" tvg-logo="https://media2.16m50.tv/media/club/24310.webp" group-title="truct-tiep live",LIVE Western Sydney Wanderers FC vs Perth Glory [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14170360_cfa0215182a25b7f468e6682771dcf53_autoChange.m3u8?auth_key=1796480980-0-0-f99fe083c754748146e0437c694d5742
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Penang FC vs Star City Football Club" tvg-logo="https://media2.16m50.tv/media/club/3671.webp" group-title="truct-tiep live",LIVE Penang FC vs Star City Football Club [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -54,16 +50,16 @@ https://live.hztx2020.com/live/14360826_acc2a9c84407daef2064c99b337c1c3c_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="Konyaspor vs Gaziantep Futbol Kulübü" tvg-logo="https://media2.16m50.tv/media/club/831.webp" group-title="truct-tiep live",Konyaspor vs Gaziantep Futbol Kulübü [17:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14143382_52ff9fe0c60392b153e14aa6e2d35f23_autoChange.m3u8?auth_key=1796481230-0-0-632b3ed84d5768af68a6cdcc878b5c9e
+https://live.hztx2020.com/live/14143382_52ff9fe0c60392b153e14aa6e2d35f23_autoChange.m3u8?auth_key=1796481345-0-0-c51639b873e8617b050ba5c57c7996f7
 #EXTINF:-1 tvg-id="" tvg-name="Vihren Sandanski vs FC Hebar Pazardzhik" tvg-logo="https://media2.16m50.tv/media/club/2502.webp" group-title="truct-tiep live",Vihren Sandanski vs FC Hebar Pazardzhik [17:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14126136_c847d8470f323db643b81541abc29cbe_autoChange.m3u8?auth_key=1796481230-0-0-91fb7d71a28cead839f767bf41b9e3ed
+https://live.hztx2020.com/live/14126136_c847d8470f323db643b81541abc29cbe_autoChange.m3u8?auth_key=1796481345-0-0-d2b8945c5aac6dc9b0f8feba8f9b2a75
 #EXTINF:-1 tvg-id="" tvg-name="Alashkert Yerevan vs Urartu" tvg-logo="https://media2.16m50.tv/media/club/21989.webp" group-title="truct-tiep live",Alashkert Yerevan vs Urartu [17:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14115401_f2adc51ac962be364dc9f24503914939_autoChange.m3u8?auth_key=1796481230-0-0-75a49248f6976c60ea797d9c7fd7ff13
+https://live1.hztx2020.com/live/14115401_f2adc51ac962be364dc9f24503914939_autoChange.m3u8?auth_key=1796481345-0-0-3f72c01e785b9b45a9cd0b0ef43c707c
 #EXTINF:-1 tvg-id="" tvg-name="İmişli FK vs FK Gilan Gabala" tvg-logo="https://media2.16m50.tv/media/club/5861.webp" group-title="truct-tiep live",İmişli FK vs FK Gilan Gabala [17:30 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14215780_753abc565ce375fa4c6b5127cc92d4ee_autoChange.m3u8?auth_key=1796481230-0-0-f1e9bfdaf79841c343ac1d21ce1cf390
+https://live1.hztx2020.com/live/14215780_753abc565ce375fa4c6b5127cc92d4ee_autoChange.m3u8?auth_key=1796481345-0-0-e3c916553446a3ca6d172bed97534f28
