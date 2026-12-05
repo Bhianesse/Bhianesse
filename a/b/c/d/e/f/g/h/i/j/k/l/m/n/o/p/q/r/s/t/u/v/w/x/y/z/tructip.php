@@ -50,12 +50,16 @@ https://live.hztx2020.com/live/14360618_d6b9fdad918f7e16594a917508fa9f1b_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sagaing United vs Hantharwady United" tvg-logo="https://media2.16m50.tv/media/club/23055.webp" group-title="truct-tiep live",LIVE Sagaing United vs Hantharwady United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360619_95f5d8c83e2b36037b0d1e277087e9ec_autoChange.m3u8?auth_key=1796480253-0-0-014250ca1b0cb2a6a75490e7518fcc3e
+https://live.hztx2020.com/live/14360619_95f5d8c83e2b36037b0d1e277087e9ec_autoChange.m3u8?auth_key=1796480629-0-0-f34f804f393272b9a0f03775e4d6c56e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fiorentina U20 vs Cagliari U20" tvg-logo="https://media2.16m50.tv/media/club/115.webp" group-title="truct-tiep live",LIVE Fiorentina U20 vs Cagliari U20 [6']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14235986_209a4ff3333906c37c29ee5ed7a24f49_autoChange.m3u8?auth_key=1796480253-0-0-1d5a95f245cfe7fc7bd976547152f128
+https://live.hztx2020.com/live/14235986_209a4ff3333906c37c29ee5ed7a24f49_autoChange.m3u8?auth_key=1796480630-0-0-6e119c612e68ffdf0470caff52e32199
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Slutsksakhar Slutsk vs Arsenal Dzerzhinsk" tvg-logo="https://media2.16m50.tv/media/club/3269.webp" group-title="truct-tiep live",LIVE Slutsksakhar Slutsk vs Arsenal Dzerzhinsk [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/vmqy9iy0pnesgk9_26f3a44e2c5e90ffdbf1633a303a9c24_autoChange.m3u8?auth_key=1796480250-0-0-d8c9df490abe7d46de00f64a7b300ffd
+https://live.hztx2020.com/live/vmqy9iy0pnesgk9_26f3a44e2c5e90ffdbf1633a303a9c24_autoChange.m3u8?auth_key=1796480626-0-0-aebc3a4608a814ef8a977401b4f7d04c
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Hoang Anh Gia Lai vs Truong Tuoi Dong Nai" tvg-logo="https://media2.16m50.tv/media/club/2474.webp" group-title="truct-tiep live",LIVE Hoang Anh Gia Lai vs Truong Tuoi Dong Nai [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14360826_acc2a9c84407daef2064c99b337c1c3c_autoChange.m3u8?auth_key=1796480628-0-0-c930d247c7f895d47143dd6f6b17c095
