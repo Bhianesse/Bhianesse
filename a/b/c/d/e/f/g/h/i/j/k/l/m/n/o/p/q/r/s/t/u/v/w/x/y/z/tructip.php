@@ -62,7 +62,7 @@ https://live2.hztx2020.com/live/14241045_42f21b3292e6fdb3df42301ee5439500_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE CD Tondela vs Penafiel" tvg-logo="https://media2.16m50.tv/media/club/7560.webp" group-title="truct-tiep live",LIVE CD Tondela vs Penafiel [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14103243_3856624769653cc8c73f7f83c7dfc76e_autoChange.m3u8?auth_key=1796483390-0-0-4cc9da6f40f2a1c89a9e0c34f70c6938
+https://live.hztx2020.com/live/14103243_3856624769653cc8c73f7f83c7dfc76e_autoChange.m3u8?auth_key=1796483510-0-0-a464609bbaf775731f942baa17f7e0b0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Porto B vs Academica Coimbra" tvg-logo="https://media2.16m50.tv/media/club/6872.webp" group-title="truct-tiep live",LIVE Porto B vs Academica Coimbra [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
