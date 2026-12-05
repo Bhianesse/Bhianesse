@@ -11,6 +11,10 @@ https://live4.hztx2020.com/live/72578478_45ade999b0f71006ee2f2ba38ee9ce43_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14214316_d340249ef89f09cfa098fc78592c2dd4_autoChange.m3u8?auth_key=1796498980-0-0-c7b8c3b760a6145e9b437d944a1432c7
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Modena vs Arezzo" tvg-logo="https://media2.16m50.tv/media/club/4910.webp" group-title="truct-tiep live",LIVE Modena vs Arezzo [67']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14208390_a38b2620bc4b426775be2f6b301bc6d0_autoChange.m3u8?auth_key=1796498979-0-0-ffea7c24959535d70a140a5e43e4845d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Inter Kashi vs Mohun Bagan Super Giant" tvg-logo="https://media2.16m50.tv/media/club/1265.webp" group-title="truct-tiep live",LIVE Inter Kashi vs Mohun Bagan Super Giant [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
