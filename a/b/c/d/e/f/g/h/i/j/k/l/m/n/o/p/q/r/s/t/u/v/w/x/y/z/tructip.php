@@ -22,12 +22,12 @@ https://live1.hztx2020.com/live/14704819_1f9e71b60b99e2a36c33b18c25e03f49_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Tonglianglong vs Nan'an" tvg-logo="https://media2.16m50.tv/media/club/10682.webp" group-title="truct-tiep live",LIVE Tonglianglong vs Nan'an [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/jr7owiylj4rigq0_e291b8fa5a59d5aad11756ae60b31c89_autoChange.m3u8?auth_key=1796472357-0-0-01f1f638eb88ab6a44e33cdeb64335b4
+https://live4.hztx2020.com/live/jr7owiylj4rigq0_e291b8fa5a59d5aad11756ae60b31c89_autoChange.m3u8?auth_key=1796472469-0-0-7472a240d5830e162f0315f3d6ff9b76
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Seoul E-Land FC vs Daegu Football Club" tvg-logo="https://media2.16m50.tv/media/club/1990.webp" group-title="truct-tiep live",LIVE Seoul E-Land FC vs Daegu Football Club [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14765023_42d4786509482a7e70fb50781b0c2e4d_autoChange.m3u8?auth_key=1796472357-0-0-8270f417bf06d9a0d862f090ac4fd51c
+https://live.hztx2020.com/live/14765023_42d4786509482a7e70fb50781b0c2e4d_autoChange.m3u8?auth_key=1796472469-0-0-c8285571bbd4c8f3f6f0e31ed7c690fa
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Aguilas-UMak FC vs Dynamic Herb Cebu" tvg-logo="https://media2.16m50.tv/media/club/5536.webp" group-title="truct-tiep live",LIVE Aguilas-UMak FC vs Dynamic Herb Cebu [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14441755_49a63580ecf0e2688b4e050cd667fbdd_autoChange.m3u8?auth_key=1796472357-0-0-ec2250e234377dafc1fba4e6b2669164
+https://live.hztx2020.com/live/14441755_49a63580ecf0e2688b4e050cd667fbdd_autoChange.m3u8?auth_key=1796472469-0-0-845720074c54c90157ff0d7a0569132d
