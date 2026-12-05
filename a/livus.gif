@@ -5,6 +5,18 @@
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn339.sportvideodata.com/3310492134864498479_AjNwkTOxEjM/p1.m3u8
 
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1125383.png" group-title="live sports us [tes vip]", Beach Volleyball - CBV 23. International Cup Andrea Strbova/Natalia Dubovcova vs Liliana Fernandez Steiner/Elsa Baquerizo (09:00 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn333.sportvideodata.com/3355183479788251634_YDM2kTOxEjM/p1.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk12925.png" group-title="live sports us [tes vip]", Cricket - World Cup. 2026. Qualification United Arab Emirates vs Jersey (10:15 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn322.sportvideodata.com/3923874531680623863_4czN3EjM2kzNx8VMfJFR/p1.m3u8
+
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1386253.png" group-title="live sports us [tes vip]", Baseball - Mexico. LMP Aguilas de Mexicali vs Mayos de Navojoa M1 (10:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
@@ -41,48 +53,6 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn367.sportvideodata.com/1302911
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn353.sportvideodata.com/913105992808026210_gTdz0mL0NXaslXYsB3L2ETbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk22809.png" group-title="live sports us [tes vip]", Football - Australia. A League Broadmeadow Magic vs South Melbourne M1 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn325.sportvideodata.com/4358836070153035172_0kzN3EjM2kzNx8VMfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk22809.png" group-title="live sports us [tes vip]", Football - Australia. A League Broadmeadow Magic vs South Melbourne M2 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn353.sportvideodata.com/12418144410940822804_ITO2EjMzczN6ATM6ITO2EjMzczN/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk22809.png" group-title="live sports us [tes vip]", Football - Australia. A League Broadmeadow Magic vs South Melbourne M3 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn306.sportvideodata.com/149582163431139171_2YTO4AzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21008.png" group-title="live sports us [tes vip]", Football - Japan. J-League JEF United Ichihara Chiba vs Kashima Antlers M1 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn331.sportvideodata.com/3047227155745438432_QZzczNjFWZjRjN2IWL4UGZh1yMjJGNtEWYyQWL0ETYlZGZyUzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21008.png" group-title="live sports us [tes vip]", Football - Japan. J-League JEF United Ichihara Chiba vs Kashima Antlers M2 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn327.sportvideodata.com/12107772050290208751_AOzkTO0EjM3ojNzojZ4gnbhRXOiRWNm9WMyUWZthTNo1Gawxmd/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21008.png" group-title="live sports us [tes vip]", Football - Japan. J-League JEF United Ichihara Chiba vs Kashima Antlers M3 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn330.sportvideodata.com/10230097940290415419_wIzM3cjM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21008.png" group-title="live sports us [tes vip]", Football - Japan. J-League JEF United Ichihara Chiba vs Kashima Antlers M4 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn347.sportvideodata.com/6405015201982455202_QM6ITM1IzMzAzN/p4.m3u8
-
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk35585.png" group-title="live sports us [tes vip]", Football - Japan. Japan Football League Grulla Morioka vs Briobecca Urayasu M1 (11:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
@@ -101,41 +71,71 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn345.sportvideodata.com/3164904
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn360.sportvideodata.com/11963673836449050915_gTdz0mL0NXaslXYsB3L5gTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk22723.png" group-title="live sports us [tes vip]", Football - Japan. Japan Football League Vonds Ichihara vs Verspah Oita M1 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn324.sportvideodata.com/14135104773578373223_QNjFTMiZWNwY2Y5MTLjJjYh1CZjNGNtgTY1MWLxMjYlBjMhJzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk22723.png" group-title="live sports us [tes vip]", Football - Japan. Japan Football League Vonds Ichihara vs Verspah Oita M2 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn339.sportvideodata.com/12010107832345376138_yIjN4EzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1366041.png" group-title="live sports us [tes vip]", Basketball - Japan. WJBL Toyota Antelopes (Women) vs Fujitsu Red Wave (Women) M1 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn332.sportvideodata.com/15316240337418671590_1QTN1EzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1366041.png" group-title="live sports us [tes vip]", Basketball - Japan. WJBL Toyota Antelopes (Women) vs Fujitsu Red Wave (Women) M2 (11:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn351.sportvideodata.com/198673907547783779_AO1NTbuQ3cpxWehxGcvgTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
-
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1295368.png" group-title="live sports us [tes vip]", Baseball - Asia. Winter League Taiwan Seas vs JABA (11:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn329.sportvideodata.com/2681512637056263021_AOlZmYjRmYjZTMiJTLzgDN40yYzgDNtATNhdTLzQzNiRDN0AzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1149896.png" group-title="live sports us [tes vip]", Cricket - Akluj Rural Championship Patna Pacers vs Bhigwan Riders (11:30 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk7721.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women PFU Blue Cats (Women) vs Osaka Marvelous (Women) M1 (11:05 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn341.sportvideodata.com/14007191405468412909_IjM0kTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn317.sportvideodata.com/14060442697565477508_2AzN3EjM2kzNx81MfJFR/p1.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk7721.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women PFU Blue Cats (Women) vs Osaka Marvelous (Women) M2 (11:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn340.sportvideodata.com/16076762221573352676_QZ3YjZiJmZmZDOidTL1UmNi1CZxgDNtI2M1EWLiFmY5UmM5U2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk7721.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women PFU Blue Cats (Women) vs Osaka Marvelous (Women) M3 (11:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn298.sportvideodata.com/12247563686288929348_IDN1YzM2IzN6YzM6IzY1Imc3IHM6hDOqFzY5Mjb0B3c1g3Y1FTM/p7.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk7721.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women PFU Blue Cats (Women) vs Osaka Marvelous (Women) M4 (11:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn362.sportvideodata.com/7254215759805086187_4IjM2IzM3ETM/p8.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk7721.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women PFU Blue Cats (Women) vs Osaka Marvelous (Women) M5 (11:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn368.sportvideodata.com/518834151911415101_QM6YzM5kTM1AzN/p4.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk106039.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Gunma Bank Green Wings (Women) vs Hisamitsu Springs (Women) M1 (11:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn302.sportvideodata.com/1577692188576520134_1AzN3EjM2kzNx81MfJFR/p1.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk106039.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Gunma Bank Green Wings (Women) vs Hisamitsu Springs (Women) M2 (11:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn369.sportvideodata.com/7303077639901799426_QNxkzMldjZmVWNyEWLjFWM40iN5ADNtYjYkVTLlRmYjVWOmZzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk106039.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Gunma Bank Green Wings (Women) vs Hisamitsu Springs (Women) M3 (11:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn325.sportvideodata.com/11552245142352967900_QzM1YzM2IzN6YzM6QDOzgnd4lzdiFGctFTe5tmbnlXMwUTbuBXM/p7.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk106039.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Gunma Bank Green Wings (Women) vs Hisamitsu Springs (Women) M4 (11:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn328.sportvideodata.com/12454519697081419136_wMjM2IzM3ETM/p8.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk106039.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Gunma Bank Green Wings (Women) vs Hisamitsu Springs (Women) M5 (11:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn336.sportvideodata.com/14277286355742905094_QM6EDN5kTM1AzN/p4.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1246387.png" group-title="live sports us [tes vip]", Basketball - China. CDBL Shanghai Fives vs Kunming Monks M1 (11:55 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -149,53 +149,17 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn365.sportvideodata.com/1498536
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn362.sportvideodata.com/3299886634791735189_AO1NTbuQ3cpxWehxGcvYTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21016.png" group-title="live sports us [tes vip]", Football - Japan. J-League Tokyo Verdy vs Kyoto Sanga M1 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk64861.png" group-title="live sports us [tes vip]", Basketball - Japan. B League One Iwate Big Bulls vs Fukushima Firebonds M1 (11:55 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn315.sportvideodata.com/15931287604664285898_gYiFGZiVjZiJDN4UTLyUzN40iNyEDNtI2MxcTLlBTY4cDOlJ2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn332.sportvideodata.com/6453863504865700708_3QDM4IzM3ETM/p8.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21016.png" group-title="live sports us [tes vip]", Football - Japan. J-League Tokyo Verdy vs Kyoto Sanga M2 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk64861.png" group-title="live sports us [tes vip]", Basketball - Japan. B League One Iwate Big Bulls vs Fukushima Firebonds M2 (11:55 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn351.sportvideodata.com/7529389230400950286_IDN5kDNxIzN6YzM6Q2d4ZHd29mbhZza4EzM2QXexcDa3kmYuNTM/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21016.png" group-title="live sports us [tes vip]", Football - Japan. J-League Tokyo Verdy vs Kyoto Sanga M3 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn328.sportvideodata.com/2133546937583280375_ygzM1gjM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21016.png" group-title="live sports us [tes vip]", Football - Japan. J-League Tokyo Verdy vs Kyoto Sanga M4 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn345.sportvideodata.com/4339309163539870277_QM6ITN5kjNzAzN/p4.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1354743.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Jeju SK vs Bucheon 1995 M1 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn330.sportvideodata.com/473261495827588768_5EDO3EjM2kzNx8VMfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1354743.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Jeju SK vs Bucheon 1995 M2 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn331.sportvideodata.com/5035900025922221358_QDOxUDNwYzN6ATM6QDOxUDNwYzN/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1354743.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Jeju SK vs Bucheon 1995 M3 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn339.sportvideodata.com/3360269778362896315_0gDM4cjM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1354743.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Jeju SK vs Bucheon 1995 M4 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn315.sportvideodata.com/14662925341937471133_4U3Mt5CdzlGb5FGbw9SO2QTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn351.sportvideodata.com/11532397077374806184_4U3Mt5CdzlGb5FGbw9CM1ETbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk19513.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Anyang vs Gwangju M1 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -221,119 +185,47 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn353.sportvideodata.com/9235007
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn350.sportvideodata.com/16760124241397197022_4U3Mt5CdzlGb5FGbw9SM5QTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17702.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Ventforet Kofu vs Sagan Tosu M1 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1354743.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Jeju SK vs Bucheon 1995 M1 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn303.sportvideodata.com/13695625508954408046_AZxMGN5MDO1ITOhVTLwMWNi1COlRGNtEjZwIWLwgTMjFTZwM2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn330.sportvideodata.com/473261495827588768_5EDO3EjM2kzNx8VMfJFR/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17702.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Ventforet Kofu vs Sagan Tosu M2 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1354743.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Jeju SK vs Bucheon 1995 M2 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn354.sportvideodata.com/3829487973800836727_gNzQTM1EjM3ojNzoTawwWawcDZoJGZ4MWMvJDejNzMql2d1ljb/p7.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn331.sportvideodata.com/5035900025922221358_QDOxUDNwYzN6ATM6QDOxUDNwYzN/p7.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17702.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Ventforet Kofu vs Sagan Tosu M3 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1354743.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Jeju SK vs Bucheon 1995 M3 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn368.sportvideodata.com/6272124677882684766_yEDO0gjM3ETM/p8.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn339.sportvideodata.com/3360269778362896315_0gDM4cjM3ETM/p8.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17702.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Ventforet Kofu vs Sagan Tosu M4 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1354743.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Jeju SK vs Bucheon 1995 M4 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn342.sportvideodata.com/16412912288813052275_QM6IzNwcjNzAzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn315.sportvideodata.com/14662925341937471133_4U3Mt5CdzlGb5FGbw9SO2QTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk23765.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Fujieda MYFC vs Blaublitz Akita M1 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk968007.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Gimcheon Sangmu vs Pohang Steelers M1 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn326.sportvideodata.com/9125765521562193053_1QjN3EjM2kzNx81MfJFR/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn369.sportvideodata.com/17902130739676496622_wIDO3EjM2kzNx8VMfJFR/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk23765.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Fujieda MYFC vs Blaublitz Akita M2 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk968007.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Gimcheon Sangmu vs Pohang Steelers M2 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn346.sportvideodata.com/503323485188141724_wMxcDO2kDM0UmZlNWLklzM50yY4UGNtYTM5QWL2Y2YzkDZmJ2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn298.sportvideodata.com/17949740616390007846_gDOxUDNwYzN6ATM6gDOxUDNwYzN/p7.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk23765.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Fujieda MYFC vs Blaublitz Akita M3 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk968007.png" group-title="live sports us [tes vip]", Football - South Korea. K League 1 Gimcheon Sangmu vs Pohang Steelers M3 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn355.sportvideodata.com/11795235165420346241_AM0QTM1EjM3ojNzozNwADOxxGNp92N6ZTMoNjN1FGdxNDN4gDO/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk23765.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Fujieda MYFC vs Blaublitz Akita M4 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn302.sportvideodata.com/1333520946482275238_zEDO0gjM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk23765.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Fujieda MYFC vs Blaublitz Akita M5 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn356.sportvideodata.com/11767555969892306873_QM6YjNwcjNzAzN/p4.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1274407.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tochigi City vs Tegevajaro Miyazaki M1 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn300.sportvideodata.com/2136904151100526453_0QjN3EjM2kzNx81MfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1274407.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tochigi City vs Tegevajaro Miyazaki M2 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn347.sportvideodata.com/13014288628693644627_gZwEWZ0gTMlJ2YlVWLxUmM40SZxcDNtMWMhlTLwQDZ4YDZhZ2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1274407.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tochigi City vs Tegevajaro Miyazaki M3 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn298.sportvideodata.com/9006040662314203217_gMzQTM1EjM3ojNzozZ0IHZuhGdtRTZjZTMwQmYkNWNjdzMkp2c/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1274407.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tochigi City vs Tegevajaro Miyazaki M4 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn315.sportvideodata.com/5242454882910264295_3EDO0gjM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1274407.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tochigi City vs Tegevajaro Miyazaki M5 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn344.sportvideodata.com/13716498541728574345_QM6EzNwcjNzAzN/p4.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21007.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Yokohama vs Vanraure Hachinohe M1 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn356.sportvideodata.com/12069257569498593659_5MjN3EjM2kzNx81MfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21007.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Yokohama vs Vanraure Hachinohe M2 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn297.sportvideodata.com/11663993529847395151_wN0MGOkZjZ2YDMyITLhJGMh1yY0YGNtMGM3UWL0MzMiRDN1Y2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21007.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Yokohama vs Vanraure Hachinohe M3 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn362.sportvideodata.com/887526559198663297_QzM0ETNxIzN6YzM6EXZ2RXO3h3bx0GdzEjMxkXcvNHb6dndxIXM/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21007.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Yokohama vs Vanraure Hachinohe M4 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn306.sportvideodata.com/16285552038711520334_0EDO0gjM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21007.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Yokohama vs Vanraure Hachinohe M5 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn346.sportvideodata.com/12679190095554676431_QM6AzNwcjNzAzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn352.sportvideodata.com/11937598517952027775_1gDM4cjM3ETM/p8.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21003.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tokushima Vortis vs Jubilo Iwata M1 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -365,95 +257,89 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn325.sportvideodata.com/3636154
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn325.sportvideodata.com/4782195061364169685_QM6UjNwcjNzAzN/p4.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk967302.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Giravanz Kitakyushu vs Tochigi M1 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1274407.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tochigi City vs Tegevajaro Miyazaki M1 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn304.sportvideodata.com/12635111597921266915_xQjN3EjM2kzNx81MfJFR/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn300.sportvideodata.com/2136904151100526453_0QjN3EjM2kzNx81MfJFR/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk967302.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Giravanz Kitakyushu vs Tochigi M2 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1274407.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tochigi City vs Tegevajaro Miyazaki M2 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn297.sportvideodata.com/14951093399997462316_AOlBjZwgzMxIzM2YTLjJTO40iM3UDNtQmMhNTLzQTZ3YDZllzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn347.sportvideodata.com/13014288628693644627_gZwEWZ0gTMlJ2YlVWLxUmM40SZxcDNtMWMhlTLwQDZ4YDZhZ2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk967302.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Giravanz Kitakyushu vs Tochigi M3 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1274407.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tochigi City vs Tegevajaro Miyazaki M3 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn306.sportvideodata.com/14642082967733051700_IDOyITNxIzN6YzM6YHewQzd4EHMwp2akFDZ5Y2YwQjN2MjbhZXM/p7.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn298.sportvideodata.com/9006040662314203217_gMzQTM1EjM3ojNzozZ0IHZuhGdtRTZjZTMwQmYkNWNjdzMkp2c/p7.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk967302.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Giravanz Kitakyushu vs Tochigi M4 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1274407.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tochigi City vs Tegevajaro Miyazaki M4 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn329.sportvideodata.com/15748967417411843573_0gDNzAzM3ETM/p8.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn315.sportvideodata.com/5242454882910264295_3EDO0gjM3ETM/p8.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk967302.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Giravanz Kitakyushu vs Tochigi M5 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1274407.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Tochigi City vs Tegevajaro Miyazaki M5 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn345.sportvideodata.com/15991439318404979498_QM6AjN0QzM0AzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn344.sportvideodata.com/13716498541728574345_QM6EzNwcjNzAzN/p4.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17309.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Gifu vs Reilac Shiga M1 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17308.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Consadole Sapporo vs Albirex Niigata M1 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn303.sportvideodata.com/14916357711941326850_QZwcjZmdzNzcTZwIWL5IDZ50yYiFGNtEDOxUWLkZWYyMTNzkzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn297.sportvideodata.com/4354531472529904234_QYiRGMwAjNhJGNmVTLyMTZh1COhVGNtQ2MyYTL0IGNxITMjZzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17309.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Gifu vs Reilac Shiga M2 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17308.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Consadole Sapporo vs Albirex Niigata M2 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn317.sportvideodata.com/3538733754046705592_AzNyITNxIzN6YzM6Aneuh2akNTdo92clFDN1YnN18GewlTY3RWM/p7.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn317.sportvideodata.com/7575472542840216077_YjM0ETNxIzN6YzM6QTMxV3d1Fza45GNmFTM0VWN3A3Z4EXMvBTM/p7.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17309.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Gifu vs Reilac Shiga M3 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17308.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Consadole Sapporo vs Albirex Niigata M3 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn354.sportvideodata.com/560727299178019333_QM6cjN0QzM0AzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn326.sportvideodata.com/12333051795241309884_xYDM1gjM3ETM/p8.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17309.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Gifu vs Reilac Shiga M4 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk17308.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Consadole Sapporo vs Albirex Niigata M4 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn354.sportvideodata.com/14203069332496650759_4U3Mt5CdzlGb5FGbw9CMyETbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn336.sportvideodata.com/13570113729603581436_QM6YjMxgjNzAzN/p4.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk23762.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Sagamihara vs Thespa Gunma M1 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21007.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Yokohama vs Vanraure Hachinohe M1 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn322.sportvideodata.com/8761134576936875348_wQjN3EjM2kzNx81MfJFR/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn302.sportvideodata.com/17189548855147444848_5MjN3EjM2kzNx81MfJFR/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk23762.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Sagamihara vs Thespa Gunma M2 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21007.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Yokohama vs Vanraure Hachinohe M2 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn303.sportvideodata.com/7703781325355709008_wMmhzYjZDZlZGNyEWL1kjZi1SMlJDNtQDO5EWL0cDM2ETMxczL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn297.sportvideodata.com/11663993529847395151_wN0MGOkZjZ2YDMyITLhJGMh1yY0YGNtMGM3UWL0MzMiRDN1Y2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk23762.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Sagamihara vs Thespa Gunma M3 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21007.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Yokohama vs Vanraure Hachinohe M3 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn324.sportvideodata.com/6696106940551776174_QjNyITNxIzN6YzM6cjeo5me0cmM4dHauFDO5g2cmVXO5Inc4MXM/p7.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn362.sportvideodata.com/887526559198663297_QzM0ETNxIzN6YzM6EXZ2RXO3h3bx0GdzEjMxkXcvNHb6dndxIXM/p7.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk23762.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Sagamihara vs Thespa Gunma M4 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21007.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Yokohama vs Vanraure Hachinohe M4 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn330.sportvideodata.com/6568944122434352689_5gDNzAzM3ETM/p8.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn306.sportvideodata.com/16285552038711520334_0EDO0gjM3ETM/p8.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk23762.png" group-title="live sports us [tes vip]", Football - Japan. J3 League Sagamihara vs Thespa Gunma M5 (12:00 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk21007.png" group-title="live sports us [tes vip]", Football - Japan. J-League Division 2 Yokohama vs Vanraure Hachinohe M5 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn340.sportvideodata.com/6552512508612342757_QM6MTO0QzM0AzN/p4.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1426806.png" group-title="live sports us [tes vip]", Football - Angola. Liga Bantu Kilamba vs Talatona (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn330.sportvideodata.com/9253467780428181351_IDO1kTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn346.sportvideodata.com/12679190095554676431_QM6AzNwcjNzAzN/p4.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk4721.png" group-title="live sports us [tes vip]", Basketball - South Korea. WKBL Shinhan Bank S-Birds (Women) vs BNK Sum (Women) M1 (12:00 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -473,54 +359,6 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn346.sportvideodata.com/1618317
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn356.sportvideodata.com/17154986025921254375_4U3Mt5CdzlGb5FGbw9yNzMTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk7898.png" group-title="live sports us [tes vip]", Basketball - South Korea. KBL Changwon LG Sakers vs Daegu KOGAS M1 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn317.sportvideodata.com/571183594145403942_xIDO3EjM2kzNx8VMfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk7898.png" group-title="live sports us [tes vip]", Basketball - South Korea. KBL Changwon LG Sakers vs Daegu KOGAS M2 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn327.sportvideodata.com/9145610857808750898_QDO1cTN2MzN6ATM6QDO1cTN2MzN/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk7898.png" group-title="live sports us [tes vip]", Basketball - South Korea. KBL Changwon LG Sakers vs Daegu KOGAS M3 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn326.sportvideodata.com/3401370415648826487_3AjN1IzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1302862.png" group-title="live sports us [tes vip]", Basketball - South Korea. KBL Goyang Sono Skygunners vs Red Boosters Anyang M1 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn326.sportvideodata.com/12326032814959424899_IDO1cTN2MzN6ATM6IDO1cTN2MzN/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1302862.png" group-title="live sports us [tes vip]", Basketball - South Korea. KBL Goyang Sono Skygunners vs Red Boosters Anyang M2 (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn365.sportvideodata.com/16395245290313659830_gTdz0mL0NXaslXYsB3L5YTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1347521.png" group-title="live sports us [tes vip]", Volleyball - South Korea Championship Seoul Woori Card vs Busan OK Savings Bank (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn352.sportvideodata.com/7352343709210020837_4U3Mt5CdzlGb5FGbw9SMyETbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1121102.png" group-title="live sports us [tes vip]", Volleyball - Japan. SVG.League. Women Ligare Sendai (Women) vs Breath Hamamatsu (Women) (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn353.sportvideodata.com/10121055553235981553_yUzNxMzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1341824.png" group-title="live sports us [tes vip]", Cricket - India. Indoor Series Dexterous vs Tuskers Jammu (12:00 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn341.sportvideodata.com/9387270368458234870_UzN1kTOxEjM/p1.m3u8
-
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk99965.png" group-title="live sports us [tes vip]", Basketball - Japan. B League One Gifu Swoops vs Kumamoto Volters M1 (12:05 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
@@ -533,95 +371,17 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn332.sportvideodata.com/4060510
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn353.sportvideodata.com/5631814243920619451_gTdz0mL0NXaslXYsB3L2MTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk139611.png" group-title="live sports us [tes vip]", Basketball - Japan. B League One TryHoop Okayama vs Tachikawa Dice (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn366.sportvideodata.com/929311961411395937_1IDN4IzM3ETM/p8.m3u8
-
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk67706.png" group-title="live sports us [tes vip]", Basketball - Japan. B League One Ehime Orange Vikings vs Tokushima Gambarous (12:05 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn360.sportvideodata.com/6025232710732939280_0ITM4IzM3ETM/p8.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1206782.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Fragolad Kagoshima vs Osaka Blazers Sakai M1 (12:05 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk139611.png" group-title="live sports us [tes vip]", Basketball - Japan. B League One TryHoop Okayama vs Tachikawa Dice (12:05 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn303.sportvideodata.com/1599245773384723015_gNiV2MjJmZmljM4YWL1ImM50SMzMDNtIjZzQWL2I2YkJTYyU2L1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1206782.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Fragolad Kagoshima vs Osaka Blazers Sakai M2 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn338.sportvideodata.com/887329146113976015_AMxgTO3cjM3ojNzoTZtd2MyR2ZlRTN2dTM4k2M6NnMxZ3Y3I3N/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1206782.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Fragolad Kagoshima vs Osaka Blazers Sakai M3 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn344.sportvideodata.com/3584991599324100727_2QDN5IzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1206782.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Fragolad Kagoshima vs Osaka Blazers Sakai M4 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn350.sportvideodata.com/11636939071927704798_QM6cjM4UzM1AzN/p4.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1201597.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Hokkaido Yellow Stars vs Shinshu Matsumoto Tridents M1 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn333.sportvideodata.com/4409546296762701264_4AzN3EjM2kzNx81MfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1201597.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Hokkaido Yellow Stars vs Shinshu Matsumoto Tridents M2 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn339.sportvideodata.com/317863146465954627_ITM4kzN3IzN6YzM6UnbrJzbk9GZ6dHctFDM3hjN1IHZrNGd1EXM/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1201597.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Hokkaido Yellow Stars vs Shinshu Matsumoto Tridents M3 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn351.sportvideodata.com/13481969276510495311_zQDN5IzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1201597.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Hokkaido Yellow Stars vs Shinshu Matsumoto Tridents M4 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn350.sportvideodata.com/5534042820384877951_QM6cTM4UzM1AzN/p4.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1425.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League JT Thunders vs Suntory Sunbirds M1 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn304.sportvideodata.com/10571483156369727494_xEzN3EjM2kzNx81MfJFR/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1425.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League JT Thunders vs Suntory Sunbirds M2 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn348.sportvideodata.com/6107264672591041000_QMyMWO2MTMlhjNzITLzQTMi1iZ4YGNtgjMxITL3E2YyQWMhNzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1425.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League JT Thunders vs Suntory Sunbirds M3 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn340.sportvideodata.com/18114410347203095793_ANxgTO3cjM3ojNzozc3lWe18GOvpXN0kTM3cWeyd3ZqhHaxJTc/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1425.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League JT Thunders vs Suntory Sunbirds M4 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn355.sportvideodata.com/14205038738047225143_1QDN5IzM3ETM/p8.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1425.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League JT Thunders vs Suntory Sunbirds M5 (12:05 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn352.sportvideodata.com/11334507296208305573_QM6IzM4UzM1AzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn366.sportvideodata.com/929311961411395937_1IDN4IzM3ETM/p8.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1102857.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Tokyo Great Bears vs Voreas Hokkaido M1 (12:05 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -653,19 +413,103 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn360.sportvideodata.com/1109984
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn338.sportvideodata.com/14927838123194704846_QM6IjM4UzM1AzN/p4.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1443253.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Belarus Aleksey Roy vs Ivan Baiko (12:05 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1369364.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Okayama Seagulls (Women) vs Himeji Victorina (Women) M1 (12:05 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn365.sportvideodata.com/7069134595484018993_UTM3kTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn342.sportvideodata.com/1396222654094104240_zEzN3EjM2kzNx81MfJFR/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1171220.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Belarus Kirill Goncharov vs Artem Poduporin M1 (12:10 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1369364.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Okayama Seagulls (Women) vs Himeji Victorina (Women) M2 (12:05 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn333.sportvideodata.com/17331005419781359267_kjN3kTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn338.sportvideodata.com/11856972150865737784_gMjJTZ0IWZyQTZ2cTL3QTZh1iZ1EDNtcDZkVWLiBzYiJWNhdzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1171220.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Belarus Kirill Goncharov vs Artem Poduporin M2 (12:10 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1369364.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Okayama Seagulls (Women) vs Himeji Victorina (Women) M3 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn333.sportvideodata.com/16494184769063840021_ADN1YzM2IzN6YzM6MjZzhXct1GajlmbjFDahhXbmdHOhtmch5WM/p7.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1369364.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Okayama Seagulls (Women) vs Himeji Victorina (Women) M4 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn338.sportvideodata.com/5665149678783933818_1czM2IzM3ETM/p8.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1369364.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Okayama Seagulls (Women) vs Himeji Victorina (Women) M5 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn351.sportvideodata.com/1609967698678086059_QM6kjMwAjM1AzN/p4.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1424130.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Aleeza Aichi (Women) vs Toray Arrows (Women) M1 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn328.sportvideodata.com/8627729502965211280_QDN1YzM2IzN6YzM6UmeiFGM0kmcmxmctFTOtdzYwYnarRWbqdXM/p7.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1424130.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Aleeza Aichi (Women) vs Toray Arrows (Women) M2 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn332.sportvideodata.com/4742619446983353251_wgzM2IzM3ETM/p8.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1424130.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Aleeza Aichi (Women) vs Toray Arrows (Women) M3 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn345.sportvideodata.com/16484868405642114064_QM6YDMwAjM1AzN/p4.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk71183.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Kurobe (Women) vs Aranmare Prestige (Women) M1 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn344.sportvideodata.com/2686892634205970684_AOjBjNjZzYyQmZwMTL0EmZi1iMiZDNtEDN1ATLhVjNwEGOzYzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk71183.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Kurobe (Women) vs Aranmare Prestige (Women) M2 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn362.sportvideodata.com/17563752108722532434_AOzUjNzYjM3ojNzojM3FTbqBzY4hnazFXM5VzY4VGdpJDOwETO/p7.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk71183.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Kurobe (Women) vs Aranmare Prestige (Women) M3 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn347.sportvideodata.com/13952176528337662967_QM6QDNxAjM1AzN/p4.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1384816.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Astemo Rivale Ibaraki (Women) vs Denso Airybees (Women) M1 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn333.sportvideodata.com/7692226735082649690_0EzN3EjM2kzNx81MfJFR/p1.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1384816.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Astemo Rivale Ibaraki (Women) vs Denso Airybees (Women) M2 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn347.sportvideodata.com/3217260871606508593_wN3QTM3ITZhJGZ5YTL2UmNh1SN5ADNtAzYzYTL5Q2NllDMzczL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1384816.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Astemo Rivale Ibaraki (Women) vs Denso Airybees (Women) M3 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn336.sportvideodata.com/6694698917784374245_gNzUjNzYjM3ojNzoTbkFTM5EGMsRnY6NWMkxmbv12brRnM3UHZ/p7.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1384816.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Astemo Rivale Ibaraki (Women) vs Denso Airybees (Women) M4 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn341.sportvideodata.com/8081876381637371329_zgzM2IzM3ETM/p8.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1384816.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League. Women Astemo Rivale Ibaraki (Women) vs Denso Airybees (Women) M5 (12:05 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn348.sportvideodata.com/10554667529868999414_QM6kDNxAjM1AzN/p4.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1171220.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Belarus Kirill Goncharov vs Artem Poduporin (12:10 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
@@ -677,47 +521,41 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn326.sportvideodata.com/6684839
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn342.sportvideodata.com/13514612675948610496_cDM3kTOxEjM/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1368154.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Belarus Daniil Makhtaduy vs Yuri Vasilian (12:16 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn339.sportvideodata.com/13540122672351815512_EjN3kTOxEjM/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1439058.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Russia Amir Ziyangareyev vs Emil Nasyrov (12:23 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn336.sportvideodata.com/8556805403045277638_IzM3kTOxEjM/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1039150.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Belarus Andrey Suprunyuk vs Pavel Ivanov (12:24 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1039150.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Belarus Andrey Suprunyuk vs Pavel Ivanov M1 (12:24 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn322.sportvideodata.com/4609374382456984863_EDM4kTOxEjM/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk162243.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Seoul Roman Reznichenko vs Dmitry Neborak M1 (12:25 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1039150.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Belarus Andrey Suprunyuk vs Pavel Ivanov M2 (12:24 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn324.sportvideodata.com/9148380551433259374_IDO3kTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn329.sportvideodata.com/16869591160000149520_gZ5YGOiZTYyIzYzIWLxUGM40yM5QDNtcTMjJWLkRmZmBjZhVzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk162243.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Seoul Roman Reznichenko vs Dmitry Neborak M2 (12:25 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1172715.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Russia. Women Anastasia Beshten vs Anastasia Ignatova (12:27 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn298.sportvideodata.com/17685218080772368033_wMjNDNzMWO2YjM0cTLwMjMi1CZyUDNtIWZlNTLzMDO4YjZlJzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn348.sportvideodata.com/9700292685111944352_QTO3kTOxEjM/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk162243.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Seoul Roman Reznichenko vs Dmitry Neborak M3 (12:25 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1183709.png" group-title="live sports us [tes vip]", Football - Chinese Taipei. Division 2 AC Taipei II vs MFA Taiwan M1 (12:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn344.sportvideodata.com/5143741355358543291_QjM6EzM3kTO0AzN/p2.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn300.sportvideodata.com/727460150716908138_AZ3UjMlVzM0ADMkFWLhFjMh1SYjZDNtcTNyQWLkdTN4gzM0MzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk162243.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Seoul Roman Reznichenko vs Dmitry Neborak M4 (12:25 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1183709.png" group-title="live sports us [tes vip]", Football - Chinese Taipei. Division 2 AC Taipei II vs MFA Taiwan M2 (12:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn304.sportvideodata.com/13969785584788260027_QjM6EzM3kTO0AzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn365.sportvideodata.com/3615693031716064885_4U3Mt5CdzlGb5FGbw9CNyUTbhVmc0N3Lx82Lt92YuUWbhdGN0Z2bz5ibkNmY/p9.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk124675.png" group-title="live sports us [tes vip]", Volleyball - Hong Kong Championship Yan vs International (12:30 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn338.sportvideodata.com/5919242730902632398_EzM4kTOxEjM/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1364476.png" group-title="live sports us [tes vip]", Volleyball - Chinese Taipei Championship. TPVL Taipei East Power vs Taoyuan Leopards M1 (12:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -767,60 +605,6 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn354.sportvideodata.com/2374019
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn306.sportvideodata.com/170483838958280236_4AjN2IzM3ETM/p8.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1063280.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Igor Krikunov vs Gennady Karpovkin M4 (12:30 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn368.sportvideodata.com/2191453967010481391_cTM6QDM5ETM1AzN/p4.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1173711.png" group-title="live sports us [tes vip]", Table Tennis - Pro League. Minsk Vladimir Skipor vs Nikolai Ageev M1 (12:30 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn325.sportvideodata.com/7295280037295806568_ETN3kTOxEjM/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1173711.png" group-title="live sports us [tes vip]", Table Tennis - Pro League. Minsk Vladimir Skipor vs Nikolai Ageev M2 (12:30 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn367.sportvideodata.com/6011804368790273740_6QjO28GRPBzbq1UeJpnTxcGROZTWykVaKpmWqZ0RNVzZql1aoRkW5FEROxGbE5EaWdUT1UkaNxmQ610dZpXT/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1173711.png" group-title="live sports us [tes vip]", Table Tennis - Pro League. Minsk Vladimir Skipor vs Nikolai Ageev M3 (12:30 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn348.sportvideodata.com/15513927999175327992_AO6EzMzMTM1AzN/p2.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1173711.png" group-title="live sports us [tes vip]", Table Tennis - Pro League. Minsk Vladimir Skipor vs Nikolai Ageev M4 (12:30 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn306.sportvideodata.com/11603981806238809239_cTM6EzMzMTM1AzN/p4.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1063887.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Rome Roman Boklag vs Andrii Fastov M1 (12:30 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn332.sportvideodata.com/18011864442713706847_UDM4kTOxEjM/p1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1063887.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Rome Roman Boklag vs Andrii Fastov M2 (12:30 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn368.sportvideodata.com/1585534747560785855_YzM5ETOyETN0ozMxozN0UzN4ADMyQ1R/p7.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1063887.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Rome Roman Boklag vs Andrii Fastov M3 (12:30 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn336.sportvideodata.com/6870006278436444975_QjM6cTOzMzM1AzN/p2.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1063887.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Rome Roman Boklag vs Andrii Fastov M4 (12:30 05-12-2026) [tes vip]
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
-#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
-#EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn322.sportvideodata.com/10843670502897676961_QjM6cTOzMzM1AzN/p4.m3u8
-
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1432906.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Africa Pavlo Ostrovskyi vs Dmitry Kunchurov M1 (12:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
@@ -843,19 +627,19 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn351.sportvideodata.com/1609391
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn338.sportvideodata.com/10201456562473294178_QjM6EjN2QzM1AzN/p2.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn333.sportvideodata.com/18265391842852544733_QjM6EjN2QzM1AzN/p2.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1432906.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Africa Pavlo Ostrovskyi vs Dmitry Kunchurov M5 (12:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn340.sportvideodata.com/8553046332366044784_QjM6EjN2QzM1AzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn306.sportvideodata.com/6885681525851508877_QjM6EjN2QzM1AzN/p4.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1240889.png" group-title="live sports us [tes vip]", Cricket - India. Indoor Series Rampage Indoor vs Top Guns Indoor (12:30 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1271863.png" group-title="live sports us [tes vip]", Cricket - Oman D20 IAS Invincibles vs Mustafa Fragrance (12:30 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn328.sportvideodata.com/12688615949342738524_UjM3kTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn315.sportvideodata.com/14537563796042491131_wMDO3EjM2kzNx8VMfJFR/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk139635.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Wolfdogs Nagoya vs Toray Arrows M1 (12:35 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -879,13 +663,19 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn360.sportvideodata.com/6704368
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn304.sportvideodata.com/12531816506567977336_wQDN5IzM3ETM/p8.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk139635.png" group-title="live sports us [tes vip]", Volleyball - Japan. SV.League Wolfdogs Nagoya vs Toray Arrows M5 (12:35 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn326.sportvideodata.com/16825979428561212814_QM6IDN4UzM1AzN/p4.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk158263.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Beijing Andrey Zenyuk vs Nazarii Kovalchuck M1 (12:35 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn327.sportvideodata.com/11812430316831663724_IzM4kTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn340.sportvideodata.com/11822073973453308651_IzM4kTOxEjM/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk158263.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Beijing Andrey Zenyuk vs Nazarii Kovalchuck M2 (12:35 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -903,25 +693,43 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn341.sportvideodata.com/2306137
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn328.sportvideodata.com/3290961867848352520_QjM6ITMyQzM1AzN/p2.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn327.sportvideodata.com/1715399857727463949_QjM6ITMyQzM1AzN/p2.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk158263.png" group-title="live sports us [tes vip]", Table Tennis - Setka Cup. Beijing Andrey Zenyuk vs Nazarii Kovalchuck M5 (12:35 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn341.sportvideodata.com/5706211908090632264_QjM6ITMyQzM1AzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn336.sportvideodata.com/18384624958033339578_QjM6ITMyQzM1AzN/p4.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1176000.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Russia Grigory Tikhomirov vs Rauf Huseynov (12:36 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn353.sportvideodata.com/14203788193804987844_gzM4kTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn328.sportvideodata.com/4887606082717286509_gzM4kTOxEjM/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk111091.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Russia Pavel Khripunenko vs Anton Oleksyuk (12:37 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
 https://exsample.d-n-s.name/us.m3u8?url=https://jn342.sportvideodata.com/9859934448346818944_QTM4kTOxEjM/p1.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1428591.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Poland Lukasz Ogorzelec vs Grzegorz Michalec M1 (12:38 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn331.sportvideodata.com/4932163578249069212_AjM4kTOxEjM/p1.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1428591.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Poland Lukasz Ogorzelec vs Grzegorz Michalec M2 (12:38 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn368.sportvideodata.com/13848418488347189224_QO3gDOxQzM5UDZjNTL3IGZ40iZ5YGNtETM5QTLkFmZ2IjN1gzL1JnLpBXYzRncvB3cu8WZklmd/pl.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1438314.png" group-title="live sports us [tes vip]", Table Tennis - Masters. China Qin Zhi Hai vs Chen Tian (12:43 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn300.sportvideodata.com/4791072777793706150_EDN4kTOxEjM/p1.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1428360.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Stanislav Chereugin vs Alexander Vlasov Y. M1 (12:45 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
@@ -933,41 +741,83 @@ https://exsample.d-n-s.name/us.m3u8?url=https://jn333.sportvideodata.com/7067640
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn336.sportvideodata.com/14006118271979385905_AO6gjM4ETM1AzN/p2.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn356.sportvideodata.com/7751381458760143963_6QjO28GRPBzb65ENJpnTxcGROZzaU50dBRUTxUEVZhmSX9EaWpXTzMGRalmVX50aoR0ToplMO1mRy4UNNRlW/p7.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1428360.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Stanislav Chereugin vs Alexander Vlasov Y. M3 (12:45 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn342.sportvideodata.com/7713686842212859206_cTM6gjM4ETM1AzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn341.sportvideodata.com/2618653341666533462_AO6gjM4ETM1AzN/p2.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk127794.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Aleksandr Gricenko vs Ivan Moshkov M1 (12:45 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1428360.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Stanislav Chereugin vs Alexander Vlasov Y. M4 (12:45 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn344.sportvideodata.com/1366653456979413355_UjM4kTOxEjM/p1.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn347.sportvideodata.com/5533182060665387788_cTM6gjM4ETM1AzN/p4.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk127794.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Aleksandr Gricenko vs Ivan Moshkov M2 (12:45 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1187944.png" group-title="live sports us [tes vip]", Table Tennis - Masters. Poland Damian Szajewski vs Mariusz Saluda (12:50 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn340.sportvideodata.com/8690546430425731078_6QjO28GRPBzbU1UMNpnTxcGROZTW65EaKRlT5lFVPdXTtl1aO1mTtJleNdXRU9kMRRVTykkaaRTTX10dRRUT/p7.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn369.sportvideodata.com/12558888619501881689_cTN4kTOxEjM/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk127794.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Aleksandr Gricenko vs Ivan Moshkov M3 (12:45 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1242367.png" group-title="live sports us [tes vip]", Ice Hockey - Tournament Magnitka Open Ledovye Spartantcy vs Metkie Strelki M1 (12:52 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn345.sportvideodata.com/17143500998413422479_zQzN2IzM3ETM/p8.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn355.sportvideodata.com/14870465695230281924_QTM5kTOxEjM/p1.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk127794.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Aleksandr Gricenko vs Ivan Moshkov M4 (12:45 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1242367.png" group-title="live sports us [tes vip]", Ice Hockey - Tournament Magnitka Open Ledovye Spartantcy vs Metkie Strelki M2 (12:52 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn346.sportvideodata.com/16052792262324004192_AO6IjMyITM1AzN/p2.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn341.sportvideodata.com/13523957922004968408_6QjO28GRPBzbU1EeJRkTwcGROZTUUl1dZpmWqZFVN1mSqpFeJR0TxEEVNdXV65keNpWWoJkeNVTT61ENnRkT/p7.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk127794.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Aleksandr Gricenko vs Ivan Moshkov M5 (12:45 05-12-2026) [tes vip]
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1242367.png" group-title="live sports us [tes vip]", Ice Hockey - Tournament Magnitka Open Ledovye Spartantcy vs Metkie Strelki M3 (12:52 05-12-2026) [tes vip]
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
 #EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
 #EXTVLCOPT:http-origin=https://en97.sportplus.watch
-https://exsample.d-n-s.name/us.m3u8?url=https://jn347.sportvideodata.com/18402363932649555269_cTM6IjMyITM1AzN/p4.m3u8
+https://exsample.d-n-s.name/us.m3u8?url=https://jn368.sportvideodata.com/1931071116818092836_5ATN1IzM3ETM/p8.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1364557.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Oleh Krikunov vs Ilya Novikov M1 (12:52 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn315.sportvideodata.com/6956642729209314412_ITM5kTOxEjM/p1.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1364557.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Oleh Krikunov vs Ilya Novikov M2 (12:52 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn322.sportvideodata.com/9886197457596531663_AO6EjN3ETM1AzN/p2.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1364557.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Oleh Krikunov vs Ilya Novikov M3 (12:52 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn367.sportvideodata.com/14573443043467069005_cTM6EjN3ETM1AzN/p4.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1024591.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Igor Blinov vs Vadim Pryakhin M1 (12:52 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn324.sportvideodata.com/11006697529566208201_kDM5kTOxEjM/p1.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1024591.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Igor Blinov vs Vadim Pryakhin M2 (12:52 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn325.sportvideodata.com/9867514844928208972_xAjN2IzM3ETM/p8.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1024591.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Igor Blinov vs Vadim Pryakhin M3 (12:52 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn327.sportvideodata.com/15983700608861330009_AO6gDM5ETM1AzN/p2.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.ovbstdn.com/onexbet/pk1024591.png" group-title="live sports us [tes vip]", Table Tennis - Pro League Igor Blinov vs Vadim Pryakhin M4 (12:52 05-12-2026) [tes vip]
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36"
+#EXTVLCOPT:http-referrer=https://en97.sportplus.watch/
+#EXTVLCOPT:http-origin=https://en97.sportplus.watch
+https://exsample.d-n-s.name/us.m3u8?url=https://jn368.sportvideodata.com/6314329189521890665_cTM6gDM5ETM1AzN/p4.m3u8
 
