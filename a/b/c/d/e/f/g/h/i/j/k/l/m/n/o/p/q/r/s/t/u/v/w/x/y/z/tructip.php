@@ -3,10 +3,6 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/jr7owiylj4rigq0_e291b8fa5a59d5aad11756ae60b31c89_autoChange.m3u8?auth_key=1796473791-0-0-797c5cf0d367adc4bc140bbd881de249
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Wonju Dongbu Promy vs Seoul Knights" tvg-logo="https://media2.16m50.tv/media/club/10850.webp" group-title="truct-tiep live",LIVE Wonju Dongbu Promy vs Seoul Knights [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14301025_f31d7c29cdaa00547494c885069cb836_autoChange.m3u8?auth_key=1796476061-0-0-0632bb8fc7ee95f790a6110adcbc0c71
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Seoul E-Land FC vs Daegu Football Club" tvg-logo="https://media2.16m50.tv/media/club/1990.webp" group-title="truct-tiep live",LIVE Seoul E-Land FC vs Daegu Football Club [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -22,7 +18,7 @@ https://live.hztx2020.com/live/14360458_f40c40536142df7b8eb07c1067ae44ec_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rahmatgonj MFS vs MSPCC City Club" tvg-logo="https://media2.16m50.tv/media/club/1018.webp" group-title="truct-tiep live",LIVE Rahmatgonj MFS vs MSPCC City Club [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14470612_8f87d495b900b206781af0dcc6134ccc_autoChange.m3u8?auth_key=1796476061-0-0-ab38a5b2ba36fe6e58b984dad1991410
+https://live1.hztx2020.com/live/14470612_8f87d495b900b206781af0dcc6134ccc_autoChange.m3u8?auth_key=1796476192-0-0-87e59a641d8c58c309fb50df2d1e7425
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Abahani Limited Dhaka vs Bashundhara Kings" tvg-logo="https://media2.16m50.tv/media/club/1017.webp" group-title="truct-tiep live",LIVE Abahani Limited Dhaka vs Bashundhara Kings [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
