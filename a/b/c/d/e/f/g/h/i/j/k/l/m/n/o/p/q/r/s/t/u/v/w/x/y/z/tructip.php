@@ -27,10 +27,6 @@ https://live1.hztx2020.com/live/14127767_58911e4f98591510f5c2f67dcdf4fee4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14208391_fbfd8967a3db3a25d42bebf9f4f26a28_autoChange.m3u8?auth_key=1796498979-0-0-0cde43b89d6f8a0c8deaa70214e9bc7b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE NK Olimpija Ljubljana vs FC Koper" tvg-logo="https://media2.16m50.tv/media/club/322.webp" group-title="truct-tiep live",LIVE NK Olimpija Ljubljana vs FC Koper [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14041235_b979c41e5b5e9af41e4275e7f9b413ff_autoChange.m3u8?auth_key=1796498980-0-0-10fcc1f569af244fe29ec8d116ab483f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE 1.FC Slovácko vs FK Jablonec" tvg-logo="https://media2.16m50.tv/media/club/19572.webp" group-title="truct-tiep live",LIVE 1.FC Slovácko vs FK Jablonec [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -95,3 +91,11 @@ https://live.hztx2020.com/live/13999009_f7e35a92b372f90ec3cac3e5132b3c8e_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14072723_9133fa51e93a73c283eabe8c0543ea78_autoChange.m3u8?auth_key=1796498982-0-0-4c6bf4e24cdd8cf6d3e3d63edafb1ad2
+#EXTINF:-1 tvg-id="" tvg-name="Fortuna Dusseldorf vs SV Wehen Wiesbaden" tvg-logo="https://media2.16m50.tv/media/club/2967.webp" group-title="truct-tiep live",Fortuna Dusseldorf vs SV Wehen Wiesbaden [22:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14142769_0583f1b6220d38dc86656f79e9fbec3f_autoChange.m3u8?auth_key=1796499074-0-0-2e0f5bc138213023997beff6bdea399c
+#EXTINF:-1 tvg-id="" tvg-name="Lusail Sports Club vs Al-Rayyan Sports Club" tvg-logo="https://media2.16m50.tv/media/club/21963.webp" group-title="truct-tiep live",Lusail Sports Club vs Al-Rayyan Sports Club [22:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14698675_97c3583b8b29b56fd1430fc38508f637_autoChange.m3u8?auth_key=1796499075-0-0-1a1dc4b301ec4e26079c8a3bc0205ab0
