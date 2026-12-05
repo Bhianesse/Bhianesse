@@ -67,10 +67,6 @@ https://live1.hztx2020.com/live/14103245_7500bfab8cb14b564ae5b663fe2b40b1_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14730764_2e0c54b5adca28685cd04c6a4f7722cd_autoChange.m3u8?auth_key=1796484587-0-0-1d85d90d65aee6e9f3386b7d5240fed5
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chonburi FC vs Rasisalai United" tvg-logo="https://media2.16m50.tv/media/club/5948.webp" group-title="truct-tiep live",LIVE Chonburi FC vs Rasisalai United [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14183853_3197df201d447f5e20da38d5ceb08682_autoChange.m3u8?auth_key=1796484581-0-0-0e16dec65a9f1d3dd0254dfb44d70b2e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bac Ninh vs Hong Linh Ha Tinh" tvg-logo="https://media2.16m50.tv/media/club/5542.webp" group-title="truct-tiep live",LIVE Bac Ninh vs Hong Linh Ha Tinh [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
