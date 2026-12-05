@@ -51,7 +51,3 @@ https://live1.hztx2020.com/live/14067951_9330116997cc769806a8909e154a6655_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14067955_dc3fcc060fb78ea9d9182919393ae0b9_autoChange.m3u8?auth_key=1796462982-0-0-b20703c3ec613282b374cbf85fea5386
-#EXTINF:-1 tvg-id="" tvg-name="LIVE LG Sakers vs Incheon" tvg-logo="https://media2.16m50.tv/media/club/11347.webp" group-title="truct-tiep live",LIVE LG Sakers vs Incheon [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14301024_2d5c5a3929c1e46dbbeaa770090c2a2b_autoChange.m3u8?auth_key=1796465384-0-0-216261c5131ea7fdfed15973be45cf4a
