@@ -47,15 +47,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ijswacg8py/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -69,17 +61,9 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 2 | 05-12-2026 17:30 WIB
+#KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -87,15 +71,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -103,15 +79,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [HD] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -119,15 +87,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -135,15 +95,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] [HD] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -151,15 +103,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] [HD] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] [HD] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] [HD] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] [HD] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] [HD] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] [HD] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -167,15 +111,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] [HD] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] [HD] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] [HD] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] [HD] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] [HD] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] [HD] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -183,15 +119,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] [HD] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] [HD] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] [HD] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] [HD] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] [HD] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] [HD] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -199,15 +127,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] [HD] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] [HD] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] [HD] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] [HD] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] [HD] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] [HD] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -215,15 +135,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -231,15 +143,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -247,15 +151,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -263,15 +159,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -279,15 +167,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -295,15 +175,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Español] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -311,15 +183,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Deutsch] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -327,15 +191,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Français] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -343,15 +199,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Italiano] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -359,15 +207,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c948ace89077579589513369d0cf753d:da6b7a07e322aeb36e5af5ded42615ef
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjsfbtt53q/out/v1/c5fcff297d13467fa3f24d739ee5a601/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] | Video 1 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] | Video 1 | 05-12-2026 17:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=30487766a979021823dbfff1ec555555:e5be9816f9c3b606f9d53da6f2c3a49e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sfpfppydd2/out/v1/608a0b178cc745fbac6bf6af14e38f90/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] | Video 2 | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] | Video 2 | 05-12-2026 17:30 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] | 05-12-2026 17:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Practice 3 [Português] | 05-12-2026 17:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
