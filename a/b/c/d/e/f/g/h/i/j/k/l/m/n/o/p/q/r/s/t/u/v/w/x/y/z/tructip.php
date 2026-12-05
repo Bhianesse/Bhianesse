@@ -27,10 +27,6 @@ https://live.hztx2020.com/live/vmqy9iyj1dncgk9_330a37e566b0905d6981ebb4152fb7e6_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/o17pji40w3jiy7j_9422fe70fd6213eb24eb81331c9c4e44_autoChange.m3u8?auth_key=1796488248-0-0-86661aa15515ed732ff5dc5c24086d01
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Haikou Team vs Ding an Team" tvg-logo="https://media2.16m50.tv/media/club/26179.webp" group-title="truct-tiep live",LIVE Haikou Team vs Ding an Team [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/ndkz6i2m53zaxq3_cdc4fd2abc942e45d4b594904c826bcc_autoChange.m3u8?auth_key=1796488249-0-0-35603c9be84c5718f1b33fc3d8d4801c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Qiongzhong Team vs Wanning Team" tvg-logo="https://media2.16m50.tv/media/club/25849.webp" group-title="truct-tiep live",LIVE Qiongzhong Team vs Wanning Team [71']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
