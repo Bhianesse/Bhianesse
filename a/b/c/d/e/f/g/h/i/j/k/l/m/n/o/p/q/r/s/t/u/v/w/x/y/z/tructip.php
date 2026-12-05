@@ -10,7 +10,7 @@ https://live.hztx2020.com/live/14748995_dcb3f6dd48205f304b4ba3bcfff8355e_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Iwate Grulla Morioka vs Briobecca Urayasu" tvg-logo="https://media2.16m50.tv/media/club/10626.webp" group-title="truct-tiep live",LIVE Iwate Grulla Morioka vs Briobecca Urayasu [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14239387_6584531f7d9f7bc33283d7fd35996282_autoChange.m3u8?auth_key=1796459868-0-0-5e99f69e284135c7fa887fccbe5c07df
+https://live.hztx2020.com/live/14239387_6584531f7d9f7bc33283d7fd35996282_autoChange.m3u8?auth_key=1796459980-0-0-5102142f047508bbebcb6cfd1bfe14e6
 #EXTINF:-1 tvg-id="" tvg-name="LIVE South Africa U17 vs Botswana U17" tvg-logo="https://media2.16m50.tv/media/club/16096.webp" group-title="truct-tiep live",LIVE South Africa U17 vs Botswana U17 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
