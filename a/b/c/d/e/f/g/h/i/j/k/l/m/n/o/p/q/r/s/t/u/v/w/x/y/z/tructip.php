@@ -22,7 +22,7 @@ https://live.hztx2020.com/live/14360826_acc2a9c84407daef2064c99b337c1c3c_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Iberia 1999 Tbilisi vs FC Metalurgi Rustavi" tvg-logo="https://media2.16m50.tv/media/club/1300.webp" group-title="truct-tiep live",LIVE FC Iberia 1999 Tbilisi vs FC Metalurgi Rustavi [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13490463_50d32601e5c1cfa9560900f98741531a_autoChange.m3u8?auth_key=1796483026-0-0-d16d65ee561a16e259312f49dab1a7a1
+https://live2.hztx2020.com/live/13490463_50d32601e5c1cfa9560900f98741531a_autoChange.m3u8?auth_key=1796483147-0-0-c4d6918ed84433c1547e8670831d1c8d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Kutaisi vs Dinamo Batumi" tvg-logo="https://media2.16m50.tv/media/club/4085.webp" group-title="truct-tiep live",LIVE Torpedo Kutaisi vs Dinamo Batumi [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -38,7 +38,7 @@ https://live.hztx2020.com/live/14143382_52ff9fe0c60392b153e14aa6e2d35f23_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Vihren Sandanski vs FC Hebar Pazardzhik" tvg-logo="https://media2.16m50.tv/media/club/2502.webp" group-title="truct-tiep live",LIVE Vihren Sandanski vs FC Hebar Pazardzhik [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14126136_c847d8470f323db643b81541abc29cbe_autoChange.m3u8?auth_key=1796483025-0-0-94093f989387fd527e2bdb8ec23a556e
+https://live.hztx2020.com/live/14126136_c847d8470f323db643b81541abc29cbe_autoChange.m3u8?auth_key=1796483146-0-0-fd64bdaf1d5cc2f82423241438383d44
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Alashkert Yerevan vs Urartu" tvg-logo="https://media2.16m50.tv/media/club/21989.webp" group-title="truct-tiep live",LIVE Alashkert Yerevan vs Urartu [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -46,7 +46,7 @@ https://live1.hztx2020.com/live/14115401_f2adc51ac962be364dc9f24503914939_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE İmişli FK vs FK Gilan Gabala" tvg-logo="https://media2.16m50.tv/media/club/5861.webp" group-title="truct-tiep live",LIVE İmişli FK vs FK Gilan Gabala [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14215780_753abc565ce375fa4c6b5127cc92d4ee_autoChange.m3u8?auth_key=1796483025-0-0-2a6c7980218251f7c9404fbff1c93a16
+https://live1.hztx2020.com/live/14215780_753abc565ce375fa4c6b5127cc92d4ee_autoChange.m3u8?auth_key=1796483146-0-0-2cdefaf4395480ebc3021bd5fa1d796c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Xuan Thien Phu Tho vs Huda Hue" tvg-logo="https://media2.16m50.tv/media/club/1030.webp" group-title="truct-tiep live",LIVE Xuan Thien Phu Tho vs Huda Hue [-2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -54,4 +54,4 @@ https://live.hztx2020.com/live/14360461_9a2718b4a394a1a868b94f1074928ccd_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PVF-CAND FC vs Thai Nguyen" tvg-logo="https://media2.16m50.tv/media/club/16399.webp" group-title="truct-tiep live",LIVE PVF-CAND FC vs Thai Nguyen [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14445190_bb091bda4c2081d135ae6abe2595b92d_autoChange.m3u8?auth_key=1796483027-0-0-7033621272f4bdbf92e01d7a03b07fc2
+https://live.hztx2020.com/live/14445190_bb091bda4c2081d135ae6abe2595b92d_autoChange.m3u8?auth_key=1796483148-0-0-825357e04ae3a527b5d20b0e9fd84230
