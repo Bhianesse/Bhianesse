@@ -30,32 +30,32 @@ https://live.hztx2020.com/live/14441755_49a63580ecf0e2688b4e050cd667fbdd_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lam Dong vs Hung Yen" tvg-logo="https://media2.16m50.tv/media/club/11237.webp" group-title="truct-tiep live",LIVE Lam Dong vs Hung Yen [-2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360458_f40c40536142df7b8eb07c1067ae44ec_autoChange.m3u8?auth_key=1796474630-0-0-fd905d0e4dff632b5c90a79c90fe3f36
+https://live.hztx2020.com/live/14360458_f40c40536142df7b8eb07c1067ae44ec_autoChange.m3u8?auth_key=1796474751-0-0-6dc039c9a2275c2997f6c6922e28c0de
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rahmatgonj MFS vs MSPCC City Club" tvg-logo="https://media2.16m50.tv/media/club/1018.webp" group-title="truct-tiep live",LIVE Rahmatgonj MFS vs MSPCC City Club [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14470612_8f87d495b900b206781af0dcc6134ccc_autoChange.m3u8?auth_key=1796474628-0-0-fe39dd60b6f27226d2f83198c25e695b
+https://live1.hztx2020.com/live/14470612_8f87d495b900b206781af0dcc6134ccc_autoChange.m3u8?auth_key=1796474751-0-0-cdd651807e3659dc181d96fcb1d6753e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE PSN Ngada vs Perseden Denpasar" tvg-logo="https://media2.16m50.tv/media/club/17649.webp" group-title="truct-tiep live",LIVE PSN Ngada vs Perseden Denpasar [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/77321064_cc8d39f38cae2d1cfa97ac463814bb45_autoChange.m3u8?auth_key=1796474628-0-0-8002aae917eb0b74772d4120ef431a41
+https://live.hztx2020.com/live/77321064_cc8d39f38cae2d1cfa97ac463814bb45_autoChange.m3u8?auth_key=1796474751-0-0-88624f3609eaf86e6d271a2cf39fc71a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Abahani Limited Dhaka vs Bashundhara Kings" tvg-logo="https://media2.16m50.tv/media/club/1017.webp" group-title="truct-tiep live",LIVE Abahani Limited Dhaka vs Bashundhara Kings [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14470608_92058bf215c153fb221beed0d8ea9b42_autoChange.m3u8?auth_key=1796474628-0-0-e9f9044815ace06eacc3f35d7873a2d1
+https://live3.hztx2020.com/live/14470608_92058bf215c153fb221beed0d8ea9b42_autoChange.m3u8?auth_key=1796474751-0-0-dd1e66d2854d06c2618cb29eacbba684
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan Sepakbola Indonesia Jepara vs Arema FC" tvg-logo="https://media2.16m50.tv/media/club/763.webp" group-title="truct-tiep live",LIVE Persatuan Sepakbola Indonesia Jepara vs Arema FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14302256_b27b6752ee237a9508574d1ac3b4a9cd_autoChange.m3u8?auth_key=1796474628-0-0-e3b459f01d658f9ddaf6f49e8ca83160
+https://live.hztx2020.com/live/14302256_b27b6752ee237a9508574d1ac3b4a9cd_autoChange.m3u8?auth_key=1796474751-0-0-ebe3b01842a1188bb6081217a3c9cedd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fortis FC vs Dhaka Wanderers" tvg-logo="https://media2.16m50.tv/media/club/2245.webp" group-title="truct-tiep live",LIVE Fortis FC vs Dhaka Wanderers [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14470610_52fa3080075fdf4429f1549f36ee426f_autoChange.m3u8?auth_key=1796474628-0-0-31abbbc25a87ad0f151d3b2a215eb1b6
+https://live2.hztx2020.com/live/14470610_52fa3080075fdf4429f1549f36ee426f_autoChange.m3u8?auth_key=1796474751-0-0-4f53dd960a3c95f44e5d04693a2114bb
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Brothers Union vs Arambagh KS" tvg-logo="https://media2.16m50.tv/media/club/1016.webp" group-title="truct-tiep live",LIVE Brothers Union vs Arambagh KS [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/oj7x9im16l8t47g_2566e4ffc6c0ae2d76739f0127f16012_autoChange.m3u8?auth_key=1796474628-0-0-79c3018c5edb3709eeeece9c694a4527
+https://live3.hztx2020.com/live/oj7x9im16l8t47g_2566e4ffc6c0ae2d76739f0127f16012_autoChange.m3u8?auth_key=1796474752-0-0-506c58502ee986b121e14b2c8e71382f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FarDU vs Olympic MobiUz" tvg-logo="https://media2.16m50.tv/media/club/14092.webp" group-title="truct-tiep live",LIVE FarDU vs Olympic MobiUz [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/77363836_e858c92cc1248d10a88b3a89a3c75614_autoChange.m3u8?auth_key=1796474628-0-0-1bd03d8245745e2a3949c88abc460ca2
+https://live1.hztx2020.com/live/77363836_e858c92cc1248d10a88b3a89a3c75614_autoChange.m3u8?auth_key=1796474751-0-0-e0b8421d94f439c090aab72fa42949ef
