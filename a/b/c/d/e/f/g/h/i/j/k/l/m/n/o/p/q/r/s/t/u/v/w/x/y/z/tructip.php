@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Gifu vs Reilac Shiga FC" tvg-logo="https://media2.16m50.tv/media/club/5426.webp" group-title="truct-tiep live",LIVE FC Gifu vs Reilac Shiga FC [65']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14247086_277bf84983db23a1c7477ccb3d20a86a_autoChange.m3u8?auth_key=1796462982-0-0-3335106b3d7076ba3cbd5ec6555f69bf
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Jeju SK FC vs Bucheon FC 1995" tvg-logo="https://media2.16m50.tv/media/club/5483.webp" group-title="truct-tiep live",LIVE Jeju SK FC vs Bucheon FC 1995 [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -50,4 +54,4 @@ https://live.hztx2020.com/live/14067955_dc3fcc060fb78ea9d9182919393ae0b9_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Japan Women vs Brazil Women" tvg-logo="https://media2.16m50.tv/media/club/2637.webp" group-title="truct-tiep live",LIVE Japan Women vs Brazil Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14470412_769c1ed417ba939a419c332155a334e8_autoChange.m3u8?auth_key=1796466336-0-0-38c2e80641831610f7e283890bd92eac
+https://live.hztx2020.com/live/14470412_769c1ed417ba939a419c332155a334e8_autoChange.m3u8?auth_key=1796466462-0-0-5d130d47d626959c0b43de202e8953e2
