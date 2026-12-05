@@ -78,7 +78,7 @@ https://live.hztx2020.com/live/14088701_ed18ac8ca1ef1eecf5844056026f9b2c_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lechia Gdansk vs Chrobry Glogow" tvg-logo="https://media2.16m50.tv/media/club/1667.webp" group-title="truct-tiep live",LIVE Lechia Gdansk vs Chrobry Glogow [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14048169_b2adbde4da6f9fca4ee0ecfed2d9f8df_autoChange.m3u8?auth_key=1796495487-0-0-09bcf436e7262762eaa12226572971a2
+https://live1.hztx2020.com/live/14048169_b2adbde4da6f9fca4ee0ecfed2d9f8df_autoChange.m3u8?auth_key=1796498981-0-0-c1bbb0feaafd1b959acde286be3ef823
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Michalovce vs Slovan Bratislava" tvg-logo="https://media2.16m50.tv/media/club/3851.webp" group-title="truct-tiep live",LIVE Michalovce vs Slovan Bratislava [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
