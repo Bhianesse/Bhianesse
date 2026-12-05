@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ganzi Team vs Neijiang Team" tvg-logo="https://media2.16m50.tv/media/club/28108.webp" group-title="truct-tiep live",LIVE Ganzi Team vs Neijiang Team [74']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/9gklzi50x95sm7x_058dbd9139fea392c9a477b22318c9c1_autoChange.m3u8?auth_key=1796470174-0-0-39361adb64d2a3115cdae2a0014474a1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fengjie Shicheng vs Fuling Yide" tvg-logo="https://media2.16m50.tv/media/club/24409.webp" group-title="truct-tiep live",LIVE Fengjie Shicheng vs Fuling Yide [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,10 +19,6 @@ https://live1.hztx2020.com/live/14704819_1f9e71b60b99e2a36c33b18c25e03f49_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/jr7owiylj4rigq0_e291b8fa5a59d5aad11756ae60b31c89_autoChange.m3u8?auth_key=1796473296-0-0-06bb750b0bcf38f5cb767f550aa163b0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Seoul E-Land FC vs Daegu Football Club" tvg-logo="https://media2.16m50.tv/media/club/1990.webp" group-title="truct-tiep live",LIVE Seoul E-Land FC vs Daegu Football Club [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14765023_42d4786509482a7e70fb50781b0c2e4d_autoChange.m3u8?auth_key=1796473296-0-0-2370d4fc4b193e32cbfc45bac330acac
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Aguilas-UMak FC vs Dynamic Herb Cebu" tvg-logo="https://media2.16m50.tv/media/club/5536.webp" group-title="truct-tiep live",LIVE Aguilas-UMak FC vs Dynamic Herb Cebu [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
