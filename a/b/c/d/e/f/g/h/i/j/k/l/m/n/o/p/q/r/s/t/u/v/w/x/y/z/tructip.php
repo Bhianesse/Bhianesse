@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Lam Dong vs Hung Yen" tvg-logo="https://media2.16m50.tv/media/club/11237.webp" group-title="truct-tiep live",LIVE Lam Dong vs Hung Yen [60']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360458_f40c40536142df7b8eb07c1067ae44ec_autoChange.m3u8?auth_key=1796477370-0-0-0c5ae8b8bda83c9ab6a59a8536f1f55a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rahmatgonj MFS vs MSPCC City Club" tvg-logo="https://media2.16m50.tv/media/club/1018.webp" group-title="truct-tiep live",LIVE Rahmatgonj MFS vs MSPCC City Club [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
