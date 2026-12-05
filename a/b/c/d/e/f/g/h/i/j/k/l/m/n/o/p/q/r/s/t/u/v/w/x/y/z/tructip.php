@@ -6,4 +6,4 @@ https://live.hztx2020.com/live/14751833_b3d9a5df2232a0b7300533d2f4c4dc04_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Universitario De Deportes vs Sport Huancayo" tvg-logo="https://media2.16m50.tv/media/club/7273.webp" group-title="truct-tiep live",LIVE Universitario De Deportes vs Sport Huancayo [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14728004_90796255ea88f74554030a1b7768744d_autoChange.m3u8?auth_key=1796449914-0-0-cf590770c0dca6fd421f3f0a9a24bbfc
+https://live.hztx2020.com/live/14728004_90796255ea88f74554030a1b7768744d_autoChange.m3u8?auth_key=1796450029-0-0-e03c05e628540fa48a1f408d533ca099
