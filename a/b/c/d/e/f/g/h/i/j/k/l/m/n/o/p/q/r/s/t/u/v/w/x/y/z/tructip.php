@@ -6,19 +6,15 @@ https://live.hztx2020.com/live/14470412_769c1ed417ba939a419c332155a334e8_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Ganzi Team vs Neijiang Team" tvg-logo="https://media2.16m50.tv/media/club/28108.webp" group-title="truct-tiep live",LIVE Ganzi Team vs Neijiang Team [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/9gklzi50x95sm7x_058dbd9139fea392c9a477b22318c9c1_autoChange.m3u8?auth_key=1796469339-0-0-b760297c7a3be551b24c5d5d0b44d661
+https://live.hztx2020.com/live/9gklzi50x95sm7x_058dbd9139fea392c9a477b22318c9c1_autoChange.m3u8?auth_key=1796469473-0-0-5c6f152c87a4de6a57af933d72a2c07d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Chinese Taipei U15 Women vs China U15 Women" tvg-logo="https://media2.16m50.tv/media/club/28274.webp" group-title="truct-tiep live",LIVE Chinese Taipei U15 Women vs China U15 Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/edq09i2m4p6seqx_6b04ce1565a40531e262dd28eefe2f5d_autoChange.m3u8?auth_key=1796469339-0-0-b3f642f46cc572080d34773d74ffcc90
+https://live.hztx2020.com/live/edq09i2m4p6seqx_6b04ce1565a40531e262dd28eefe2f5d_autoChange.m3u8?auth_key=1796469472-0-0-a0a9247d7eff585f3de0108f4cb541ec
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fengjie Shicheng vs Fuling Yide" tvg-logo="https://media2.16m50.tv/media/club/24409.webp" group-title="truct-tiep live",LIVE Fengjie Shicheng vs Fuling Yide [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/ndkz6i28906uxq3_accaf193459dc81da9d8ea490f0a72f0_autoChange.m3u8?auth_key=1796469339-0-0-889dde456fdb9f4293c8374d0a9b9f6e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Zhanggong Team vs Xinfeng Team" tvg-logo="https://media2.16m50.tv/media/club/25791.webp" group-title="truct-tiep live",LIVE Zhanggong Team vs Xinfeng Team [1']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/ndkz6i288leixq3_8fb5af9060fa24e80aea0b83eebd23aa_autoChange.m3u8?auth_key=1796469339-0-0-3cc2b6481e357b3803474334acf707eb
+https://live.hztx2020.com/live/ndkz6i28906uxq3_accaf193459dc81da9d8ea490f0a72f0_autoChange.m3u8?auth_key=1796469473-0-0-f88f8c657af64add9a45420a2e4add9e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE South Africa U17 vs Botswana U17" tvg-logo="https://media2.16m50.tv/media/club/16096.webp" group-title="truct-tiep live",LIVE South Africa U17 vs Botswana U17 [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,8 +26,8 @@ https://live.hztx2020.com/live/9gklzi5y3x1am7x_db4587c675af82fefa2c0985e8232480_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Liangping vs Liangjiang" tvg-logo="https://media2.16m50.tv/media/club/10694.webp" group-title="truct-tiep live",LIVE Liangping vs Liangjiang [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/9gklzi5y3dmbm7x_6f204ad17a533dd979737981c7f78807_autoChange.m3u8?auth_key=1796469339-0-0-8766a74fa273505443b8f1afd7722cbb
+https://live5.hztx2020.com/live/9gklzi5y3dmbm7x_6f204ad17a533dd979737981c7f78807_autoChange.m3u8?auth_key=1796469473-0-0-2bc9da05f76eb447e24607881c28ac86
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Lee Man vs Eastern District" tvg-logo="https://media2.16m50.tv/media/club/5473.webp" group-title="truct-tiep live",LIVE Lee Man vs Eastern District [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14704819_1f9e71b60b99e2a36c33b18c25e03f49_autoChange.m3u8?auth_key=1796469339-0-0-362482e1d9963ccb2bc61b291d6712e8
+https://live1.hztx2020.com/live/14704819_1f9e71b60b99e2a36c33b18c25e03f49_autoChange.m3u8?auth_key=1796469472-0-0-fc6e18f2e9212b58b9951bb689140020
