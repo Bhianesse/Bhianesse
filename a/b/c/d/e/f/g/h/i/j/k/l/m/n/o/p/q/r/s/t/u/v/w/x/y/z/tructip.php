@@ -14,7 +14,7 @@ https://live.hztx2020.com/live/14512659_63b1725668996650e0081b029502d66f_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Mahasarakham SBT FC vs BEC Tero Sasana" tvg-logo="https://media2.16m50.tv/media/club/5808.webp" group-title="truct-tiep live",LIVE Mahasarakham SBT FC vs BEC Tero Sasana [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14241044_82bb862d85a47ae8bfaf26675074af0a_autoChange.m3u8?auth_key=1796490469-0-0-7a8d54760008f91ef3ec59ccf0873b66
+https://live1.hztx2020.com/live/14241044_82bb862d85a47ae8bfaf26675074af0a_autoChange.m3u8?auth_key=1796490573-0-0-ea1807b8f51c3f5a324d0549ebcf03de
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Zigong Team vs Mianyang Team" tvg-logo="https://media2.16m50.tv/media/club/8754.webp" group-title="truct-tiep live",LIVE Zigong Team vs Mianyang Team [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -39,10 +39,6 @@ https://live2.hztx2020.com/live/edq09i2x6l0ieqx_2ab43fe17074874fedaa9e81aa2b474f
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/edq09i2mr8zteqx_f69015746045ae396f265e78ace0d2b4_autoChange.m3u8?auth_key=1796488248-0-0-504238188e8700d6b818d4f7c19c7ec5
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Baisha Team vs Chengmai Team" tvg-logo="https://media2.16m50.tv/media/club/26182.webp" group-title="truct-tiep live",LIVE Baisha Team vs Chengmai Team [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/9gklzi5lg1lcm7x_737704d6fb5a57778e861fa9d01ff148_autoChange.m3u8?auth_key=1796488249-0-0-5893942b031ec92fe28964d188acf889
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Qionghai Team vs Danzhou Team" tvg-logo="https://media2.16m50.tv/media/club/26260.webp" group-title="truct-tiep live",LIVE Qionghai Team vs Danzhou Team [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
