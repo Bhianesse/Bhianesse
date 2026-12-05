@@ -59,7 +59,3 @@ https://live.hztx2020.com/live/14235986_209a4ff3333906c37c29ee5ed7a24f49_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/vmqy9iy0pnesgk9_26f3a44e2c5e90ffdbf1633a303a9c24_autoChange.m3u8?auth_key=1796480250-0-0-d8c9df490abe7d46de00f64a7b300ffd
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hoang Anh Gia Lai vs Truong Tuoi Dong Nai" tvg-logo="https://media2.16m50.tv/media/club/2474.webp" group-title="truct-tiep live",LIVE Hoang Anh Gia Lai vs Truong Tuoi Dong Nai [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360826_acc2a9c84407daef2064c99b337c1c3c_autoChange.m3u8?auth_key=1796480249-0-0-d69678f0b9abe8a634775a17fc08927d
