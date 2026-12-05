@@ -47,10 +47,6 @@ https://live1.hztx2020.com/live/14067951_9330116997cc769806a8909e154a6655_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14067955_dc3fcc060fb78ea9d9182919393ae0b9_autoChange.m3u8?auth_key=1796467422-0-0-eca517572798ba22cfe4d8ab1feea9b8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE LG Sakers vs Incheon" tvg-logo="https://media2.16m50.tv/media/club/11347.webp" group-title="truct-tiep live",LIVE LG Sakers vs Incheon [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14301024_2d5c5a3929c1e46dbbeaa770090c2a2b_autoChange.m3u8?auth_key=1796467300-0-0-72114b7a0a8c5d6c3eb01cc9db89fdbe
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Japan Women vs Brazil Women" tvg-logo="https://media2.16m50.tv/media/club/2637.webp" group-title="truct-tiep live",LIVE Japan Women vs Brazil Women [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -59,7 +55,3 @@ https://live.hztx2020.com/live/14470412_769c1ed417ba939a419c332155a334e8_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/edq09i2m4p6seqx_6b04ce1565a40531e262dd28eefe2f5d_autoChange.m3u8?auth_key=1796467421-0-0-08f532c3951aea247f37e939ec674c02
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cairns Taipans vs South East Melbourne" tvg-logo="https://media2.16m50.tv/media/club/24365.webp" group-title="truct-tiep live",LIVE Cairns Taipans vs South East Melbourne [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13988119_fe01a573b970dade401a1196d2626ad4_autoChange.m3u8?auth_key=1796467298-0-0-ddafeb158089ef7e48d57bc41ff3c73d
