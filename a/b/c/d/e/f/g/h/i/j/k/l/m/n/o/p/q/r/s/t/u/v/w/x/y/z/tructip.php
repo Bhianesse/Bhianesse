@@ -27,6 +27,10 @@ https://live1.hztx2020.com/live/14127767_58911e4f98591510f5c2f67dcdf4fee4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14208391_fbfd8967a3db3a25d42bebf9f4f26a28_autoChange.m3u8?auth_key=1796498979-0-0-0cde43b89d6f8a0c8deaa70214e9bc7b
+#EXTINF:-1 tvg-id="" tvg-name="LIVE NK Olimpija Ljubljana vs FC Koper" tvg-logo="https://media2.16m50.tv/media/club/322.webp" group-title="truct-tiep live",LIVE NK Olimpija Ljubljana vs FC Koper [67']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14041235_b979c41e5b5e9af41e4275e7f9b413ff_autoChange.m3u8?auth_key=1796498980-0-0-10fcc1f569af244fe29ec8d116ab483f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE 1.FC Slovácko vs FK Jablonec" tvg-logo="https://media2.16m50.tv/media/club/19572.webp" group-title="truct-tiep live",LIVE 1.FC Slovácko vs FK Jablonec [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
