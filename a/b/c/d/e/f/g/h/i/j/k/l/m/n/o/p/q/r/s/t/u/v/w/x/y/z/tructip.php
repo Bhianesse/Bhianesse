@@ -87,3 +87,7 @@ https://live2.hztx2020.com/live/14360827_8931164bb0ac04b96917ccd1cb17b812_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14126553_aa11bfc73667735714131c91defbd7b1_autoChange.m3u8?auth_key=1796484587-0-0-82cbc38770fcb2bfc6dbf9453a0d1497
+#EXTINF:-1 tvg-id="" tvg-name="FC Goa vs Mumbai City FC" tvg-logo="https://media2.16m50.tv/media/club/724.webp" group-title="truct-tiep live",FC Goa vs Mumbai City FC [18:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14512659_63b1725668996650e0081b029502d66f_autoChange.m3u8?auth_key=1796484655-0-0-bc8acb48de19b4ca5d4a903b6f3e9477
