@@ -19,6 +19,10 @@ https://live2.hztx2020.com/live/14247086_277bf84983db23a1c7477ccb3d20a86a_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14624254_873c8e6a8988f7fd8f8605d981f1b74b_autoChange.m3u8?auth_key=1796462981-0-0-9f2e681d6e94ae364dd2056c13880c45
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Tokushima Vortis vs Jubilo Iwata" tvg-logo="https://media2.16m50.tv/media/club/5397.webp" group-title="truct-tiep live",LIVE Tokushima Vortis vs Jubilo Iwata [4']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14067952_263983472b317132822ef4abc289039f_autoChange.m3u8?auth_key=1796462982-0-0-5a66f68a3f13fb2f5b8386d32ebf66e0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Hokkaido Consadole Sapporo vs Albirex Niigata" tvg-logo="https://media2.16m50.tv/media/club/1987.webp" group-title="truct-tiep live",LIVE Hokkaido Consadole Sapporo vs Albirex Niigata [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -59,7 +63,3 @@ https://live1.hztx2020.com/live/14067951_9330116997cc769806a8909e154a6655_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14067955_dc3fcc060fb78ea9d9182919393ae0b9_autoChange.m3u8?auth_key=1796462982-0-0-b20703c3ec613282b374cbf85fea5386
-#EXTINF:-1 tvg-id="" tvg-name="LIVE LG Sakers vs Incheon" tvg-logo="https://media2.16m50.tv/media/club/11347.webp" group-title="truct-tiep live",LIVE LG Sakers vs Incheon [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14301024_2d5c5a3929c1e46dbbeaa770090c2a2b_autoChange.m3u8?auth_key=1796463346-0-0-d4b7c01ce3460d66848070d3bbd8572b
