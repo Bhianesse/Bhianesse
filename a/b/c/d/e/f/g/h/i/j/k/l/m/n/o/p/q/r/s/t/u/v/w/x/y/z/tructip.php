@@ -35,14 +35,6 @@ https://live.hztx2020.com/live/14247085_0e27ae7553aa1d572d5a10cc02377f27_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14624252_ce458c336238abfd8b7656bb43c11907_autoChange.m3u8?auth_key=1796462981-0-0-cda5a42d879adcb25c1c5a924f2a1d5d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Fujieda MYFC vs Blaublitz Akita" tvg-logo="https://media2.16m50.tv/media/club/1994.webp" group-title="truct-tiep live",LIVE Fujieda MYFC vs Blaublitz Akita [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14067947_c98e2ee67f2eed5659d86767a56f65cb_autoChange.m3u8?auth_key=1796462982-0-0-ad6e8123e14ea21b5edcc086243b2fbe
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Yokohama FC vs Vanraure Hachinohe FC" tvg-logo="https://media2.16m50.tv/media/club/5375.webp" group-title="truct-tiep live",LIVE Yokohama FC vs Vanraure Hachinohe FC [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14067956_8bd5d4f2e92931a1a5f8a217a466de06_autoChange.m3u8?auth_key=1796462982-0-0-d49aa3d584c11ed78979bba5d04230b3
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Matsumoto Yamaga FC vs Kochi United" tvg-logo="https://media2.16m50.tv/media/club/1986.webp" group-title="truct-tiep live",LIVE Matsumoto Yamaga FC vs Kochi United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
