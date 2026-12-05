@@ -1,8 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chengdu Team vs Leshan Team" tvg-logo="https://media2.16m50.tv/media/club/8608.webp" group-title="truct-tiep live",LIVE Chengdu Team vs Leshan Team [77']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Polissya Zhytomyr vs FK Epitsentr Dunayivtsi" tvg-logo="https://media2.16m50.tv/media/club/6934.webp" group-title="truct-tiep live",LIVE Polissya Zhytomyr vs FK Epitsentr Dunayivtsi [119']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/o17pji40w3jiy7j_9422fe70fd6213eb24eb81331c9c4e44_autoChange.m3u8?auth_key=1796491768-0-0-43fa5fe0c3e4e6ac60969702e60ff935
+https://live1.hztx2020.com/live/14126560_581678b381c8ef2747cf57b9923bbdbc_autoChange.m3u8?auth_key=1796488166-0-0-8025fabeea226d256475fe15b88c8039
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Beijing Konggu vs Beijing Shougang" tvg-logo="https://media2.16m50.tv/media/club/14911.webp" group-title="truct-tiep live",LIVE Beijing Konggu vs Beijing Shougang [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14472855_62e52660e47e7a08bfa0487bfdf35c57_autoChange.m3u8?auth_key=1796492746-0-0-736379289ba358a039488d9f2e55ae67
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Changsha Team vs Xiangtan Team" tvg-logo="https://media2.16m50.tv/media/club/20128.webp" group-title="truct-tiep live",LIVE Changsha Team vs Xiangtan Team [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -47,7 +51,7 @@ https://live.hztx2020.com/live/13995292_52153eaa733bb5728deb205e0a06d782_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/14069193_b35c783fff2586f7334a1afed9eb7106_autoChange.m3u8?auth_key=1796491843-0-0-3f50e8fa14de76b2c9af3d81711e574c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Middlesbrough vs Derby County" tvg-logo="https://media2.16m50.tv/media/club/7026.webp" group-title="truct-tiep live",LIVE Middlesbrough vs Derby County [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Middlesbrough vs Derby County" tvg-logo="https://media2.16m50.tv/media/club/7026.webp" group-title="truct-tiep live",LIVE Middlesbrough vs Derby County [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14069189_576ed18dca047c359f3c0588b6621c06_autoChange.m3u8?auth_key=1796491860-0-0-37dc2af6b3e8c4362b522b5071b44705
