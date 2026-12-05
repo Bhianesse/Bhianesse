@@ -42,28 +42,28 @@ https://live.hztx2020.com/live/14360826_acc2a9c84407daef2064c99b337c1c3c_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Iberia 1999 Tbilisi vs FC Metalurgi Rustavi" tvg-logo="https://media2.16m50.tv/media/club/1300.webp" group-title="truct-tiep live",LIVE FC Iberia 1999 Tbilisi vs FC Metalurgi Rustavi [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/13490463_50d32601e5c1cfa9560900f98741531a_autoChange.m3u8?auth_key=1796481704-0-0-c2388849a2f79a471ef6576fe869b9a5
+https://live2.hztx2020.com/live/13490463_50d32601e5c1cfa9560900f98741531a_autoChange.m3u8?auth_key=1796481835-0-0-c30969b70c95c491312c45b862140711
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Kutaisi vs Dinamo Batumi" tvg-logo="https://media2.16m50.tv/media/club/4085.webp" group-title="truct-tiep live",LIVE Torpedo Kutaisi vs Dinamo Batumi [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13490464_06f0b87ec0527dfb41495249e45f884a_autoChange.m3u8?auth_key=1796481704-0-0-f8ff027e72acc56fef03562928972b48
+https://live1.hztx2020.com/live/13490464_06f0b87ec0527dfb41495249e45f884a_autoChange.m3u8?auth_key=1796481834-0-0-6a73ffe2b5aed1cf8f43a16c5cdf401f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Dinamo Tbilisi vs FC Samgurali Tskhaltubo" tvg-logo="https://media2.16m50.tv/media/club/3764.webp" group-title="truct-tiep live",LIVE Dinamo Tbilisi vs FC Samgurali Tskhaltubo [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13490462_cee244378bcf0a9cd7338cfc1357653c_autoChange.m3u8?auth_key=1796481704-0-0-f869da45c8055734fc202ca2adb75e3c
+https://live.hztx2020.com/live/13490462_cee244378bcf0a9cd7338cfc1357653c_autoChange.m3u8?auth_key=1796481834-0-0-8495302819bea1d0854d900dc00b7abd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Konyaspor vs Gaziantep Futbol Kulübü" tvg-logo="https://media2.16m50.tv/media/club/831.webp" group-title="truct-tiep live",LIVE Konyaspor vs Gaziantep Futbol Kulübü [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14143382_52ff9fe0c60392b153e14aa6e2d35f23_autoChange.m3u8?auth_key=1796481704-0-0-be37c0a1f7ff5db8d6f9314f744c699f
+https://live.hztx2020.com/live/14143382_52ff9fe0c60392b153e14aa6e2d35f23_autoChange.m3u8?auth_key=1796481834-0-0-ea3fe38c9815eb76a4e36b2ad010fa7b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Vihren Sandanski vs FC Hebar Pazardzhik" tvg-logo="https://media2.16m50.tv/media/club/2502.webp" group-title="truct-tiep live",LIVE Vihren Sandanski vs FC Hebar Pazardzhik [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14126136_c847d8470f323db643b81541abc29cbe_autoChange.m3u8?auth_key=1796481704-0-0-c5cf8e0716eaa626f26971015e0d987a
+https://live.hztx2020.com/live/14126136_c847d8470f323db643b81541abc29cbe_autoChange.m3u8?auth_key=1796481834-0-0-392c27bfa5fcca3e122f986bb1d0416c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Alashkert Yerevan vs Urartu" tvg-logo="https://media2.16m50.tv/media/club/21989.webp" group-title="truct-tiep live",LIVE Alashkert Yerevan vs Urartu [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14115401_f2adc51ac962be364dc9f24503914939_autoChange.m3u8?auth_key=1796481704-0-0-f367e28738c2e1b027c74332a304914e
+https://live1.hztx2020.com/live/14115401_f2adc51ac962be364dc9f24503914939_autoChange.m3u8?auth_key=1796481834-0-0-e2a5255eee0f9e65471c9792df5c0172
 #EXTINF:-1 tvg-id="" tvg-name="LIVE İmişli FK vs FK Gilan Gabala" tvg-logo="https://media2.16m50.tv/media/club/5861.webp" group-title="truct-tiep live",LIVE İmişli FK vs FK Gilan Gabala [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14215780_753abc565ce375fa4c6b5127cc92d4ee_autoChange.m3u8?auth_key=1796481704-0-0-e00d46081c33fe77029997ee75a84494
+https://live1.hztx2020.com/live/14215780_753abc565ce375fa4c6b5127cc92d4ee_autoChange.m3u8?auth_key=1796481834-0-0-7d8d7c6e24d516e8e3be463c5c4f67aa
