@@ -1,9 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cracovia Krakow vs Widzew lodz" tvg-logo="https://media2.16m50.tv/media/club/7211.webp" group-title="truct-tiep live",LIVE Cracovia Krakow vs Widzew lodz [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14058558_902632ad0f79efcd4883b32a19cd47a4_autoChange.m3u8?auth_key=1796498977-0-0-680af3a4923c4da282aaa2a2ef18d118
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Sochi vs FC Leningradets" tvg-logo="https://media2.16m50.tv/media/club/4536.webp" group-title="truct-tiep live",LIVE FC Sochi vs FC Leningradets [65']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Sochi vs FC Leningradets" tvg-logo="https://media2.16m50.tv/media/club/4536.webp" group-title="truct-tiep live",LIVE FC Sochi vs FC Leningradets [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/72578478_45ade999b0f71006ee2f2ba38ee9ce43_autoChange.m3u8?auth_key=1796498980-0-0-368a35e72d16f5c7bccd7211940ee5a5
@@ -59,15 +55,15 @@ https://live2.hztx2020.com/live/14776939_16fbe077038347854398fa6f0ed2a531_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14072494_c4065e1750463995190712fb34b450b1_autoChange.m3u8?auth_key=1796498979-0-0-4fb70d009ffa7a9078fd2d417c60a708
-#EXTINF:-1 tvg-id="" tvg-name="LIVE MFK Ruzomberok vs Trencin" tvg-logo="https://media2.16m50.tv/media/club/6608.webp" group-title="truct-tiep live",LIVE MFK Ruzomberok vs Trencin [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE MFK Ruzomberok vs Trencin" tvg-logo="https://media2.16m50.tv/media/club/6608.webp" group-title="truct-tiep live",LIVE MFK Ruzomberok vs Trencin [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13999012_6fedd0b4fc25561cd19924005d53653b_autoChange.m3u8?auth_key=1796498981-0-0-3d25d402bd8db8515bc1f2ff7a628a8a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Pogon Grodzisk Mazowiecki vs Odra Opole" tvg-logo="https://media2.16m50.tv/media/club/4882.webp" group-title="truct-tiep live",LIVE Pogon Grodzisk Mazowiecki vs Odra Opole [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Pogon Grodzisk Mazowiecki vs Odra Opole" tvg-logo="https://media2.16m50.tv/media/club/4882.webp" group-title="truct-tiep live",LIVE Pogon Grodzisk Mazowiecki vs Odra Opole [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14048168_468fe921b134844a6c9b2b943f5018fb_autoChange.m3u8?auth_key=1796498981-0-0-1df275ff3db8424ce2cc633389eab745
-#EXTINF:-1 tvg-id="" tvg-name="LIVE SV Austria Salzburg vs SK Rapid II" tvg-logo="https://media2.16m50.tv/media/club/1363.webp" group-title="truct-tiep live",LIVE SV Austria Salzburg vs SK Rapid II [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE SV Austria Salzburg vs SK Rapid II" tvg-logo="https://media2.16m50.tv/media/club/1363.webp" group-title="truct-tiep live",LIVE SV Austria Salzburg vs SK Rapid II [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14088694_95e4827c1412aea9b0975d4bfc80ca66_autoChange.m3u8?auth_key=1796498981-0-0-bc3aced54b5ded415e562cfd4ea6fef3
@@ -75,7 +71,7 @@ https://live1.hztx2020.com/live/14088694_95e4827c1412aea9b0975d4bfc80ca66_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14088701_ed18ac8ca1ef1eecf5844056026f9b2c_autoChange.m3u8?auth_key=1796498981-0-0-cfc775c8d84abe93a49e48b85ba46caa
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Lechia Gdansk vs Chrobry Glogow" tvg-logo="https://media2.16m50.tv/media/club/1667.webp" group-title="truct-tiep live",LIVE Lechia Gdansk vs Chrobry Glogow [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Lechia Gdansk vs Chrobry Glogow" tvg-logo="https://media2.16m50.tv/media/club/1667.webp" group-title="truct-tiep live",LIVE Lechia Gdansk vs Chrobry Glogow [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14048169_b2adbde4da6f9fca4ee0ecfed2d9f8df_autoChange.m3u8?auth_key=1796498981-0-0-c1bbb0feaafd1b959acde286be3ef823
@@ -83,7 +79,7 @@ https://live1.hztx2020.com/live/14048169_b2adbde4da6f9fca4ee0ecfed2d9f8df_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13999011_a0f4d54fc2924c0797005e364e025295_autoChange.m3u8?auth_key=1796498981-0-0-da635412b6c7c3b61b3d09f28df16c66
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Unia Skierniewice vs LKS Lodz" tvg-logo="https://media2.16m50.tv/media/club/7164.webp" group-title="truct-tiep live",LIVE Unia Skierniewice vs LKS Lodz [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Unia Skierniewice vs LKS Lodz" tvg-logo="https://media2.16m50.tv/media/club/7164.webp" group-title="truct-tiep live",LIVE Unia Skierniewice vs LKS Lodz [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14048161_503ec51fe04d965a00602e9d05ddcdac_autoChange.m3u8?auth_key=1796498981-0-0-90415dd9eae4ce7bd586d65ed6286445
@@ -95,3 +91,7 @@ https://live.hztx2020.com/live/13999009_f7e35a92b372f90ec3cac3e5132b3c8e_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14072723_9133fa51e93a73c283eabe8c0543ea78_autoChange.m3u8?auth_key=1796498982-0-0-4c6bf4e24cdd8cf6d3e3d63edafb1ad2
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Walsall vs Crawley Town" tvg-logo="https://media2.16m50.tv/media/club/4290.webp" group-title="truct-tiep live",LIVE Walsall vs Crawley Town [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live5.hztx2020.com/live/14728993_b984c39e998873cf2ab2b6295b68c778_autoChange.m3u8?auth_key=1796499081-0-0-4223b4762dfba568c460673f778b0e7e
