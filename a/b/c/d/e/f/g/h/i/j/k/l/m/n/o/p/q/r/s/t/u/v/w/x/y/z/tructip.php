@@ -15,10 +15,6 @@ https://live1.hztx2020.com/live/ndkz6i288leixq3_8fb5af9060fa24e80aea0b83eebd23aa
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/9gklzi5y3dmbm7x_6f204ad17a533dd979737981c7f78807_autoChange.m3u8?auth_key=1796473791-0-0-aa6c3c1eb84355adc9231374dfd1ece9
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Lee Man vs Eastern District" tvg-logo="https://media2.16m50.tv/media/club/5473.webp" group-title="truct-tiep live",LIVE Lee Man vs Eastern District [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14704819_1f9e71b60b99e2a36c33b18c25e03f49_autoChange.m3u8?auth_key=1796473791-0-0-5685c4b1187d36c6dc35202b8739f9d0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Tonglianglong vs Nan'an" tvg-logo="https://media2.16m50.tv/media/club/10682.webp" group-title="truct-tiep live",LIVE Tonglianglong vs Nan'an [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
