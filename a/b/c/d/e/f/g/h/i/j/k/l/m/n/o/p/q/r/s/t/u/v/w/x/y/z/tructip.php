@@ -31,3 +31,7 @@ https://live.hztx2020.com/live/14765023_42d4786509482a7e70fb50781b0c2e4d_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14441755_49a63580ecf0e2688b4e050cd667fbdd_autoChange.m3u8?auth_key=1796473791-0-0-2293f750061f58329f7c46249b2bf87f
+#EXTINF:-1 tvg-id="" tvg-name="Lam Dong vs Hung Yen" tvg-logo="https://media2.16m50.tv/media/club/11237.webp" group-title="truct-tiep live",Lam Dong vs Hung Yen [15:30 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14360458_f40c40536142df7b8eb07c1067ae44ec_autoChange.m3u8?auth_key=1796473850-0-0-8394cd97640479d4917cfcca1429d44e
