@@ -7,6 +7,10 @@ https://live.hztx2020.com/live/14441755_49a63580ecf0e2688b4e050cd667fbdd_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360458_f40c40536142df7b8eb07c1067ae44ec_autoChange.m3u8?auth_key=1796477370-0-0-0c5ae8b8bda83c9ab6a59a8536f1f55a
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Rahmatgonj MFS vs MSPCC City Club" tvg-logo="https://media2.16m50.tv/media/club/1018.webp" group-title="truct-tiep live",LIVE Rahmatgonj MFS vs MSPCC City Club [65']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14470612_8f87d495b900b206781af0dcc6134ccc_autoChange.m3u8?auth_key=1796477371-0-0-8071d2d15d701d7cad0bcfc27d2a43bd
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Abahani Limited Dhaka vs Bashundhara Kings" tvg-logo="https://media2.16m50.tv/media/club/1017.webp" group-title="truct-tiep live",LIVE Abahani Limited Dhaka vs Bashundhara Kings [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -35,6 +39,10 @@ https://live.hztx2020.com/live/14170360_cfa0215182a25b7f468e6682771dcf53_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14207968_b6e3f39f359b17a60e5a3152951a1af5_autoChange.m3u8?auth_key=1796477382-0-0-042f8aeb0f86f5d549f56d7651a2fda1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sabah FC vs Melaka FC" tvg-logo="https://media2.16m50.tv/media/club/6.webp" group-title="truct-tiep live",LIVE Sabah FC vs Melaka FC [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14207969_80e7cc7bd78e989cc0c24fc2db0cd313_autoChange.m3u8?auth_key=1796477382-0-0-26b6b7285fc2da3063e82fe055b7ceb0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Shakhtar Donetsk Youth vs Kryvbas U21" tvg-logo="https://media2.16m50.tv/media/club/22269.webp" group-title="truct-tiep live",LIVE FC Shakhtar Donetsk Youth vs Kryvbas U21 [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -46,8 +54,8 @@ https://live.hztx2020.com/live/14360618_d6b9fdad918f7e16594a917508fa9f1b_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sagaing United vs Hantharwady United" tvg-logo="https://media2.16m50.tv/media/club/23055.webp" group-title="truct-tiep live",LIVE Sagaing United vs Hantharwady United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360619_95f5d8c83e2b36037b0d1e277087e9ec_autoChange.m3u8?auth_key=1796478588-0-0-99bff2738d2d2573f0c9ca97ff50ed91
+https://live.hztx2020.com/live/14360619_95f5d8c83e2b36037b0d1e277087e9ec_autoChange.m3u8?auth_key=1796478711-0-0-9bb54cd5e36beb9452ebb327308b6537
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Fiorentina U20 vs Cagliari U20" tvg-logo="https://media2.16m50.tv/media/club/115.webp" group-title="truct-tiep live",LIVE Fiorentina U20 vs Cagliari U20 [6']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14235986_209a4ff3333906c37c29ee5ed7a24f49_autoChange.m3u8?auth_key=1796478588-0-0-fda9da7ffd7fcb420ebd261765e88910
+https://live.hztx2020.com/live/14235986_209a4ff3333906c37c29ee5ed7a24f49_autoChange.m3u8?auth_key=1796478711-0-0-117a0909a71b2808b456cdcc0f623309
