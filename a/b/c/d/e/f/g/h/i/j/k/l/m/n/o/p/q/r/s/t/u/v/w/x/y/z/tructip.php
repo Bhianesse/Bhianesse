@@ -30,8 +30,8 @@ https://live1.hztx2020.com/live/14704819_1f9e71b60b99e2a36c33b18c25e03f49_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Tonglianglong vs Nan'an" tvg-logo="https://media2.16m50.tv/media/club/10682.webp" group-title="truct-tiep live",LIVE Tonglianglong vs Nan'an [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/jr7owiylj4rigq0_e291b8fa5a59d5aad11756ae60b31c89_autoChange.m3u8?auth_key=1796471384-0-0-9697cfe9d88c80795029f4b7ec503e4d
+https://live4.hztx2020.com/live/jr7owiylj4rigq0_e291b8fa5a59d5aad11756ae60b31c89_autoChange.m3u8?auth_key=1796471513-0-0-0a11b2aa15645d5643042d4d37420911
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Seoul E-Land FC vs Daegu Football Club" tvg-logo="https://media2.16m50.tv/media/club/1990.webp" group-title="truct-tiep live",LIVE Seoul E-Land FC vs Daegu Football Club [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14765023_42d4786509482a7e70fb50781b0c2e4d_autoChange.m3u8?auth_key=1796471383-0-0-bc445512693c5a5e22b638647c700092
+https://live.hztx2020.com/live/14765023_42d4786509482a7e70fb50781b0c2e4d_autoChange.m3u8?auth_key=1796471513-0-0-77f6b448c8c8181276f1992a185e391f
