@@ -1,13 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hatta vs Ittihad Kalba FC" tvg-logo="https://media2.16m50.tv/media/club/4785.webp" group-title="truct-tiep live",LIVE Hatta vs Ittihad Kalba FC [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14517096_ec64e5966e9af8a009dc2fcbb30fc132_autoChange.m3u8?auth_key=1796495376-0-0-280e30e3350cef4ab2355e3cbe347d5e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Selangor FC vs DPMM FC" tvg-logo="https://media2.16m50.tv/media/club/6413.webp" group-title="truct-tiep live",LIVE Selangor FC vs DPMM FC [65']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Selangor FC vs DPMM FC" tvg-logo="https://media2.16m50.tv/media/club/6413.webp" group-title="truct-tiep live",LIVE Selangor FC vs DPMM FC [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14207970_f52e93e468c5879c2426bddc630c774e_autoChange.m3u8?auth_key=1796495376-0-0-68536f3dc1a3af349d73c9e8f004c909
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Arsenal Tula vs FC Ufa" tvg-logo="https://media2.16m50.tv/media/club/795.webp" group-title="truct-tiep live",LIVE Arsenal Tula vs FC Ufa [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Arsenal Tula vs FC Ufa" tvg-logo="https://media2.16m50.tv/media/club/795.webp" group-title="truct-tiep live",LIVE Arsenal Tula vs FC Ufa [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/72578486_4a356477bf3bd587e225a228d5a615e0_autoChange.m3u8?auth_key=1796495457-0-0-7bdf80303e45eb0033b5ef6172565fcd
@@ -27,7 +23,7 @@ https://live.hztx2020.com/live/13989553_8bf800aace308aeeba7591f62fb4fea0_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14698676_0f0352607bf1c221e15653c83ab9fd64_autoChange.m3u8?auth_key=1796495354-0-0-2fd0babdb40f036280c79a224d2fef63
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Moscow vs FK Chelyabinsk" tvg-logo="https://media2.16m50.tv/media/club/6155.webp" group-title="truct-tiep live",LIVE Torpedo Moscow vs FK Chelyabinsk [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Torpedo Moscow vs FK Chelyabinsk" tvg-logo="https://media2.16m50.tv/media/club/6155.webp" group-title="truct-tiep live",LIVE Torpedo Moscow vs FK Chelyabinsk [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/2428447_d0967aa21742f48d9a4a46985cdf52b7_autoChange.m3u8?auth_key=1796495353-0-0-c915e37ff88f812ebc21a4d79d8777a6
@@ -35,3 +31,7 @@ https://live1.hztx2020.com/live/2428447_d0967aa21742f48d9a4a46985cdf52b7_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14159211_5b86ee3c857523cc4118971cf8844c19_autoChange.m3u8?auth_key=1796495373-0-0-0d5ea09f99247934dec9d3121c1857f0
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Amedspor vs Alanyaspor" tvg-logo="https://media2.16m50.tv/media/club/4650.webp" group-title="truct-tiep live",LIVE Amedspor vs Alanyaspor [63']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14143384_ce45ff5159afa8974e41d0ac6747bbe0_autoChange.m3u8?auth_key=1796495376-0-0-3a994f2a30ed3826af052a5be62e0cd1
