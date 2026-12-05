@@ -39,6 +39,10 @@ https://live1.hztx2020.com/live/14215780_753abc565ce375fa4c6b5127cc92d4ee_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14360461_9a2718b4a394a1a868b94f1074928ccd_autoChange.m3u8?auth_key=1796484582-0-0-b6475cb8f4d41ee28521c756685b5a1c
+#EXTINF:-1 tvg-id="" tvg-name="LIVE PVF-CAND FC vs Thai Nguyen" tvg-logo="https://media2.16m50.tv/media/club/16399.webp" group-title="truct-tiep live",LIVE PVF-CAND FC vs Thai Nguyen [-1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14445190_bb091bda4c2081d135ae6abe2595b92d_autoChange.m3u8?auth_key=1796485544-0-0-76295adc90da79efb096d559472a065f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Manila Digger FC vs Philippine Army FC" tvg-logo="https://media2.16m50.tv/media/club/741.webp" group-title="truct-tiep live",LIVE Manila Digger FC vs Philippine Army FC [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
