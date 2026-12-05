@@ -463,251 +463,371 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Lions vs Bulls [HD] | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Lions vs Bulls | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Lions vs Bulls | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Lions vs Bulls | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Lions vs Bulls | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Lions vs Bulls | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Lions vs Bulls | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Lions vs Bulls | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Lions vs Bulls | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [HD] | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [HD] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [HD] | Video 1 | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [HD] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [HD] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [HD] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [HD] | Video 2 | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [HD] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [HD] | Video 2 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Español] [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Español] [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Español] [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Español] [HD] | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Deutsch] [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Deutsch] [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Deutsch] [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Deutsch] [HD] | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [HD] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [HD] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [HD] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [HD] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [HD] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [HD] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [HD] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [HD] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [HD] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [HD] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Español] [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Español] [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [HD] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [HD] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Español] [HD] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Español] [HD] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Deutsch] [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Deutsch] [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Español] [HD] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Español] [HD] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Deutsch] [HD] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Deutsch] [HD] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Italiano] [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Italiano] [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Deutsch] [HD] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Deutsch] [HD] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Italiano] [HD] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Italiano] [HD] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Português] [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Português] [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Italiano] [HD] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Italiano] [HD] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Português] [HD] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Português] [HD] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Polski] [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Polski] [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Português] [HD] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Português] [HD] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Polski] [HD] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Polski] [HD] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Polski] [HD] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Polski] [HD] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Español] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Español] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Español] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Español] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Deutsch] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Deutsch] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Español] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Español] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Deutsch] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Deutsch] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Italiano] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Italiano] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Deutsch] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Deutsch] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Italiano] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Italiano] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Português] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Português] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Italiano] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Italiano] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Português] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Português] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Liverpool [Polski] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Liverpool [Polski] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Português] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Português] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Polski] | Video 1 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Polski] | Video 1 | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bolton Wanderers vs Blackburn Rovers [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bolton Wanderers vs Blackburn Rovers [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Chelsea vs Liverpool [Polski] | Video 2 | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Chelsea vs Liverpool [Polski] | Video 2 | 05-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bolton Wanderers vs Blackburn Rovers [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bolton Wanderers vs Blackburn Rovers [HD] | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0bb6eaa74f3d8ad3e777ec73071a0eb0:54cf7f9a32bb023b99f9d84ef316b462
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bolton Wanderers vs Blackburn Rovers [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bolton Wanderers vs Blackburn Rovers [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hwsfqohldd/out/v1/253360cf5aa842159049d31004a40b9e/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bolton Wanderers vs Blackburn Rovers [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bolton Wanderers vs Blackburn Rovers [HD] | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0bb6eaa74f3d8ad3e777ec73071a0eb0:54cf7f9a32bb023b99f9d84ef316b462
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bolton Wanderers vs Blackburn Rovers | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bolton Wanderers vs Blackburn Rovers | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hwsfqohldd/out/v1/253360cf5aa842159049d31004a40b9e/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bolton Wanderers vs Blackburn Rovers | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bolton Wanderers vs Blackburn Rovers | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0bb6eaa74f3d8ad3e777ec73071a0eb0:54cf7f9a32bb023b99f9d84ef316b462
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Middlesbrough vs Derby County [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Middlesbrough vs Derby County [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hwsfqohldd/out/v1/253360cf5aa842159049d31004a40b9e/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Middlesbrough vs Derby County [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Middlesbrough vs Derby County [HD] | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=cefb0ea1070655def754c06ae64584da:6564655894be738a13f67d442b8d568a
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Middlesbrough vs Derby County [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Middlesbrough vs Derby County [HD] | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gkthwyce04/out/v1/d1025fd4ff064fe9a6d8001842b0b123/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Middlesbrough vs Derby County [HD] | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Middlesbrough vs Derby County [HD] | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=cefb0ea1070655def754c06ae64584da:6564655894be738a13f67d442b8d568a
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Middlesbrough vs Derby County | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Middlesbrough vs Derby County | 05-12-2026 19:30 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gkthwyce04/out/v1/d1025fd4ff064fe9a6d8001842b0b123/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Middlesbrough vs Derby County | 05-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Middlesbrough vs Derby County | 05-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=cefb0ea1070655def754c06ae64584da:6564655894be738a13f67d442b8d568a
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gkthwyce04/out/v1/d1025fd4ff064fe9a6d8001842b0b123/cenc.mpd
