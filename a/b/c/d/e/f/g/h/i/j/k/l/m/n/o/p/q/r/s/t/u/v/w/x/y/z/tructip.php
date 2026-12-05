@@ -55,6 +55,10 @@ https://live.hztx2020.com/live/14072494_c4065e1750463995190712fb34b450b1_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13999012_6fedd0b4fc25561cd19924005d53653b_autoChange.m3u8?auth_key=1796498981-0-0-3d25d402bd8db8515bc1f2ff7a628a8a
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Pogon Grodzisk Mazowiecki vs Odra Opole" tvg-logo="https://media2.16m50.tv/media/club/4882.webp" group-title="truct-tiep live",LIVE Pogon Grodzisk Mazowiecki vs Odra Opole [65']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14048168_468fe921b134844a6c9b2b943f5018fb_autoChange.m3u8?auth_key=1796498981-0-0-1df275ff3db8424ce2cc633389eab745
 #EXTINF:-1 tvg-id="" tvg-name="LIVE SV Austria Salzburg vs SK Rapid II" tvg-logo="https://media2.16m50.tv/media/club/1363.webp" group-title="truct-tiep live",LIVE SV Austria Salzburg vs SK Rapid II [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
