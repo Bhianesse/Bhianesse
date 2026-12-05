@@ -55,7 +55,3 @@ https://live1.hztx2020.com/live/14067951_9330116997cc769806a8909e154a6655_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14067955_dc3fcc060fb78ea9d9182919393ae0b9_autoChange.m3u8?auth_key=1796462982-0-0-b20703c3ec613282b374cbf85fea5386
-#EXTINF:-1 tvg-id="" tvg-name="Japan Women vs Brazil Women" tvg-logo="https://media2.16m50.tv/media/club/2637.webp" group-title="truct-tiep live",Japan Women vs Brazil Women [13:00 WIB]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14470412_769c1ed417ba939a419c332155a334e8_autoChange.m3u8?auth_key=1796464897-0-0-3860172236b995f4d5003bb0a0be9036
