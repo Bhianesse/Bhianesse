@@ -63,7 +63,7 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7585ce6f875a280fdbf422ba91e7f7d:71d223ca0c1137654b656afab94757fd
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/gsmu73qbzm/out/v1/13d0eb90ee814abea59ca0cf58ead923/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Racing Santander vs Deportivo [HD] | Video 1 | 05-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Racing Santander vs Deportivo [HD] | Video 1 | 05-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Racing Santander vs Deportivo [HD] | 05-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Racing Santander vs Deportivo [HD] | 05-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -71,14 +71,6 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/gsmu73qbzm/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Racing Santander vs Deportivo [HD] | Video 2 | 05-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Racing Santander vs Deportivo [HD] | Video 2 | 05-12-2026 20:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c7585ce6f875a280fdbf422ba91e7f7d:71d223ca0c1137654b656afab94757fd
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/gsmu73qbzm/out/v1/13d0eb90ee814abea59ca0cf58ead923/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Racing Santander vs Deportivo [HD] | Video 1 | 05-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Racing Santander vs Deportivo [HD] | Video 1 | 05-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
@@ -287,22 +279,6 @@ https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mp
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 1 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
 #EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -311,7 +287,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -319,15 +295,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -335,15 +303,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -351,15 +311,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -367,15 +319,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -383,15 +327,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -399,15 +335,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -415,15 +343,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -431,15 +351,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -447,15 +359,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -463,15 +367,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -479,15 +375,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -495,15 +383,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -511,15 +391,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -527,15 +399,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -543,15 +407,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -559,15 +415,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -575,15 +423,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -591,15 +431,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -607,15 +439,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Español] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -623,15 +447,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Deutsch] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -639,15 +455,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Français] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -655,15 +463,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] | Video 2 | 05-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] | Video 1 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] | Video 1 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Italiano] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -671,14 +471,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] | Video 2 | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] | Video 2 | 05-12-2026 21:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Qualifying [Português] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=50267ee91b4e18357d57461d946002c2:f03d5d494e1ccb60abf0f899e2cbdb1e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nqvme71wn9/out/v1/5c0da48c6d854b54a280025af14163ce/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Monza vs Como [HD] | 05-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Monza vs Como [HD] | 05-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
@@ -1015,675 +815,811 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8w8xbxqmgt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fea84faa73118eaf3972716b1707dddb:2d202c50bfb713b0d484ba27f8d814bf
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8w8xbxqmgt/out/v1/9d12efb9d8834c6aadeb7a3bcb1f90be/cenc.mpd
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Cardiff Rugby vs Ulster [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Cardiff Rugby vs Ulster | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Cardiff Rugby vs Ulster | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Cardiff Rugby vs Ulster | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Cardiff Rugby vs Ulster | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Cardiff Rugby vs Ulster | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Cardiff Rugby vs Ulster | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Cardiff Rugby vs Ulster | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Cardiff Rugby vs Ulster | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Stormers [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Sharks vs Stormers | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Sharks vs Stormers | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Stormers | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Stormers | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Sharks vs Stormers | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Sharks vs Stormers | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Stormers | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Stormers | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/07wcvvzegw/out/v1/9f16561862f94ed2b5f5ee59fcb498ef/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/07wcvvzegw/out/v1/9f16561862f94ed2b5f5ee59fcb498ef/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/07wcvvzegw/out/v1/9f16561862f94ed2b5f5ee59fcb498ef/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AFC Bournemouth vs Hull City [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AFC Bournemouth vs Hull City [Español] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AFC Bournemouth vs Hull City [Español] [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/07wcvvzegw/out/v1/9f16561862f94ed2b5f5ee59fcb498ef/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AFC Bournemouth vs Hull City [Español] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AFC Bournemouth vs Hull City [Español] [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AFC Bournemouth vs Hull City | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AFC Bournemouth vs Hull City | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/07wcvvzegw/out/v1/9f16561862f94ed2b5f5ee59fcb498ef/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AFC Bournemouth vs Hull City | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AFC Bournemouth vs Hull City | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AFC Bournemouth vs Hull City | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AFC Bournemouth vs Hull City | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/07wcvvzegw/out/v1/9f16561862f94ed2b5f5ee59fcb498ef/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AFC Bournemouth vs Hull City | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AFC Bournemouth vs Hull City | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AFC Bournemouth vs Hull City [Español] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AFC Bournemouth vs Hull City [Español] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/07wcvvzegw/out/v1/9f16561862f94ed2b5f5ee59fcb498ef/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AFC Bournemouth vs Hull City [Español] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AFC Bournemouth vs Hull City [Español] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/07wcvvzegw/out/v1/9f16561862f94ed2b5f5ee59fcb498ef/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69968364b3c7693400f238bbb3ba312d:b5c50914ce3d755a707ec7c3c6ce66ff
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fy2mc6fbeo/out/v1/2d461b3dd7f3437e8fe96a3caed6456f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69968364b3c7693400f238bbb3ba312d:b5c50914ce3d755a707ec7c3c6ce66ff
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fy2mc6fbeo/out/v1/2d461b3dd7f3437e8fe96a3caed6456f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Crystal Palace [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69968364b3c7693400f238bbb3ba312d:b5c50914ce3d755a707ec7c3c6ce66ff
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Aston Villa vs Crystal Palace [Español] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Aston Villa vs Crystal Palace [Español] [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fy2mc6fbeo/out/v1/2d461b3dd7f3437e8fe96a3caed6456f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Crystal Palace [Español] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Crystal Palace [Español] [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69968364b3c7693400f238bbb3ba312d:b5c50914ce3d755a707ec7c3c6ce66ff
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Aston Villa vs Crystal Palace | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Aston Villa vs Crystal Palace | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fy2mc6fbeo/out/v1/2d461b3dd7f3437e8fe96a3caed6456f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Crystal Palace | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Crystal Palace | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69968364b3c7693400f238bbb3ba312d:b5c50914ce3d755a707ec7c3c6ce66ff
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Aston Villa vs Crystal Palace | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Aston Villa vs Crystal Palace | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fy2mc6fbeo/out/v1/2d461b3dd7f3437e8fe96a3caed6456f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Crystal Palace | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Crystal Palace | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69968364b3c7693400f238bbb3ba312d:b5c50914ce3d755a707ec7c3c6ce66ff
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Aston Villa vs Crystal Palace [Español] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Aston Villa vs Crystal Palace [Español] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fy2mc6fbeo/out/v1/2d461b3dd7f3437e8fe96a3caed6456f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Crystal Palace [Español] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Crystal Palace [Español] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69968364b3c7693400f238bbb3ba312d:b5c50914ce3d755a707ec7c3c6ce66ff
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fy2mc6fbeo/out/v1/2d461b3dd7f3437e8fe96a3caed6456f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa4d3daad027f8afc742d66c85679e62:317faff3722c84ea756ce22f0fb4b01b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yqs1t7fa98/out/v1/d36e1260b4d04cf5b571fd117dd497a2/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa4d3daad027f8afc742d66c85679e62:317faff3722c84ea756ce22f0fb4b01b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yqs1t7fa98/out/v1/d36e1260b4d04cf5b571fd117dd497a2/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Leeds United vs Ipswich Town [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa4d3daad027f8afc742d66c85679e62:317faff3722c84ea756ce22f0fb4b01b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Leeds United vs Ipswich Town [Español] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Leeds United vs Ipswich Town [Español] [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yqs1t7fa98/out/v1/d36e1260b4d04cf5b571fd117dd497a2/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Leeds United vs Ipswich Town [Español] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Leeds United vs Ipswich Town [Español] [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa4d3daad027f8afc742d66c85679e62:317faff3722c84ea756ce22f0fb4b01b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Leeds United vs Ipswich Town | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Leeds United vs Ipswich Town | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yqs1t7fa98/out/v1/d36e1260b4d04cf5b571fd117dd497a2/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Leeds United vs Ipswich Town | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Leeds United vs Ipswich Town | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa4d3daad027f8afc742d66c85679e62:317faff3722c84ea756ce22f0fb4b01b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Leeds United vs Ipswich Town | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Leeds United vs Ipswich Town | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yqs1t7fa98/out/v1/d36e1260b4d04cf5b571fd117dd497a2/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Leeds United vs Ipswich Town | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Leeds United vs Ipswich Town | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa4d3daad027f8afc742d66c85679e62:317faff3722c84ea756ce22f0fb4b01b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Leeds United vs Ipswich Town [Español] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Leeds United vs Ipswich Town [Español] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yqs1t7fa98/out/v1/d36e1260b4d04cf5b571fd117dd497a2/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Leeds United vs Ipswich Town [Español] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Leeds United vs Ipswich Town [Español] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa4d3daad027f8afc742d66c85679e62:317faff3722c84ea756ce22f0fb4b01b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yqs1t7fa98/out/v1/d36e1260b4d04cf5b571fd117dd497a2/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [HD] | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [Español] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [Español] [HD] | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Español] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Español] [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [Español] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [Español] [HD] | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Español] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Español] [HD] | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [Español] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [Español] | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Español] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Español] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [Español] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [Español] | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Español] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Español] | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [Português] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [Português] | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Português] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Português] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester United vs Coventry City [Português] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester United vs Coventry City [Português] | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u7g2qfyzai/out/v1/5f9b0cc1d9e54d7896719c04b8cb3e0d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs Coventry City [Português] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs Coventry City [Português] | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdc012fdc5e90dfcdcb10a8efef94737:05d54be9afdbc2459a17c641eaf96b77
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Norwich City vs Wrexham [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Norwich City vs Wrexham [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/muwhf6xuq0/out/v1/74be38be63734c83bea6d433e5aa6f00/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Norwich City vs Wrexham [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Norwich City vs Wrexham [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=49a0bce020923794606dabebc50d0c98:f2c24a342b5608a250fcd8d84619dbdc
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Norwich City vs Wrexham [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Norwich City vs Wrexham [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mstcdgjh0j/out/v1/4a87905599b54a1e8aa6621188442898/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Norwich City vs Wrexham [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Norwich City vs Wrexham [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=49a0bce020923794606dabebc50d0c98:f2c24a342b5608a250fcd8d84619dbdc
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Norwich City vs Wrexham | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Norwich City vs Wrexham | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mstcdgjh0j/out/v1/4a87905599b54a1e8aa6621188442898/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Norwich City vs Wrexham | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Norwich City vs Wrexham | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=49a0bce020923794606dabebc50d0c98:f2c24a342b5608a250fcd8d84619dbdc
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Stoke City vs Queens Park Rangers [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Stoke City vs Queens Park Rangers [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mstcdgjh0j/out/v1/4a87905599b54a1e8aa6621188442898/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Stoke City vs Queens Park Rangers | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Stoke City vs Queens Park Rangers | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Stoke City vs Queens Park Rangers [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Stoke City vs Queens Park Rangers [HD] | 05-12-2026 22:00 WIB
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Stoke City vs Queens Park Rangers [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Stoke City vs Queens Park Rangers [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Stoke City vs Queens Park Rangers | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Stoke City vs Queens Park Rangers | 05-12-2026 22:00 WIB
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Stoke City vs Queens Park Rangers [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Stoke City vs Queens Park Rangers [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Stoke City vs Queens Park Rangers | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Stoke City vs Queens Park Rangers | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Español] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Español] [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Español] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Español] [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [Español] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [Español] [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [Português] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [Português] [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Español] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Español] [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Español] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Español] [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [Español] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [Español] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Português] [HD] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | UPCOMING | UFC Fight Night: Prelims [Português] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | UPCOMING | UFC Fight Night: Prelims [Português] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims | Video 1 | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Sweden W vs Scotland W [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Sweden W vs Scotland W [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims | Video 1 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Español] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Español] | Video 1 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Español] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Español] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Português] | Video 1 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Português] | Video 1 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Prelims [Português] | Video 2 | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Prelims [Português] | Video 2 | 05-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sweden W vs Scotland W [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sweden W vs Scotland W [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://dash2.antik.sk
 #EXTVLCOPT:http-referrer=https://dash2.antik.sk/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Sweden W vs Scotland W [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Sweden W vs Scotland W [HD] | 05-12-2026 22:00 WIB
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sweden W vs Scotland W [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sweden W vs Scotland W [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://dash2.antik.sk
 #EXTVLCOPT:http-referrer=https://dash2.antik.sk/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Sweden W vs Scotland W | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Sweden W vs Scotland W | 05-12-2026 22:00 WIB
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sweden W vs Scotland W | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sweden W vs Scotland W | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://dash2.antik.sk
 #EXTVLCOPT:http-referrer=https://dash2.antik.sk/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Goal Rush: Matchweek 14 [Deutsch] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Goal Rush: Matchweek 14 [Deutsch] [HD] | 05-12-2026 22:00 WIB
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Goal Rush: Matchweek 14 [Deutsch] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Goal Rush: Matchweek 14 [Deutsch] [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Goal Rush: Matchweek 14 [Deutsch] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Goal Rush: Matchweek 14 [Deutsch] [HD] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Goal Rush: Matchweek 14 [Deutsch] [HD] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Goal Rush: Matchweek 14 [Deutsch] [HD] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Goal Rush: Matchweek 14 [Deutsch] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Goal Rush: Matchweek 14 [Deutsch] | 05-12-2026 22:00 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Goal Rush: Matchweek 14 [Deutsch] | 05-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Goal Rush: Matchweek 14 [Deutsch] | 05-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Harlequins vs Leicester Tigers [HD] | 05-12-2026 22:05 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Harlequins vs Leicester Tigers | 05-12-2026 22:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Harlequins vs Leicester Tigers | 05-12-2026 22:05 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Harlequins vs Leicester Tigers | 05-12-2026 22:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Harlequins vs Leicester Tigers | 05-12-2026 22:05 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Harlequins vs Leicester Tigers | 05-12-2026 22:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Harlequins vs Leicester Tigers | 05-12-2026 22:05 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Harlequins vs Leicester Tigers | 05-12-2026 22:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Harlequins vs Leicester Tigers | 05-12-2026 22:05 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
