@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Sochi vs FC Leningradets" tvg-logo="https://media2.16m50.tv/media/club/4536.webp" group-title="truct-tiep live",LIVE FC Sochi vs FC Leningradets [64']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Sochi vs FC Leningradets" tvg-logo="https://media2.16m50.tv/media/club/4536.webp" group-title="truct-tiep live",LIVE FC Sochi vs FC Leningradets [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/72578478_45ade999b0f71006ee2f2ba38ee9ce43_autoChange.m3u8?auth_key=1796498980-0-0-368a35e72d16f5c7bccd7211940ee5a5
@@ -59,10 +59,6 @@ https://live.hztx2020.com/live/14072494_c4065e1750463995190712fb34b450b1_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/13999012_6fedd0b4fc25561cd19924005d53653b_autoChange.m3u8?auth_key=1796498981-0-0-3d25d402bd8db8515bc1f2ff7a628a8a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Pogon Grodzisk Mazowiecki vs Odra Opole" tvg-logo="https://media2.16m50.tv/media/club/4882.webp" group-title="truct-tiep live",LIVE Pogon Grodzisk Mazowiecki vs Odra Opole [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14048168_468fe921b134844a6c9b2b943f5018fb_autoChange.m3u8?auth_key=1796498981-0-0-1df275ff3db8424ce2cc633389eab745
 #EXTINF:-1 tvg-id="" tvg-name="LIVE SV Austria Salzburg vs SK Rapid II" tvg-logo="https://media2.16m50.tv/media/club/1363.webp" group-title="truct-tiep live",LIVE SV Austria Salzburg vs SK Rapid II [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -95,3 +91,7 @@ https://live3.hztx2020.com/live/14072723_9133fa51e93a73c283eabe8c0543ea78_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live5.hztx2020.com/live/14728993_b984c39e998873cf2ab2b6295b68c778_autoChange.m3u8?auth_key=1796499081-0-0-4223b4762dfba568c460673f778b0e7e
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Stoke City vs Queens Park Rangers" tvg-logo="https://media2.16m50.tv/media/club/4146.webp" group-title="truct-tiep live",LIVE Stoke City vs Queens Park Rangers [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live4.hztx2020.com/live/14069185_8f953257cfa3e137ec2848ef3ff6bcae_autoChange.m3u8?auth_key=1796499078-0-0-cff5041c8a0cd362cf861235b5de7748
