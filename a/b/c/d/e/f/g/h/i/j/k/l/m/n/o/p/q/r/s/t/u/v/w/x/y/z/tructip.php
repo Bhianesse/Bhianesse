@@ -10,8 +10,8 @@ https://live.hztx2020.com/live/8lk2di3gx5obz73_6d1e26b6773835a9e0cd0d43990b4496_
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Tunchang Team vs Lingao Team" tvg-logo="https://media2.16m50.tv/media/club/26178.webp" group-title="truct-tiep live",LIVE Tunchang Team vs Lingao Team [4']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/wv78xi12ovjtokr_1c8f439de4ea405797b9906859d2ee17_autoChange.m3u8?auth_key=1796557792-0-0-0cf0d6831c7265928b3b002cd68a1d12
+https://live1.hztx2020.com/live/wv78xi12ovjtokr_1c8f439de4ea405797b9906859d2ee17_autoChange.m3u8?auth_key=1796558376-0-0-cb914641b95d9fa1c3c115d7af936ca1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Wuzhishan Team vs Lingshui Team" tvg-logo="https://media2.16m50.tv/media/club/26268.webp" group-title="truct-tiep live",LIVE Wuzhishan Team vs Lingshui Team [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/8lk2di30ervsz73_a06bc5810e1d07a090f93109c3d3a3d3_autoChange.m3u8?auth_key=1796557792-0-0-1ce870881e404617eb3a0a131bf10751
+https://live.hztx2020.com/live/8lk2di30ervsz73_a06bc5810e1d07a090f93109c3d3a3d3_autoChange.m3u8?auth_key=1796558376-0-0-19bd4e53bca67a7167155abdf9f1894b
