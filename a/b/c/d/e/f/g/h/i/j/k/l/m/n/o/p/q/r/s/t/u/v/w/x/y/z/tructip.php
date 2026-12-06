@@ -22,4 +22,4 @@ https://live.hztx2020.com/live/14729819_7f11cacc5af9047ecb2848d3602df922_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Famalicao vs Viseu" tvg-logo="https://media2.16m50.tv/media/club/1764.webp" group-title="truct-tiep live",LIVE FC Famalicao vs Viseu [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14102830_19681006cbc103f24063ee5f0aebb67d_autoChange.m3u8?auth_key=1796603873-0-0-28713a39deb4b0c66d4d9555cdabd9da
+https://live1.hztx2020.com/live/14102830_19681006cbc103f24063ee5f0aebb67d_autoChange.m3u8?auth_key=1796604468-0-0-9fd015f140b092387c6c9e11d1126d7b
