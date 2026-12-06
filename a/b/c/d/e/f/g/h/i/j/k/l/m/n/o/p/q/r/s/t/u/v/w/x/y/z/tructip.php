@@ -2,12 +2,12 @@
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bolivar vs Aurora" tvg-logo="https://media2.16m50.tv/media/club/1472.webp" group-title="truct-tiep live",LIVE Bolivar vs Aurora [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14741081_988b95cca814022ebb81c8eb6c454f24_autoChange.m3u8?auth_key=1796603383-0-0-53332a5135946beb222d11add01aaca9
+https://live.hztx2020.com/live/14741081_988b95cca814022ebb81c8eb6c454f24_autoChange.m3u8?auth_key=1796606532-0-0-a2a56a53bae665b94853de51b7e42354
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FUS Rabat vs Ittihad Riadi Tanger" tvg-logo="https://media2.16m50.tv/media/club/1805.webp" group-title="truct-tiep live",LIVE FUS Rabat vs Ittihad Riadi Tanger [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14729819_7f11cacc5af9047ecb2848d3602df922_autoChange.m3u8?auth_key=1796603383-0-0-3470fa30a7ea36dec9c95d13886baa9a
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Famalicao vs Viseu" tvg-logo="https://media2.16m50.tv/media/club/1764.webp" group-title="truct-tiep live",LIVE FC Famalicao vs Viseu [Đang đá]
+https://live.hztx2020.com/live/14729819_7f11cacc5af9047ecb2848d3602df922_autoChange.m3u8?auth_key=1796606532-0-0-a6cb9841e56b2bab45d7ad207cb9a309
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Famalicao vs Viseu" tvg-logo="https://media2.16m50.tv/media/club/1764.webp" group-title="truct-tiep live",LIVE FC Famalicao vs Viseu [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14102830_19681006cbc103f24063ee5f0aebb67d_autoChange.m3u8?auth_key=1796606531-0-0-269a12bdfe4cd72f771bb453b28f2828
