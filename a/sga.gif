@@ -1,52 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker UK Championship [HD] | 06-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker UK Championship [HD] | 06-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker UK Championship [HD] | 06-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker UK Championship [HD] | 06-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker UK Championship | 06-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker UK Championship | 06-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | OKTAGON 99: Aras vs Flores [HD] | 06-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | OKTAGON 99: Aras vs Flores [HD] | 06-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=482d34315a1b365ff842c721d61232cb:a5f92c0be3742646ca174ad206acd920
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/iyx3txcuwg/out/v1/4752e11b15bf46e1a8c6461fccc27d8b/cenc.mpd
-#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | OKTAGON 99: Aras vs Flores [HD] | 06-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | OKTAGON 99: Aras vs Flores [HD] | 06-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=482d34315a1b365ff842c721d61232cb:a5f92c0be3742646ca174ad206acd920
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/iyx3txcuwg/out/v1/4752e11b15bf46e1a8c6461fccc27d8b/cenc.mpd
-#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | OKTAGON 99: Aras vs Flores | 06-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | OKTAGON 99: Aras vs Flores | 06-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=482d34315a1b365ff842c721d61232cb:a5f92c0be3742646ca174ad206acd920
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/iyx3txcuwg/out/v1/4752e11b15bf46e1a8c6461fccc27d8b/cenc.mpd
 #EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 3 Texas vs 1 Georgia [HD] | 06-12-2026 04:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 3 Texas vs 1 Georgia [HD] | 06-12-2026 04:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -135,30 +87,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9d4l9sti6c/out/v1/cfbfed6112eb4b4cb7d1d23e1652e5a5/cenc.mpd
-#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | 06-12-2026 06:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
-#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | Video 1 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | Video 1 | 06-12-2026 06:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
-#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | Video 2 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | Video 2 | 06-12-2026 06:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9d4l9sti6c/out/v1/cfbfed6112eb4b4cb7d1d23e1652e5a5/cenc.mpd
 #EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 1 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 1 | 06-12-2026 06:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -174,23 +102,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9d4l9sti6c/out/v1/cfbfed6112eb4b4cb7d1d23e1652e5a5/cenc.mpd
-#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 1 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 1 | 06-12-2026 06:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
-#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 2 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 2 | 06-12-2026 06:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9d4l9sti6c/out/v1/cfbfed6112eb4b4cb7d1d23e1652e5a5/cenc.mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
 #EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | Video 1 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | Video 1 | 06-12-2026 06:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -206,7 +118,55 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9d4l9sti6c/out/v1/cfbfed6112eb4b4cb7d1d23e1652e5a5/cenc.mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
+#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 1 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 1 | 06-12-2026 06:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
+#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 2 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 2 | 06-12-2026 06:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
+#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 1 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 1 | 06-12-2026 06:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
+#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 2 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [HD] | Video 2 | 06-12-2026 06:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
+#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | Video 1 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | Video 1 | 06-12-2026 06:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
+#EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | Video 2 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [Español] [HD] | Video 2 | 06-12-2026 06:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
 #EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak | Video 1 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak | Video 1 | 06-12-2026 06:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -222,7 +182,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9d4l9sti6c/out/v1/cfbfed6112eb4b4cb7d1d23e1652e5a5/cenc.mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
 #EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak | Video 1 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak | Video 1 | 06-12-2026 06:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -238,7 +198,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9d4l9sti6c/out/v1/cfbfed6112eb4b4cb7d1d23e1652e5a5/cenc.mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
 #EXTINF:-1 tvg-id="boxing" tvg-name="Dash | LIVE | David Benavidez vs Michal Cieslak [Español] | Video 1 | 06-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp" group-title="Boxing [vip tes]",Dash | LIVE | David Benavidez vs Michal Cieslak [Español] | Video 1 | 06-12-2026 06:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -254,7 +214,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/davcd6h0y0/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc06749e6270190f6df08ca3a181b18a:959403f2de85add306743aa1c4eb4b2d
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9d4l9sti6c/out/v1/cfbfed6112eb4b4cb7d1d23e1652e5a5/cenc.mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/davcd6h0y0/out/v1/0fcd9f5c8bb6496a934ad7bd5a12c925/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | CONCACAF Championship Final: Jamaica W vs Canada W [HD] | 06-12-2026 06:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | CONCACAF Championship Final: Jamaica W vs Canada W [HD] | 06-12-2026 06:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -495,7 +455,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/mszily5msq/mszily5msq/cenc.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=53d3fa27512898424d1eaf893cfc40df:0cb1b40e97d8a4b47e8c1fc716c6e517
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1/29e45f90077c4664903a9b20495dee6d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | 06-12-2026 07:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 1 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 1 | 06-12-2026 07:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -503,6 +463,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=53d3fa27512898424d1eaf893cfc40df:0cb1b40e97d8a4b47e8c1fc716c6e517
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1/29e45f90077c4664903a9b20495dee6d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 2 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 2 | 06-12-2026 07:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=714e91f7b4e61b303d886cd67124e26a:da7d8341214ee9faf159033665046f5a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3byiqwjkq/out/v1/1a5cb393818e42468985cc2e2cb851bd/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [HD] | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [HD] | 06-12-2026 07:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -535,3 +503,147 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=53d3fa27512898424d1eaf893cfc40df:0cb1b40e97d8a4b47e8c1fc716c6e517
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1/29e45f90077c4664903a9b20495dee6d/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | North Texas vs UTSA [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | North Texas vs UTSA [HD] | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tpdofmrr84/out/v1/ad58961bd8fd48d2944e461c034b8914/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | North Texas vs UTSA [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | North Texas vs UTSA [HD] | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tpdofmrr84/out/v1/ad58961bd8fd48d2944e461c034b8914/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | North Texas vs UTSA [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | North Texas vs UTSA [HD] | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tpdofmrr84/out/v1/ad58961bd8fd48d2944e461c034b8914/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | North Texas vs UTSA | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | North Texas vs UTSA | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tpdofmrr84/out/v1/ad58961bd8fd48d2944e461c034b8914/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | North Texas vs UTSA | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | North Texas vs UTSA | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tpdofmrr84/out/v1/ad58961bd8fd48d2944e461c034b8914/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | Video 1 | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | Video 1 | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | Video 2 | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | Video 2 | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9jiie2ephv/out/v1/9e895e2c1c894a75ac6d21a4deddd5d3/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Xavier vs Cincinnati [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Xavier vs Cincinnati [HD] | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cc48d9debff57e8f06cdf7169d883b1:13de97496ba0aad9b0f18daee32dee8b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ygeyb5rzli/out/v1/1d92267fc4644b75934bb9be30f77d94/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Xavier vs Cincinnati [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Xavier vs Cincinnati [HD] | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cc48d9debff57e8f06cdf7169d883b1:13de97496ba0aad9b0f18daee32dee8b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ygeyb5rzli/out/v1/1d92267fc4644b75934bb9be30f77d94/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Xavier vs Cincinnati | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Xavier vs Cincinnati | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cc48d9debff57e8f06cdf7169d883b1:13de97496ba0aad9b0f18daee32dee8b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ygeyb5rzli/out/v1/1d92267fc4644b75934bb9be30f77d94/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Purdue vs 18 Iowa State [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Purdue vs 18 Iowa State [HD] | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a296f2a5d3bdc2e6f9273682b4f8560:d550d349d7d6f72e481e34e601a04e93
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dahktb8apl/out/v1/9cc664b146744e2ba23066aa048efbc5/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Purdue vs 18 Iowa State [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Purdue vs 18 Iowa State [HD] | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a296f2a5d3bdc2e6f9273682b4f8560:d550d349d7d6f72e481e34e601a04e93
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dahktb8apl/out/v1/9cc664b146744e2ba23066aa048efbc5/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Purdue vs 18 Iowa State | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Purdue vs 18 Iowa State | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a296f2a5d3bdc2e6f9273682b4f8560:d550d349d7d6f72e481e34e601a04e93
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dahktb8apl/out/v1/9cc664b146744e2ba23066aa048efbc5/cenc.mpd
