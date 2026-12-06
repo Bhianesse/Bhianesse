@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Estoril vs Vitoria Guimaraes" tvg-logo="https://media2.16m50.tv/media/club/5119.webp" group-title="truct-tiep live",LIVE Estoril vs Vitoria Guimaraes [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14102828_fdf9eca7bffdc6719e6d1a26993621df_autoChange.m3u8?auth_key=1796599529-0-0-c038aafe014daf500c1539382bcce73c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Petrolul Ploiesti vs CS Universitatea Craiova" tvg-logo="https://media2.16m50.tv/media/club/4046.webp" group-title="truct-tiep live",LIVE Petrolul Ploiesti vs CS Universitatea Craiova [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,7 +19,7 @@ https://live.hztx2020.com/live/14103248_5cf6a3a3c945c09e70e76c1283e660f9_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/13897485_39ce366553ed426e83146b7e295cfb00_autoChange.m3u8?auth_key=1796599529-0-0-f3b4cf0613f8ea018b52399514f67e39
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Beitar Jerusalem vs Hapoel Beer Sheva" tvg-logo="https://media2.16m50.tv/media/club/7153.webp" group-title="truct-tiep live",LIVE Beitar Jerusalem vs Hapoel Beer Sheva [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Beitar Jerusalem vs Hapoel Beer Sheva" tvg-logo="https://media2.16m50.tv/media/club/7153.webp" group-title="truct-tiep live",LIVE Beitar Jerusalem vs Hapoel Beer Sheva [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14034381_92b9524705e88da64965309f28734123_autoChange.m3u8?auth_key=1796599529-0-0-1236106712b9a566027ab5ffd11bd804
