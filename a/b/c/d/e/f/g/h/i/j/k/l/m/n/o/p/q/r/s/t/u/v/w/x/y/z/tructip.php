@@ -18,7 +18,7 @@ https://live1.hztx2020.com/live/14624256_e93789fec71f30d9152ffcf50ba6155e_autoCh
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Jeonbuk Hyundai Motors vs Incheon United Club" tvg-logo="https://media2.16m50.tv/media/club/5405.webp" group-title="truct-tiep live",LIVE Jeonbuk Hyundai Motors vs Incheon United Club [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14624257_780a26ef109acf62ba3848dd0c9376c4_autoChange.m3u8?auth_key=1796553352-0-0-d9396d20ee30c224546a49548a06e377
+https://live2.hztx2020.com/live/14624257_780a26ef109acf62ba3848dd0c9376c4_autoChange.m3u8?auth_key=1796554174-0-0-f14c87e87647daad38fac91a3b2030d4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Daejeon Hana Citizen vs Ulsan HD FC" tvg-logo="https://media2.16m50.tv/media/club/21889.webp" group-title="truct-tiep live",LIVE Daejeon Hana Citizen vs Ulsan HD FC [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -30,12 +30,12 @@ https://live.hztx2020.com/live/14067949_8ce57933b4f7af7fc55b006c4e37f175_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Azul Claro Numazu vs Honda FC" tvg-logo="https://media2.16m50.tv/media/club/10242.webp" group-title="truct-tiep live",LIVE Azul Claro Numazu vs Honda FC [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14239394_61119212d41274d7211d9b7351cf51cd_autoChange.m3u8?auth_key=1796553353-0-0-197267e1e1a9525de5a8fc4bd6e74be8
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Kamatamare Sanuki vs Fukushima United FC" tvg-logo="https://media2.16m50.tv/media/club/5420.webp" group-title="truct-tiep live",LIVE Kamatamare Sanuki vs Fukushima United FC [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/o17pjiomo2xfy7j_4ab44cebc6651a9c7c1991feeb53808d_autoChange.m3u8?auth_key=1796553351-0-0-1367ed1efcb6340a2cee0514931818b6
+https://live4.hztx2020.com/live/14239394_61119212d41274d7211d9b7351cf51cd_autoChange.m3u8?auth_key=1796554175-0-0-2e9e96c05dc6f0d7350cd5f630cb46e9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Sydney FC vs Melbourne Victory" tvg-logo="https://media2.16m50.tv/media/club/2240.webp" group-title="truct-tiep live",LIVE Sydney FC vs Melbourne Victory [6']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14170361_f9e60d4f92fe2af16b119c6c80e185ab_autoChange.m3u8?auth_key=1796552985-0-0-473ddfee935587b0b8e63ac372a7a3eb
+#EXTINF:-1 tvg-id="" tvg-name="LIVE North Korea U15 Women vs China U15 Women" tvg-logo="https://media2.16m50.tv/media/club/28271.webp" group-title="truct-tiep live",LIVE North Korea U15 Women vs China U15 Women [2']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/8lk2di3gx5obz73_6d1e26b6773835a9e0cd0d43990b4496_autoChange.m3u8?auth_key=1796554173-0-0-da3d18e1bc49847c8f88a897d9d9c404
