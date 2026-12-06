@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jamaica Women vs Canada Women" tvg-logo="https://media2.16m50.tv/media/club/13831.webp" group-title="truct-tiep live",LIVE Jamaica Women vs Canada Women [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Jamaica Women vs Canada Women" tvg-logo="https://media2.16m50.tv/media/club/13831.webp" group-title="truct-tiep live",LIVE Jamaica Women vs Canada Women [70']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14762547_d468524069051aa373c65e0f79cff454_autoChange.m3u8?auth_key=1796531384-0-0-5c35d78a767f258052c01208ca4ce6d9
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Atletico Bucaramanga vs Millonarios" tvg-logo="https://media2.16m50.tv/media/club/956.webp" group-title="truct-tiep live",LIVE Atletico Bucaramanga vs Millonarios [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Atletico Bucaramanga vs Millonarios" tvg-logo="https://media2.16m50.tv/media/club/956.webp" group-title="truct-tiep live",LIVE Atletico Bucaramanga vs Millonarios [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14758669_e2e90e4dd8d369fc80368c778f27383c_autoChange.m3u8?auth_key=1796531384-0-0-d67246675e29c11da3f675a852b5f805
@@ -19,3 +19,7 @@ https://live.hztx2020.com/live/14632389_ceb8ca7479ef162c060061a47950b79d_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14758670_b32f07754069269df87fbfc13f12d9a1_autoChange.m3u8?auth_key=1796531384-0-0-fc5d1a51cf95f4773c01d2f762f19194
+#EXTINF:-1 tvg-id="" tvg-name="LIVE New England Revolution vs Columbus Crew" tvg-logo="https://media2.16m50.tv/media/club/5025.webp" group-title="truct-tiep live",LIVE New England Revolution vs Columbus Crew [4']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14744470_1c45e7ac4f919ac2a86549d4d80cf144_autoChange.m3u8?auth_key=1796532703-0-0-fe10a653e0627f367556fbb080b58f70
