@@ -111,7 +111,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -119,14 +119,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -143,7 +135,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -151,15 +143,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -167,15 +151,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -183,15 +159,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -199,15 +167,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -215,15 +175,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -231,15 +183,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] [HD] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -247,15 +191,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] [HD] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -263,15 +199,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] [HD] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -279,15 +207,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -295,15 +215,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -311,15 +223,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -327,15 +231,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -343,15 +239,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Italiano] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -359,15 +247,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -375,14 +255,6 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SV Elversberg vs VfB Stuttgart [Deutsch] [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SV Elversberg vs VfB Stuttgart [Deutsch] [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -479,7 +351,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a1e4d79b0a129790141aeab31243922:fb0e9000bcec0b395d4e9cf7dc313548
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1/0129c7c87902491787a84a6d30c87a6e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [HD] | Video 1 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [HD] | Video 1 | 07-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [HD] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [HD] | 07-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -487,15 +359,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [HD] | Video 2 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [HD] | Video 2 | 07-12-2026 00:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1e4d79b0a129790141aeab31243922:fb0e9000bcec0b395d4e9cf7dc313548
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1/0129c7c87902491787a84a6d30c87a6e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Deutsch] [HD] | Video 1 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Deutsch] [HD] | Video 1 | 07-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Deutsch] [HD] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Deutsch] [HD] | 07-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -503,15 +367,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Deutsch] [HD] | Video 2 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Deutsch] [HD] | Video 2 | 07-12-2026 00:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1e4d79b0a129790141aeab31243922:fb0e9000bcec0b395d4e9cf7dc313548
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1/0129c7c87902491787a84a6d30c87a6e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | Video 1 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | Video 1 | 07-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | 07-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -519,15 +375,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | Video 2 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | Video 2 | 07-12-2026 00:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1e4d79b0a129790141aeab31243922:fb0e9000bcec0b395d4e9cf7dc313548
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1/0129c7c87902491787a84a6d30c87a6e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | Video 1 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | Video 1 | 07-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | 07-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -535,15 +383,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | Video 2 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] [HD] | Video 2 | 07-12-2026 00:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1e4d79b0a129790141aeab31243922:fb0e9000bcec0b395d4e9cf7dc313548
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1/0129c7c87902491787a84a6d30c87a6e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese | Video 1 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese | Video 1 | 07-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese | 07-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -551,15 +391,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese | Video 2 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese | Video 2 | 07-12-2026 00:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1e4d79b0a129790141aeab31243922:fb0e9000bcec0b395d4e9cf7dc313548
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1/0129c7c87902491787a84a6d30c87a6e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese | Video 1 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese | Video 1 | 07-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese | 07-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -567,15 +399,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese | Video 2 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese | Video 2 | 07-12-2026 00:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1e4d79b0a129790141aeab31243922:fb0e9000bcec0b395d4e9cf7dc313548
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1/0129c7c87902491787a84a6d30c87a6e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Deutsch] | Video 1 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Deutsch] | Video 1 | 07-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Deutsch] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Deutsch] | 07-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -583,15 +407,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Deutsch] | Video 2 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Deutsch] | Video 2 | 07-12-2026 00:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1e4d79b0a129790141aeab31243922:fb0e9000bcec0b395d4e9cf7dc313548
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1/0129c7c87902491787a84a6d30c87a6e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] | Video 1 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] | Video 1 | 07-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] | 07-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -599,15 +415,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] | Video 2 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] | Video 2 | 07-12-2026 00:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1e4d79b0a129790141aeab31243922:fb0e9000bcec0b395d4e9cf7dc313548
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1/0129c7c87902491787a84a6d30c87a6e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] | Video 1 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] | Video 1 | 07-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] | 07-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -615,14 +423,54 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Juventus vs Udinese [Italiano] | Video 2 | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Juventus vs Udinese [Italiano] | Video 2 | 07-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Charlotte FC vs FC Cincinnati [HD] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Charlotte FC vs FC Cincinnati [HD] | 07-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1e4d79b0a129790141aeab31243922:fb0e9000bcec0b395d4e9cf7dc313548
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m5yzpxgjlo/out/v1/0129c7c87902491787a84a6d30c87a6e/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=e413010c87981e4a7099f14e0d613af2:df167945352737475ada8d6f514dfdd1
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9fjssigthz/out/v1/4a2b6861f7cd45ddb3debd85afc88b32/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Charlotte FC vs FC Cincinnati [Español] [HD] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Charlotte FC vs FC Cincinnati [Español] [HD] | 07-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e413010c87981e4a7099f14e0d613af2:df167945352737475ada8d6f514dfdd1
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9fjssigthz/out/v1/4a2b6861f7cd45ddb3debd85afc88b32/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Charlotte FC vs FC Cincinnati [HD] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Charlotte FC vs FC Cincinnati [HD] | 07-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e413010c87981e4a7099f14e0d613af2:df167945352737475ada8d6f514dfdd1
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9fjssigthz/out/v1/4a2b6861f7cd45ddb3debd85afc88b32/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Charlotte FC vs FC Cincinnati [Español] [HD] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Charlotte FC vs FC Cincinnati [Español] [HD] | 07-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e413010c87981e4a7099f14e0d613af2:df167945352737475ada8d6f514dfdd1
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9fjssigthz/out/v1/4a2b6861f7cd45ddb3debd85afc88b32/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Charlotte FC vs FC Cincinnati | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Charlotte FC vs FC Cincinnati | 07-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e413010c87981e4a7099f14e0d613af2:df167945352737475ada8d6f514dfdd1
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9fjssigthz/out/v1/4a2b6861f7cd45ddb3debd85afc88b32/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Charlotte FC vs FC Cincinnati [Español] | 07-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Charlotte FC vs FC Cincinnati [Español] | 07-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e413010c87981e4a7099f14e0d613af2:df167945352737475ada8d6f514dfdd1
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9fjssigthz/out/v1/4a2b6861f7cd45ddb3debd85afc88b32/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sporting Gijon vs Granada [Español] [HD] | 07-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sporting Gijon vs Granada [Español] [HD] | 07-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://cache07.zapitv.com
@@ -687,3 +535,387 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | NFL RedZone Week 13 [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | NFL RedZone Week 13 [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | NFL RedZone Week 13 [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | NFL RedZone Week 13 [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | NFL RedZone Week 13 [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | NFL RedZone Week 13 [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | NFL RedZone Week 13 [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | NFL RedZone Week 13 [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | NFL RedZone Week 13 | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | NFL RedZone Week 13 | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | NFL RedZone Week 13 | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | NFL RedZone Week 13 | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Atlanta Falcons vs Detroit Lions [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Atlanta Falcons vs Detroit Lions [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1c109bc87ed3306782056ac64f7d86d4:8fabb6583f52a1f61cbfb8cb023ab789
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ja7yu2ahla/out/v1/cb9510d977fe4b1f9c8b5e3698b2aa39/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Atlanta Falcons vs Detroit Lions [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Atlanta Falcons vs Detroit Lions [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1c109bc87ed3306782056ac64f7d86d4:8fabb6583f52a1f61cbfb8cb023ab789
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ja7yu2ahla/out/v1/cb9510d977fe4b1f9c8b5e3698b2aa39/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Atlanta Falcons vs Detroit Lions [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Atlanta Falcons vs Detroit Lions [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1c109bc87ed3306782056ac64f7d86d4:8fabb6583f52a1f61cbfb8cb023ab789
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ja7yu2ahla/out/v1/cb9510d977fe4b1f9c8b5e3698b2aa39/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Atlanta Falcons vs Detroit Lions [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Atlanta Falcons vs Detroit Lions [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1c109bc87ed3306782056ac64f7d86d4:8fabb6583f52a1f61cbfb8cb023ab789
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ja7yu2ahla/out/v1/cb9510d977fe4b1f9c8b5e3698b2aa39/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Atlanta Falcons vs Detroit Lions | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Atlanta Falcons vs Detroit Lions | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1c109bc87ed3306782056ac64f7d86d4:8fabb6583f52a1f61cbfb8cb023ab789
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ja7yu2ahla/out/v1/cb9510d977fe4b1f9c8b5e3698b2aa39/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Atlanta Falcons vs Detroit Lions | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Atlanta Falcons vs Detroit Lions | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1c109bc87ed3306782056ac64f7d86d4:8fabb6583f52a1f61cbfb8cb023ab789
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ja7yu2ahla/out/v1/cb9510d977fe4b1f9c8b5e3698b2aa39/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Chicago Bears vs Jacksonville Jaguars [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Chicago Bears vs Jacksonville Jaguars [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d2c073981a0166baabf9670ddbe90d78:b7bb1e88902d81d839a7f2f49b44b268
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/whkefgvhge/out/v1/d936c05a9db94eb5b35c23fec95bdcaa/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Chicago Bears vs Jacksonville Jaguars [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Chicago Bears vs Jacksonville Jaguars [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d2c073981a0166baabf9670ddbe90d78:b7bb1e88902d81d839a7f2f49b44b268
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/whkefgvhge/out/v1/d936c05a9db94eb5b35c23fec95bdcaa/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Chicago Bears vs Jacksonville Jaguars [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Chicago Bears vs Jacksonville Jaguars [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d2c073981a0166baabf9670ddbe90d78:b7bb1e88902d81d839a7f2f49b44b268
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/whkefgvhge/out/v1/d936c05a9db94eb5b35c23fec95bdcaa/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Chicago Bears vs Jacksonville Jaguars [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Chicago Bears vs Jacksonville Jaguars [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d2c073981a0166baabf9670ddbe90d78:b7bb1e88902d81d839a7f2f49b44b268
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/whkefgvhge/out/v1/d936c05a9db94eb5b35c23fec95bdcaa/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Chicago Bears vs Jacksonville Jaguars | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Chicago Bears vs Jacksonville Jaguars | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d2c073981a0166baabf9670ddbe90d78:b7bb1e88902d81d839a7f2f49b44b268
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/whkefgvhge/out/v1/d936c05a9db94eb5b35c23fec95bdcaa/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Chicago Bears vs Jacksonville Jaguars | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Chicago Bears vs Jacksonville Jaguars | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d2c073981a0166baabf9670ddbe90d78:b7bb1e88902d81d839a7f2f49b44b268
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/whkefgvhge/out/v1/d936c05a9db94eb5b35c23fec95bdcaa/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Cincinnati Bengals [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Cincinnati Bengals [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Cincinnati Bengals [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Cincinnati Bengals [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Cincinnati Bengals [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Cincinnati Bengals [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Cincinnati Bengals [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Cincinnati Bengals [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Cincinnati Bengals | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Cincinnati Bengals | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Cleveland Browns vs Cincinnati Bengals | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Cleveland Browns vs Cincinnati Bengals | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New Orleans Saints vs Green Bay Packers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New Orleans Saints vs Green Bay Packers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=817cff26e2974b105ac5e86096c0bd6d:c333212c060631cb0ddfc1b89a6264fc
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xpny4a56l0/out/v1/036b1057b44242c687eea0c18b4f7796/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New Orleans Saints vs Green Bay Packers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New Orleans Saints vs Green Bay Packers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=817cff26e2974b105ac5e86096c0bd6d:c333212c060631cb0ddfc1b89a6264fc
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xpny4a56l0/out/v1/036b1057b44242c687eea0c18b4f7796/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New Orleans Saints vs Green Bay Packers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New Orleans Saints vs Green Bay Packers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=817cff26e2974b105ac5e86096c0bd6d:c333212c060631cb0ddfc1b89a6264fc
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xpny4a56l0/out/v1/036b1057b44242c687eea0c18b4f7796/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New Orleans Saints vs Green Bay Packers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New Orleans Saints vs Green Bay Packers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=817cff26e2974b105ac5e86096c0bd6d:c333212c060631cb0ddfc1b89a6264fc
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xpny4a56l0/out/v1/036b1057b44242c687eea0c18b4f7796/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New Orleans Saints vs Green Bay Packers | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New Orleans Saints vs Green Bay Packers | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=817cff26e2974b105ac5e86096c0bd6d:c333212c060631cb0ddfc1b89a6264fc
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xpny4a56l0/out/v1/036b1057b44242c687eea0c18b4f7796/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New Orleans Saints vs Green Bay Packers | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New Orleans Saints vs Green Bay Packers | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=817cff26e2974b105ac5e86096c0bd6d:c333212c060631cb0ddfc1b89a6264fc
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xpny4a56l0/out/v1/036b1057b44242c687eea0c18b4f7796/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs San Francisco 49ers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs San Francisco 49ers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=83a08ead96817777c1a3b3e49e9853f2:e07b3743ed53c4d03cf513b722a4b3f3
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9vrzxovuca/out/v1/5e4147261f7d44a0923fb0abfe461656/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs San Francisco 49ers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs San Francisco 49ers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=83a08ead96817777c1a3b3e49e9853f2:e07b3743ed53c4d03cf513b722a4b3f3
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9vrzxovuca/out/v1/5e4147261f7d44a0923fb0abfe461656/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs San Francisco 49ers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs San Francisco 49ers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=83a08ead96817777c1a3b3e49e9853f2:e07b3743ed53c4d03cf513b722a4b3f3
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9vrzxovuca/out/v1/5e4147261f7d44a0923fb0abfe461656/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs San Francisco 49ers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs San Francisco 49ers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=83a08ead96817777c1a3b3e49e9853f2:e07b3743ed53c4d03cf513b722a4b3f3
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9vrzxovuca/out/v1/5e4147261f7d44a0923fb0abfe461656/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs San Francisco 49ers | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs San Francisco 49ers | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=83a08ead96817777c1a3b3e49e9853f2:e07b3743ed53c4d03cf513b722a4b3f3
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9vrzxovuca/out/v1/5e4147261f7d44a0923fb0abfe461656/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs San Francisco 49ers | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs San Francisco 49ers | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=83a08ead96817777c1a3b3e49e9853f2:e07b3743ed53c4d03cf513b722a4b3f3
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9vrzxovuca/out/v1/5e4147261f7d44a0923fb0abfe461656/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9022396d34338eb6e8cb36b06abd2c2b:afd5296b136b3c8f4378342ec86a47d8
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/gkaknsn1da/out/v1/3a754fc5c7cf4d26aee93aaeaadb6257/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9022396d34338eb6e8cb36b06abd2c2b:afd5296b136b3c8f4378342ec86a47d8
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/gkaknsn1da/out/v1/3a754fc5c7cf4d26aee93aaeaadb6257/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9022396d34338eb6e8cb36b06abd2c2b:afd5296b136b3c8f4378342ec86a47d8
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/gkaknsn1da/out/v1/3a754fc5c7cf4d26aee93aaeaadb6257/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9022396d34338eb6e8cb36b06abd2c2b:afd5296b136b3c8f4378342ec86a47d8
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/gkaknsn1da/out/v1/3a754fc5c7cf4d26aee93aaeaadb6257/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9022396d34338eb6e8cb36b06abd2c2b:afd5296b136b3c8f4378342ec86a47d8
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/gkaknsn1da/out/v1/3a754fc5c7cf4d26aee93aaeaadb6257/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tampa Bay Buccaneers vs Los Angeles Chargers | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9022396d34338eb6e8cb36b06abd2c2b:afd5296b136b3c8f4378342ec86a47d8
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/gkaknsn1da/out/v1/3a754fc5c7cf4d26aee93aaeaadb6257/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tennessee Titans vs Washington Commanders [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tennessee Titans vs Washington Commanders [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=443675747fd15a235046b2879ca8a3ed:2f7338106bb6655ad615ee6250769671
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/t5e8zcsif7/out/v1/4f6d5790bf314cb59fa1ddc80bab1664/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tennessee Titans vs Washington Commanders [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tennessee Titans vs Washington Commanders [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=443675747fd15a235046b2879ca8a3ed:2f7338106bb6655ad615ee6250769671
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/t5e8zcsif7/out/v1/4f6d5790bf314cb59fa1ddc80bab1664/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tennessee Titans vs Washington Commanders [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tennessee Titans vs Washington Commanders [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=443675747fd15a235046b2879ca8a3ed:2f7338106bb6655ad615ee6250769671
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/t5e8zcsif7/out/v1/4f6d5790bf314cb59fa1ddc80bab1664/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tennessee Titans vs Washington Commanders [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tennessee Titans vs Washington Commanders [HD] | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=443675747fd15a235046b2879ca8a3ed:2f7338106bb6655ad615ee6250769671
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/t5e8zcsif7/out/v1/4f6d5790bf314cb59fa1ddc80bab1664/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tennessee Titans vs Washington Commanders | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tennessee Titans vs Washington Commanders | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=443675747fd15a235046b2879ca8a3ed:2f7338106bb6655ad615ee6250769671
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/t5e8zcsif7/out/v1/4f6d5790bf314cb59fa1ddc80bab1664/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Tennessee Titans vs Washington Commanders | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Tennessee Titans vs Washington Commanders | 07-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=443675747fd15a235046b2879ca8a3ed:2f7338106bb6655ad615ee6250769671
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/t5e8zcsif7/out/v1/4f6d5790bf314cb59fa1ddc80bab1664/cenc.mpd
