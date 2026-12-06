@@ -10,12 +10,12 @@ https://live.hztx2020.com/live/14729819_7f11cacc5af9047ecb2848d3602df922_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Famalicao vs Viseu" tvg-logo="https://media2.16m50.tv/media/club/1764.webp" group-title="truct-tiep live",LIVE FC Famalicao vs Viseu [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14102830_19681006cbc103f24063ee5f0aebb67d_autoChange.m3u8?auth_key=1796605666-0-0-23e29b5799254532b6da24055c44d55b
+https://live1.hztx2020.com/live/14102830_19681006cbc103f24063ee5f0aebb67d_autoChange.m3u8?auth_key=1796606531-0-0-269a12bdfe4cd72f771bb453b28f2828
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Universidad de Chile vs Union La Calera" tvg-logo="https://media2.16m50.tv/media/club/641.webp" group-title="truct-tiep live",LIVE Universidad de Chile vs Union La Calera [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/13457938_a5d5db61f400142bd6667c780090fb44_autoChange.m3u8?auth_key=1796605667-0-0-8b619e0ba5c89f88b0bc4087d945d8f7
+https://live1.hztx2020.com/live/13457938_a5d5db61f400142bd6667c780090fb44_autoChange.m3u8?auth_key=1796606532-0-0-a67bd06cdb072e6f7d4aece860978d3a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Cobresal vs Colo Colo" tvg-logo="https://media2.16m50.tv/media/club/7375.webp" group-title="truct-tiep live",LIVE Cobresal vs Colo Colo [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/13457932_79bc5c2bdf24f09a8fc72060a1a8c5e2_autoChange.m3u8?auth_key=1796605667-0-0-17bb2dae44ac409f0f1ebf77369c3f62
+https://live.hztx2020.com/live/13457932_79bc5c2bdf24f09a8fc72060a1a8c5e2_autoChange.m3u8?auth_key=1796606532-0-0-82c9e022fa1ffd5b6d4e5a3b454a5469
