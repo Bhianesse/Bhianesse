@@ -35,11 +35,11 @@ https://live.hztx2020.com/live/14239391_006430c3820423ca93bea0d81eb652f1_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14247083_ad9824c7f23f22b4fffecc84cc9566dd_autoChange.m3u8?auth_key=1796549379-0-0-6bbb4298309426b033c78005f122b1d7
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Renofa Yamaguchi vs Roasso Kumamoto" tvg-logo="https://media2.16m50.tv/media/club/2004.webp" group-title="truct-tiep live",LIVE Renofa Yamaguchi vs Roasso Kumamoto [3']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Renofa Yamaguchi vs Roasso Kumamoto" tvg-logo="https://media2.16m50.tv/media/club/2004.webp" group-title="truct-tiep live",LIVE Renofa Yamaguchi vs Roasso Kumamoto [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14247081_2e6aa687948cdb03f96b1db1c70a3b05_autoChange.m3u8?auth_key=1796549379-0-0-83d9aa77827794963f69890675393fe7
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Gainare Tottori vs Kagoshima United" tvg-logo="https://media2.16m50.tv/media/club/5408.webp" group-title="truct-tiep live",LIVE Gainare Tottori vs Kagoshima United [4']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Gainare Tottori vs Kagoshima United" tvg-logo="https://media2.16m50.tv/media/club/5408.webp" group-title="truct-tiep live",LIVE Gainare Tottori vs Kagoshima United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14247082_d52f7400e7b25069b1d2be403504e102_autoChange.m3u8?auth_key=1796549379-0-0-2bf5aec5a746170cb41da15bcb1a3967
@@ -55,6 +55,10 @@ https://live2.hztx2020.com/live/14624257_780a26ef109acf62ba3848dd0c9376c4_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14624255_dd5a0b3d422b19683049ee5ab3ba3545_autoChange.m3u8?auth_key=1796549379-0-0-aeac1583bbdc86228d482c6e12733ee1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Kataller Toyama vs RB Omiya Ardija" tvg-logo="https://media2.16m50.tv/media/club/5400.webp" group-title="truct-tiep live",LIVE Kataller Toyama vs RB Omiya Ardija [4']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14067949_8ce57933b4f7af7fc55b006c4e37f175_autoChange.m3u8?auth_key=1796549379-0-0-684282f71be33f7210d690565d09b52f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Azul Claro Numazu vs Honda FC" tvg-logo="https://media2.16m50.tv/media/club/10242.webp" group-title="truct-tiep live",LIVE Azul Claro Numazu vs Honda FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
