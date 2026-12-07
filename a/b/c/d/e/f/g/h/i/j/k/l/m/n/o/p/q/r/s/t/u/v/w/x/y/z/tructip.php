@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Esenler Erokspor vs Pendikspor" tvg-logo="https://media2.16m50.tv/media/club/22340.webp" group-title="truct-tiep live",LIVE Esenler Erokspor vs Pendikspor [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14159210_4c18018b1815b37343e749adb3dcf2f3_autoChange.m3u8?auth_key=1796682361-0-0-1b35cd9d13a760550b4837ea47988c9f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Panetolikos Agrinio vs Atromitos Athens" tvg-logo="https://media2.16m50.tv/media/club/7504.webp" group-title="truct-tiep live",LIVE Panetolikos Agrinio vs Atromitos Athens [66']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14488461_b6b8b269ad14318d013847241b09d690_autoChange.m3u8?auth_key=1796682361-0-0-3203f9534c19f2a9c193b0cbd899fd84
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bnei Sakhnin vs Hapoel Tel Aviv" tvg-logo="https://media2.16m50.tv/media/club/22231.webp" group-title="truct-tiep live",LIVE Bnei Sakhnin vs Hapoel Tel Aviv [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
