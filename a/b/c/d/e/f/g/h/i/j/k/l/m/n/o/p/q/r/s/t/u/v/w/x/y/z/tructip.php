@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bangalore City vs Hal FC" tvg-logo="https://media2.16m50.tv/media/club/23736.webp" group-title="truct-tiep live",LIVE Bangalore City vs Hal FC [69']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14717317_072c0575130353f86c196493f767e099_autoChange.m3u8?auth_key=1796660990-0-0-0cc70192f373abeca106aabdc47c8b0a
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Bole Sub City Women vs Adama City (W)" tvg-logo="https://media2.16m50.tv/media/club/1829.webp" group-title="truct-tiep live",LIVE Bole Sub City Women vs Adama City (W) [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
