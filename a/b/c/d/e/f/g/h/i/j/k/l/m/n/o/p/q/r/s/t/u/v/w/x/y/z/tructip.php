@@ -15,19 +15,23 @@ https://live.hztx2020.com/live/14750909_23be48a6828834ebe2527bd0101493ce_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14744468_419b6d194c28e695ab0d1a2458c7fa62_autoChange.m3u8?auth_key=1796617540-0-0-3c7ad129d0669393104429a2a04de300
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Diriangen vs Real Esteli" tvg-logo="https://media2.16m50.tv/media/club/656.webp" group-title="truct-tiep live",LIVE Diriangen vs Real Esteli [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Diriangen vs Real Esteli" tvg-logo="https://media2.16m50.tv/media/club/656.webp" group-title="truct-tiep live",LIVE Diriangen vs Real Esteli [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14757423_c1a77c42ea977b0436ad33a59ad759f3_autoChange.m3u8?auth_key=1796617541-0-0-0b9916915f5023574f2b10fa8c5f0229
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Tristan Suarez vs Colon de Santa Fe" tvg-logo="https://media2.16m50.tv/media/club/7247.webp" group-title="truct-tiep live",LIVE Tristan Suarez vs Colon de Santa Fe [3']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Tristan Suarez vs Colon de Santa Fe" tvg-logo="https://media2.16m50.tv/media/club/7247.webp" group-title="truct-tiep live",LIVE Tristan Suarez vs Colon de Santa Fe [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14756661_90fbae29e4033580280d965ab6ebbbd4_autoChange.m3u8?auth_key=1796618991-0-0-8b24ee454647d93e4d89ae8b2f323f90
-#EXTINF:-1 tvg-id="" tvg-name="LIVE SV Caiquetio vs SV River Plate" tvg-logo="https://media2.16m50.tv/media/club/12497.webp" group-title="truct-tiep live",LIVE SV Caiquetio vs SV River Plate [Đang đá]
+https://live3.hztx2020.com/live/14756661_90fbae29e4033580280d965ab6ebbbd4_autoChange.m3u8?auth_key=1796620072-0-0-7336f0b3b7d473fd20988a924ba91cf3
+#EXTINF:-1 tvg-id="" tvg-name="LIVE SV Caiquetio vs SV River Plate" tvg-logo="https://media2.16m50.tv/media/club/12497.webp" group-title="truct-tiep live",LIVE SV Caiquetio vs SV River Plate [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14607440_867427c834e128faff7599b101d61a28_autoChange.m3u8?auth_key=1796617541-0-0-7b6c25d13ac1bbf450d8ff9d7540d555
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Deportiva Once Caldas vs Independiente Santa Fe" tvg-logo="https://media2.16m50.tv/media/club/1869.webp" group-title="truct-tiep live",LIVE Deportiva Once Caldas vs Independiente Santa Fe [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Deportiva Once Caldas vs Independiente Santa Fe" tvg-logo="https://media2.16m50.tv/media/club/1869.webp" group-title="truct-tiep live",LIVE Deportiva Once Caldas vs Independiente Santa Fe [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14758672_28730f941b1f94949a9e5c0603653f04_autoChange.m3u8?auth_key=1796617540-0-0-31d8d4c8b8827c43164a372699893c68
+#EXTINF:-1 tvg-id="" tvg-name="LIVE CA Rosario Central vs Boca Juniors" tvg-logo="https://media2.16m50.tv/media/club/21855.webp" group-title="truct-tiep live",LIVE CA Rosario Central vs Boca Juniors [-1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14671135_7861624b228c59a1b90ed2bad0326026_autoChange.m3u8?auth_key=1796620072-0-0-f6293f6b528449cdb05e259fcb13b4cc
