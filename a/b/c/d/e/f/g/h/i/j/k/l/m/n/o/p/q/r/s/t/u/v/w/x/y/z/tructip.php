@@ -15,7 +15,11 @@ https://live.hztx2020.com/live/73301742_2d840fca1fe796b8d150343ef334789c_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/73301504_af996efdf7bb3ad0c1a8e065b1c49f83_autoChange.m3u8?auth_key=1796653792-0-0-8b0d0bd41da3573d5ed3eaa6800af400
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bangalore City vs Hal FC" tvg-logo="https://media2.16m50.tv/media/club/23736.webp" group-title="truct-tiep live",LIVE Bangalore City vs Hal FC [6']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14717317_072c0575130353f86c196493f767e099_autoChange.m3u8?auth_key=1796655356-0-0-ed282704cdf1aa2cee0c55a6557dfbb2
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Araz Nakhchivan vs Qarabag" tvg-logo="https://media2.16m50.tv/media/club/6864.webp" group-title="truct-tiep live",LIVE Araz Nakhchivan vs Qarabag [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14215779_1af142211145f7d4ce8ddafee8edf294_autoChange.m3u8?auth_key=1796654510-0-0-252fdabbd5c1ee209c81a0b451ab31e0
+https://live.hztx2020.com/live/14215779_1af142211145f7d4ce8ddafee8edf294_autoChange.m3u8?auth_key=1796655341-0-0-c652791d8e159d5a96cacc54f825fa91
