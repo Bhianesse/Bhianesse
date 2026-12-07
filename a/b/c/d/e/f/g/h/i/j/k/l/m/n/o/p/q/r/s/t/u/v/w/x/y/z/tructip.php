@@ -1,17 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bnei Sakhnin vs Hapoel Tel Aviv" tvg-logo="https://media2.16m50.tv/media/club/22231.webp" group-title="truct-tiep live",LIVE Bnei Sakhnin vs Hapoel Tel Aviv [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Nacional Potosi vs San Antonio Bulo Bulo" tvg-logo="https://media2.16m50.tv/media/club/620.webp" group-title="truct-tiep live",LIVE Nacional Potosi vs San Antonio Bulo Bulo [6']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14410845_b07fa366e63410d9dcdd2d6af9a2ebe8_autoChange.m3u8?auth_key=1796682362-0-0-331f72339904139cca7bdd41ce5e7fe3
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Uniao Leiria vs GD Chaves" tvg-logo="https://media2.16m50.tv/media/club/6434.webp" group-title="truct-tiep live",LIVE Uniao Leiria vs GD Chaves [Đang đá]
+https://live.hztx2020.com/live/14741085_34150c12eadc60574384db159ab773f9_autoChange.m3u8?auth_key=1796699873-0-0-561e9b3256a70bc24306a43f3f420ca3
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Blooming vs Real Potosi" tvg-logo="https://media2.16m50.tv/media/club/566.webp" group-title="truct-tiep live",LIVE Blooming vs Real Potosi [3']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14103247_bc567fb55403c3a0cc090ba25109b0c5_autoChange.m3u8?auth_key=1796682362-0-0-1a64ebda17c1007e71556a156dd1d857
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Dinamo 1948 vs FC Otelul Galati" tvg-logo="https://media2.16m50.tv/media/club/846.webp" group-title="truct-tiep live",LIVE FC Dinamo 1948 vs FC Otelul Galati [Đang đá]
+https://live2.hztx2020.com/live/14741083_faee18d555a3f70f0824d471e83164da_autoChange.m3u8?auth_key=1796699873-0-0-43107a5f0b8202d27340647fbf8c83f2
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Independiente Petrolero vs The Strongest" tvg-logo="https://media2.16m50.tv/media/club/7837.webp" group-title="truct-tiep live",LIVE Independiente Petrolero vs The Strongest [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14075850_c7f7f5ec1dc427c3cb50c25d7058384f_autoChange.m3u8?auth_key=1796682362-0-0-4cfc386ab4bbed62cb786b6797505d12
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Wisla Plock vs Slask Wroclaw" tvg-logo="https://media2.16m50.tv/media/club/7538.webp" group-title="truct-tiep live",LIVE Wisla Plock vs Slask Wroclaw [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14058552_66c3821c4d918889816c88a25aad2a89_autoChange.m3u8?auth_key=1796682361-0-0-ae4a42854ec1e4ec8f3624c06dd23919
+https://live1.hztx2020.com/live/14741084_12957cae71b7fe5f8b29980f909c54ab_autoChange.m3u8?auth_key=1796699873-0-0-0be9b7cb8dc82c17defa14ffecb48dc0
