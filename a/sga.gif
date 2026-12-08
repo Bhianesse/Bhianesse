@@ -23,3 +23,371 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/n02l7e5cug/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b5d163f16898d9284dd41772f1b5dc3:b5a2359779087386c5de942ddd4bf936
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/n02l7e5cug/out/v1/3e4e34884b704a31b40a9a9ec2caafca/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [HD] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [HD] | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Español] [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Español] [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Español] [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Español] [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a51b49dfbdb46cc285d0eb9e2ead6307:637a059f51736b11756ecd81d2852956
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vxuvrmcp6z/out/v1/0b4ec4d911564297bc22ce7e67e3d87a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Deutsch] [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Deutsch] [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Deutsch] [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Deutsch] [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4959f40c340b959a16a85491ccb3dfab:fc592f9586aa18eed02e2201a99b25ee
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ibg05zrb5h/out/v1/4dacbb4c1b1c4aedb2b9261555c622d4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [HD] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [HD] | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [HD] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [HD] | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Español] [HD] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Español] [HD] | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Deutsch] [HD] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Deutsch] [HD] | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Français] [HD] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Français] [HD] | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Español] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Español] | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Deutsch] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Deutsch] | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Français] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Viking FK vs Feyenoord Rotterdam [Français] | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e5e6e35d97c4c142584ab8c00407bdc:5036d46625ebadd0f1d38b46bc8f936c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6swmp26vil/out/v1/ff05893fcbf045559d882f59e9b5e81a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [HD] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [HD] | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Español] [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Español] [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Español] [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Español] [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lew6xyqu10/out/v1/4c79c93628e04658af9ae08d5db2db24/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Deutsch] [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Deutsch] [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Deutsch] [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Deutsch] [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Español] [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Español] [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Español] [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Español] [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Deutsch] [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Deutsch] [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Deutsch] [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Deutsch] [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Italiano] [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Italiano] [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Italiano] [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Italiano] [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Español] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Español] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Español] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Español] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Deutsch] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Deutsch] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Deutsch] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Deutsch] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Italiano] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Italiano] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Italiano] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Italiano] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Português] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Português] | Video 1 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Português] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Português] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f57845106344196a2fda38e31148171:eb8860f964525a900a40ca51b11af6a2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/xkj3iryiul/out/v1/46e079b832194b94b06d72cbd642786a/cenc.mpd
