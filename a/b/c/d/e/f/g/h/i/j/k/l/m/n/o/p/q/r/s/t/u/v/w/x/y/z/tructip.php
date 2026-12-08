@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Tala'ea El Gaish vs Wadi Degla SC" tvg-logo="https://media2.16m50.tv/media/club/890.webp" group-title="truct-tiep live",LIVE Tala'ea El Gaish vs Wadi Degla SC [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/8lk2dir2mpobz73_9dc2f4f7e1328b358c8b93f8830bbec7_autoChange.m3u8?auth_key=1796761747-0-0-9bcd87311603d5cde6fdc982b3d44800
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bank El Ahly vs El Gounah" tvg-logo="https://media2.16m50.tv/media/club/886.webp" group-title="truct-tiep live",LIVE Bank El Ahly vs El Gounah [68']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live5.hztx2020.com/live/63kv9igyne4hx7e_e6929f19b3f0d3303c01252672e61ad9_autoChange.m3u8?auth_key=1796761747-0-0-c51fc8ee4e5762b49e72b5313315a152
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Erbil SC vs Ajman" tvg-logo="https://media2.16m50.tv/media/club/5113.webp" group-title="truct-tiep live",LIVE Erbil SC vs Ajman [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,7 +11,7 @@ https://live.hztx2020.com/live/m2q15i80v12ae76_57c5db039e8646663697371e1bdf9312_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/j374oi0grg9igqo_21f0754ae2bcc3ce7de71978eba181ee_autoChange.m3u8?auth_key=1796761747-0-0-b33b6b71a9ea6b830496c362057ade92
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ascoli vs Juve Stabia" tvg-logo="https://media2.16m50.tv/media/club/470.webp" group-title="truct-tiep live",LIVE Ascoli vs Juve Stabia [2']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ascoli vs Juve Stabia" tvg-logo="https://media2.16m50.tv/media/club/470.webp" group-title="truct-tiep live",LIVE Ascoli vs Juve Stabia [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14208385_54bac6894b46519df39415215d0492d4_autoChange.m3u8?auth_key=1796761750-0-0-1006322106df72a510b377964c5c04e5
