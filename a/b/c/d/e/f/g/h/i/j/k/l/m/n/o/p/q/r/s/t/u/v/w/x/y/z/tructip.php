@@ -1,29 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Beijing Old Boys FC vs Hubei Sihan Heritage All-Star FC" tvg-logo="https://media2.16m50.tv/media/club/28532.webp" group-title="truct-tiep live",LIVE Beijing Old Boys FC vs Hubei Sihan Heritage All-Star FC [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/vrqwni08ol8h4qn_bcfb99207814d3cb8d7abfd1a5faa759_autoChange.m3u8?auth_key=1796736585-0-0-aae385573b8c9dc665967acf13f88e7d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Liaoning Football All-Star FC vs Guangzhou Heritage All-Star FC" tvg-logo="https://media2.16m50.tv/media/club/28534.webp" group-title="truct-tiep live",LIVE Liaoning Football All-Star FC vs Guangzhou Heritage All-Star FC [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/ndqmli9zxjofrkv_2024b52fe978a4eefeb4018a2f14df94_autoChange.m3u8?auth_key=1796736585-0-0-2aa074993756a1d775074b402ac56660
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bengaluru B vs FC United Stars" tvg-logo="https://media2.16m50.tv/media/club/24265.webp" group-title="truct-tiep live",LIVE Bengaluru B vs FC United Stars [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bengaluru B vs FC United Stars" tvg-logo="https://media2.16m50.tv/media/club/24265.webp" group-title="truct-tiep live",LIVE Bengaluru B vs FC United Stars [73']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/69759ir3domigk2_a50bfcea2994f51d9f581a6baba118ce_autoChange.m3u8?auth_key=1796736585-0-0-f4e409e1a00263abe87a260c48e931ae
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persiba Balikpapan vs Persis Solo FC" tvg-logo="https://media2.16m50.tv/media/club/11787.webp" group-title="truct-tiep live",LIVE Persiba Balikpapan vs Persis Solo FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Persiba Balikpapan vs Persis Solo FC" tvg-logo="https://media2.16m50.tv/media/club/11787.webp" group-title="truct-tiep live",LIVE Persiba Balikpapan vs Persis Solo FC [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14362699_637cef18c669f065d51dd9f924e09dd7_autoChange.m3u8?auth_key=1796736585-0-0-4e353391a99856408f8233480f3e07d0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Fakirerpool Young Mens Club vs Rahmatgonj MFS" tvg-logo="https://media2.16m50.tv/media/club/1012.webp" group-title="truct-tiep live",LIVE Fakirerpool Young Mens Club vs Rahmatgonj MFS [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Fakirerpool Young Mens Club vs Rahmatgonj MFS" tvg-logo="https://media2.16m50.tv/media/club/1012.webp" group-title="truct-tiep live",LIVE Fakirerpool Young Mens Club vs Rahmatgonj MFS [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/zrkn6i1r5veuwql_bf695763e7625e4a280e62dc25dc3a38_autoChange.m3u8?auth_key=1796736584-0-0-0ef3ef4e0af5470534431a3dad5c8310
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chattogram City FC vs Fortis FC" tvg-logo="https://media2.16m50.tv/media/club/14676.webp" group-title="truct-tiep live",LIVE Chattogram City FC vs Fortis FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Chattogram City FC vs Fortis FC" tvg-logo="https://media2.16m50.tv/media/club/14676.webp" group-title="truct-tiep live",LIVE Chattogram City FC vs Fortis FC [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14467033_a5cf50d524ddd1b055b5736548da2214_autoChange.m3u8?auth_key=1796736585-0-0-86b28ed9f0c21bb932d7b922189e0ee5
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Brothers Union vs Abahani Limited Dhaka" tvg-logo="https://media2.16m50.tv/media/club/1016.webp" group-title="truct-tiep live",LIVE Brothers Union vs Abahani Limited Dhaka [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Brothers Union vs Abahani Limited Dhaka" tvg-logo="https://media2.16m50.tv/media/club/1016.webp" group-title="truct-tiep live",LIVE Brothers Union vs Abahani Limited Dhaka [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14467032_3388eed785474ff44eb4106ed51fdb83_autoChange.m3u8?auth_key=1796736585-0-0-20321fb8a1c451b6c38257beb136e692
