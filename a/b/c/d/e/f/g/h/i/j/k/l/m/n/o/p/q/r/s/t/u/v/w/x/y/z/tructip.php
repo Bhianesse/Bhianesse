@@ -47,3 +47,15 @@ https://live.hztx2020.com/live/14302250_27ee9fc7396627151d0d1ed993d6a9b3_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14689194_b231dc955028c8044ab05218a8ab55bb_autoChange.m3u8?auth_key=1796736586-0-0-f8341d94f26536ec7b8e37506b6b2602
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Burapha United vs Rasisalai United" tvg-logo="https://media2.16m50.tv/media/club/2713.webp" group-title="truct-tiep live",LIVE Burapha United vs Rasisalai United [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14663451_abb46f4c752ba8f082c53c7a0402a549_autoChange.m3u8?auth_key=1796738988-0-0-775147d94e03c795c89f6062f3512496
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Veres Rivne Youth vs FC Livyi Bereh U21" tvg-logo="https://media2.16m50.tv/media/club/22392.webp" group-title="truct-tiep live",LIVE Veres Rivne Youth vs FC Livyi Bereh U21 [4']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/73301498_b757584ada554c308ba4967537dd842f_autoChange.m3u8?auth_key=1796738988-0-0-b19e33a63b3880234b823c8238566cc8
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Baku Sporting FK vs PFK Zaqatala" tvg-logo="https://media2.16m50.tv/media/club/711.webp" group-title="truct-tiep live",LIVE Baku Sporting FK vs PFK Zaqatala [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14339721_a00067bdb423ce9b1848c70841c685e1_autoChange.m3u8?auth_key=1796738988-0-0-4d45c7d478c1bffb8ff0a34235a4ecb1
