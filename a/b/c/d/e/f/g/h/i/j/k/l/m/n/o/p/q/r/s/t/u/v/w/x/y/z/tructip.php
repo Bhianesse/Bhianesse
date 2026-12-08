@@ -19,43 +19,23 @@ https://live.hztx2020.com/live/14467033_a5cf50d524ddd1b055b5736548da2214_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14467032_3388eed785474ff44eb4106ed51fdb83_autoChange.m3u8?auth_key=1796736585-0-0-20321fb8a1c451b6c38257beb136e692
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Batavia FC vs Persekat Tegal" tvg-logo="https://media2.16m50.tv/media/club/27271.webp" group-title="truct-tiep live",LIVE Batavia FC vs Persekat Tegal [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14714890_448b37bfd852986dcbf76a0104b0646e_autoChange.m3u8?auth_key=1796736586-0-0-ae89fed7c81c8561756f5b893bcff482
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persikotas Nusantara FC vs Persikota Tangerang" tvg-logo="https://media2.16m50.tv/media/club/27708.webp" group-title="truct-tiep live",LIVE Persikotas Nusantara FC vs Persikota Tangerang [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14714889_4ce77dfbefa4eea6430ebf1fd9d92b21_autoChange.m3u8?auth_key=1796736586-0-0-af824b11992621f8a6ce8d54d0f16d38
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persibo Bojonegoro vs Persika Karanganyar" tvg-logo="https://media2.16m50.tv/media/club/27237.webp" group-title="truct-tiep live",LIVE Persibo Bojonegoro vs Persika Karanganyar [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14714893_edb76f6229f3f0b70bef7e8886a0c299_autoChange.m3u8?auth_key=1796736586-0-0-9bd73d0c87a3fd43ea862f15e2b59052
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persipa Pati vs Persibangga Purbalingga" tvg-logo="https://media2.16m50.tv/media/club/27238.webp" group-title="truct-tiep live",LIVE Persipa Pati vs Persibangga Purbalingga [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14714894_97bfa9df7ebb621c756fe4e503a24990_autoChange.m3u8?auth_key=1796736586-0-0-0c535b9c7f7afffe180c41eb09ea2617
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persiba Bantul vs Putra Sang Fajar" tvg-logo="https://media2.16m50.tv/media/club/27235.webp" group-title="truct-tiep live",LIVE Persiba Bantul vs Putra Sang Fajar [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/2438706_6601410d9836e91b1bac10c89b5c3c7d_autoChange.m3u8?auth_key=1796736586-0-0-33f3ef39290f8f933b9f023a2f0d20dc
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan Sepakbola Makassar vs Persatuan sepak bola Indonesia Kediri" tvg-logo="https://media2.16m50.tv/media/club/2926.webp" group-title="truct-tiep live",LIVE Persatuan Sepakbola Makassar vs Persatuan sepak bola Indonesia Kediri [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14302250_27ee9fc7396627151d0d1ed993d6a9b3_autoChange.m3u8?auth_key=1796736585-0-0-18dffc787d7df748eccd121147729a01
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Godavari vs Salgaocar Sports Club" tvg-logo="https://media2.16m50.tv/media/club/26110.webp" group-title="truct-tiep live",LIVE Godavari vs Salgaocar Sports Club [63']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14689194_b231dc955028c8044ab05218a8ab55bb_autoChange.m3u8?auth_key=1796736586-0-0-f8341d94f26536ec7b8e37506b6b2602
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Burapha United vs Rasisalai United" tvg-logo="https://media2.16m50.tv/media/club/2713.webp" group-title="truct-tiep live",LIVE Burapha United vs Rasisalai United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14663451_abb46f4c752ba8f082c53c7a0402a549_autoChange.m3u8?auth_key=1796738988-0-0-775147d94e03c795c89f6062f3512496
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Veres Rivne Youth vs FC Livyi Bereh U21" tvg-logo="https://media2.16m50.tv/media/club/22392.webp" group-title="truct-tiep live",LIVE Veres Rivne Youth vs FC Livyi Bereh U21 [4']
+https://live.hztx2020.com/live/14663451_abb46f4c752ba8f082c53c7a0402a549_autoChange.m3u8?auth_key=1796739956-0-0-d216ca19b9a7e9c5250c8f3ac674bc8a
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Veres Rivne Youth vs FC Livyi Bereh U21" tvg-logo="https://media2.16m50.tv/media/club/22392.webp" group-title="truct-tiep live",LIVE Veres Rivne Youth vs FC Livyi Bereh U21 [5']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/73301498_b757584ada554c308ba4967537dd842f_autoChange.m3u8?auth_key=1796738988-0-0-b19e33a63b3880234b823c8238566cc8
+https://live.hztx2020.com/live/73301498_b757584ada554c308ba4967537dd842f_autoChange.m3u8?auth_key=1796739956-0-0-463b944f1590fe93bf76da23c77178f7
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Anyang KGC vs Mobis Phoebus" tvg-logo="https://media2.16m50.tv/media/club/10851.webp" group-title="truct-tiep live",LIVE Anyang KGC vs Mobis Phoebus [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14301030_df77e8ffaa49c0abb5874f4c5bf8c624_autoChange.m3u8?auth_key=1796739943-0-0-18b672a560b897ddc326bc6e2d3108e3
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Baku Sporting FK vs PFK Zaqatala" tvg-logo="https://media2.16m50.tv/media/club/711.webp" group-title="truct-tiep live",LIVE Baku Sporting FK vs PFK Zaqatala [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14339721_a00067bdb423ce9b1848c70841c685e1_autoChange.m3u8?auth_key=1796738988-0-0-4d45c7d478c1bffb8ff0a34235a4ecb1
+https://live1.hztx2020.com/live/14339721_a00067bdb423ce9b1848c70841c685e1_autoChange.m3u8?auth_key=1796739956-0-0-8a747420e73c32c6f5860c70b15b90b7
