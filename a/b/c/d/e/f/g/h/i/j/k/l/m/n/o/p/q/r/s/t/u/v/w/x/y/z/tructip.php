@@ -1,12 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE West Bromwich Albion vs Cardiff City" tvg-logo="https://media2.16m50.tv/media/club/4118.webp" group-title="truct-tiep live",LIVE West Bromwich Albion vs Cardiff City [63']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Birmingham City vs Watford" tvg-logo="https://media2.16m50.tv/media/club/3949.webp" group-title="truct-tiep live",LIVE Birmingham City vs Watford [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14069202_572847fb20a7b90bb8aa6759005c5677_autoChange.m3u8?auth_key=1796779787-0-0-61694dccf5374f34da3906bb4a3bd2f4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Millwall vs Sheffield United" tvg-logo="https://media2.16m50.tv/media/club/3043.webp" group-title="truct-tiep live",LIVE Millwall vs Sheffield United [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14069205_c369cd14156d2fbb6ca32f6ebbd213a7_autoChange.m3u8?auth_key=1796779787-0-0-8014d04f88f04fb1d0cdee7113870962
+https://live3.hztx2020.com/live/14069207_4ea90fab86046fb892027102d0256b8a_autoChange.m3u8?auth_key=1796779785-0-0-d599c62fb0062d5ed1f12527a560c35e
 #EXTINF:-1 tvg-id="" tvg-name="LIVE West Ham United vs Middlesbrough" tvg-logo="https://media2.16m50.tv/media/club/402.webp" group-title="truct-tiep live",LIVE West Ham United vs Middlesbrough [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
