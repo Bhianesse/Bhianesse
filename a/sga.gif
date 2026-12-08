@@ -15,23 +15,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/n02l7e5cug/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b5d163f16898d9284dd41772f1b5dc3:b5a2359779087386c5de942ddd4bf936
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/n02l7e5cug/out/v1/3e4e34884b704a31b40a9a9ec2caafca/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Gharafa vs Al Nassr [日本語] [HD] | 08-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Gharafa vs Al Nassr [日本語] [HD] | 08-12-2026 23:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b5d163f16898d9284dd41772f1b5dc3:b5a2359779087386c5de942ddd4bf936
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/n02l7e5cug/out/v1/3e4e34884b704a31b40a9a9ec2caafca/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Gharafa vs Al Nassr | 08-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Gharafa vs Al Nassr | 08-12-2026 23:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b5d163f16898d9284dd41772f1b5dc3:b5a2359779087386c5de942ddd4bf936
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/n02l7e5cug/out/v1/3e4e34884b704a31b40a9a9ec2caafca/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Gharafa vs Al Nassr [日本語] | 08-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Gharafa vs Al Nassr [日本語] | 08-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
