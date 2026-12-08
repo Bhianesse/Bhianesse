@@ -6,7 +6,7 @@ https://live.hztx2020.com/live/14397055_b4d1de9ce6f7f3d0286f85500705fe45_autoCha
 #EXTINF:-1 tvg-id="" tvg-name="LIVE AEK Athens U19 vs Galatasaray U19" tvg-logo="https://media2.16m50.tv/media/club/2247.webp" group-title="truct-tiep live",LIVE AEK Athens U19 vs Galatasaray U19 [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14397052_2ca3840c8cc71470176650b652e8ff74_autoChange.m3u8?auth_key=1796747277-0-0-08a5ff8574194e7aaf1d4c5dc51cc1cd
+https://live1.hztx2020.com/live/14397052_2ca3840c8cc71470176650b652e8ff74_autoChange.m3u8?auth_key=1796748468-0-0-8f7567c76ae425835a80bed0a07e8cf4
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Thap Luang United vs True Bangkok United" tvg-logo="https://media2.16m50.tv/media/club/2299.webp" group-title="truct-tiep live",LIVE Thap Luang United vs True Bangkok United [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -19,11 +19,11 @@ https://live1.hztx2020.com/live/oj7x9imwwr8c47g_5bc52ddae79407b2c009a1c72be041a5
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14246326_2dd287c6875ec43d550365e470bbaf80_autoChange.m3u8?auth_key=1796747278-0-0-20a49031f17f81fac7dcd9c24f5ba05f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Benevento vs Padova" tvg-logo="https://media2.16m50.tv/media/club/907.webp" group-title="truct-tiep live",LIVE Benevento vs Padova [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Benevento vs Padova" tvg-logo="https://media2.16m50.tv/media/club/907.webp" group-title="truct-tiep live",LIVE Benevento vs Padova [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14208384_c4fb723bacfe1757efb9bd7a14c28781_autoChange.m3u8?auth_key=1796747275-0-0-8d145df9ce75a9b826e328201cd46822
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Phichit United 2021 vs Chonburi FC" tvg-logo="https://media2.16m50.tv/media/club/2549.webp" group-title="truct-tiep live",LIVE Phichit United 2021 vs Chonburi FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Phichit United 2021 vs Chonburi FC" tvg-logo="https://media2.16m50.tv/media/club/2549.webp" group-title="truct-tiep live",LIVE Phichit United 2021 vs Chonburi FC [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14663459_3eb89732ed2a3ae41acac33d9eda34b9_autoChange.m3u8?auth_key=1796747275-0-0-17b42983ddc3f4acc3037508559f22ac
@@ -35,7 +35,7 @@ https://live.hztx2020.com/live/j374oi4d1nltgqo_22839a9a498760dbe546ec6fad02451c_
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14302249_39059070ed80712f1d2bf727b9108d77_autoChange.m3u8?auth_key=1796747276-0-0-36a9f545f630ba58f4278ab7cf138161
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Kolkheti Poti vs Iberia 1999 B" tvg-logo="https://media2.16m50.tv/media/club/2627.webp" group-title="truct-tiep live",LIVE FC Kolkheti Poti vs Iberia 1999 B [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Kolkheti Poti vs Iberia 1999 B" tvg-logo="https://media2.16m50.tv/media/club/2627.webp" group-title="truct-tiep live",LIVE FC Kolkheti Poti vs Iberia 1999 B [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/2442108_90c8901bc2d9b1b28ddb82710fce40e1_autoChange.m3u8?auth_key=1796747276-0-0-14f7fc0bb3b7bbe84cf91f090db5172c
