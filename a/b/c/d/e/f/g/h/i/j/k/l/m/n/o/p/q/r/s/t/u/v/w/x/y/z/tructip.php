@@ -1,17 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Barcelona U19 vs Manchester City U19" tvg-logo="https://media2.16m50.tv/media/club/8263.webp" group-title="truct-tiep live",LIVE Barcelona U19 vs Manchester City U19 [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14397055_b4d1de9ce6f7f3d0286f85500705fe45_autoChange.m3u8?auth_key=1796747277-0-0-93d8d32e7f0f9c177097042fb81a1086
-#EXTINF:-1 tvg-id="" tvg-name="LIVE AEK Athens U19 vs Galatasaray U19" tvg-logo="https://media2.16m50.tv/media/club/2247.webp" group-title="truct-tiep live",LIVE AEK Athens U19 vs Galatasaray U19 [61']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14397052_2ca3840c8cc71470176650b652e8ff74_autoChange.m3u8?auth_key=1796748468-0-0-8f7567c76ae425835a80bed0a07e8cf4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Thap Luang United vs True Bangkok United" tvg-logo="https://media2.16m50.tv/media/club/2299.webp" group-title="truct-tiep live",LIVE Thap Luang United vs True Bangkok United [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14663462_834a7eb712b0b30ebd02051a1f6a624b_autoChange.m3u8?auth_key=1796747277-0-0-691f4a77cda498bca75a897bd2877426
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Khonkaen FC vs Sukhothai FC" tvg-logo="https://media2.16m50.tv/media/club/5824.webp" group-title="truct-tiep live",LIVE Khonkaen FC vs Sukhothai FC [61']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Khonkaen FC vs Sukhothai FC" tvg-logo="https://media2.16m50.tv/media/club/5824.webp" group-title="truct-tiep live",LIVE Khonkaen FC vs Sukhothai FC [106']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/oj7x9imwwr8c47g_5bc52ddae79407b2c009a1c72be041a5_autoChange.m3u8?auth_key=1796747278-0-0-1c82cedf9648b3604c14a4c578f40584
@@ -27,7 +15,7 @@ https://live2.hztx2020.com/live/14208384_c4fb723bacfe1757efb9bd7a14c28781_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14663459_3eb89732ed2a3ae41acac33d9eda34b9_autoChange.m3u8?auth_key=1796747275-0-0-17b42983ddc3f4acc3037508559f22ac
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Shanghai Old Boys All-Star FC vs Sichuan Quanxing Jia A All-Star FC" tvg-logo="https://media2.16m50.tv/media/club/28538.webp" group-title="truct-tiep live",LIVE Shanghai Old Boys All-Star FC vs Sichuan Quanxing Jia A All-Star FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Shanghai Old Boys All-Star FC vs Sichuan Quanxing Jia A All-Star FC" tvg-logo="https://media2.16m50.tv/media/club/28538.webp" group-title="truct-tiep live",LIVE Shanghai Old Boys All-Star FC vs Sichuan Quanxing Jia A All-Star FC [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/j374oi4d1nltgqo_22839a9a498760dbe546ec6fad02451c_autoChange.m3u8?auth_key=1796747275-0-0-e139ad09b3fe5c3c8783cfe0296ac204
