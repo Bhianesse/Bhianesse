@@ -2,8 +2,8 @@
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Real Cartagena vs Envigado FC" tvg-logo="https://media2.16m50.tv/media/club/1820.webp" group-title="truct-tiep live",LIVE Real Cartagena vs Envigado FC [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14751939_6e28d9c4003c03649c964696b83153b0_autoChange.m3u8?auth_key=1796785676-0-0-8f9999699e5e38403a2cc7961fd28881
+https://live.hztx2020.com/live/14751939_6e28d9c4003c03649c964696b83153b0_autoChange.m3u8?auth_key=1796786515-0-0-1bee3c9c0494eedcf13b63ccdcfb9771
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Universitario De Deportes vs Alianza Lima" tvg-logo="https://media2.16m50.tv/media/club/7273.webp" group-title="truct-tiep live",LIVE Universitario De Deportes vs Alianza Lima [2']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14778203_18bf7e9ca68260dfde0be02d25fad652_autoChange.m3u8?auth_key=1796785676-0-0-c5edc362669a7e5b65371bcbeeb6bd09
+https://live.hztx2020.com/live/14778203_18bf7e9ca68260dfde0be02d25fad652_autoChange.m3u8?auth_key=1796786514-0-0-6eb8b72d4b61b9069b58286339af6761
