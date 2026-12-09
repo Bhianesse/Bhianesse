@@ -1,21 +1,17 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Riffa vs Al-Nasr Dubai" tvg-logo="https://media2.16m50.tv/media/club/840.webp" group-title="truct-tiep live",LIVE Al-Riffa vs Al-Nasr Dubai [63']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Gornik Zabrze vs Avia Swidnik" tvg-logo="https://media2.16m50.tv/media/club/420.webp" group-title="truct-tiep live",LIVE Gornik Zabrze vs Avia Swidnik [127']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14568704_af71f2661bfb6f0f5b1892a7cbea7c13_autoChange.m3u8?auth_key=1796844432-0-0-45b9f37cb3e1b3ab0460006505f15ad1
+https://live.hztx2020.com/live/14769243_ff02133f913f05aa77408b36c3b75c2a_autoChange.m3u8?auth_key=1796844432-0-0-c3a575795a40560870fdc75f27ff0007
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Rio Ave U23 vs Maritimo U23" tvg-logo="https://media2.16m50.tv/media/club/7599.webp" group-title="truct-tiep live",LIVE Rio Ave U23 vs Maritimo U23 [68']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14246328_257ef5411db2500cafcc343c1d10cfaf_autoChange.m3u8?auth_key=1796844433-0-0-a626524f53c363de7e37195b21300114
-#EXTINF:-1 tvg-id="" tvg-name="LIVE PSV Eindhoven U19 vs Atletico de Madrid U19" tvg-logo="https://media2.16m50.tv/media/club/8079.webp" group-title="truct-tiep live",LIVE PSV Eindhoven U19 vs Atletico de Madrid U19 [66']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Shab Hadramawt vs Neom SC" tvg-logo="https://media2.16m50.tv/media/club/15887.webp" group-title="truct-tiep live",LIVE Shab Hadramawt vs Neom SC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14397067_2e6c8c482d3ff676cc104c36b501ffc3_autoChange.m3u8?auth_key=1796844432-0-0-a1a820200174f215083cc9630e3f612c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Liverpool U19 vs FC Porto U19" tvg-logo="https://media2.16m50.tv/media/club/23093.webp" group-title="truct-tiep live",LIVE Liverpool U19 vs FC Porto U19 [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14397066_cf856fc79fc4716b644e3fa1dbd17942_autoChange.m3u8?auth_key=1796844432-0-0-1297e197ba64975fb32d5b203fcedea4
+https://live3.hztx2020.com/live/zrkn6i1rx0lfwql_3372de93608f2754957e286f33947762_autoChange.m3u8?auth_key=1796847891-0-0-87ab2b8fc97535dc213dd77c65715df5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Benfica U19 vs Dinamo Zagreb U19" tvg-logo="https://media2.16m50.tv/media/club/3861.webp" group-title="truct-tiep live",LIVE Benfica U19 vs Dinamo Zagreb U19 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14662739_52510bb434df459d2a47e075b3fecab2_autoChange.m3u8?auth_key=1796847086-0-0-961139bfd0d7b5b2cafda23fd84a26cb
+https://live.hztx2020.com/live/14662739_52510bb434df459d2a47e075b3fecab2_autoChange.m3u8?auth_key=1796847893-0-0-ac10c254111433e3fde3dc8482270496
