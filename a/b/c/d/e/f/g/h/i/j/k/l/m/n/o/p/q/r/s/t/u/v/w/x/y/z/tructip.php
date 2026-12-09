@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Shanghai Old Boys All-Star FC vs Shenzhen Heritage All-Star FC" tvg-logo="https://media2.16m50.tv/media/club/28538.webp" group-title="truct-tiep live",LIVE Shanghai Old Boys All-Star FC vs Shenzhen Heritage All-Star FC [7']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/xvkjoi2m955h879_8dd3ca4140995293a4faba532d86a0b6_autoChange.m3u8?auth_key=1796819390-0-0-43077458146dfe7f6f878179f32b8363
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Shandong Taishan Heritage All-Star FC vs Sichuan Quanxing Jia A All-Star FC" tvg-logo="https://media2.16m50.tv/media/club/28528.webp" group-title="truct-tiep live",LIVE Shandong Taishan Heritage All-Star FC vs Sichuan Quanxing Jia A All-Star FC [9']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/m2q15i8e214ue76_875bfa21cc2512065c5dfc96488faefe_autoChange.m3u8?auth_key=1796819390-0-0-39d725a1247f39a039c0d52e98255889
 #EXTINF:-1 tvg-id="" tvg-name="Renofa Yamaguchi vs Roasso Kumamoto" tvg-logo="https://media2.16m50.tv/media/club/2004.webp" group-title="truct-tiep live",Renofa Yamaguchi vs Roasso Kumamoto [16:00 WIB]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
