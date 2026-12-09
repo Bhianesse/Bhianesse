@@ -3,18 +3,10 @@
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14208382_61368b72c0de1072f092c5112a2ad6c1_autoChange.m3u8?auth_key=1796862448-0-0-61cb7a6923e6ca3e295bfc4f170daccf
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sevilla FC Women vs Granada CF Women" tvg-logo="https://media2.16m50.tv/media/club/9351.webp" group-title="truct-tiep live",LIVE Sevilla FC Women vs Granada CF Women [61']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14139631_86303dcad34e28f71f3433b8ffe287ff_autoChange.m3u8?auth_key=1796862448-0-0-036e646d669be3ba576f3b3dc92cf66d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Palermo vs Cremonese" tvg-logo="https://media2.16m50.tv/media/club/361.webp" group-title="truct-tiep live",LIVE Palermo vs Cremonese [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live1.hztx2020.com/live/14208378_877d1be9fde2054fd3a2b9af29fb554f_autoChange.m3u8?auth_key=1796862448-0-0-167dd93b813a11c289f8a1ac92d0d1f7
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Arezzo vs Cesena" tvg-logo="https://media2.16m50.tv/media/club/393.webp" group-title="truct-tiep live",LIVE Arezzo vs Cesena [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14208386_dbf6fa6d00ceabf64e1d225d038b0af9_autoChange.m3u8?auth_key=1796862448-0-0-ade53067b903d224e974db1cef7ce923
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Felgueiras U23 vs Penafiel U23" tvg-logo="https://media2.16m50.tv/media/club/21863.webp" group-title="truct-tiep live",LIVE Felgueiras U23 vs Penafiel U23 [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -31,7 +23,7 @@ https://live1.hztx2020.com/live/14069199_da6e9f390b275990d7b6a7dd2720865f_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live2.hztx2020.com/live/14069198_4758adc26ea131e014c72afbf059b9b6_autoChange.m3u8?auth_key=1796862448-0-0-90871b02b26f7e653eb8b543eeb6cd28
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Preston North End vs Portsmouth" tvg-logo="https://media2.16m50.tv/media/club/1754.webp" group-title="truct-tiep live",LIVE Preston North End vs Portsmouth [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Preston North End vs Portsmouth" tvg-logo="https://media2.16m50.tv/media/club/1754.webp" group-title="truct-tiep live",LIVE Preston North End vs Portsmouth [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14069196_78c12e69828d66998af2a4b25025c186_autoChange.m3u8?auth_key=1796862448-0-0-949e1490469837202f76ee7bfe38a9e7
