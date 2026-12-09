@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Odisha FC vs FC Goa" tvg-logo="https://media2.16m50.tv/media/club/1103.webp" group-title="truct-tiep live",LIVE Odisha FC vs FC Goa [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14512655_b8f53b0a481ee5826e711977734799ca_autoChange.m3u8?auth_key=1796833787-0-0-801288077cf35246d3dd50791207049d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Nakhon Pathom FC vs Ayutthaya United" tvg-logo="https://media2.16m50.tv/media/club/5930.webp" group-title="truct-tiep live",LIVE Nakhon Pathom FC vs Ayutthaya United [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14663457_68f784fb48d1f24f59a73eec29fcede8_autoChange.m3u8?auth_key=1796833787-0-0-3472e28528f0fddbc4d4de0f39df5357
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Persebaya Surabaya vs Dewa United FC" tvg-logo="https://media2.16m50.tv/media/club/3465.webp" group-title="truct-tiep live",LIVE Persebaya Surabaya vs Dewa United FC [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
