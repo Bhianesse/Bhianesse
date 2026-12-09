@@ -11,6 +11,10 @@ https://live5.hztx2020.com/live/l6kegi8l8rguv75_922e9b5ac25dcd94c3bd938cd309707b
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live4.hztx2020.com/live/ezk96i343jli1kn_7807814a83d1593a128f104411185612_autoChange.m3u8?auth_key=1796847891-0-0-f5ed867ceed51678401f135cee20f317
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Shab Hadramawt vs Neom SC" tvg-logo="https://media2.16m50.tv/media/club/15887.webp" group-title="truct-tiep live",LIVE Shab Hadramawt vs Neom SC [62']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live3.hztx2020.com/live/zrkn6i1rx0lfwql_3372de93608f2754957e286f33947762_autoChange.m3u8?auth_key=1796847891-0-0-87ab2b8fc97535dc213dd77c65715df5
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Benfica U19 vs Dinamo Zagreb U19" tvg-logo="https://media2.16m50.tv/media/club/3861.webp" group-title="truct-tiep live",LIVE Benfica U19 vs Dinamo Zagreb U19 [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
