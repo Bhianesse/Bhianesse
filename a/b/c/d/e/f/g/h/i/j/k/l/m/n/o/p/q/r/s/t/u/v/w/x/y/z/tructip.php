@@ -1,1 +1,17 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Foshan Heritage FC vs Qingdao Hailang Star United FC" tvg-logo="https://media2.16m50.tv/media/club/28524.webp" group-title="truct-tiep live",LIVE Foshan Heritage FC vs Qingdao Hailang Star United FC [1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/g6763ipdvyeuo7r_dfca793c25e79f6dba1a3b5a09ed1878_autoChange.m3u8?auth_key=1796811226-0-0-4801f20eb21659b2d855ad67822e0d76
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Guangdong Jiahan Technology Stars vs Yunnan Kunming Phoenix Rubber Heritage All-Star FC" tvg-logo="https://media2.16m50.tv/media/club/28525.webp" group-title="truct-tiep live",LIVE Guangdong Jiahan Technology Stars vs Yunnan Kunming Phoenix Rubber Heritage All-Star FC [-1']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/ezk96ijdnmoa1kn_a3983718c522a3b4c9b8adf54591dfb0_autoChange.m3u8?auth_key=1796811226-0-0-c63ef7e74097a251485121f923053972
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Suqian Chuwang vs Yangjiang Zhaixing" tvg-logo="https://media2.16m50.tv/media/club/28342.webp" group-title="truct-tiep live",LIVE Suqian Chuwang vs Yangjiang Zhaixing [3']
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/jek33imj9rrc9ko_31ca5ed0366c895f053bf5748ddef3f1_autoChange.m3u8?auth_key=1796811226-0-0-968ccf80e12ecafe2643ec19a67b05c8
+#EXTINF:-1 tvg-id="" tvg-name="Renofa Yamaguchi vs Roasso Kumamoto" tvg-logo="https://media2.16m50.tv/media/club/2004.webp" group-title="truct-tiep live",Renofa Yamaguchi vs Roasso Kumamoto [16:00 WIB]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live1.hztx2020.com/live/14247081_2e6aa687948cdb03f96b1db1c70a3b05_autoChange.m3u8?auth_key=1796554998-0-0-b545f8da64a1a0432e9087b68d896e7d
