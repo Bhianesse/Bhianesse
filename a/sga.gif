@@ -207,3 +207,27 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dy6giwk7ib/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=3a52730f3fef8802d93827c3fc93d0d1:c59045159c72409ec76fe81140af7ae7
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dy6giwk7ib/out/v1/b0910130be1d40e6910638e6d8903f7d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Hellas Verona vs US Avellino [Italiano] [HD] | 10-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Hellas Verona vs US Avellino [Italiano] [HD] | 10-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5756e8fdb3bc4507f7e1c58a288a3b46:6dfa5f9129752a7065d3980ee40270c3
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/z7zk3mf36x/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Hellas Verona vs US Avellino [Italiano] [HD] | 10-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Hellas Verona vs US Avellino [Italiano] [HD] | 10-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5756e8fdb3bc4507f7e1c58a288a3b46:6dfa5f9129752a7065d3980ee40270c3
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/z7zk3mf36x/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Hellas Verona vs US Avellino [Italiano] | 10-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Hellas Verona vs US Avellino [Italiano] | 10-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5756e8fdb3bc4507f7e1c58a288a3b46:6dfa5f9129752a7065d3980ee40270c3
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/z7zk3mf36x/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd
