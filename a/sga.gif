@@ -199,7 +199,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/z7zk3mf36x/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Athletic Club [Español] [HD] | 10-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Athletic Club [Español] [HD] | 10-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Athletic Club [Español] [HD] | Video 1 | 10-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Athletic Club [Español] [HD] | Video 1 | 10-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -207,6 +207,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Athletic Club [Español] [HD] | Video 2 | 10-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Athletic Club [Español] [HD] | Video 2 | 10-12-2026 02:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=da28e2750350ce45770581a0b43fd57c:4525ec17dad0f06e44740209187c2511
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/geb8coqfis/out/v1/0afb326568604f3daedc3877e95ddc20/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Athletic Club [HD] | 10-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Athletic Club [HD] | 10-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -319,3 +327,827 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | The Golazo Show [HD] | 10-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | The Golazo Show [HD] | 10-12-2026 02:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=af44a480db9c0618e2b7ed2bf600969a:c6255473a2417ba1ef18bacbae623004
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpmb5w78lp/out/v1/462dddc1023c42a0924a6a5e220bda66/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | The Golazo Show [HD] | 10-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | The Golazo Show [HD] | 10-12-2026 02:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=af44a480db9c0618e2b7ed2bf600969a:c6255473a2417ba1ef18bacbae623004
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpmb5w78lp/out/v1/462dddc1023c42a0924a6a5e220bda66/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | The Golazo Show | 10-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | The Golazo Show | 10-12-2026 02:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=af44a480db9c0618e2b7ed2bf600969a:c6255473a2417ba1ef18bacbae623004
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpmb5w78lp/out/v1/462dddc1023c42a0924a6a5e220bda66/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Southampton vs Burnley [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Southampton vs Burnley [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Southampton vs Burnley [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Southampton vs Burnley [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Southampton vs Burnley | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Southampton vs Burnley | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Español] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Español] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Deutsch] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Deutsch] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Italiano] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Italiano] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Español] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Español] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Deutsch] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Deutsch] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Italiano] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Italiano] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Español] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Español] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Deutsch] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Deutsch] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Italiano] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Italiano] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Português] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Português] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Arsenal vs Real Madrid [Português] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Arsenal vs Real Madrid [Português] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Español] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Español] [HD] | Video 1 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Español] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Español] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1019540c42ffca6daecbb554bf0f0e59:2bc656e3fcd55753df37c5a061594939
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11d81b10de5f9c76b153c7bf296db038:6868008981ef71dda3e9da8441350a55
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Italiano] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Italiano] [HD] | Video 1 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Italiano] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Italiano] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=586f3ef8479fb138326b794c8f48c3fb:31a1ca9afb508da8ad36258aa776d5fe
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Português] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Português] [HD] | Video 1 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Português] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Português] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=805b6b33d804f6a3fb365b594178a959:6bf141292d4c7b8003f668a48c4b0b5a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Español] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Español] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1019540c42ffca6daecbb554bf0f0e59:2bc656e3fcd55753df37c5a061594939
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Italiano] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Italiano] [HD] | Video 1 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Italiano] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Italiano] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1019540c42ffca6daecbb554bf0f0e59:2bc656e3fcd55753df37c5a061594939
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Português] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Português] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Español] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Español] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Deutsch] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Deutsch] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Italiano] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Italiano] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Borussia Dortmund vs Internazionale [Português] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Borussia Dortmund vs Internazionale [Português] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d49ee1c768190815f5dc5ca0ab82b80:ea9b82d1d4a0cc1cb4f63431c7b6b7a3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [HD] | Video 1 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5e87ac4b361089bb7cb538d6a458d080:f4145b48b3242d3d30c938ea6008129c
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [HD] | Video 1 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=72826139416d3be628f62e8735b66bd9:40f4afcb807b08003fcdf5ead30d59be
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [Deutsch] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [Deutsch] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [Italiano] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [Italiano] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [Türkçe] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [Türkçe] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce | Video 1 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=72826139416d3be628f62e8735b66bd9:40f4afcb807b08003fcdf5ead30d59be
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [Deutsch] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [Deutsch] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [Italiano] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [Italiano] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | LASK Linz vs Fenerbahce [Türkçe] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | LASK Linz vs Fenerbahce [Türkçe] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto [Español] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto [Español] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto [Italiano] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto [Italiano] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto [Português] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto [Português] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto [Español] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto [Español] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto [Italiano] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto [Italiano] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs FC Porto [Português] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs FC Porto [Português] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Español] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Español] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Italiano] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Italiano] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Dutch] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Dutch] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Español] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Español] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Italiano] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Italiano] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Dutch] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | PSV Eindhoven vs Atletico Madrid [Dutch] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c5a2368e6de1368854884e0b8915e:d5050a26b5393731e0c7590d447f06c1
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [Deutsch] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [Deutsch] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [Français] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [Français] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [Italiano] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [Italiano] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [Português] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [Português] [HD] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [Deutsch] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [Deutsch] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [Français] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [Français] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [Italiano] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [Italiano] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | VfB Stuttgart vs Lille [Português] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | VfB Stuttgart vs Lille [Português] | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eddc973858c8142cb66318e74e5f8f75:03c095a31d4c335bb3ce28c1a231e289
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
