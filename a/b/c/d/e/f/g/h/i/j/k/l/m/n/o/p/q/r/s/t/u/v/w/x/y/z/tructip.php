@@ -11,11 +11,11 @@ https://live2.hztx2020.com/live/14069198_4758adc26ea131e014c72afbf059b9b6_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14069196_78c12e69828d66998af2a4b25025c186_autoChange.m3u8?auth_key=1796862448-0-0-949e1490469837202f76ee7bfe38a9e7
-#EXTINF:-1 tvg-id="" tvg-name="LIVE San Lorenzo Women vs River Plate Women" tvg-logo="https://media2.16m50.tv/media/club/8325.webp" group-title="truct-tiep live",LIVE San Lorenzo Women vs River Plate Women [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE San Lorenzo Women vs River Plate Women" tvg-logo="https://media2.16m50.tv/media/club/8325.webp" group-title="truct-tiep live",LIVE San Lorenzo Women vs River Plate Women [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14761991_fad418cdc762490a8c2fac6db972fb7b_autoChange.m3u8?auth_key=1796862445-0-0-cfb24ec25e7ce06782b8121f725891d0
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Southampton vs Burnley" tvg-logo="https://media2.16m50.tv/media/club/6024.webp" group-title="truct-tiep live",LIVE Southampton vs Burnley [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Southampton vs Burnley" tvg-logo="https://media2.16m50.tv/media/club/6024.webp" group-title="truct-tiep live",LIVE Southampton vs Burnley [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14069195_b9de70da85fe6f46b5643fac033f5564_autoChange.m3u8?auth_key=1796862445-0-0-59cd5aea4227bd1d51ee8eee612a3c0b
