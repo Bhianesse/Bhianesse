@@ -1,65 +1,121 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | UPCOMING | Snooker Shoot Out [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | UPCOMING | Snooker Shoot Out [HD] | 10-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Shoot Out [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Shoot Out [HD] | 10-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | UPCOMING | Snooker Shoot Out [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | UPCOMING | Snooker Shoot Out [HD] | 10-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Shoot Out [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Shoot Out [HD] | 10-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | UPCOMING | Snooker Shoot Out [Español] [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | UPCOMING | Snooker Shoot Out [Español] [HD] | 10-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Shoot Out [Español] [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Shoot Out [Español] [HD] | 10-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | UPCOMING | Snooker Shoot Out | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | UPCOMING | Snooker Shoot Out | 10-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Shoot Out | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Shoot Out | 10-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | UPCOMING | Snooker Shoot Out [Español] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | UPCOMING | Snooker Shoot Out [Español] | 10-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Shoot Out [Español] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Shoot Out [Español] | 10-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Spain U17 vs Senegal U17 [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Spain U17 vs Senegal U17 [HD] | 10-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="tennis" tvg-name="Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/tennis.webp" group-title="Tennis [vip tes]",Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile [HD] | 10-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="tennis" tvg-name="Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/tennis.webp" group-title="Tennis [vip tes]",Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile [HD] | 10-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="tennis" tvg-name="Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/tennis.webp" group-title="Tennis [vip tes]",Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile [HD] | 10-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="tennis" tvg-name="Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/tennis.webp" group-title="Tennis [vip tes]",Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile | 10-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="tennis" tvg-name="Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/tennis.webp" group-title="Tennis [vip tes]",Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile | 10-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="tennis" tvg-name="Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/tennis.webp" group-title="Tennis [vip tes]",Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile | 10-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="tennis" tvg-name="Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/tennis.webp" group-title="Tennis [vip tes]",Dash | LIVE | ATP Next Gen: Rei Sakamoto vs Pierluigi Basile | 10-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Spain U17 vs Senegal U17 [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Spain U17 vs Senegal U17 [HD] | 10-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Spain U17 vs Senegal U17 [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Spain U17 vs Senegal U17 [HD] | 10-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Spain U17 vs Senegal U17 [HD] | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Spain U17 vs Senegal U17 [HD] | 10-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Spain U17 vs Senegal U17 | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Spain U17 vs Senegal U17 | 10-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Spain U17 vs Senegal U17 | 10-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Spain U17 vs Senegal U17 | 10-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
