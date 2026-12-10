@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Tianjin Pioneers vs Liaoning Bengang" tvg-logo="https://media2.16m50.tv/media/club/10772.webp" group-title="truct-tiep live",LIVE Tianjin Pioneers vs Liaoning Bengang [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/wv784sxldn8uoqr_2cabdfff7e8e934af7d81cb0251b08c3_autoChange.m3u8?auth_key=1796924735-0-0-0d1a46d99e03d55f550b66cfba9e46b0
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Johor Darul Ta'zim FC vs Shan United" tvg-logo="https://media2.16m50.tv/media/club/7705.webp" group-title="truct-tiep live",LIVE Johor Darul Ta'zim FC vs Shan United [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -23,11 +27,11 @@ https://live.hztx2020.com/live/14783768_bc725659ed2e18b56d2dde7a9291adc8_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live3.hztx2020.com/live/14783706_eb503484dda25e2a9d494b714c434a00_autoChange.m3u8?auth_key=1796923599-0-0-3881d849d62a355b15135be8311f9fe5
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Abha vs Al Riyadh" tvg-logo="https://media2.16m50.tv/media/club/7173.webp" group-title="truct-tiep live",LIVE Abha vs Al Riyadh [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Abha vs Al Riyadh" tvg-logo="https://media2.16m50.tv/media/club/7173.webp" group-title="truct-tiep live",LIVE Abha vs Al Riyadh [69']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14705539_7feb0162c4ab6edb8101e125747d26cf_autoChange.m3u8?auth_key=1796923600-0-0-b32d41dca1eda9f0c178148ceab8e88b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Cong An Ha Noi FC vs Preah Khan Reach Svay Rieng FC" tvg-logo="https://media2.16m50.tv/media/club/6018.webp" group-title="truct-tiep live",LIVE Cong An Ha Noi FC vs Preah Khan Reach Svay Rieng FC [Đang đá]
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Cong An Ha Noi FC vs Preah Khan Reach Svay Rieng FC" tvg-logo="https://media2.16m50.tv/media/club/6018.webp" group-title="truct-tiep live",LIVE Cong An Ha Noi FC vs Preah Khan Reach Svay Rieng FC [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14007022_aa9d7db5b80c3ff4f7e376727b680400_autoChange.m3u8?auth_key=1796923600-0-0-2a122d9edf437196b575e7e949af2a54
@@ -35,7 +39,7 @@ https://live.hztx2020.com/live/14007022_aa9d7db5b80c3ff4f7e376727b680400_autoCha
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14735130_1f9a9217e8b01e2162a3f1867cfbf266_autoChange.m3u8?auth_key=1796923596-0-0-cefa73ca1ccb01134f2a2565df9a3b34
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Gharafa B vs Al Rayyan B" tvg-logo="https://media2.16m50.tv/media/club/22358.webp" group-title="truct-tiep live",LIVE Al-Gharafa B vs Al Rayyan B [1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Gharafa B vs Al Rayyan B" tvg-logo="https://media2.16m50.tv/media/club/22358.webp" group-title="truct-tiep live",LIVE Al-Gharafa B vs Al Rayyan B [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14783858_8fb500700d1a05b7a2bb19b04bb05989_autoChange.m3u8?auth_key=1796923596-0-0-7386f0896c71afeb927f3890a89a1aa1
