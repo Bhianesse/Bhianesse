@@ -2,40 +2,40 @@
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Viktoria Köln vs Fortuna Dusseldorf" tvg-logo="https://media2.16m50.tv/media/club/1441.webp" group-title="truct-tiep live",LIVE FC Viktoria Köln vs Fortuna Dusseldorf [60']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14142763_6edc500e9bf7d83584d479e02262ea11_autoChange.m3u8?auth_key=1797027927-0-0-60e1a87c310d35b134f057d65a45a11d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Universitatea Cluj vs CFR Cluj" tvg-logo="https://media2.16m50.tv/media/club/4843.webp" group-title="truct-tiep live",LIVE FC Universitatea Cluj vs CFR Cluj [67']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14075863_fd864d368ada8902b62d70b1686f82cb_autoChange.m3u8?auth_key=1797027927-0-0-a39d73d0799850ecb5f9dddb85778e7d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE SC Austria Lustenau vs TSV Hartberg" tvg-logo="https://media2.16m50.tv/media/club/1356.webp" group-title="truct-tiep live",LIVE SC Austria Lustenau vs TSV Hartberg [Đang đá]
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14071014_e4ad814f3dd0775d9698d0ba35c0f8c3_autoChange.m3u8?auth_key=1797031676-0-0-09586a5d1c34707a23635d8957516a8b
+https://live1.hztx2020.com/live/14142763_6edc500e9bf7d83584d479e02262ea11_autoChange.m3u8?auth_key=1797031790-0-0-ed9e517fd4a207d7f32e8ec9e3da140b
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Stade Lavallois MFC vs USL Dunkerque" tvg-logo="https://media2.16m50.tv/media/club/1597.webp" group-title="truct-tiep live",LIVE Stade Lavallois MFC vs USL Dunkerque [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14028870_439b9057f6f00817a1802adcf046b9c2_autoChange.m3u8?auth_key=1797031678-0-0-911a215fa51866856a3b8eaaf9770128
+https://live2.hztx2020.com/live/14028870_439b9057f6f00817a1802adcf046b9c2_autoChange.m3u8?auth_key=1797031790-0-0-a3a4ced4b434654b0c9feef5782fe132
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Guingamp vs Dijon" tvg-logo="https://media2.16m50.tv/media/club/1598.webp" group-title="truct-tiep live",LIVE Guingamp vs Dijon [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14028871_a627af65548d98882e79e436ffe66513_autoChange.m3u8?auth_key=1797031678-0-0-e754ceb505948958585d2e2f0fa993a6
+https://live.hztx2020.com/live/14028871_a627af65548d98882e79e436ffe66513_autoChange.m3u8?auth_key=1797031790-0-0-ad93b4b25ea12e8274f5e508f3021ed9
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Excelsior Virton vs RFC de Liege" tvg-logo="https://media2.16m50.tv/media/club/4968.webp" group-title="truct-tiep live",LIVE Excelsior Virton vs RFC de Liege [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14041468_f625c12e9218d79c67b763d0261b97b3_autoChange.m3u8?auth_key=1797031677-0-0-45baba098e74f2253eab30bba3a19be0
+https://live2.hztx2020.com/live/14041468_f625c12e9218d79c67b763d0261b97b3_autoChange.m3u8?auth_key=1797031790-0-0-e0e30d92daf0835d77a868db14fdd1ff
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Nancy vs Clermont" tvg-logo="https://media2.16m50.tv/media/club/1590.webp" group-title="truct-tiep live",LIVE Nancy vs Clermont [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14028868_f4417a6422c85005bb6d3d2be9d66e5d_autoChange.m3u8?auth_key=1797031678-0-0-7ad51af31e439b893da74f5dee44fb1d
+https://live3.hztx2020.com/live/14028868_f4417a6422c85005bb6d3d2be9d66e5d_autoChange.m3u8?auth_key=1797031790-0-0-593f412ccae7c14076e2f28040a54d9d
 #EXTINF:-1 tvg-id="" tvg-name="LIVE FC Nantes vs FC Annecy" tvg-logo="https://media2.16m50.tv/media/club/4506.webp" group-title="truct-tiep live",LIVE FC Nantes vs FC Annecy [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14028864_4d89ac40ff46ae03c00fa2724f06c37c_autoChange.m3u8?auth_key=1797031677-0-0-2acd0d475d8b5cd5550d7dd33554099b
+https://live3.hztx2020.com/live/14028864_4d89ac40ff46ae03c00fa2724f06c37c_autoChange.m3u8?auth_key=1797031789-0-0-8baab7817fb2dc29ba920a2c39fde8d1
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Stade Ouchy vs Aarau" tvg-logo="https://media2.16m50.tv/media/club/6241.webp" group-title="truct-tiep live",LIVE Stade Ouchy vs Aarau [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14025545_f00d9ee983b48753f45be41fc28ea993_autoChange.m3u8?auth_key=1797031673-0-0-b94c6a38b0eb48434e5caf1ef43c226d
+https://live1.hztx2020.com/live/14025545_f00d9ee983b48753f45be41fc28ea993_autoChange.m3u8?auth_key=1797031789-0-0-243c5ed9b180693bfae3283a11c51f9f
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Etoile Carouge vs Stade Nyonnais" tvg-logo="https://media2.16m50.tv/media/club/1653.webp" group-title="truct-tiep live",LIVE Etoile Carouge vs Stade Nyonnais [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14025544_dd110d898dbd4ec0641f424218128a38_autoChange.m3u8?auth_key=1797031673-0-0-8e91260ad18ff55ec0c857c52bad4f72
+https://live.hztx2020.com/live/14025544_dd110d898dbd4ec0641f424218128a38_autoChange.m3u8?auth_key=1797031789-0-0-b350bd2db49bbb13d8d48a09d6eacb33
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Legia Warszawa vs Pogon Szczecin" tvg-logo="https://media2.16m50.tv/media/club/7210.webp" group-title="truct-tiep live",LIVE Legia Warszawa vs Pogon Szczecin [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14058547_89f74ef9f8843fd84452f6ad1fb6befa_autoChange.m3u8?auth_key=1797032690-0-0-be4b03be6341fc55f9ceb58db9fc7591
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Arbroath vs Partick Thistle FC" tvg-logo="https://media2.16m50.tv/media/club/4072.webp" group-title="truct-tiep live",LIVE Arbroath vs Partick Thistle FC [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live2.hztx2020.com/live/14037567_76ee01324b3a3b8f0f03f0e2a1cf4c25_autoChange.m3u8?auth_key=1797032690-0-0-bd000f242f3c554bc573dc2f184c83a3
