@@ -1,24 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Ula FC vs Al Jeel" tvg-logo="https://media2.16m50.tv/media/club/7182.webp" group-title="truct-tiep live",LIVE Al Ula FC vs Al Jeel [62']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14682631_3c6aaf528d3b038991b42df7cd10b5f5_autoChange.m3u8?auth_key=1797010107-0-0-54b7c800164e24db60c0ba89e27e685f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Jazira Al-Hamra vs Dibba Al-Hisn" tvg-logo="https://media2.16m50.tv/media/club/4867.webp" group-title="truct-tiep live",LIVE Al-Jazira Al-Hamra vs Dibba Al-Hisn [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14547396_dd3aa45506464b92c079d9b966d70a5a_autoChange.m3u8?auth_key=1797013752-0-0-964a1d7bbe76546a9cdcbd66ead04e29
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Thaid U21 vs Wasl Dubai U21" tvg-logo="https://media2.16m50.tv/media/club/24143.webp" group-title="truct-tiep live",LIVE Al-Thaid U21 vs Wasl Dubai U21 [64']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14142871_14fe2a4d1bcf32aeb3590715bc9096d4_autoChange.m3u8?auth_key=1797013752-0-0-3c486b028aebef5029d5db401d76f4e1
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al-Jazira U21 vs Baniyas SC U21" tvg-logo="https://media2.16m50.tv/media/club/1385.webp" group-title="truct-tiep live",LIVE Al-Jazira U21 vs Baniyas SC U21 [72']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14142868_b39e565c637b06100ae56ebb70530f44_autoChange.m3u8?auth_key=1797013752-0-0-2d70a78e4c95f74388c70904a91bdc8b
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Al Arabi(UAE) vs Al-Hamriyah" tvg-logo="https://media2.16m50.tv/media/club/4825.webp" group-title="truct-tiep live",LIVE Al Arabi(UAE) vs Al-Hamriyah [65']
-#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14547397_50bb38c18f62d4ee495749b4575ff75f_autoChange.m3u8?auth_key=1797013752-0-0-e95f8fa91c32ac03bbce7ad1e190136c
 #EXTINF:-1 tvg-id="" tvg-name="LIVE Kafr Qasim vs Hapoel Kfar Shalem" tvg-logo="https://media2.16m50.tv/media/club/7521.webp" group-title="truct-tiep live",LIVE Kafr Qasim vs Hapoel Kfar Shalem [61']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
@@ -43,7 +23,11 @@ https://live1.hztx2020.com/live/14671967_09fca856a2e2513a0396ddb923390c34_autoCh
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14359105_ff44d0595cd8dc447bf292b8007a2af1_autoChange.m3u8?auth_key=1797013753-0-0-5f449bd3facfd5f7ca21288c10862068
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Arda vs FC Hebar Pazardzhik" tvg-logo="https://media2.16m50.tv/media/club/14.webp" group-title="truct-tiep live",LIVE Arda vs FC Hebar Pazardzhik [-1']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Arda vs FC Hebar Pazardzhik" tvg-logo="https://media2.16m50.tv/media/club/14.webp" group-title="truct-tiep live",LIVE Arda vs FC Hebar Pazardzhik [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
 https://live.hztx2020.com/live/14635802_f785e81a93bc95112cfddb671a632e11_autoChange.m3u8?auth_key=1797013750-0-0-2ad5fb09225b77de5e8dcbe7f55230e2
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Hajer vs Al-Orobah FC" tvg-logo="https://media2.16m50.tv/media/club/1593.webp" group-title="truct-tiep live",LIVE Hajer vs Al-Orobah FC [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14682632_3957c24e7b192b680520eeee7d3afe48_autoChange.m3u8?auth_key=1797014848-0-0-16e3924df2bc93c04cd9c9f7312b6979
