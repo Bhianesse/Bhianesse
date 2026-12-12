@@ -1,1 +1,9 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Hertha Berlin vs SV Darmstadt 98 | 12-12-2026 19:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Hertha Berlin vs SV Darmstadt 98 | 12-12-2026 19:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
