@@ -127,62 +127,6 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
 https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Cagliari vs Venezia [HD] | 12-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Cagliari vs Venezia [HD] | 12-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0cce5f2fe63c593396d69c8e594d2087:598712eee073b7d55d5cd5ec29787fca
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ocah77zcwk/out/v1/3ec7c3bf16c5413bbe7544412dabd4c5/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Cagliari vs Venezia [HD] | 12-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Cagliari vs Venezia [HD] | 12-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0cce5f2fe63c593396d69c8e594d2087:598712eee073b7d55d5cd5ec29787fca
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ocah77zcwk/out/v1/3ec7c3bf16c5413bbe7544412dabd4c5/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Cagliari vs Venezia [Italiano] [HD] | 12-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Cagliari vs Venezia [Italiano] [HD] | 12-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0cce5f2fe63c593396d69c8e594d2087:598712eee073b7d55d5cd5ec29787fca
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ocah77zcwk/out/v1/3ec7c3bf16c5413bbe7544412dabd4c5/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Cagliari vs Venezia [Italiano] [HD] | 12-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Cagliari vs Venezia [Italiano] [HD] | 12-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0cce5f2fe63c593396d69c8e594d2087:598712eee073b7d55d5cd5ec29787fca
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ocah77zcwk/out/v1/3ec7c3bf16c5413bbe7544412dabd4c5/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Cagliari vs Venezia | 12-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Cagliari vs Venezia | 12-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0cce5f2fe63c593396d69c8e594d2087:598712eee073b7d55d5cd5ec29787fca
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ocah77zcwk/out/v1/3ec7c3bf16c5413bbe7544412dabd4c5/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Cagliari vs Venezia [Italiano] | 12-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Cagliari vs Venezia [Italiano] | 12-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0cce5f2fe63c593396d69c8e594d2087:598712eee073b7d55d5cd5ec29787fca
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ocah77zcwk/out/v1/3ec7c3bf16c5413bbe7544412dabd4c5/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Cagliari vs Venezia [Italiano] | 12-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Cagliari vs Venezia [Italiano] | 12-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0cce5f2fe63c593396d69c8e594d2087:598712eee073b7d55d5cd5ec29787fca
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ocah77zcwk/out/v1/3ec7c3bf16c5413bbe7544412dabd4c5/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -191,7 +135,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ocah77zcwk/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | Video 1 | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -199,15 +143,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | Video 2 | 12-12-2026 21:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | Video 1 | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -215,15 +151,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | Video 2 | 12-12-2026 21:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | Video 1 | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -231,15 +159,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [HD] | Video 2 | 12-12-2026 21:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | Video 1 | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -247,15 +167,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] [HD] | Video 2 | 12-12-2026 21:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg | Video 1 | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -263,15 +175,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg | Video 2 | 12-12-2026 21:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg | Video 1 | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -279,15 +183,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg | Video 2 | 12-12-2026 21:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] | Video 1 | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -295,14 +191,6 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Borussia Dortmund vs FC Augsburg [Deutsch] | Video 2 | 12-12-2026 21:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Cologne vs RB Leipzig [HD] | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Cologne vs RB Leipzig [HD] | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -367,7 +255,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xocb0nocl9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b371130556e9671bf5ed3960f37731af:3c13f56b7745b6d4839197497385e6d9
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b5hdch5k75/out/v1/e8db3150fbf84afe8f7aa689b2d8f1bd/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Cologne vs RB Leipzig | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Cologne vs RB Leipzig | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Cologne vs RB Leipzig | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Cologne vs RB Leipzig | Video 1 | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -375,7 +263,15 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b5hdch5k75/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8890780abb9fe6ffb4c63845d29a3a21:b5b8a78e661e7af4da1ca6c461d6cf67
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xocb0nocl9/out/v1/63cd9062ae4f4c0f8f26a072e994c472/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Cologne vs RB Leipzig | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Cologne vs RB Leipzig | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Cologne vs RB Leipzig | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Cologne vs RB Leipzig | Video 2 | 12-12-2026 21:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b371130556e9671bf5ed3960f37731af:3c13f56b7745b6d4839197497385e6d9
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b5hdch5k75/out/v1/e8db3150fbf84afe8f7aa689b2d8f1bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Cologne vs RB Leipzig | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Cologne vs RB Leipzig | Video 1 | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -383,7 +279,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xocb0nocl9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8890780abb9fe6ffb4c63845d29a3a21:b5b8a78e661e7af4da1ca6c461d6cf67
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xocb0nocl9/out/v1/63cd9062ae4f4c0f8f26a072e994c472/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Cologne vs RB Leipzig [Deutsch] | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Cologne vs RB Leipzig [Deutsch] | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Cologne vs RB Leipzig | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Cologne vs RB Leipzig | Video 2 | 12-12-2026 21:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b371130556e9671bf5ed3960f37731af:3c13f56b7745b6d4839197497385e6d9
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b5hdch5k75/out/v1/e8db3150fbf84afe8f7aa689b2d8f1bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Cologne vs RB Leipzig [Deutsch] | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Cologne vs RB Leipzig [Deutsch] | Video 1 | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -391,6 +295,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xocb0nocl9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8890780abb9fe6ffb4c63845d29a3a21:b5b8a78e661e7af4da1ca6c461d6cf67
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xocb0nocl9/out/v1/63cd9062ae4f4c0f8f26a072e994c472/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Cologne vs RB Leipzig [Deutsch] | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Cologne vs RB Leipzig [Deutsch] | Video 2 | 12-12-2026 21:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b371130556e9671bf5ed3960f37731af:3c13f56b7745b6d4839197497385e6d9
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b5hdch5k75/out/v1/e8db3150fbf84afe8f7aa689b2d8f1bd/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SC Paderborn 07 vs SV Elversberg [HD] | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SC Paderborn 07 vs SV Elversberg [HD] | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -487,7 +399,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4wzd70qdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fea84faa73118eaf3972716b1707dddb:2d202c50bfb713b0d484ba27f8d814bf
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8w8xbxqmgt/out/v1/9d12efb9d8834c6aadeb7a3bcb1f90be/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | VfB Stuttgart vs 1. FC Union Berlin [HD] | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | VfB Stuttgart vs 1. FC Union Berlin [HD] | 12-12-2026 21:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | VfB Stuttgart vs 1. FC Union Berlin [HD] | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | VfB Stuttgart vs 1. FC Union Berlin [HD] | Video 1 | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -495,6 +407,14 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8w8xbxqmgt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=62803ceea31d438a90cdfda7a9b6d9ca:0a1762acc30eba2f22890e838c8ce455
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4wzd70qdt/out/v1/adfbc349fb584d1b8feee611476d0373/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | VfB Stuttgart vs 1. FC Union Berlin [HD] | Video 2 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | VfB Stuttgart vs 1. FC Union Berlin [HD] | Video 2 | 12-12-2026 21:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fea84faa73118eaf3972716b1707dddb:2d202c50bfb713b0d484ba27f8d814bf
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8w8xbxqmgt/out/v1/9d12efb9d8834c6aadeb7a3bcb1f90be/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | VfB Stuttgart vs 1. FC Union Berlin [HD] | Video 1 | 12-12-2026 21:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | VfB Stuttgart vs 1. FC Union Berlin [HD] | Video 1 | 12-12-2026 21:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1223,59 +1143,59 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a52fa74f6df3303a808aa37f36cc42b3:8970d2fe0e83ee1d1dbc97cfe8320236
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f9rv4amotd/out/v1/fd0f77790b364c37ae325b9a5104aabb/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a52fa74f6df3303a808aa37f36cc42b3:8970d2fe0e83ee1d1dbc97cfe8320236
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f9rv4amotd/out/v1/fd0f77790b364c37ae325b9a5104aabb/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a52fa74f6df3303a808aa37f36cc42b3:8970d2fe0e83ee1d1dbc97cfe8320236
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Paris Saint-Germain vs Paris FC [Français] [HD] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Paris Saint-Germain vs Paris FC [Français] [HD] | 12-12-2026 23:15 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f9rv4amotd/out/v1/fd0f77790b364c37ae325b9a5104aabb/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Paris Saint-Germain vs Paris FC [Français] [HD] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Paris Saint-Germain vs Paris FC [Français] [HD] | 12-12-2026 23:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a52fa74f6df3303a808aa37f36cc42b3:8970d2fe0e83ee1d1dbc97cfe8320236
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Paris Saint-Germain vs Paris FC | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Paris Saint-Germain vs Paris FC | 12-12-2026 23:15 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f9rv4amotd/out/v1/fd0f77790b364c37ae325b9a5104aabb/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Paris Saint-Germain vs Paris FC | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Paris Saint-Germain vs Paris FC | 12-12-2026 23:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a52fa74f6df3303a808aa37f36cc42b3:8970d2fe0e83ee1d1dbc97cfe8320236
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Paris Saint-Germain vs Paris FC | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Paris Saint-Germain vs Paris FC | 12-12-2026 23:15 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f9rv4amotd/out/v1/fd0f77790b364c37ae325b9a5104aabb/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Paris Saint-Germain vs Paris FC | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Paris Saint-Germain vs Paris FC | 12-12-2026 23:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a52fa74f6df3303a808aa37f36cc42b3:8970d2fe0e83ee1d1dbc97cfe8320236
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Paris Saint-Germain vs Paris FC [Français] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Paris Saint-Germain vs Paris FC [Français] | 12-12-2026 23:15 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f9rv4amotd/out/v1/fd0f77790b364c37ae325b9a5104aabb/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Paris Saint-Germain vs Paris FC [Français] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Paris Saint-Germain vs Paris FC [Français] | 12-12-2026 23:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a52fa74f6df3303a808aa37f36cc42b3:8970d2fe0e83ee1d1dbc97cfe8320236
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f9rv4amotd/out/v1/fd0f77790b364c37ae325b9a5104aabb/cenc.mpd
