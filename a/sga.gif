@@ -167,7 +167,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2ccdowdarz/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0cd66bb66bb3805af2c65f13541c05c5:b501f0757d1c388c99f39d39cff7dae7
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s72kwfzlll/out/v1/4500a76269e3490aa31d99ed872576b6/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | 12-12-2026 08:00 WIB
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 1 | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 1 | 12-12-2026 08:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -175,7 +175,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s72kwfzlll/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c182215bee6e9fa8ec04c93a205e40e3:b1c864691c4a3a9d6b6d18ebbc327907
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2ccdowdarz/out/v1/76320324b0914fdfa4d08206f4a45eee/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | 12-12-2026 08:00 WIB
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 2 | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 2 | 12-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0cd66bb66bb3805af2c65f13541c05c5:b501f0757d1c388c99f39d39cff7dae7
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s72kwfzlll/out/v1/4500a76269e3490aa31d99ed872576b6/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 1 | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 1 | 12-12-2026 08:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -183,7 +191,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2ccdowdarz/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c182215bee6e9fa8ec04c93a205e40e3:b1c864691c4a3a9d6b6d18ebbc327907
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2ccdowdarz/out/v1/76320324b0914fdfa4d08206f4a45eee/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | 12-12-2026 08:00 WIB
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 2 | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 2 | 12-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0cd66bb66bb3805af2c65f13541c05c5:b501f0757d1c388c99f39d39cff7dae7
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s72kwfzlll/out/v1/4500a76269e3490aa31d99ed872576b6/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 1 | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 1 | 12-12-2026 08:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -191,7 +207,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2ccdowdarz/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c182215bee6e9fa8ec04c93a205e40e3:b1c864691c4a3a9d6b6d18ebbc327907
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2ccdowdarz/out/v1/76320324b0914fdfa4d08206f4a45eee/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | 12-12-2026 08:00 WIB
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 2 | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs [HD] | Video 2 | 12-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0cd66bb66bb3805af2c65f13541c05c5:b501f0757d1c388c99f39d39cff7dae7
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s72kwfzlll/out/v1/4500a76269e3490aa31d99ed872576b6/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | Video 1 | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | Video 1 | 12-12-2026 08:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -199,7 +223,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2ccdowdarz/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c182215bee6e9fa8ec04c93a205e40e3:b1c864691c4a3a9d6b6d18ebbc327907
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2ccdowdarz/out/v1/76320324b0914fdfa4d08206f4a45eee/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | 12-12-2026 08:00 WIB
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | Video 2 | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | Video 2 | 12-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0cd66bb66bb3805af2c65f13541c05c5:b501f0757d1c388c99f39d39cff7dae7
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s72kwfzlll/out/v1/4500a76269e3490aa31d99ed872576b6/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | Video 1 | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | Video 1 | 12-12-2026 08:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -207,6 +239,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2ccdowdarz/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c182215bee6e9fa8ec04c93a205e40e3:b1c864691c4a3a9d6b6d18ebbc327907
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2ccdowdarz/out/v1/76320324b0914fdfa4d08206f4a45eee/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | Video 2 | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NBA Cup Final: Boston Celtics vs San Antonio Spurs | Video 2 | 12-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0cd66bb66bb3805af2c65f13541c05c5:b501f0757d1c388c99f39d39cff7dae7
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s72kwfzlll/out/v1/4500a76269e3490aa31d99ed872576b6/cenc.mpd
 #EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | 17 Tennessee vs Purdue [HD] | 12-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | 17 Tennessee vs Purdue [HD] | 12-12-2026 08:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
